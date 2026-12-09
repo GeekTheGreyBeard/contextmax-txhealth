@@ -25,12 +25,17 @@ def main():
     ap.add_argument("--effort", choices=["low", "high", "max"], default="high")
     ap.add_argument("--max-tokens", type=int, default=120000)
     ap.add_argument("--retrieval-budget", type=int, default=0, help="BASELINE mode: send only BM25-retrieved chunks that fit this many tokens (see src/retrieval.py)")
+    ap.add_argument("--ranking", help="STRONG baseline: ranking JSON from tools/gd_retrieve.py (use with --retrieval-budget)")
     ap.add_argument("--schema", action="store_true", help="also send response_format=json_schema (strict). Off by default: in testing it let the model pad the output with whitespace until max_tokens.")
     a = ap.parse_args()
 
     doc = open(a.document, encoding="utf-8").read()
     retrieval = None
-    if a.retrieval_budget:
+    if a.retrieval_budget and a.ranking:
+        from strong_retrieval import build_from_ranking
+        system, user, ids, retrieval = build_from_ranking(doc, a.retrieval_budget, a.ranking, a.layers)
+        print("retrieval:", retrieval, file=sys.stderr)
+    elif a.retrieval_budget:
         from retrieval import build_baseline
         system, user, ids, retrieval = build_baseline(doc, a.retrieval_budget, a.layers)
         print("retrieval:", retrieval, file=sys.stderr)
