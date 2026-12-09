@@ -24,11 +24,18 @@ def main():
     ap.add_argument("--layers", nargs="*", type=int, default=[1, 2, 3])
     ap.add_argument("--effort", choices=["low", "high", "max"], default="high")
     ap.add_argument("--max-tokens", type=int, default=120000)
+    ap.add_argument("--retrieval-budget", type=int, default=0, help="BASELINE mode: send only BM25-retrieved chunks that fit this many tokens (see src/retrieval.py)")
     ap.add_argument("--schema", action="store_true", help="also send response_format=json_schema (strict). Off by default: in testing it let the model pad the output with whitespace until max_tokens.")
     a = ap.parse_args()
 
     doc = open(a.document, encoding="utf-8").read()
-    system, user, ids = build(doc, a.layers)
+    retrieval = None
+    if a.retrieval_budget:
+        from retrieval import build_baseline
+        system, user, ids, retrieval = build_baseline(doc, a.retrieval_budget, a.layers)
+        print("retrieval:", retrieval, file=sys.stderr)
+    else:
+        system, user, ids = build(doc, a.layers)
     os.makedirs(a.out, exist_ok=True)
     messages = [{"role": "system", "content": system}, {"role": "user", "content": user}]
     print(f"sources={len(ids)} prompt_chars={len(system) + len(user):,} model={MODEL} effort={a.effort}", file=sys.stderr)
@@ -53,6 +60,7 @@ def main():
     stats = {"model": MODEL, "endpoint": BASE_URL + "/chat/completions", "stream": True,
              "reasoning_effort": a.effort, "max_tokens": a.max_tokens, "prompt_version": PROMPT_VERSION,
              "layers": a.layers, "sources": len(ids), "document": os.path.basename(a.document),
+             "mode": "retrieval_baseline" if retrieval else "full_context", "retrieval": retrieval,
              "finish_reason": r["finish_reason"], "usage": r["usage"], "timings": r["timings"],
              "cost_reported_by_api": None,
              "pricing_note": "API responses carry no cost field; docs.subq.ai Models page lists Savant pricing as Free during the preview."}
@@ -69,7 +77,7 @@ def main():
     json.dump(result, open(os.path.join(a.out, "result.json"), "w"), indent=1, ensure_ascii=False)
     meta = {"document_name": os.path.basename(a.document), "model": MODEL, "sources": len(ids),
             "prompt_tokens": (r["usage"] or {}).get("prompt_tokens"), "prompt_version": PROMPT_VERSION,
-            "verification": ver}
+            "verification": ver, "mode": "retrieval_baseline" if retrieval else "full_context", "retrieval": retrieval}
     open(os.path.join(a.out, "result.md"), "w").write(render(result, meta))
     json.dump(stats, open(os.path.join(a.out, "stats.json"), "w"), indent=1)
     u = r["usage"] or {}

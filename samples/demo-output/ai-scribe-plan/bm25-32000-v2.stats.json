@@ -1,0 +1,56 @@
+{
+ "model": "subq-savant-1.4",
+ "endpoint": "https://api.subq.ai/v1/chat/completions",
+ "stream": true,
+ "reasoning_effort": "high",
+ "max_tokens": 120000,
+ "prompt_version": "v2",
+ "layers": [
+  1,
+  2,
+  3
+ ],
+ "sources": 28,
+ "document": "fictional-hospital-district-ai-scribe-rollout-plan.md",
+ "mode": "retrieval_baseline",
+ "retrieval": {
+  "budget_tokens": 32000,
+  "prompt_tokens": 31785,
+  "chunks_total": 4065,
+  "chunks_used": 49,
+  "queries": 20,
+  "sources_touched": 28,
+  "retrieved_tokens_est": 29176
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 31815,
+  "completion_tokens": 63259,
+  "total_tokens": 95074,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 49106
+  }
+ },
+ "timings": {
+  "total_s": 627.31,
+  "first_token_s": 0.72,
+  "first_answer_token_s": 491.1
+ },
+ "cost_reported_by_api": null,
+ "pricing_note": "API responses carry no cost field; docs.subq.ai Models page lists Savant pricing as Free during the preview.",
+ "verification": {
+  "citations": {
+   "exact": 76,
+   "near": 0,
+   "absent": 0,
+   "bad_source": 0,
+   "section_mismatch": 0,
+   "total": 76
+  },
+  "plan_quotes_not_verbatim": 0,
+  "problems": []
+ }
+}

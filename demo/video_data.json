@@ -1,0 +1,109 @@
+{
+ "model": "subq-savant-1.4",
+ "context_window": 4194304,
+ "full_prompt_tokens": 2090805,
+ "full_completion_tokens": 46430,
+ "full_sources": 58,
+ "full_prompt_chars": 9994776,
+ "full_seconds": 812.7,
+ "full_first_token_s": 611.5,
+ "full_findings": 25,
+ "full_exact": 97,
+ "full_total_cites": 100,
+ "layers": [
+  [
+   "Federal: HIPAA, 42 CFR Part 2, ONC HTI-1..5, CMS",
+   1650826,
+   20
+  ],
+  [
+   "Texas privacy + AI in health care",
+   227330,
+   26
+  ],
+  [
+   "Texas hospital-district, open-government, records law",
+   208354,
+   12
+  ]
+ ],
+ "show_findings": [
+  "F1",
+  "F3",
+  "F9",
+  "F12",
+  "F10",
+  "F11"
+ ],
+ "compare_cols": [
+  "AI scribe plan (10 planted gaps)",
+  "Full context",
+  "BM25 128k",
+  "BM25 32k"
+ ],
+ "compare_rows": [
+  [
+   "Gaps caught (partial = 1/2)",
+   "10 / 10",
+   "7 / 10",
+   "4-5 / 10"
+  ],
+  [
+   "Texas U.S.-storage rule (SB 1188)",
+   "caught",
+   "missed",
+   "missed"
+  ],
+  [
+   "Parents' access to minors' records",
+   "caught",
+   "v1 missed, v2 caught",
+   "missed"
+  ],
+  [
+   "Says a violation is fine",
+   "0",
+   "1",
+   "0-3"
+  ],
+  [
+   "Quotes verbatim in the cited file",
+   "97 / 100",
+   "all",
+   "all"
+  ],
+  [
+   "Input tokens",
+   "2,090,805",
+   "~122,000",
+   "~32,000"
+  ]
+ ],
+ "compare_note": "Same model, prompt and checker; only the corpus differs. BM25 v1 and v2 (v2 = after Savant's code review) shown as ranges. Second document: full context 8/8 core items, retrieval 4/8. Details: docs/baseline-comparison.md",
+ "second_lines": [
+  [
+   "Mesquite Draw HD: records-access, portal and telehealth policy, written before any answer key.",
+   "fg"
+  ],
+  [
+   "Full context caught 8 of 8 core items and 5 of 6 secondary ones; retrieval caught 4 of 8 core.",
+   "good"
+  ],
+  [
+   "It corrected the answer key: Gov't Code 552.002(d) makes PHI 'not public information'.",
+   "acc"
+  ],
+  [
+   "It found a rule the key missed: Occ. Code 159.0062 delays portal release of likely-malignant results by 3 days.",
+   "acc"
+  ],
+  [
+   "It applied the Nov 2026 HIPAA rule (15-day access, final but not yet effective) and the Texas 15-business-day rule.",
+   "fg"
+  ],
+  [
+   "Baselines quoted that not-yet-effective rule as current eCFR text; full context kept the versions apart.",
+   "warn"
+  ]
+ ]
+}

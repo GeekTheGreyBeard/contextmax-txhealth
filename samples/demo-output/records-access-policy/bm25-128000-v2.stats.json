@@ -1,0 +1,123 @@
+{
+ "model": "subq-savant-1.4",
+ "endpoint": "https://api.subq.ai/v1/chat/completions",
+ "stream": true,
+ "reasoning_effort": "high",
+ "max_tokens": 120000,
+ "prompt_version": "v2",
+ "layers": [
+  1,
+  2,
+  3
+ ],
+ "sources": 34,
+ "document": "fictional-hospital-district-records-access-telehealth-policy.md",
+ "mode": "retrieval_baseline",
+ "retrieval": {
+  "budget_tokens": 128000,
+  "prompt_tokens": 122053,
+  "chunks_total": 4065,
+  "chunks_used": 211,
+  "queries": 35,
+  "sources_touched": 34,
+  "retrieved_tokens_est": 125081
+ },
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 122335,
+  "completion_tokens": 40064,
+  "total_tokens": 162399,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 27504
+  }
+ },
+ "timings": {
+  "total_s": 402.16,
+  "first_token_s": 352.64,
+  "first_answer_token_s": 352.64
+ },
+ "cost_reported_by_api": null,
+ "pricing_note": "API responses carry no cost field; docs.subq.ai Models page lists Savant pricing as Free during the preview.",
+ "verification": {
+  "citations": {
+   "exact": 68,
+   "near": 3,
+   "absent": 6,
+   "bad_source": 0,
+   "section_mismatch": 0,
+   "total": 77
+  },
+  "plan_quotes_not_verbatim": 0,
+  "problems": [
+   {
+    "where": "finding F4",
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.524(c)(4)(i)(A)",
+    "quote": "Labor for copying the protected health information requested by the individual, whether in non-electronic (e.g., paper, film) or electronic form;",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.5,
+     "section_found": true
+    }
+   },
+   {
+    "where": "finding F4",
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.524(c)(4)(ii)(A)",
+    "quote": "An individual inspects the protected health information about the individual, as described at (a)(1) of this section.",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.29,
+     "section_found": true
+    }
+   },
+   {
+    "where": "finding F5",
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.524(c)(4)(ii)(A)",
+    "quote": "An individual inspects the protected health information about the individual, as described at (a)(1) of this section.",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.29,
+     "section_found": true
+    }
+   },
+   {
+    "where": "finding F6",
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.524(a)(1)",
+    "quote": "except for either of the following: (i) Psychotherapy notes. (ii) Information compiled in reasonable anticipation of, or for use in, a civil, criminal, or administrative action or proceeding.",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.62,
+     "section_found": true
+    }
+   },
+   {
+    "where": "finding F23",
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.524(c)(3)",
+    "quote": "mailing or electronically transmitting the copy of the protected health information to the individual, including by email, or to or through the individual's personal health application",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.22,
+     "section_found": true
+    }
+   },
+   {
+    "where": "attorney_review: Patient-record fee schedule",
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.524(c)(4)(i)(A)",
+    "quote": "Labor for copying the protected health information requested by the individual, whether in non-electronic (e.g., paper, film) or electronic form;",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.5,
+     "section_found": true
+    }
+   }
+  ]
+ }
+}

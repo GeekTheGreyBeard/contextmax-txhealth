@@ -1,0 +1,80 @@
+{
+ "model": "subq-savant-1.4",
+ "endpoint": "https://api.subq.ai/v1/chat/completions",
+ "stream": true,
+ "reasoning_effort": "high",
+ "max_tokens": 120000,
+ "prompt_version": "v2",
+ "layers": [
+  1,
+  2,
+  3
+ ],
+ "sources": 58,
+ "document": "fictional-hospital-district-records-access-telehealth-policy.md",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2090797,
+  "completion_tokens": 50417,
+  "total_tokens": 2141214,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 35059
+  }
+ },
+ "timings": {
+  "total_s": 1011.04,
+  "first_token_s": 788.69,
+  "first_answer_token_s": 788.69
+ },
+ "cost_reported_by_api": null,
+ "pricing_note": "API responses carry no cost field; docs.subq.ai Models page lists Savant pricing as Free during the preview.",
+ "verification": {
+  "citations": {
+   "exact": 92,
+   "near": 1,
+   "absent": 0,
+   "bad_source": 3,
+   "section_mismatch": 0,
+   "total": 96
+  },
+  "plan_quotes_not_verbatim": 0,
+  "problems": [
+   {
+    "where": "finding F3",
+    "source_id": "L3-tx-hsc-ch241-hospital-licensing",
+    "section": "Tex. Health & Safety Code \u00a7241.154(b)",
+    "quote": "the hospital or its agent may charge a reasonable fee for providing the health care information except payment information",
+    "check": {
+     "quote": "bad_source",
+     "coverage": 0.0,
+     "section_found": null
+    }
+   },
+   {
+    "where": "finding F5",
+    "source_id": "L3-tx-hsc-ch241-hospital-licensing",
+    "section": "Tex. Health & Safety Code \u00a7241.153(20)",
+    "quote": "related to a judicial proceeding in which the patient is a party and the disclosure is requested under a subpoena issued under:",
+    "check": {
+     "quote": "bad_source",
+     "coverage": 0.0,
+     "section_found": null
+    }
+   },
+   {
+    "where": "attorney_review: HIPAA versus Texas access deadlines and fee limits, includin",
+    "source_id": "L3-tx-hsc-ch241-hospital-licensing",
+    "section": "Tex. Health & Safety Code \u00a7241.154(b)",
+    "quote": "the hospital or its agent may charge a reasonable fee for providing the health care information except payment information",
+    "check": {
+     "quote": "bad_source",
+     "coverage": 0.0,
+     "section_found": null
+    }
+   }
+  ]
+ }
+}

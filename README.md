@@ -3,7 +3,7 @@
 > **Research tool, not legal advice. Makes no compliance or certification claim.** See [DISCLAIMER.md](DISCLAIMER.md).
 > Status: **Draft. Not published yet.**
 
-Powered by SubQ Savant (long-context model, `subq-savant-1.4`). *(Final attribution wording to be confirmed.)*
+Powered by SubQ
 
 ## What it does
 
@@ -38,7 +38,7 @@ Every file carries its citation, official URL, retrieval date and status. See th
 
 ```
 corpus/          one file per public-law source (layers 1-3), plus MANIFEST.md and manifest.json
-samples/         ONE fictional demo document + demo-output/ (the cross-walk Savant produced for it)
+samples/         two fictional demo documents + demo-output/ (the cross-walks the model produced, full-context and baseline)
 src/             prompt.py (builds the single request), savant.py (streaming client), analyze.py (run),
                  verify.py (mechanical quote check), render.py (Markdown), build_prompt.py (offline dry run),
                  smoke.py (tiny auth/endpoint check)
@@ -55,8 +55,9 @@ One document in, one request out. No retrieval, no chunking, no embeddings, no m
    `<SOURCE id="..." citation="..." status="...">` with a stable id = file name), and the user's document.
    That is about 2.1M tokens (tiktoken estimate; the API reported 2,090,805 input tokens).
 2. `src/savant.py` sends it as **one streaming Chat Completions request** to `https://api.subq.ai/v1/chat/completions`
-   with `model: "subq-savant-1.4"`, `response_format` = a strict JSON Schema (`src/prompt.py: SCHEMA`), and
-   `reasoning_effort: "high"`. Streaming keeps the connection alive while the model reads the whole corpus;
+   with `model: "subq-savant-1.4"` and `reasoning_effort: "high"`. The output JSON schema is given in the prompt
+   (`src/prompt.py: SCHEMA`); strict `response_format` is optional (`--schema`), because in our first run it produced
+   whitespace instead of JSON. `src/analyze.py` repairs output that was cut off. Streaming keeps the connection alive while the model reads the whole corpus;
    a stream that ends before `data: [DONE]` is treated as failed, as the docs require.
 3. The model returns: applicable rules (with applies yes/no/unclear and final/proposed status), findings
    classified as conflict / Texas-stricter / gap / overlap / consistent / applicability question, each with
@@ -78,13 +79,43 @@ python tools/grade_demo.py out-local/run1/result.json
 |---|---|
 | Input / output tokens | 2,090,805 in; 46,430 out (30,002 reasoning) |
 | Time | 813 s total (first token at 611 s while the model reads the corpus) |
-| Output | [samples/demo-output/result.md](samples/demo-output/result.md) (+ `result.json`, `stats.json`) |
+| Output | [samples/demo-output/ai-scribe-plan/full-context.md](samples/demo-output/ai-scribe-plan/full-context.md) (+ `.json`, `.stats.json`; baselines alongside) |
 | Answer key | 10 of 10 deliberate Texas gaps caught, plus the de-identification item, and the TRAIGA "hospital districts are not a governmental entity" trap flagged for counsel |
 | Citations | 97 of 100 quotes verbatim in the cited corpus file, 2 near-verbatim, 1 right quote under the wrong source id |
 
 Details and per-gap table: [docs/demo-grading.md](docs/demo-grading.md). The corpus is law only; the model is told to
 use nothing else. This is a research aid, not legal advice.
 
+
+## Does full context beat retrieval?
+
+On the two documents tested, yes. The same model (`subq-savant-1.4`, same prompt, same quote checker) found more of the
+problems when the whole ~2.09M-token corpus was in one request than when it got BM25-retrieved chunks
+(`python src/analyze.py DOC --retrieval-budget 128000`). The baseline is lexical BM25 only, with no embeddings. v2 applies
+fixes from a Savant code review of v1: it keeps file headers and numbers like "Part 2", adds stemming, splits long
+paragraphs and counts the budget in real tokens. The retrieval runs missed the Texas-specific rules that share few words
+with the document, and sometimes said a practice was allowed when the rule that forbids it was not retrieved. Only the
+retrieval runs quoted the not-yet-effective 2026 HIPAA rule as current text. Full context used about 17× the input tokens.
+
+| Document (partial = 1/2) | Full context | BM25 128k v1 | BM25 128k v2 | BM25 32k v1 | BM25 32k v2 |
+|---|---|---|---|---|---|
+| AI scribe plan (10 planted gaps) | **10/10** | 7/10 | 7/10 | 5/10 | 4/10 |
+| Records/telehealth policy, unscripted (8 core items) | **8/8** | 4/8 | 4/8 | | |
+
+Details, per-item grades and the errors in my own answer key: [docs/baseline-comparison.md](docs/baseline-comparison.md).
+Second document: [samples/fictional-hospital-district-records-access-telehealth-policy.md](samples/fictional-hospital-district-records-access-telehealth-policy.md),
+key [docs/second-document-answer-key.md](docs/second-document-answer-key.md), outputs in `samples/demo-output/records-access-policy/`.
+
+## Demo video
+
+[demo/demo.mp4](demo/demo.mp4) (78 s, 1920x1080) is rendered by `demo/make_video.py` from the real run numbers in `demo/video_data.json`.
+It uses fictional documents only and shows no keys.
+
+## Savant's other jobs on this project
+
+Besides running the analyses, Savant reviewed the retrieval baseline, the quote checker and the video script, and wrote the
+first draft of the baseline section above and the entry post. Each contribution, its token count, and whether it was used
+as-is or edited is in [docs/savant-contributions.md](docs/savant-contributions.md).
 
 ## Rebuilding the corpus
 

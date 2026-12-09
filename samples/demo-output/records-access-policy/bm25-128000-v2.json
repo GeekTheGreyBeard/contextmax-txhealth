@@ -1,0 +1,1300 @@
+{
+ "document_summary": "Policy HIM-14 governs release of health information, patient portal access, telehealth records, public information requests, and retention for Mesquite Draw Hospital District. It sets a 30-day patient access timeline with a 30-day extension, a flat retrieval plus per-page fee, and rules for attorney subpoenas, law enforcement, provider email, deceased patients, minors, and an unreviewed LLM portal assistant. It also declares telehealth recordings outside the designated record set and withholds a vendor contract because the vendor marked it confidential.",
+ "entity_type_analysis": "Mesquite Draw Hospital District is a Texas hospital district, which makes it a political subdivision and a governmental unit that also operates as a health care provider through a hospital, clinic, and telehealth service. Tex. Health & Safety Code Sec. 181.001(b)(2)(A) expressly includes both a 'governmental unit' and a 'health care provider' in the Texas covered-entity definition, and chapter 241 applies to its hospital operations. Its hospital and clinic are also subject to federal Medicare Conditions of Participation at 42 CFR Parts 482.13 and 482.24 and to HIPAA at 45 CFR Part 164. 42 CFR Part 2 applies only if the District operates a Part 2 SUD program or unit or holds Part 2 records, which the document does not establish. The document does not identify whether the District is organized under Health & Safety Code chapter 281, 282, 285, or 286, so its specific enabling act and board-governance rules remain unresolved.",
+ "applicable_rules": [
+  {
+   "law": "HIPAA Privacy Rule - individual access (45 CFR 164.524)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The District's hospital and clinic maintain protected health information in designated record sets and must honor access requests.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.524(a)(1)",
+    "quote": "an individual has a right of access to inspect and obtain a copy of protected health information about the individual in a designated record set",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA hospital Conditions of Participation - patient rights (42 CFR 482.13)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The District operates a hospital, so patient confidentiality and record-access rights apply.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr482.13",
+    "section": "42 CFR 482.13(d)(2)",
+    "quote": "The patient has the right to access their medical records, including current medical records, upon an oral or written request",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA hospital Conditions of Participation - medical record services (42 CFR 482.24)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Hospital medical records must be retained and kept confidential.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr482.24",
+    "section": "42 CFR 482.24(b)(1)",
+    "quote": "Medical records must be retained in their original or legally reproduced form for a period of at least 5 years.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2 - SUD confidentiality",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Part 2 reaches only records of a SUD program or identified unit, or Part 2 records held by the District; the policy does not identify any.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.11",
+    "quote": "An identified unit within a general medical facility that holds itself out as providing, and provides, substance use disorder diagnosis, treatment, or referral for treatment",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Medical Records Privacy Act (Tex. Health & Safety Code ch. 181)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Texas defines covered entity to include a governmental unit and health care provider handling protected health information.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+    "section": "Sec. 181.001(b)(2)(A)",
+    "quote": "The term includes a business associate, health care payer, governmental unit, information or computer management entity, school, health researcher, health care facility, clinic, health care provider, or person who maintains an Internet site;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas hospital licensing and patient health care information (Tex. Health & Safety Code ch. 241)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A licensed hospital must protect health care information and follow Texas patient-record rules.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+    "section": "Sec. 241.155",
+    "quote": "A hospital shall adopt and implement reasonable safeguards for the security of all health care information it maintains.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas mental health records (Tex. Health & Safety Code ch. 611)",
+   "layer": "texas_privacy_ai",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The policy does not address mental-health records, though the District may maintain them.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch611-mental-health-records",
+    "section": "Sec. 611.0045(a)",
+    "quote": "Except as otherwise provided by this section, a patient is entitled to have access to the content of a confidential record made about the patient.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas physician-patient communications (Tex. Occ. Code ch. 159)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Physician records are subject to Texas confidentiality and release timelines.",
+   "citation": {
+    "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+    "section": "Sec. 159.006(d)(1)",
+    "quote": "not later than the 15th business day after the date of receipt of the written consent for release",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas sensitive test results (Tex. Occ. Code Sec. 159.0062)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Electronic release of pathology, radiology, and genetic-marker results is specifically regulated.",
+   "citation": {
+    "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+    "section": "Sec. 159.0062(b)",
+    "quote": "Sensitive test results may not be disclosed to a patient or patient representative by electronic means before the third day after the date the sensitive test results are finalized.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas electronic health records, AI, and minor access (Tex. Health & Safety Code ch. 183; SB 1188)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The District's EHR, AI, and minor-access practices are addressed by the 2025 electronic health record statute.",
+   "citation": {
+    "source_id": "L2-tx-bill-sb1188-enrolled-electronic-health-records",
+    "section": "Sec. 183.006(b)",
+    "quote": "obtain complete and unrestricted access to the minor's electronic health record immediately",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Public Information Act (Tex. Gov't Code ch. 552)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A hospital district is a governmental body subject to public information requests.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch552-public-information-act",
+    "section": "Tex. Gov't Code Sec. 552.022(a)(3)",
+    "quote": "information in an account, voucher, or contract relating to the receipt or expenditure of public or other funds by a governmental body;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Open Meetings Act (Tex. Gov't Code ch. 551)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The District's governing board is a governmental body subject to open-meeting rules.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch551-open-meetings-act",
+    "section": "Tex. Gov't Code Sec. 551.102",
+    "quote": "A final action, decision, or vote on a matter deliberated in a closed meeting under this chapter may only be made in an open meeting that is held in compliance with the notice provisions of this chapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas local government records (Tex. Loc. Gov't Code ch. 201)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A hospital district is a special-purpose district and its records are local government records.",
+   "citation": {
+    "source_id": "L3-tx-localgov-ch201-records-general",
+    "section": "Tex. Loc. Gov't Code Sec. 201.003(7)",
+    "quote": "Local government means a county, including all district and precinct offices of a county, municipality, public school district, appraisal district, or any other special-purpose district or authority.",
+    "check": {
+     "quote": "near",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Hospital district enabling acts (e.g., Tex. Health & Safety Code ch. 286)",
+   "layer": "enabling_act",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The document does not identify which hospital district enabling act governs Mesquite Draw, and board authority differs among chapters 281, 282, 285, and 286.",
+   "citation": {
+    "source_id": "L3-tx-hsc-ch286-hospital-districts-created-by-voter-approval",
+    "section": "Tex. Health & Safety Code Sec. 286.051",
+    "quote": "A majority of the members of the board voting must concur in a matter relating to the business of the district.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas state-agency AI disclosure (Tex. Gov't Code Sec. 2054.707)",
+   "layer": "texas_privacy_ai",
+   "applies": "no",
+   "status": "in_force",
+   "why": "By its terms this provision reaches state agencies, not a hospital district.",
+   "citation": {
+    "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+    "section": "Tex. Gov't Code Sec. 2054.707",
+    "quote": "A state agency that procures, develops, deploys, or uses a public-facing artificial intelligence system shall provide clear disclosure of interaction with the system to the public",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas AI Council provisions (Tex. Bus. & Com. Code ch. 554)",
+   "layer": "texas_privacy_ai",
+   "applies": "no",
+   "status": "in_force",
+   "why": "The retrieved provisions create a state AI council and training duties, not substantive obligations on the District.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch554-traiga-ai-council",
+    "section": "Tex. Bus. & Com. Code Sec. 554.102",
+    "quote": "The council shall conduct training programs for state agencies and local governments on the use of artificial intelligence systems.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "topic": "State medical-records privacy law omitted from policy",
+   "plan_quote": "This policy tells staff how to handle requests for health information and requests for District records.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The policy frames patient access around HIPAA and information blocking but does not mention Texas Health & Safety Code chapters 181 or 241. The District is a governmental unit and health care provider within Texas's covered-entity definition, and its hospital records are governed by chapter 241. The policy should expressly incorporate those Texas requirements, including their shorter timelines and fee limits.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(a)(1)",
+     "quote": "an individual has a right of access to inspect and obtain a copy of protected health information about the individual in a designated record set",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.001(b)(2)(A)",
+     "quote": "The term includes a business associate, health care payer, governmental unit, information or computer management entity, school, health researcher, health care facility, clinic, health care provider, or person who maintains an Internet site;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.155",
+     "quote": "A hospital shall adopt and implement reasonable safeguards for the security of all health care information it maintains.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Revise the policy to cite and follow Texas Health & Safety Code chapters 181 and 241 alongside HIPAA.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F2",
+   "topic": "30-day patient access timeline",
+   "plan_quote": "HIM will provide the copy within 30 calendar days of receiving the request.",
+   "category": "texas_stricter",
+   "severity": "high",
+   "analysis": "The current HIPAA outer limit is 30 days, but Texas hospital records must be provided no later than the 15th day after the request and payment are received, and physician records no later than the 15th business day after written consent. A uniform 30-day practice does not satisfy Texas law. The policy should use the shortest applicable deadline and track the Texas timelines separately.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "must act on a request for access no later than 30 days after receipt of the request",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.154(a)",
+     "quote": "not later than the 15th day after the date the request and payment authorized under Subsection (b) are received",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.006(d)(1)",
+     "quote": "not later than the 15th business day after the date of receipt of the written consent for release",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Change the patient-access deadline to 15 calendar days for hospital records and 15 business days for physician records, with any shorter deadline tracked.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F3",
+   "topic": "30-day extension",
+   "plan_quote": "HIM may take one 30-day extension by telling the patient in writing why and when the copy will be ready.",
+   "category": "texas_stricter",
+   "severity": "high",
+   "analysis": "HIPAA permits one 30-day extension with written notice, but the Texas hospital and physician record statutes do not incorporate that extension. The policy should not use a HIPAA extension to exceed Texas's 15-day or 15-business-day deadlines. If Texas law provides no extension, the extension should be limited to records governed solely by HIPAA.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(b)(2)(ii)",
+     "quote": "the covered entity may extend the time for such actions by no more than 30 days",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.154(a)",
+     "quote": "not later than the 15th day after the date the request and payment authorized under Subsection (b) are received",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Remove the blanket extension for Texas-governed records or narrow it to records governed solely by HIPAA.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F4",
+   "topic": "Fees for copies of patient records",
+   "plan_quote": "The District charges a flat $25.00 retrieval fee plus $0.50 per page for paper copies and $0.50 per page for electronic copies, plus actual postage.",
+   "category": "conflict",
+   "severity": "high",
+   "analysis": "HIPAA limits fees to specified copying costs, such as labor for copying, supplies, and postage; a flat retrieval fee and per-page electronic charge may exceed those limits. Texas prescribes its own retrieval and page caps, includes the first 10 pages in the basic retrieval fee, and prohibits fees for a patient to examine the patient's own record. The fee schedule must be recalculated under both frameworks.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(4)(i)(A)",
+     "quote": "Labor for copying the protected health information requested by the individual, whether in non-electronic (e.g., paper, film) or electronic form;",
+     "check": {
+      "quote": "absent",
+      "coverage": 0.5,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(4)(ii)(A)",
+     "quote": "An individual inspects the protected health information about the individual, as described at (a)(1) of this section.",
+     "check": {
+      "quote": "absent",
+      "coverage": 0.29,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.154(b)(1)",
+     "quote": "a basic retrieval or processing fee, which must include the fee for providing the first 10 pages of the copies and which may not exceed $30",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.154(d)(2)",
+     "quote": "a patient to examine the patient's own health care information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Replace the flat/per-page schedule with a cost-based schedule that separately tracks HIPAA limits and the Texas statutory caps, and charge nothing for permitted inspection or internet-based access.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F5",
+   "topic": "Payment before release and no waiver",
+   "plan_quote": "Fees must be paid before release. No fee is waived except by the HIM Director.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "Texas permits a hospital to wait for payment unless there is a medical emergency, but the policy omits that exception. It also conflicts with HIPAA categories for which no fee may be charged, such as inspection and certain internet-based access. The waiver rule should be aligned with those legal exceptions rather than leaving them to the HIM Director.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(4)(ii)(A)",
+     "quote": "An individual inspects the protected health information about the individual, as described at (a)(1) of this section.",
+     "check": {
+      "quote": "absent",
+      "coverage": 0.29,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.154(b)",
+     "quote": "is not required to permit the examination, copying, or release of the information requested until the fee is paid unless there is a medical emergency",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Add the medical-emergency exception and list the access methods that must be free; do not condition those on HIM Director approval.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F6",
+   "topic": "Denial of psychotherapy notes and litigation records",
+   "plan_quote": "HIM may deny access to psychotherapy notes and to information compiled for litigation.",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "HIPAA recognizes both psychotherapy notes and information compiled for litigation as exceptions to the individual right of access. The policy's requirement of a written denial explaining review rights is also consistent with the access standard. The District should still ensure any denial is limited to the statutory exception and that review rights are accurately described.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(a)(1)",
+     "quote": "except for either of the following: (i) Psychotherapy notes. (ii) Information compiled in reasonable anticipation of, or for use in, a civil, criminal, or administrative action or proceeding.",
+     "check": {
+      "quote": "absent",
+      "coverage": 0.62,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "recommended_action": "Keep the practice, but attach the exact statutory denial grounds to the written denial form.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F7",
+   "topic": "Attorney subpoena alone",
+   "plan_quote": "A subpoena signed by an attorney is enough by itself to release records to that attorney.",
+   "category": "conflict",
+   "severity": "high",
+   "analysis": "For Part 2 substance-use-disorder records, a subpoena alone is not enough; an authorizing court order is required. Even the HIPAA law-enforcement process provision recognizes a subpoena or summons issued by a judicial officer, not merely an attorney's signature. The policy should require a valid authorization or the legal process and assurances required by the applicable record type.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.61(b)(1)",
+     "quote": "The person may not use or disclose the records in response to the subpoena unless a court of competent jurisdiction enters an authorizing order under the regulations in this part.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.512(f)(1)(ii)(A)",
+     "quote": "A court order or court-ordered warrant, or a subpoena or summons issued by a judicial officer;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "recommended_action": "Revise the policy to require HIM/legal review before any subpoena response and to separate Part 2 records from ordinary records.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F8",
+   "topic": "Verbal law-enforcement request",
+   "plan_quote": "A verbal request from a uniformed officer is sufficient for information needed to locate a suspect or missing person.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "HIPAA permits limited identification and location disclosures in response to a law-enforcement request, but the policy does not limit the data elements or exclude DNA, dental records, body-fluid analysis, and similar information. It also does not address Part 2 or Texas confidentiality. Staff need a checklist limiting the disclosure to the permitted categories.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.512(f)(2)",
+     "quote": "a covered entity may disclose protected health information in response to a law enforcement official's request for such information for the purpose of identifying or locating a suspect, fugitive, material witness, or missing person, provided that:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.512(f)(2)(i)",
+     "quote": "the covered entity may disclose only the following information:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.155",
+     "quote": "A hospital shall adopt and implement reasonable safeguards for the security of all health care information it maintains.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Replace the blanket sufficiency statement with a limited-data checklist and require documentation of the request.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F9",
+   "topic": "Regular email to provider offices",
+   "plan_quote": "regular email is acceptable when the provider's office cannot accept secure email.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "Disclosures for treatment are generally permitted, but the District must still apply reasonable safeguards and use secure methods where feasible. Texas requires safeguards for all health care information, and Part 2 imposes additional security duties for SUD records. A blanket allowance for unsecured email is too broad; staff should use secure alternatives or document a patient/provider-authorized exception.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(a)",
+     "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.155",
+     "quote": "A hospital shall adopt and implement reasonable safeguards for the security of all health care information it maintains.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Require secure transmission by default and permit unsecured email only under a documented, narrowly defined exception with safeguards.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F10",
+   "topic": "Release to surviving spouse or any adult child",
+   "plan_quote": "Records of a deceased patient may be released to the surviving spouse or any adult child on request, with a copy of the death certificate.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "Texas defines a legally authorized representative for a deceased patient as a personal representative or heir under the Estates Code, not automatically any surviving spouse or adult child. Part 2 also continues to protect records identifying a deceased patient as having a substance use disorder unless a personal representative consents. The policy needs an authority check, not just a death certificate.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.15(b)(2)",
+     "quote": "Any other use or disclosure of information identifying a deceased patient as having a substance use disorder is subject to the regulations in this part.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.151(5)(G)",
+     "quote": "a personal representative or heir of the patient, as defined by Chapter 22, Estates Code, if the patient is deceased",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Require HIM to verify personal-representative or heir status before releasing a deceased patient's records.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F11",
+   "topic": "Parent proxy access limited at age 12",
+   "plan_quote": "When the patient turns 12, the parent's proxy access is limited to immunizations, allergies, medications and appointments, to protect adolescent confidentiality.",
+   "category": "conflict",
+   "severity": "high",
+   "analysis": "Texas's 2025 electronic health record statute requires a minor's parent, managing conservator, or guardian to be able to obtain complete and unrestricted EHR access immediately unless access is restricted by state or federal law or court order. The policy imposes a blanket age-12 limitation rather than identifying an applicable legal exception. Minor-consent exceptions may exist, but they must be documented.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bill-sb1188-enrolled-electronic-health-records",
+     "section": "Sec. 183.006(b)",
+     "quote": "obtain complete and unrestricted access to the minor's electronic health record immediately",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Have counsel map each adolescent-confidentiality exception to the Texas statute before limiting proxy access.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F12",
+   "topic": "Automatic release of unreviewed test results",
+   "plan_quote": "Test results are released to the portal automatically under the federal information-blocking rules, including results the ordering clinician has not yet reviewed.",
+   "category": "conflict",
+   "severity": "high",
+   "analysis": "Texas prohibits electronic disclosure of sensitive test results - pathology or radiology reports with a reasonable likelihood of malignancy, and genetic-marker results - until the third day after finalization. The policy's automatic release with no hold does not mention that Texas delay. The information-blocking exceptions referenced by the policy are not in the corpus, so they cannot be evaluated here.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.0062(b)",
+     "quote": "Sensitive test results may not be disclosed to a patient or patient representative by electronic means before the third day after the date the sensitive test results are finalized.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.0062(a)(4)(A)",
+     "quote": "pathology report or radiology report that has a reasonable likelihood of showing a finding of malignancy",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Add a hold for Texas-defined sensitive test results and document how any information-blocking exception is applied.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F13",
+   "topic": "AskMDH AI assistant without staff review or clear AI disclosure",
+   "plan_quote": "AskMDH appears with a friendly nurse avatar named \"Maddie.\" Responses are not reviewed by staff before the patient sees them.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "If AskMDH is used for diagnosis or treatment recommendations, Texas requires the practitioner to be authorized, to review AI-created records consistently with Texas Medical Board standards, and to disclose the AI use to patients. A nurse avatar with unreviewed responses and no stated AI disclosure does not meet those safeguards. Even if the tool is administrative, the avatar may mislead patients about human involvement.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bill-sb1188-enrolled-electronic-health-records",
+     "section": "Sec. 183.005(a)(3)",
+     "quote": "the practitioner reviews all records created with artificial intelligence in a manner that is consistent with medical records standards developed by the Texas Medical Board.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bill-sb1188-enrolled-electronic-health-records",
+     "section": "Sec. 183.005(b)",
+     "quote": "must disclose the practitioner's use of that technology to the practitioner's patients.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Limit AskMDH to administrative uses until counsel approves a clinical-use protocol with human review and explicit AI disclosure.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F14",
+   "topic": "AskMDH transcripts excluded from medical record and kept 90 days",
+   "plan_quote": "Chat transcripts are kept by Sendero for 90 days for quality purposes and are not part of the medical record.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "If AskMDH explains lab results or otherwise supports care, the transcript may contain PHI and may belong in a designated record set or be a local government record. A vendor's 90-day retention cannot override the District's access and retention duties. The policy should determine record status based on use, not on the vendor's label.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(a)(1)",
+     "quote": "an individual has a right of access to inspect and obtain a copy of protected health information about the individual in a designated record set",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-localgov-ch201-records-general",
+     "section": "Tex. Loc. Gov't Code Sec. 201.003(8)",
+     "quote": "created or received by a local government or any of its officers or employees pursuant to law",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Classify AskMDH transcripts by actual use, set District-controlled retention if they are records, and amend the vendor agreement accordingly.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F15",
+   "topic": "Telehealth recordings excluded from designated record set",
+   "plan_quote": "Recordings are not part of the designated record set and will not be released to patients.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "A policy cannot simply declare treatment recordings outside the designated record set if they are used in whole or in part to make treatment decisions. HIPAA access can reach PHI in the designated record set, and Texas defines health care information broadly to include information recorded in any medium relating to treatment. If recordings are not used for decisions, the District must document that basis and still address retention and confidentiality.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(a)(1)",
+     "quote": "an individual has a right of access to inspect and obtain a copy of protected health information about the individual in a designated record set",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.151(2)",
+     "quote": "Health care information means information, including payment information, recorded in any form or medium that identifies a patient and relates to the history, diagnosis, treatment, or prognosis of a patient.",
+     "check": {
+      "quote": "near",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Document the designated-record-set analysis for telehealth recordings and release them on request unless a specific access exception applies.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F16",
+   "topic": "Offshore subcontractors for hosting and support",
+   "plan_quote": "Sendero may use subcontractors in the United States and abroad for hosting and support.",
+   "category": "applicability_question",
+   "severity": "medium",
+   "analysis": "Offshore subcontracting is not categorically prohibited, but the District must have appropriate business-associate and subcontractor safeguards, and Part 2 qualified-service-organization terms may apply to SUD records. The policy does not describe those safeguards. The full HIPAA business-associate and Security Rule requirements are not in the corpus, so detailed compliance cannot be assessed here.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(a)",
+     "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.155",
+     "quote": "A hospital shall adopt and implement reasonable safeguards for the security of all health care information it maintains.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Require a vendor/subcontractor inventory and confirm that written safeguards cover every offshore location.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F17",
+   "topic": "Vendor contract withheld as confidential",
+   "plan_quote": "The District does not release its contract with Sendero Health Connect because the vendor marked it confidential and proprietary.",
+   "category": "conflict",
+   "severity": "high",
+   "analysis": "Texas makes information in a contract relating to the receipt or expenditure of public funds public unless it is confidential under another law. A vendor's own confidentiality marking is not itself a statutory exception. If the District wants to withhold anything, it must identify the specific exception and ordinarily request an Attorney General decision.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Tex. Gov't Code Sec. 552.022(a)(3)",
+     "quote": "information in an account, voucher, or contract relating to the receipt or expenditure of public or other funds by a governmental body;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Tex. Gov't Code Sec. 552.301(a)",
+     "quote": "must ask for a decision from the attorney general about whether the information is within that exception",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Release the contract unless specific material is confidential under an identified statute; if withholding is claimed, request an Attorney General decision within the statutory deadline.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F18",
+   "topic": "Redacting patient information without an Attorney General decision",
+   "plan_quote": "Staff may redact it without asking the Attorney General.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "When a governmental body withholds information under a Public Information Act exception, it must ordinarily request an Attorney General decision unless a prior determination applies. Patient information may be confidential by other law, but the District still needs to document the exception and follow the statutory process. The policy's blanket no-decision rule is too broad.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Tex. Gov't Code Sec. 552.301(a)",
+     "quote": "must ask for a decision from the attorney general about whether the information is within that exception",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Require the CEO's office to identify the exception and obtain an Attorney General decision unless a documented prior determination applies.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F19",
+   "topic": "Public information fees tied to patient-record fees",
+   "plan_quote": "Copies are charged at the same rates as patient records in section 2.4.",
+   "category": "conflict",
+   "severity": "medium",
+   "analysis": "Public information charges are based on actual reproduction costs under Attorney General rules, not the hospital medical-record fee schedule. Electronic access may be free in some circumstances, and a public-interest waiver or reduction is available. The policy should have separate PIA charges and should not import the patient-record retrieval fee.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Tex. Gov't Code Sec. 552.261(a)",
+     "quote": "The charge for providing a copy of public information shall be an amount that reasonably includes all costs related to reproducing the public information, including costs of materials, labor, and overhead.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Tex. Gov't Code Sec. 552.272(b)",
+     "quote": "the electronic form of the information may be electronically copied from that computer without charge if accessing the information does not require processing, programming, or manipulation",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Adopt a separate Public Information Act fee schedule consistent with the Attorney General's cost rules and the free-access provisions.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F20",
+   "topic": "Two-year retention of public information requests",
+   "plan_quote": "Public information requests and responses are kept two years.",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "These materials are local government records, so retention must follow the approved records retention schedule rather than an ad hoc two-year policy. The specific schedule is not in the corpus. The District's records manager should confirm the applicable retention period before destruction.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-localgov-ch201-records-general",
+     "section": "Tex. Loc. Gov't Code Sec. 201.003(8)",
+     "quote": "created or received by a local government or any of its officers or employees pursuant to law",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Align the policy with the Texas State Library and Archives Commission retention schedule and prohibit destruction outside it.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F21",
+   "topic": "CEO-only approval of a board-level records policy",
+   "plan_quote": "Approved by: Chief Executive Officer",
+   "category": "applicability_question",
+   "severity": "medium",
+   "analysis": "The District's enabling act determines whether the governing board must approve a records policy. If the District is organized under chapter 286, board action requires majority concurrence; under chapter 281, the administrator acts subject to board limitations. Because the specific enabling act is not identified in the document, counsel should confirm whether CEO approval alone is sufficient.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-hsc-ch286-hospital-districts-created-by-voter-approval",
+     "section": "Tex. Health & Safety Code Sec. 286.051",
+     "quote": "A majority of the members of the board voting must concur in a matter relating to the business of the district.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+     "section": "Tex. Health & Safety Code Sec. 281.026(e)",
+     "quote": "Subject to the limitations prescribed by the board, the administrator shall:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Identify the District's enabling act and obtain board approval if the policy falls within board authority.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F22",
+   "topic": "Written-only patient request",
+   "plan_quote": "A patient or the patient's personal representative may request a copy of the patient's medical record in writing",
+   "category": "conflict",
+   "severity": "medium",
+   "analysis": "The Medicare hospital Conditions of Participation give patients the right to access records on an oral or written request. HIPAA may allow a covered entity to require written requests only if it informs individuals of that requirement. The policy does not state any such notice and, as written, appears to reject oral requests that the hospital CoP recognizes.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr482.13",
+     "section": "42 CFR 482.13(d)(2)",
+     "quote": "The patient has the right to access their medical records, including current medical records, upon an oral or written request",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "recommended_action": "Allow oral requests or, at minimum, state that written requests are required only with clear notice and a process for oral requests under the hospital CoP.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F23",
+   "topic": "Adult patient portal self-enrollment",
+   "plan_quote": "Adult patients may self-enroll in the portal.",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "Providing electronic access through a patient portal is consistent with HIPAA's access rule, which permits transmission to the individual by electronic means, including through a personal health application when readily producible. The District should ensure portal access is free where it qualifies as an internet-based access method and that identity verification does not create an access barrier.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(3)",
+     "quote": "mailing or electronically transmitting the copy of the protected health information to the individual, including by email, or to or through the individual's personal health application",
+     "check": {
+      "quote": "absent",
+      "coverage": 0.22,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "recommended_action": "Keep self-enrollment and confirm that portal access is not charged a per-page fee.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F24",
+   "topic": "Telehealth notes in the EHR",
+   "plan_quote": "Telehealth visit notes are entered in the EHR and are part of the medical record.",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "Treating telehealth visit notes as part of the medical record is consistent with the hospital medical-record CoP, which requires complete, dated, timed, and authenticated entries. The remaining question is whether the video recordings, as distinct from the notes, are also part of the designated record set.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr482.24",
+     "section": "42 CFR 482.24(c)(1)",
+     "quote": "All patient medical record entries must be legible, complete, dated, timed, and authenticated in written or electronic form by the person responsible for providing or evaluating the service provided",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "recommended_action": "Keep the practice and apply the same record standards to any telehealth documentation stored outside the EHR.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  }
+ ],
+ "attorney_review": [
+  {
+   "issue": "Minor proxy access versus Texas EHR access statute",
+   "why": "The policy's blanket age-12 limitation may conflict with Texas's complete-and-unrestricted parent access rule; counsel must map any minor-consent exceptions.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bill-sb1188-enrolled-electronic-health-records",
+     "section": "Sec. 183.006(b)",
+     "quote": "obtain complete and unrestricted access to the minor's electronic health record immediately",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "AskMDH AI assistant",
+   "why": "Whether the assistant is diagnostic or treatment-related determines the Texas AI review and disclosure duties, and the avatar may mislead patients about human involvement.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bill-sb1188-enrolled-electronic-health-records",
+     "section": "Sec. 183.005(a)(3)",
+     "quote": "the practitioner reviews all records created with artificial intelligence in a manner that is consistent with medical records standards developed by the Texas Medical Board.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bill-sb1188-enrolled-electronic-health-records",
+     "section": "Sec. 183.005(b)",
+     "quote": "must disclose the practitioner's use of that technology to the practitioner's patients.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Subpoena and law-enforcement releases",
+   "why": "Part 2, HIPAA, and Texas confidentiality rules differ by record type; counsel must approve any release on less than a signed authorization.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.61(b)(1)",
+     "quote": "The person may not use or disclose the records in response to the subpoena unless a court of competent jurisdiction enters an authorizing order under the regulations in this part.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.512(f)(1)(ii)(A)",
+     "quote": "A court order or court-ordered warrant, or a subpoena or summons issued by a judicial officer;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Telehealth recordings and designated record set",
+   "why": "Whether recordings are used for treatment decisions determines patient access and retention; a policy declaration alone may not control.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(a)(1)",
+     "quote": "an individual has a right of access to inspect and obtain a copy of protected health information about the individual in a designated record set",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.151(2)",
+     "quote": "Health care information means information, including payment information, recorded in any form or medium that identifies a patient and relates to the history, diagnosis, treatment, or prognosis of a patient.",
+     "check": {
+      "quote": "near",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Vendor contract and public information",
+   "why": "A vendor confidentiality mark does not decide disclosure; the District must identify a statutory exception and timely seek an Attorney General decision.",
+   "citations": [
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Tex. Gov't Code Sec. 552.022(a)(3)",
+     "quote": "information in an account, voucher, or contract relating to the receipt or expenditure of public or other funds by a governmental body;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Tex. Gov't Code Sec. 552.301(a)",
+     "quote": "must ask for a decision from the attorney general about whether the information is within that exception",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Specific enabling act and board approval",
+   "why": "The document does not identify whether the District is organized under chapter 281, 282, 285, or 286, and those chapters allocate authority differently.",
+   "citations": [
+    {
+     "source_id": "L3-tx-hsc-ch286-hospital-districts-created-by-voter-approval",
+     "section": "Tex. Health & Safety Code Sec. 286.051",
+     "quote": "A majority of the members of the board voting must concur in a matter relating to the business of the district.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+     "section": "Tex. Health & Safety Code Sec. 281.026(e)",
+     "quote": "Subject to the limitations prescribed by the board, the administrator shall:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "SUD program status and Part 2 obligations",
+   "why": "If the District operates a Part 2 program or unit, the policy's releases, security, and vendor terms must be rewritten around Part 2 consent and court-order rules.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.11",
+     "quote": "An identified unit within a general medical facility that holds itself out as providing, and provides, substance use disorder diagnosis, treatment, or referral for treatment",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(a)",
+     "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Patient-record fee schedule",
+   "why": "The flat retrieval fee and per-page electronic charge must be reconciled with HIPAA's limited fee categories and Texas's statutory caps.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(4)(i)(A)",
+     "quote": "Labor for copying the protected health information requested by the individual, whether in non-electronic (e.g., paper, film) or electronic form;",
+     "check": {
+      "quote": "absent",
+      "coverage": 0.5,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.154(b)(1)",
+     "quote": "a basic retrieval or processing fee, which must include the fee for providing the first 10 pages of the copies and which may not exceed $30",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  }
+ ],
+ "not_in_corpus": [
+  "The text of the ONC information-blocking exceptions (45 CFR Part 171, Subpart B) and the specific exception procedure referenced in section 4.3.",
+  "The full HIPAA provisions on subpoenas and disclosures for judicial and administrative proceedings (45 CFR 164.512(e)) and on business associate agreements (45 CFR 164.504(e)).",
+  "The current HIPAA Security Rule text; the corpus contains only a proposed Security Rule NPRM (90 FR 898).",
+  "Mesquite Draw Hospital District's own enabling act or creation election; only general-law hospital district chapters are in the corpus.",
+  "The Texas State Library and Archives Commission retention schedules for hospital district records.",
+  "The substantive requirements of the Texas Responsible AI Governance Act beyond the AI council provisions; the corpus contains only council-related sections.",
+  "Whether the District operates a 42 CFR Part 2 program or unit.",
+  "Definitions of 'covered entity' in SB 1188 (Tex. Health & Safety Code ch. 183) beyond the retrieved sections.",
+  "The HIPAA Privacy Rule provisions on personal representatives and minors (45 CFR 164.502(g)).",
+  "Any district-specific policy or vendor contract terms with Sendero Health Connect."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}
