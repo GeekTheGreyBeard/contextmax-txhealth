@@ -1,0 +1,11 @@
+# local download cache and virtualenv (re-creatable)
+raw/
+.venv/
+__pycache__/
+*.pyc
+# Layer 4 = the districts' own website text. Do NOT publish without the districts' permission.
+corpus/L4-*
+# local outputs
+out-local/
+.env
+*.key

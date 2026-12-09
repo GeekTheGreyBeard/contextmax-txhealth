@@ -1,0 +1,1598 @@
+{
+ "document_summary": "This is a draft rollout plan for an ambient AI scribe (Quillstream Clinical AI) at a fictional Texas hospital district with a critical access hospital, rural clinics and a behavioral health/substance use program. The plan covers vendor data flows, privacy and security controls, clinician review, patient notice, records retention, board approval, training and incident response. Several practices raise serious questions under Texas medical-records, AI, records and open-meetings law and under HIPAA and 42 CFR Part 2, notably nightly offshore replication, automatic note signing, vendor ownership of records, and individual email approval by the board.",
+ "entity_type_analysis": "Bluestem Valley Hospital District is a Texas hospital district, i.e., a political subdivision of the state. Texas expressly treats a hospital district as a 'governmental unit' (Tex. Health & Safety Code Sec. 241.003(6)) and it is a 'covered entity' under Chapter 181 (Tex. Health & Safety Code Sec. 181.001(b)(2)). It is a 'governmental body' for the Public Information Act (Tex. Gov't Code Sec. 552.003(1)(A)(viii)) and the Open Meetings Act (Tex. Gov't Code Sec. 551.001(3)(H)), and a 'local government' (special district) for Tex. Gov't Code ch. 2054 purposes. For HIPAA it is a covered health care provider if it transmits health information electronically in covered transactions (45 CFR 160.102(a)(3)), and it is an 'actor'/health care provider for information blocking (45 CFR 171.102). It is a 'covered entity' for Chapter 183 (which incorporates Sec. 181.001). Two Texas schemes are expressly inapplicable or only partly applicable: the Texas Data Privacy and Security Act excludes political subdivisions and PHI (Tex. Bus. & Com. Code Sec. 541.002(b)(1), 541.003(1)), and TRAIGA's definition of 'governmental entity' expressly excludes hospital districts (Tex. Bus. & Com. Code Sec. 552.001(3)), although TRAIGA's general duties (such as Sec. 552.051(f)) still reach the District as a provider of health care services. Chapter 281 applies only to counties of at least 190,000 and Chapter 282 only to counties of 75,000 or less, so applicability of the general district chapters depends on Bluestem County's population (not in the corpus).",
+ "applicable_rules": [
+  {
+   "law": "HIPAA Privacy Rule (45 CFR part 160; subpart E of part 164)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The District is a covered health care provider that transmits health information electronically and maintains PHI.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr160",
+    "section": "Sec. 160.102(a)(3)",
+    "quote": "A health care provider who transmits any health information in electronic form in connection with a transaction covered by this subchapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule (subpart C of 45 CFR part 164)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The District and its business associate create, receive, maintain and transmit ePHI through the AI scribe.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "Sec. 164.302",
+    "quote": "A covered entity or business associate must comply with the applicable standards, implementation specifications, and requirements of this subpart with respect to electronic protected health information of a covered entity.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Breach Notification Rule (subpart D of 45 CFR part 164)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Suspected incidents involving Quillstream data may be breaches of unsecured PHI requiring individual, HHS and media notice.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "Sec. 164.400",
+    "quote": "The requirements of this subpart shall apply with respect to breaches of protected health information occurring on or after September 23, 2009.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2 (confidentiality of SUD patient records)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "If the behavioral health/substance use recovery program is federally assisted (it likely is), it is a part 2 program and its records protected by Part 2.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "Sec. 2.11",
+    "quote": "Part 2 program means a federally assisted program (federally assisted as defined in § 2.12(b) and program as defined in this section).",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR 482.13 (hospital patients' rights)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The District operates a licensed hospital and must protect each patient's rights, including confidentiality of clinical records.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr482.13",
+    "section": "Sec. 482.13",
+    "quote": "A hospital must protect and promote each patient's rights.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR 482.24 (hospital medical record services)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "AI-drafted notes become hospital medical records and must be authenticated by the responsible practitioner.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr482.24",
+    "section": "Sec. 482.24",
+    "quote": "A medical record must be maintained for every individual evaluated or treated in the hospital.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Information blocking (45 CFR part 171)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The District is a health care provider and therefore an 'actor' subject to the information blocking regulations.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr171",
+    "section": "Sec. 171.101(a)",
+    "quote": "This part applies to health care providers, health IT developers of certified health IT, health information exchanges, and health information networks, as those terms are defined in § 171.102.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA preemption of state law (45 CFR part 160, subpart B)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "More stringent Texas privacy law (e.g., Chapter 183) is not preempted and must be followed alongside HIPAA.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr160",
+    "section": "Sec. 160.203(b)",
+    "quote": "The provision of State law relates to the privacy of individually identifiable health information and is more stringent than a standard, requirement, or implementation specification adopted under subpart E of part 164 of this subchapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "CMS Interoperability and Prior Authorization final rule (CMS-0057-F)",
+   "layer": "federal",
+   "applies": "no",
+   "status": "in_force",
+   "why": "It imposes API duties on specified payers (MA organizations, Medicaid/CHIP FFS and managed care, QHP issuers); the District is not an 'impacted payer' unless it operates such a plan.",
+   "citation": {
+    "source_id": "L1-fr-final-2024-00895-cms-0057-f-interop-prior-auth",
+    "section": "Summary of Major Provisions",
+    "quote": "state Medicaid fee-for-service (FFS) programs, state Children's Health Insurance Program (CHIP) FFS programs, Medicaid managed care plans, CHIP managed care entities, and Qualified Health Plan (QHP) issuers on the Federally-facilitated Exchanges (FFEs)",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Texas Medical Records Privacy Act (Tex. Health & Safety Code ch. 181)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The District is a 'covered entity' because it assembles, uses and transmits PHI, and it must also follow HIPAA as enforced through Chapter 181.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+    "section": "Sec. 181.001(b)(2)(A)",
+    "quote": "engages, in whole or in part, and with real or constructive knowledge, in the practice of assembling, collecting, analyzing, using, evaluating, storing, or transmitting protected health information",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Electronic Health Records (Tex. Health & Safety Code ch. 183, SB 1188)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Chapter 183 applies to covered entities such as the District and governs storage location, access, AI diagnostic use, minor access and biological sex fields.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+    "section": "Sec. 183.002(c)",
+    "quote": "Each covered entity shall implement reasonable and appropriate administrative, physical, and technical safeguards to protect the confidentiality, integrity, and availability of electronic health record information.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Public Information Act (Tex. Gov't Code ch. 552)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The District is a governmental body and the AI scribe records are information in connection with official business.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch552-public-information-act",
+    "section": "Sec. 552.021",
+    "quote": "Public information is available to the public at a minimum during the normal business hours of the governmental body.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Open Meetings Act (Tex. Gov't Code ch. 551)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The District's board is the governing board of a special district created by law and is a governmental body subject to open-meeting rules.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch551-open-meetings-act",
+    "section": "Sec. 551.002",
+    "quote": "Every regular, special, or called meeting of a governmental body shall be open to the public, except as provided by this chapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Identity Theft Enforcement and Protection Act (Tex. Bus. & Com. Code ch. 521, incl. Sec. 521.053 breach notice)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The District maintains sensitive personal information, which under Sec. 521.002 includes health information, and must safeguard it and notify individuals, the AG and credit bureaus of breaches.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+    "section": "Sec. 521.052(a)",
+    "quote": "A business shall implement and maintain reasonable procedures, including taking any appropriate corrective action, to protect from unlawful use or disclosure any sensitive personal information collected or maintained by the business in the regular course of business.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Data Privacy and Security Act (Tex. Bus. & Com. Code ch. 541)",
+   "layer": "texas_privacy_ai",
+   "applies": "no",
+   "status": "in_force",
+   "why": "The TDPSA expressly excludes political subdivisions, and also exempts protected health information and health records.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch541-consumer-data-protection-tdpsa",
+    "section": "Sec. 541.002(b)(1)",
+    "quote": "a state agency or a political subdivision of this state",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "TRAIGA (Texas Responsible Artificial Intelligence Governance Act, Tex. Bus. & Com. Code chs. 551-554)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "TRAIGA applies to persons who develop or deploy AI in Texas, including the District as a provider; the District is excluded from the 'governmental entity' definition but not from the general duties.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+    "section": "Sec. 551.002(3)",
+    "quote": "develops or deploys an artificial intelligence system in this state",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.33,
+     "section_found": false
+    }
+   }
+  },
+  {
+   "law": "Tex. Gov't Code ch. 2054 AI provisions (SB 1964, HB 3512, 89th Leg.)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The District is a local government (special district) subject to DIR AI standards, training and notice requirements.",
+   "citation": {
+    "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+    "section": "Sec. 2054.003(9)",
+    "quote": "a county, municipality, special district, school district, junior college district, or other political subdivision of the state",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Hospital Licensing Law (Tex. Health & Safety Code ch. 241)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The District operates a licensed hospital, and Chapter 241 governs medical record retention and health care information disclosure.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+    "section": "Sec. 241.021",
+    "quote": "A person or governmental unit, acting severally or jointly with any other person or governmental unit, may not establish, conduct, or maintain a hospital in this state without a license issued under this chapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Physician-Patient Communication (Tex. Occ. Code ch. 159)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Records created or maintained by district physicians are confidential and privileged.",
+   "citation": {
+    "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+    "section": "Sec. 159.002(b)",
+    "quote": "A record of the identity, diagnosis, evaluation, or treatment of a patient by a physician that is created or maintained by a physician is confidential and privileged and may not be disclosed except as provided by this chapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Medical Board medical records rules (22 Tex. Admin. Code ch. 163)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "District physicians must keep complete, contemporaneous records and retain them for the required period; SB 1188 cross-references these standards for AI-created records.",
+   "citation": {
+    "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+    "section": "Sec. 163.2(c)(1)",
+    "quote": "The standard retention period is at least seven years from the date of last treatment by the physician or longer if required by other federal or state law.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Interception of communications (Tex. Penal Code ch. 16)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Ambient recording captures oral communications; the one-party consent defense does not cover non-consenting patients in group sessions.",
+   "citation": {
+    "source_id": "L2-tx-penal-ch16-interception-of-communications",
+    "section": "Sec. 16.02(b)(1)",
+    "quote": "intentionally intercepts, endeavors to intercept, or procures another person to intercept or endeavor to intercept a wire, oral, or electronic communication",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Utilization Review Agents (Tex. Ins. Code ch. 4201)",
+   "layer": "texas_privacy_ai",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "SB 815 bars automated adverse determinations, but it applies to utilization review agents (payers/UR contractors); it would reach the District only if the District performs utilization review for another payer.",
+   "citation": {
+    "source_id": "L2-tx-insc-ch4201-utilization-review-agents-sb815",
+    "section": "Sec. 4201.156(a)",
+    "quote": "A utilization review agent may not use an automated decision system to make, wholly or partly, an adverse determination.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Hospital district statutes (Tex. Health & Safety Code chs. 281, 282, 285, 286; Special District Local Laws Code)",
+   "layer": "enabling_act",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The District's own enabling act is not in the corpus; these provisions show the general framework for district powers and board authority.",
+   "citation": {
+    "source_id": "L3-tx-hsc-ch285-special-provisions-hospital-districts",
+    "section": "Sec. 285.091(a)",
+    "quote": "may, directly or through a nonprofit corporation created or formed by the district, contract, collaborate, or enter into a joint venture with any public or private entity",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule to Strengthen the Cybersecurity of ePHI (NPRM)",
+   "layer": "federal",
+   "applies": "no",
+   "status": "proposed",
+   "why": "The Security Rule would require MFA, encryption and asset inventories if finalized, but it is only a proposal and is not binding.",
+   "citation": {
+    "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+    "section": "Summary",
+    "quote": "The proposed modifications would revise existing standards to better protect the confidentiality, integrity, and availability of electronic protected health information (ePHI).",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "HIPAA Privacy Rule: Changes To Support Coordinated Care and Individual Engagement (final rule)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "final_not_yet_effective",
+   "why": "The rule shortens access deadlines to 15 days, revises NPP content and fee notice duties; it is effective 2027-01-19 with compliance 2027-07-19.",
+   "citation": {
+    "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+    "section": "Sec. 164.524(b)(2)(i)",
+    "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "topic": "Offshore disaster-recovery storage of patient data",
+   "plan_quote": "For resilience, Quillstream replicates all customer data nightly to its disaster-recovery region in Dublin, Ireland.",
+   "category": "conflict",
+   "severity": "high",
+   "analysis": "Texas requires covered entities to ensure that electronic health records under their control containing patient information are physically maintained in the United States or a U.S. territory, and says this applies to records stored by a third-party computing facility or cloud provider. Nightly replication of transcripts and draft notes to Dublin places patient information outside that boundary; no Texas provision authorizes an offshore disaster-recovery copy. HIPAA does not itself mandate U.S. storage, so this is a Texas-specific conflict rather than a federal one, and it is independently a supply-chain risk the District should assess.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.002(a)",
+     "quote": "A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Require Quillstream to host all production and disaster-recovery copies, backups and de-identified derivatives in the United States, and obtain a written attestation of storage locations before go-live.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F2",
+   "topic": "Offshore support access to transcripts and notes",
+   "plan_quote": "Quillstream's support engineers in Manila, Philippines may view transcripts and draft notes during troubleshooting, under the terms of the business associate agreement.",
+   "category": "texas_stricter",
+   "severity": "medium",
+   "analysis": "HIPAA allows a business associate's workforce to access PHI when the business associate agreement imposes appropriate safeguards. Texas adds a narrower condition: residents' EHR information must be accessible only to individuals who require it to perform duties within the scope of their employment related to treatment, payment, or health care operations. Troubleshooting may qualify, but the District must be able to document that each person meets that test and that access is limited and logged. The BAA alone does not establish Texas compliance, and the District should also verify any foreign-access restrictions in its security policies.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.504(e)(2)(ii)(B)",
+     "quote": "Use appropriate safeguards and comply, where applicable, with subpart C of this part with respect to electronic protected health information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.002(b)",
+     "quote": "accessible only to individuals who require the information to perform duties within the scope of the individual's employment related to treatment, payment, or health care operations",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Limit vendor access to named, trained personnel, require a documented justification for each access, and confirm that offshore access is consistent with District security policy.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F3",
+   "topic": "Automatic signing of unedited AI notes",
+   "plan_quote": "any draft note that has not been edited within 24 hours of the visit will be automatically signed under the treating clinician's credentials and marked \"AI-assisted.\"",
+   "category": "conflict",
+   "severity": "high",
+   "analysis": "Federal hospital rules require medical record entries to be authenticated by the person responsible for providing or evaluating the service. Texas requires the practitioner to review all records created with artificial intelligence in a manner consistent with Texas Medical Board medical-records standards, which call for a complete, contemporaneous and legible account of each encounter. Auto-signing turns a clinician's silence into an attestation of accuracy that no one made. It also creates a false attribution problem for later care, billing and legal requests, and 'AI-assisted' marking does not cure the absence of review.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr482.24",
+     "section": "Sec. 482.24(c)(1)",
+     "quote": "authenticated in written or electronic form by the person responsible for providing or evaluating the service provided",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(a)(3)",
+     "quote": "the practitioner reviews all records created with artificial intelligence in a manner that is consistent with medical records standards developed by the Texas Medical Board",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-tac-22-163.1-tmb-medical-records",
+     "section": "Sec. 163.1(a)",
+     "quote": "The medical record must be a complete, contemporaneous, and legible documented account of each patient encounter by a physician or delegate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Remove automatic signing. Route unedited drafts to a queue for clinician review, allow only the responsible practitioner to sign, and document who edited and who signed each note.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F4",
+   "topic": "Adequacy of clinician review",
+   "plan_quote": "The review step is a single acknowledgment click.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "A single click, with no requirement to compare the draft against the audio or the patient's history, does not demonstrate a review consistent with Texas Medical Board standards for a complete and accurate record. Acknowledgment that a note exists is different from validating its content. The District should require clinicians to make at least the corrections needed to ensure accuracy and should record that review, because the signed note will be relied on for treatment, coding and legal purposes.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-tac-22-163.1-tmb-medical-records",
+     "section": "Sec. 163.1(a)",
+     "quote": "The medical record must be a complete, contemporaneous, and legible documented account of each patient encounter by a physician or delegate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(a)(3)",
+     "quote": "the practitioner reviews all records created with artificial intelligence in a manner that is consistent with medical records standards developed by the Texas Medical Board",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Design the workflow so the clinician must confirm accuracy after viewing the draft and any suggested codes, and track edit rates and time to signature as pilot metrics.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F5",
+   "topic": "Patient disclosure that AI is used",
+   "plan_quote": "Front-desk and clinical staff will not raise the tool unless a patient asks about it.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "Texas requires a practitioner who uses AI for diagnostic purposes to disclose that use to patients, and TRAIGA requires a provider using AI in relation to health care service or treatment to disclose it to the recipient (or personal representative) by the date the service is first provided, in plain language, clearly and conspicuously, and without a dark pattern. A waiting-room poster and a policy of silence unless asked do not ensure each patient is told; patients receiving care in exam rooms, group sessions or by telehealth may never see the poster. The one-sentence NPP addition is not the required point-of-service disclosure.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(b)",
+     "quote": "A health care practitioner who uses artificial intelligence for diagnostic purposes as described by Subsection (a) must disclose the practitioner's use of that technology to the practitioner's patients.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Sec. 552.051(f)",
+     "quote": "the provider of the service or treatment shall provide the disclosure under Subsection (b) to the recipient of the service or treatment or the recipient's personal representative",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Sec. 552.051(d)(3)",
+     "quote": "may not use a dark pattern, as that term is defined by Section 541.001.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Deliver a plain-language disclosure at the start of each recorded encounter (verbally, in the room, or in the intake/consent flow), document it, and offer a non-recorded alternative.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F6",
+   "topic": "Whether website notice satisfies TRAIGA",
+   "plan_quote": "Because the District is a political subdivision, counsel's preliminary view is that the District's website notice about its use of AI satisfies its transparency obligations under the Texas Responsible Artificial Intelligence Governance Act (TRAIGA) for its patients.",
+   "category": "conflict",
+   "severity": "medium",
+   "analysis": "A website notice is not by itself the disclosure TRAIGA requires. The statute requires disclosure to each consumer before or at the time of interaction, in plain language and without dark patterns; a hyperlink is allowed, but the disclosure still must be given to the consumer. For health care, it must go to the recipient or personal representative by the first service date. The District is excluded from the 'governmental entity' definition, but that exclusion does not eliminate the provider disclosure duty, and the preliminary view should not be relied on.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Sec. 552.051(b)",
+     "quote": "A governmental agency that makes available an artificial intelligence system intended to interact with consumers shall disclose to each consumer, before or at the time of interaction, that the consumer is interacting with an artificial intelligence system.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Sec. 552.001(3)",
+     "quote": "a hospital district created under the Health and Safety Code or Article IX, Texas Constitution",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Revise the plan to provide the TRAIGA disclosure directly to patients, and obtain a written opinion from counsel that addresses Sec. 552.051(f), not only the governmental-entity exclusion.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F7",
+   "topic": "Ambient recording of group and SUD sessions",
+   "plan_quote": "Phase 2 also extends the tool to the behavioral health and substance use recovery program's group and individual sessions.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "Recording a group session captures the voices of other patients who have not consented and are not parties to the clinician's recording; the one-party-consent defense does not cover intercepting their oral communications. For the part 2 program, records may be used or disclosed only with written consent meeting Sec. 2.31, and SUD counseling notes require separate consent. Session audio and AI drafts are records of the program. The District should not extend ambient recording to group or SUD sessions without consent from every person in the room and a Part 2-compliant consent and vendor arrangement.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "Sec. 2.31(b)(1)",
+     "quote": "Notwithstanding any provision of this subpart, a part 2 program must obtain consent for any use or disclosure of SUD counseling notes, except",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "Sec. 2.31(a)",
+     "quote": "A written consent to a use or disclosure under the regulations in this part may be paper or electronic and must include",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-penal-ch16-interception-of-communications",
+     "section": "Sec. 16.02(b)(1)",
+     "quote": "intentionally intercepts, endeavors to intercept, or procures another person to intercept or endeavor to intercept a wire, oral, or electronic communication",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-penal-ch16-interception-of-communications",
+     "section": "Sec. 16.02(c)(4)(A)",
+     "quote": "the person is a party to the communication",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Exclude group sessions and Part 2 individual sessions from the pilot until a consent workflow covering every participant and a Part 2-compliant vendor agreement are in place.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F8",
+   "topic": "Part 2 protections for the SUD vendor arrangement",
+   "plan_quote": "A HIPAA business associate agreement (BAA) with Quillstream is signed and on file.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "For part 2 records, a HIPAA BAA alone does not carry Part 2's restrictions. The part 2 program must have formal security policies and a written arrangement that binds the vendor fully to Part 2, including resisting judicial efforts to obtain patient identifying information, and any onward disclosure by the vendor is limited. The District should add Part 2 terms (or a qualified service organization agreement for the SUD program) and confirm that de-identified model-improvement use does not involve Part 2 records.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "Sec. 2.16(a)",
+     "quote": "The part 2 program or other lawful holder of patient identifying information must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "Sec. 2.33(b)(1)",
+     "quote": "When disclosed for treatment, payment, and health care operations activities to a covered entity or business associate, such recipient may further disclose those records in accordance with the HIPAA regulations",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "recommended_action": "Amend the vendor agreement to add Part 2 obligations, or execute a QSO agreement, and train the SUD program staff on Part 2 consent before any expansion.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F9",
+   "topic": "Parent/guardian access to minors' records",
+   "plan_quote": "Notes drafted for patients aged 13–17 will be flagged \"adolescent-confidential\" and will not appear in the parent or guardian portal by default.",
+   "category": "conflict",
+   "severity": "high",
+   "analysis": "Texas requires EHR systems to allow a minor's parent, managing conservator or guardian immediate complete and unrestricted access, unless access to all or part of the record is restricted under state or federal law or a court order. A blanket age-based default exclusion is not such an exception. HIPAA and Part 2 do permit withholding in specific situations (for example, when the minor lawfully consented to the care, or for Part 2 records), so the District should build exceptions tied to those specific legal bases and documented decisions rather than a global adolescent flag.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.502(g)(3)(ii)(B)",
+     "quote": "a covered entity may not disclose, or provide access in accordance with § 164.524 to, protected health information about an unemancipated minor to a parent, guardian, or other person acting in loco parentis",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "Sec. 2.14(a)",
+     "quote": "any written consent for use or disclosure authorized under subpart C of this part may be given only by the minor patient",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.006(b)",
+     "quote": "obtain complete and unrestricted access to the minor's electronic health record immediately, unless access to all or part of the record is restricted under state or federal law or by a court order",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Replace the default flag with case-specific restrictions applied only when a legal basis exists, document the basis, and give parents access to everything else.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F10",
+   "topic": "Record ownership and forwarding public information requests to the vendor",
+   "plan_quote": "Under the master services agreement, recordings, transcripts and drafts are Quillstream's property and are not District records. Any public information request that mentions them will be forwarded to Quillstream to answer.",
+   "category": "conflict",
+   "severity": "high",
+   "analysis": "Local government records created or received in the transaction of official business, or whose creation was paid for with public funds, are public property, and a vendor contract cannot reclassify them. Information that a governmental body owns or has a right of access to is public information, and the District's officer must promptly produce it and may not ask why the requestor wants it. Forwarding a request to the vendor without the District responding risks a refusal-to-supply finding and possible official misconduct.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-localgov-ch201-records-general",
+     "section": "Sec. 201.005(a)",
+     "quote": "Local government records created or received in the transaction of official business or the creation or maintenance of which were paid for by public funds are declared to be public property",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.221(a)",
+     "quote": "An officer for public information of a governmental body shall promptly produce public information for inspection, duplication, or both on application by any person to the officer.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.222(b)",
+     "quote": "the governmental body may not inquire into the purpose for which information will be used",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Revise the agreement so that all data is District property, require return or destruction at termination, designate the District as the responder to public information requests, and have the District's officer process such requests directly.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F11",
+   "topic": "Board approval through individual email contacts",
+   "plan_quote": "the CEO and Chief Medical Officer will confirm board support for the Quillstream contract by email, contacting directors individually until a majority has indicated support.",
+   "category": "conflict",
+   "severity": "high",
+   "analysis": "A serial exchange among a quorum of directors about district business is deliberation under the Open Meetings Act, even when no two directors are on the same email. Written electronic communication is excepted only if posted to a public online message board, and final action must occur in open meeting. The board of a special district created by law is a governmental body. Individual contacts can also expose members to the prohibited-series offense, so the contract should be placed on a posted agenda and voted on in open session.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-gov-ch551-open-meetings-act",
+     "section": "Sec. 551.001(2)",
+     "quote": "Deliberation means a verbal or written exchange between a quorum of a governmental body, or between a quorum of a governmental body and another person, concerning an issue within the jurisdiction of the governmental body.",
+     "check": {
+      "quote": "near",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch551-open-meetings-act",
+     "section": "Sec. 551.001(3)(H)",
+     "quote": "the governing board of a special district created by law",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch551-open-meetings-act",
+     "section": "Sec. 551.102",
+     "quote": "A final action, decision, or vote on a matter deliberated in a closed meeting under this chapter may only be made in an open meeting",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch551-open-meetings-act",
+     "section": "Sec. 551.006(a)(2)",
+     "quote": "the writing is posted to an online message board or similar Internet application that is viewable and searchable by the public",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch551-open-meetings-act",
+     "section": "Sec. 551.143(a)(1)",
+     "quote": "knowingly engages in at least one communication among a series of communications that each occur outside of a meeting authorized by this chapter and that concern an issue within the jurisdiction of the governmental body",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Remove the email-approval process; place the contract on a posted board agenda for open-meeting deliberation and vote, and confirm the CEO's signature authority under the District's enabling act and board policy.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F12",
+   "topic": "Six-year retention of signed notes",
+   "plan_quote": "The final signed note is retained for six years, consistent with the HIPAA documentation retention period, and then destroyed under the District's records schedule.",
+   "category": "conflict",
+   "severity": "medium",
+   "analysis": "Six years is HIPAA's retention period for policies, procedures and documentation, not for medical records. Texas hospital licensing permits disposal only on or after the tenth anniversary of the last treatment date (and later for minors), and the Texas Medical Board requires at least seven years from last treatment, longer if other law requires. Records that the hospital knows are involved in litigation may not be destroyed. The District's schedule should adopt the longest applicable period and suspend destruction when a request or litigation is pending.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.316(b)(2)(i)",
+     "quote": "Retain the documentation required by paragraph (b)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.103(a)",
+     "quote": "A hospital may authorize the disposal of any medical record on or after the 10th anniversary of the date on which the patient who is the subject of the record was last treated in the hospital.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+     "section": "Sec. 163.2(c)(1)",
+     "quote": "The standard retention period is at least seven years from the date of last treatment by the physician or longer if required by other federal or state law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Revise the retention statement to reference the longest applicable Texas and federal requirement, and add a litigation-hold procedure.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F13",
+   "topic": "Breach notification duties",
+   "plan_quote": "notify affected individuals without unreasonable delay and no later than 60 days after discovery; notify the HHS Secretary (and prominent media outlets if more than 500 residents of a state are affected)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The federal sequence is described correctly, but Texas adds duties the plan omits. A person conducting business in Texas must notify the Texas Attorney General as soon as practicable and no later than 30 days after determining a breach occurred when at least 250 Texas residents are affected, and must notify consumer reporting agencies when more than 10,000 persons are notified at one time. The plan should identify who makes each notification, how Part 2 breaches in the SUD program are handled, and how vendor-discovered breaches are escalated.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.404(b)",
+     "quote": "a covered entity shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(b)",
+     "quote": "shall disclose any breach of system security, after discovering or receiving notification of the breach, to any individual whose sensitive personal information was, or is reasonably believed to have been, acquired by an unauthorized person",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)",
+     "quote": "notify the attorney general of that breach as soon as practicable and not later than the 30th day after the date on which the person determines that the breach occurred",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Add the Texas AG (30 days, 250+ residents) and consumer reporting agency notifications, assign responsibility, and include vendor notification deadlines in the BAA.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F14",
+   "topic": "Workforce privacy training",
+   "plan_quote": "All clinical and administrative staff will complete the District's annual 30-minute HIPAA privacy and security training.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "Texas requires covered entities to train employees on state and federal PHI law within 90 days of hire and again within a year after a material change in law, and to keep a signed verification for six years. A single 30-minute annual course may not cover the new AI, access, disclosure and Part 2 requirements, and the plan does not mention the signed statement. Role-specific content (AI scribe handling, offshore access, patients' access rights, minors, SUD records) would close the gap.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.101(b)",
+     "quote": "An employee of a covered entity must complete training described by Subsection (a) not later than the 90th day after the date the employee is hired by the covered entity.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Expand training to cover the AI tool, Part 2, minors' records and access requests, and track signed acknowledgments for six years.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F15",
+   "topic": "State-required AI training for local government staff",
+   "plan_quote": "Quillstream will provide a 45-minute product walkthrough for clinicians.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "Texas now requires each local government to require employees and officials who access its computer systems and use a computer for at least 25 percent of their duties to complete, annually, both a certified cybersecurity training program and a certified artificial intelligence training program, in addition to the District's own HIPAA training. A vendor product walkthrough is not certified AI training. As a special district, the District is a local government for this purpose, and the requirement reaches clinical and administrative staff alike.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.5191(a-1)(2)(B)",
+     "quote": "an artificial intelligence training program certified under Section 2054.5193",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.003(9)",
+     "quote": "a county, municipality, special district, school district, junior college district, or other political subdivision of the state",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Add a certified AI training program to the annual training cycle for all staff who use District systems, and keep completion records.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F16",
+   "topic": "Use of the security risk analysis as the AI review",
+   "plan_quote": "The District's security risk analysis has been updated to include the tool.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "Updating the HIPAA risk analysis is correct and supports the Security Rule's risk management process. It is not the same as the Texas AI review obligations. The Department of Information Resources must adopt an AI code of ethics and minimum risk-management and governance standards, and state agencies and local governments must adopt them. Local governments must also review deployment and use of 'heightened scrutiny' systems, meaning systems specifically intended to autonomously make, or be a controlling factor in, a consequential decision. Because Phase 2 differential and code suggestions may influence decisions, the District should document whether the tool meets that definition.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.308(a)(1)(ii)(A)",
+     "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.702(c)",
+     "quote": "State agencies and local governments shall adopt the code of ethics developed under this section.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.703(c)",
+     "quote": "State agencies and local governments shall adopt the standards developed under Subsection (a).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.0965(c)",
+     "quote": "Local governments shall complete a review of the deployment and use of heightened scrutiny artificial intelligence systems",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.003(6-a)",
+     "quote": "specifically intended to autonomously make, or be a controlling factor in making, a consequential decision",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Add a separate AI governance section: adopt the DIR code of ethics and minimum standards, classify the tool, and complete a heightened-scrutiny review if it qualifies.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F17",
+   "topic": "Standardized AI notice requirements",
+   "plan_quote": "A poster will be placed in each clinic waiting room, and one sentence will be added to the Notice of Privacy Practices: \"We may use technology to help document your visit.\"",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "Texas requires a state agency or local government deploying or using AI that is public-facing, or that is a controlling factor in a consequential decision, to include a standardized notice on all related applications, websites and public computer systems, using the form developed by the Department of Information Resources. For health care services by a public hospital or hospital district, a generalized statement in patient consent forms may satisfy that notice, which is broader than one NPP sentence. The NPP must also describe each use with sufficient detail and match actual practice.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.520(b)(1)(ii)(D)",
+     "quote": "the description must include sufficient detail to place the individual on notice of the uses and disclosures that are permitted or required by this subpart and other applicable law",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.711(a)",
+     "quote": "deploying or using an artificial intelligence system that is public-facing or that is a controlling factor in a consequential decision shall include a standardized notice",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.711(c)",
+     "quote": "may satisfy their disclosure requirements by including a generalized statement in the patient consent forms that an artificial intelligence system may be used in the course of their treatment",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Use the DIR standardized notice form on the District's patient-facing systems and in consent materials, and expand the NPP description of the AI scribe.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F18",
+   "topic": "De-identification of recordings for model improvement",
+   "plan_quote": "Quillstream may use de-identified recordings and transcripts to improve its models.",
+   "category": "applicability_question",
+   "severity": "medium",
+   "analysis": "HIPAA allows this use only if the recordings are truly de-identified, either by expert determination that re-identification risk is very small or by removing all listed identifiers. Voice recordings are much harder to de-identify than text because voice prints are themselves listed biometric identifiers and background conversation can identify a patient. Whether Quillstream's process meets either standard is unverified. The District should obtain documentation of the method and determination, restrict the practice to text-only de-identification, or prohibit it, and confirm no Part 2 records are included.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.514(b)(2)(i)",
+     "quote": "The following identifiers of the individual or of relatives, employers, or household members of the individual, are removed",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.514(b)(2)(i)(P)-(Q)",
+     "quote": "Biometric identifiers, including finger and voice prints; (Q) Full face photographic images and any comparable images",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "recommended_action": "Require written documentation of the de-identification method and prohibit use of raw audio for model training unless it is definitively de-identified.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F19",
+   "topic": "Encryption and multi-factor authentication",
+   "plan_quote": "Data is encrypted in transit and at rest (AES-256). Single sign-on with multi-factor authentication is required for the clinician app.",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "Encryption in transit and at rest, and MFA for the clinician app, are consistent with the Security Rule's transmission security, access control and authentication standards. The District should extend MFA and encryption to administrative and vendor access, not just the clinician app, and should keep encryption configured rather than treating it as optional. Stronger, explicit MFA and encryption duties have been proposed in the pending Security Rule rulemaking but are not yet binding.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.312(e)(2)(ii)",
+     "quote": "Encryption (Addressable). Implement a mechanism to encrypt electronic protected health information whenever deemed appropriate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "recommended_action": "Extend MFA and encryption to vendor and administrative access and document the configuration.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F20",
+   "topic": "Role-based access and audit log retention",
+   "plan_quote": "Quillstream personnel access is role-based and logged. Audit logs are retained for six years.",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "Role-based access and six-year log retention align with the Security Rule's information access management and documentation-retention provisions. The District should confirm that logs capture offshore vendor access and that someone reviews them, because review, not just retention, is what detects inappropriate access (as the Montefiore enforcement action illustrates).",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.316(b)(2)(i)",
+     "quote": "Retain the documentation required by paragraph (b)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "recommended_action": "Document a periodic log review and include vendor access events in the review.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F21",
+   "topic": "Minimum necessary sharing of transcripts",
+   "plan_quote": "Minimum-necessary settings limit transcript sharing inside the EHR.",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "Limiting who can see transcripts inside the EHR is consistent with HIPAA's minimum necessary standard, which requires reasonable efforts to limit PHI to what is needed for the purpose. The District should extend the same analysis to vendor-side access and retention, and set role-based defaults rather than relying on users to narrow access.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.502(b)(1)",
+     "quote": "must make reasonable efforts to limit protected health information to the minimum necessary to accomplish the intended purpose of the use, disclosure, or request",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "recommended_action": "Keep the setting and review it with the access logs after the pilot.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F22",
+   "topic": "Notice of Privacy Practices update",
+   "plan_quote": "The District's Notice of Privacy Practices will be reviewed by the Compliance Office before go-live.",
+   "category": "gap",
+   "severity": "low",
+   "analysis": "Review before go-live is good practice, but the plan should specify what must change, not merely that a review will occur. A vague sentence about 'technology' does not tell patients that ambient audio is recorded, that AI drafts the note, who can see the data, or how long it is kept. The NPP must describe each use with sufficient detail to place the individual on notice and the District may not act inconsistently with it. The 2026 amendments also change required NPP content and header language, with a 2027 compliance date.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.502(i)",
+     "quote": "A covered entity that is required by § 164.520 to have a notice may not use or disclose protected health information in a manner inconsistent with such notice.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.520(b)(1)(ii)(D)",
+     "quote": "the description must include sufficient detail to place the individual on notice of the uses and disclosures that are permitted or required by this subpart and other applicable law",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "recommended_action": "Draft the specific NPP language on AI scribe recording, use, vendor access and retention, and update it again for the 2026 HIPAA amendments.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F23",
+   "topic": "Short retention of raw audio",
+   "plan_quote": "Visit audio is deleted 24 hours after the note is finalized.",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "Deleting raw audio quickly limits unnecessary exposure of PHI and supports the minimum necessary standard, provided the final note and required documentation are preserved. The District should document the destruction, confirm that backups (including the Dublin copy) are covered by the same schedule, and ensure an access request or litigation hold can suspend deletion where required.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.502(b)(1)",
+     "quote": "must make reasonable efforts to limit protected health information to the minimum necessary to accomplish the intended purpose of the use, disclosure, or request",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.310(d)(2)(i)",
+     "quote": "Implement policies and procedures to address the final disposition of electronic protected health information, and/or the hardware or electronic media on which it is stored.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "recommended_action": "Add a litigation-hold and access-request exception to the deletion schedule and document that backups follow it.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F24",
+   "topic": "Thirty-day purge of transcripts and vendor copies",
+   "plan_quote": "Transcripts and draft notes, including Quillstream's vendor-side copies, are purged after 30 days.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "A 30-day purge may destroy information that is still subject to an individual's access right, a public information request, or a litigation hold. The District must suspend destruction when litigation is known and should retain records for the longest applicable period. It should also confirm that the purge reaches disaster-recovery copies, which the plan places outside the United States, and that vendor-side retention is contractually controlled by the District.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.524(b)(1)(i)",
+     "quote": "The covered entity must permit an individual to request access to inspect or to obtain a copy of the protected health information about the individual that is maintained in a designated record set.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.103(c)",
+     "quote": "The hospital may not destroy medical records that relate to any matter that is involved in litigation if the hospital knows the litigation has not been finally resolved.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Set retention to the District's schedule, add litigation-hold and request-pending stops, and require vendor deletion certification including backups.",
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F25",
+   "topic": "Phase 2 diagnostic and coding suggestions accepted with one click",
+   "plan_quote": "In Phase 2, clinicians will see the tool's suggested assessment, differential diagnoses and billing codes alongside the draft note and may accept them with one click.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "Accepting a differential diagnosis and billing codes with one click makes the tool a diagnostic aid and a revenue-integrity risk. Texas permits AI diagnostic use only if the practitioner acts within scope, the use is not otherwise restricted by law, and the practitioner reviews all AI-created records according to Texas Medical Board standards; it also requires disclosure to the patient. Code suggestions must be independently validated by the clinician and supported by the documented encounter. The District should require item-by-item acceptance with the rationale recorded, not a single click.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(a)(1)",
+     "quote": "the practitioner is acting within the scope of the practitioner's license, certification, or other authorization to provide health care services in this state, regardless of the use of artificial intelligence",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(a)(3)",
+     "quote": "the practitioner reviews all records created with artificial intelligence in a manner that is consistent with medical records standards developed by the Texas Medical Board",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(b)",
+     "quote": "A health care practitioner who uses artificial intelligence for diagnostic purposes as described by Subsection (a) must disclose the practitioner's use of that technology to the practitioner's patients.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "recommended_action": "Defer Phase 2 diagnostic and coding suggestions until review workflows, disclosure, and coding validation are in place and tested.",
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  }
+ ],
+ "attorney_review": [
+  {
+   "issue": "Board approval through individual director contacts and CEO signature authority",
+   "why": "Whether the serial emails constitute deliberation or a prohibited series of communications is fact-specific, and the District's enabling act and signature-authority policy are not in the corpus.",
+   "citations": [
+    {
+     "source_id": "L3-tx-gov-ch551-open-meetings-act",
+     "section": "Sec. 551.001(2)",
+     "quote": "Deliberation means a verbal or written exchange between a quorum of a governmental body, or between a quorum of a governmental body and another person, concerning an issue within the jurisdiction of the governmental body.",
+     "check": {
+      "quote": "near",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch551-open-meetings-act",
+     "section": "Sec. 551.102",
+     "quote": "A final action, decision, or vote on a matter deliberated in a closed meeting under this chapter may only be made in an open meeting",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Record ownership, vendor custody, and who answers public information requests",
+   "why": "Contract terms cannot override the public property status of records or the officer's statutory duties, and remediation may require contract renegotiation.",
+   "citations": [
+    {
+     "source_id": "L3-tx-localgov-ch201-records-general",
+     "section": "Sec. 201.005(a)",
+     "quote": "Local government records created or received in the transaction of official business or the creation or maintenance of which were paid for by public funds are declared to be public property",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.221(a)",
+     "quote": "An officer for public information of a governmental body shall promptly produce public information for inspection, duplication, or both on application by any person to the officer.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Whether Chapter 183 reaches AI scribe data and offshore replication, and how it interacts with Part 2",
+   "why": "The scope of 'electronic health record' and 'electronic health record information' as applied to vendor-hosted transcripts is a legal question, and Part 2 does not preempt stricter state law.",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.002(a)",
+     "quote": "A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "Sec. 2.20",
+     "quote": "If a use or disclosure permitted under the regulations in this part is prohibited under state law, neither the regulations in this part nor the authorizing statute may be construed to authorize any violation of that state law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Part 2 program status and consent architecture for group and individual sessions",
+   "why": "Whether the recovery program is a federally assisted part 2 program is fact-specific, and the recording of group sessions involves non-consenting third parties and potential Penal Code exposure.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "Sec. 2.31(a)",
+     "quote": "A written consent to a use or disclosure under the regulations in this part may be paper or electronic and must include",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-penal-ch16-interception-of-communications",
+     "section": "Sec. 16.02(b)(1)",
+     "quote": "intentionally intercepts, endeavors to intercept, or procures another person to intercept or endeavor to intercept a wire, oral, or electronic communication",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "id": "AR5",
+   "issue": "Parents' access to minors' records versus adolescent confidentiality defaults",
+   "why": "The interaction of Texas Chapter 183, HIPAA personal-representative rules and Part 2 minor provisions depends on the specific service and consent laws applicable to each encounter.",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.006(b)",
+     "quote": "obtain complete and unrestricted access to the minor's electronic health record immediately, unless access to all or part of the record is restricted under state or federal law or by a court order",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Sec. 164.502(g)(3)(i)",
+     "quote": "a covered entity must treat such person as a personal representative under this subchapter, with respect to protected health information relevant to such personal representation",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Automatic signing and authentication of the medical record",
+   "why": "Auto-signing may create an inaccurate record and potential liability for the named clinician; the intersection of hospital conditions of participation, TMB standards and AI-specific requirements should be reviewed.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr482.24",
+     "section": "Sec. 482.24(c)(1)",
+     "quote": "authenticated in written or electronic form by the person responsible for providing or evaluating the service provided",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(a)(3)",
+     "quote": "the practitioner reviews all records created with artificial intelligence in a manner that is consistent with medical records standards developed by the Texas Medical Board",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "TRAIGA and Department of Information Resources AI duties as applied to a hospital district",
+   "why": "The District is excluded from the 'governmental entity' definition but remains subject to provider disclosure duties and local-government DIR requirements, and the boundary requires a written legal analysis.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Sec. 552.001(3)",
+     "quote": "a hospital district created under the Health and Safety Code or Article IX, Texas Constitution",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.702(c)",
+     "quote": "State agencies and local governments shall adopt the code of ethics developed under this section.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  }
+ ],
+ "not_in_corpus": [
+  "The Bluestem Valley Hospital District's own enabling act or board policy on signature authority (the general hospital-district chapters included apply by their own terms only to the counties they describe).",
+  "Whether Bluestem County's population places the District under Health & Safety Code ch. 281, 282, or 286, or a special-district act.",
+  "Whether Quillstream Clinical AI holds ONC certification and which criteria its product meets on the Certified Health IT Product List.",
+  "Whether the District's substance use recovery program is a federally assisted 'part 2 program' (a fact-specific determination).",
+  "Texas Department of Information Resources rules implementing SB 1964/HB 3512 (the AI code of ethics, minimum standards, and notice form) and any certification list of AI training programs.",
+  "The current status of the HIPAA Security Rule NPRM (90 FR 898); no final rule appears in the corpus.",
+  "Whether the District operates a health plan or acts as a utilization review agent, which would trigger Insurance Code ch. 4201.",
+  "Any Quillstream-specific security documentation (SOC 2 report, penetration test, HITRUST certification) that would substantiate its encryption and access claims."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

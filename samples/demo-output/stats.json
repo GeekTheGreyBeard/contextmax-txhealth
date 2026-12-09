@@ -1,0 +1,58 @@
+{
+ "model": "subq-savant-1.4",
+ "endpoint": "https://api.subq.ai/v1/chat/completions",
+ "stream": true,
+ "reasoning_effort": "high",
+ "max_tokens": 120000,
+ "prompt_version": "v2",
+ "layers": [
+  1,
+  2,
+  3
+ ],
+ "sources": 58,
+ "document": "fictional-hospital-district-ai-scribe-rollout-plan.md",
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 2090805,
+  "completion_tokens": 46430,
+  "total_tokens": 2137235,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 30002
+  }
+ },
+ "timings": {
+  "total_s": 812.73,
+  "first_token_s": 611.47,
+  "first_answer_token_s": 611.47
+ },
+ "cost_reported_by_api": null,
+ "pricing_note": "API responses carry no cost field; docs.subq.ai Models page lists Savant pricing as Free during the preview.",
+ "verification": {
+  "citations": {
+   "exact": 97,
+   "near": 2,
+   "absent": 1,
+   "bad_source": 0,
+   "section_mismatch": 1,
+   "total": 100
+  },
+  "plan_quotes_not_verbatim": 0,
+  "problems": [
+   {
+    "where": "applicable_rules: TRAIGA (Texas Responsible Artificial Intelligence Governance Act, Tex. Bus. & Com. Code chs. 551-554)",
+    "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+    "section": "Sec. 551.002(3)",
+    "quote": "develops or deploys an artificial intelligence system in this state",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.33,
+     "section_found": false
+    }
+   }
+  ]
+ }
+}
