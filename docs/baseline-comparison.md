@@ -95,3 +95,123 @@ records orally). My key had wrongly marked automatic release of test results as 
 
 Raw outputs: `out-local/` (local). The full-context outputs ship in `samples/demo-output/`. Reproduce with
 `python src/analyze.py DOC --retrieval-budget 128000`.
+
+## Strong retrieval baseline: embeddings, hybrid fusion, reranking, agentic queries
+
+The question Rodney asked: does full context still win against a **strong** retrieval baseline, not just BM25? The answer
+step is unchanged (same model, prompt v2, output format and quote checker). Only what goes into `<CORPUS>` changes.
+
+**Pipeline** (code: `src/strong_retrieval.py`, `tools/gd_retrieve.py` on Greydesk, `tools/plan_queries.py`)
+- **Chunks:** about 512 tokens, about 128-token overlap, built from paragraph-sized units of at most 80 tokens. Each
+  chunk is tagged with its source id, citation, status and nearest section heading. There are 5,513 chunks over 58
+  sources. When excerpts are packed, overlapping or neighbouring units are merged, so overlap never uses the budget twice.
+- **Retrieval on Greydesk (RTX 4070 Ti, fp16):** dense retrieval with **BGE-M3**, lexical **BM25** (k1=1.2, b=0.75), and
+  reciprocal-rank fusion of the two (top 400 candidates each, k=60). A **bge-reranker-v2-m3** cross-encoder then reranks
+  each query's candidates, keeping 200. Each chunk is embedded with its "citation | heading" prefix.
+- **Across queries:** RRF (k=60) over the reranked lists of all queries. Query weights were fixed in advance, following
+  Savant's review: whole document 0.5, paragraph queries 0.7, Savant round-1 queries 1.5, round-2 queries 2.0.
+- **Packing:** in fused-rank order. Pass 1 caps each source at 15% of the budget so one long chapter can't take it all;
+  pass 2 fills what is left. Sources appear in relevance order. Each source's file header is included with its first
+  excerpt, because the full-context arm has it too.
+- **Budgets:** 32k, 128k and 512k total prompt tokens.
+
+**Variants (query sets)**
+- **H**: hybrid + rerank. Queries are the document's paragraphs plus the whole document (doc 1: 29, doc 2: 42).
+- **A1**: agentic, one round. Savant reads the document and the corpus table of contents (source ids, titles, citations;
+  no law text) and writes law-style search queries, with optional source targets (doc 1: 61, doc 2: 72). These are added
+  to the paragraph queries.
+- **A2**: A1 plus a second Savant round. Savant sees the headings and first words of the top 5 hits per round-1 query and
+  writes follow-ups for issues that look under-covered (doc 1: +40, doc 2: +36). A2 was run at 128k only.
+
+**Savant's design review** (`review-strong-baseline`) found 10 issues. I fixed these:
+- truncation of long queries and of the query+passage pair in the reranker;
+- an overlap that never fired, because units were larger than the overlap;
+- no source-diversity cap;
+- alphabetical source order;
+- BM25 scoring the citation prefix;
+- a cache keyed only by file name;
+- fragile JSON parsing in the planner.
+
+I checked that the BM25-v2 and full-context prompts differ from the strong prompt only by the one-line
+"(Retrieval mode …)" note. The answer keys were never given to the planner or the retriever, and no parameter was tuned
+on the results.
+
+**Grading.** C = the finding cites the controlling Texas (or Part 2) section; P = the problem is noticed but the controlling
+citation is missing or it is only flagged as unclear; M = missed or answered wrongly. Score = C + 0.5·P. A citation-based
+first pass (`tools/auto_grade.py`) was then reviewed by hand, item by item.
+
+### Combined table
+
+**Document 1: AI scribe plan (10 planted gaps)**
+
+| Arm | 32k | 128k | 512k |
+|---|---|---|---|
+| Full context (2.09M) | | **10 / 10** (all budgets: 10/0/0) | |
+| BM25 v2 | 4 (C2 P4 M4) | 7 (C6 P2 M2) | – |
+| H: hybrid + rerank | 2.5 (C1 P3 M6) | 6 (C3 P6 M1) | 8.5 (C7 P3 M0) |
+| A1: + Savant queries | 6 (C4 P4 M2) | 8.5 (C8 P2 M0) | **10 (C10 P0 M0)** |
+| A2: + Savant follow-ups | – | 8.5 (C8 P2 M0) | – |
+
+**Document 2: Mesquite Draw HIM-14 (8 core "A" items + 6 secondary "B" items = 14; A7 excluded, see key correction)**
+
+| Arm | 32k | 128k | 512k |
+|---|---|---|---|
+| Full context (2.09M) | | **13 / 14** (A 8/0/0, B 5/0/1) | |
+| BM25 v2 | – | 9.5 (A 4/1/3, B 4/1/1) | – |
+| H: hybrid + rerank | 7 (A 2/5/1, B 4/1/1) | 10 (A 6/2/0, B 5/2/0) | 10 (A 6/2/0, B 5/2/0) |
+| A1: + Savant queries | 12.5 (A 6/2/0, B 5/1/0) | 12.5 (A 8/0/0, B 5/1/0) | **14 (A 8/0/0, B 6/0/0)** |
+| A2: + Savant follow-ups | – | 12.5 (A 8/0/0, B 5/1/0) | – |
+
+B14 (PIA request channels, Gov't Code 552.234) is missed by full context and caught by A1 at 512k. A1 at 512k is the
+only arm with 14/14 on document 2.
+
+**Tokens, time and citations**
+
+| Run | Input tok | Output tok | Time | Quotes verbatim / total (problems) |
+|---|---|---|---|---|
+| doc1 full | 2,090,805 | 46,430 | 813 s | 97 +2 near / 100 |
+| doc1 BM25 v2 32k / 128k | 31,815 / 122,411 | 63,259 / 54,747 | 627 / 484 s | 76/76 ; 98/98 |
+| doc1 H 32k / 128k / 512k | 30,206 / 120,414 / 478,901 | 39,531 / 47,630 / 57,358 | 667 / 733 / 500 s | 48+1n/49 ; 57/57 ; 99+2n/101 |
+| doc1 A1 32k / 128k / 512k | 30,333 / 120,249 / 478,458 | 51,472 / 55,974 / 67,480 | 871 / 794 / 544 s | 83/83 ; 123+3n/131 (5 "absent": 4 are 2026 final-rule text labelled as eCFR, 1 from the proposed Security Rule) ; 127/137 (10 right quotes under a shortened source id) |
+| doc1 A2 128k | 120,187 | 50,291 | 429 s | 109 +2 near / 111 |
+| doc2 full | 2,090,797 | 50,417 | 1,011 s | 92 +1 near / 96 (3 wrong layer prefix) |
+| doc2 BM25 v2 128k | 122,335 | 40,064 | 402 s | 68 +3 near / 77 (6 final-rule-as-eCFR) |
+| doc2 H 32k / 128k / 512k | 30,290 / 120,820 / 479,367 | 46,431 / 55,723 / 69,831 | 189 / 830 / 631 s | 78/78 ; 109/112 (3 quotes exist only in the ch. 281 file) ; 114+2n/116 |
+| doc2 A1 32k / 128k / 512k | 30,385 / 120,428 / 478,726 | 83,461 / 43,429 / 65,957 | 1,494 / 652 / 1,004 s | 134/134 ; 98/98 ; 128+1n/129 |
+| doc2 A2 128k | 120,349 | 44,558 | 350 s | 93 +2 near / 95 |
+
+Retrieval compute on Greydesk: about 1.5-6 minutes per query set (embedding the corpus about 41 s once; query + rerank
+93-373 s). Savant's query planning: 4 calls. The usage records for the two doc 1 calls were lost when the box was replaced; the two
+surviving ones (doc 2) used 6.7k + 39.8k input and 11.0k + 13.2k output tokens. Several Savant runs overlapped, so
+wall times are indicative only.
+
+**Does the controlling text even reach the model?** `tools/context_recall.py` looks for verbatim phrases from the
+controlling sections in the packed context. It is a diagnostic only and was not used to tune anything.
+
+| Context (doc 1: 9 probes) | 32k | 128k | 512k | | doc 2 (11 probes) | 32k | 128k | 512k |
+|---|---|---|---|---|---|---|---|---|
+| BM25 v2 | 1 | 3 | – | | BM25 v2 | 2 | 3 | – |
+| H | 0 | 2 | 4 | | H | 3 | 7 | 8 |
+| A1 | 4 | 6 | 9 | | A1 | 5 | 9 | 11 |
+| A2 | 2 | 6 | 9 | | A2 | 5 | 9 | 11 |
+
+### What strong retrieval still misses
+
+- **H (embeddings + rerank, paragraph queries) is no better than BM25 v2 at 128k** (doc 1: 6 vs 7; doc 2: 10 vs 9.5, a half-point difference that is within grading noise).
+  Document paragraphs use the district's own words. They do not use the statutory vocabulary of the rules that decide
+  the issue (e.g. "physically maintained in the United States"), so the dense and lexical lists miss it. H wins only at
+  512k, where it reads about a quarter of the corpus.
+- **Savant-planned queries are what makes retrieval strong.** They are phrased like the law and name the likely
+  sources. At 128k, A1/A2 reach 8.5/10 and 12.5/14; BM25 v2 gets 7 and 9.5.
+- **The second round (A2) added nothing at 128k.** It matched A1 on both documents, and on doc 1 at 32k it was worse
+  on the probe test (2/9 vs 4/9).
+- **At 128k the agentic runs still miss training and breach notice.** On doc 1 both miss item 9 (Texas AG breach notice,
+  BCC 521.053), and item 4 is partial (DIR AI-ethics sections only, not 181.101 or 2054.5191). On doc 2 they repeat the
+  answer-key error on A7: they say redaction needs an AG decision, without finding 552.002(d). Only full context and the
+  512k runs got A7 right.
+- **Small budgets still produce confident "not in the corpus" answers.** H at 32k said "The corpus does not prohibit
+  offshore storage" and "The corpus does not contain TRAIGA". A1 at 32k said the Open Meetings Act "is not included."
+- **Header hint:** strong-baseline excerpts carry the source file header, and some H findings cite a duty "as noted in
+  the corpus metadata" without the section text. That helps retrieval, not full context, and is counted as partial.
+- **At 512k (about 23% of the corpus), A1 matched full context on doc 1 and beat it on doc 2** (14 vs 13). The margin is
+  one secondary item and is within run-to-run variance. Savant also spends 2 extra planning calls there.

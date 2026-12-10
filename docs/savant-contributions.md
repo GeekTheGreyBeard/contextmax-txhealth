@@ -36,3 +36,15 @@ I wrote the corpus pipeline, the prompt, the two fictional documents, both answe
 
 Totals: the engineering-help calls used about 13.0k input and 52.0k output tokens. The analysis calls used about 6.8M input
 (three full-context requests, counting the failed run1, plus six baselines) and about 400k output, not counting run1.
+
+## 4. Strong retrieval baseline (Greydesk GPU retrieval, Savant answers and planning)
+
+| Task | Input tok | Output tok | Result | Used |
+|---|---|---|---|---|
+| review-strong-baseline: review the design and code of the embedding/hybrid/rerank/agentic baseline for unfairness | 5,643 | 21,191 | 10 ranked issues: long-query truncation in the embedder and reranker, overlap that never fired, no source-diversity cap, alphabetical source order, BM25 scoring the citation prefix, cache keyed by file name, fragile planner JSON, paragraph queries outvoting agentic ones | **Used with edits.** Fixed the truncation, overlap, cap, ordering, BM25 text, cache hash, planner parsing and added a priori query weights. Rejected nothing material; did not add a dense-only arm. |
+| plan queries round 1, doc 2 | 6,683 | 11,035 | 72 law-style queries with source targets | as-is (A1 query set) |
+| plan queries round 2, doc 2 | 39,844 | 13,239 | 36 follow-up queries | as-is (A2 query set) |
+| plan queries rounds 1 and 2, doc 1 | (usage files lost in box replacement) | | 61 + 40 queries | as-is |
+| answer runs: doc1 H/A1/A2 and doc2 H/A1/A2 at 32k/128k/512k | see table in `docs/baseline-comparison.md` | | graded by me | as-is |
+
+The retrieval itself (BGE-M3, BM25, bge-reranker-v2-m3) ran on Greydesk and made no Savant calls. Grading was mine.

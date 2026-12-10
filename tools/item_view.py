@@ -22,4 +22,4 @@ for d in runs:
             cs = [c["section"] for c in f.get("federal_citations", []) + f.get("texas_citations", [])]
             blob = f["topic"] + " " + f.get("plan_quote", "") + " " + f["analysis"] + " " + " ".join(cs)
             if re.search(pat, blob, re.I):
-                print(f"   {f['id']}[{f['category'][:6]}] {f['topic'][:70]} :: {f['analysis'][:200]} :: {cs}")
+                print(f"   {f['id']}[{f['category'][:6]}] {f['topic'][:70]} :: {f["analysis"][:150]} :: {cs}")
