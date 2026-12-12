@@ -1,0 +1,748 @@
+{
+ "document_summary": "The document appears to be a user identification and authentication policy policy for a Texas hospital district. It was checked against the federal, Texas and local-government requirements in the corpus for those types. 8 findings are reported (consistent: 2, gap: 6); every one must be verified by counsel against current law.",
+ "entity_type_analysis": "The user is a Texas hospital district, a political subdivision created under the Texas Health and Safety Code and its enabling act, which operates a critical access hospital and a rural health clinic, is a HIPAA covered entity, may operate a federally assisted substance use disorder program, and is subject to the Public Information Act and the Open Meetings Act. As a covered entity it is regulated under 45 CFR parts 160 and 164 (and under 42 CFR Part 2 if it runs a federally assisted SUD program), and as a hospital it is also subject to the Medicare conditions of participation at 42 CFR parts 482 and 485 and EMTALA at 42 CFR 489.24. As a Texas hospital district it is expressly excluded from the 'governmental entity' definition in TRAIGA (Tex. Bus. & Com. Code sec. 552.001(3)) and is a 'political subdivision' exempt from the Texas Data Privacy and Security Act. It is a public entity under ADA title II and a recipient of Federal financial assistance for purposes of section 504 and section 1557.",
+ "applicable_rules": [
+  {
+   "law": "HIPAA Privacy, Security and Breach Notification Rules (45 CFR parts 160 and 164)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a covered health care provider when it transmits health information electronically for a HIPAA transaction, so the Privacy, Security and Breach Notification Rules apply.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr160",
+    "section": "45 CFR 160.103 (covered entity)",
+    "quote": "a health care provider who transmits any health information in electronic form in connection with a transaction covered by this subchapter",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule (45 CFR part 164 subpart C)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "As a covered entity or business associate the district must implement administrative, physical and technical safeguards for ePHI.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.308(a)(1)(ii)(A)",
+    "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Security Rule strengthening (NPRM, 90 FR 898, Jan. 2025)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "proposed",
+   "why": "The NPRM would make multi-factor authentication, encryption and 72-hour restoration explicit requirements, but no final rule has issued, so these are proposals only.",
+   "citation": {
+    "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+    "section": "Proposed 45 CFR 164.312(f)(2)(ii)(A)",
+    "quote": "Deploy multi-factor authentication to all technology assets in the covered entity's or business associate's relevant electronic information systems to verify that a person seeking access to the relevant electronic information system(s) is the user that the person claims to be.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "final_not_yet_effective",
+   "why": "The final rule shortens access deadlines and revises notice and care-coordination provisions, but compliance is not required until July 19, 2027.",
+   "citation": {
+    "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+    "section": "91 FR 74848 (DATES)",
+    "quote": "Persons subject to this regulation must comply with the applicable requirements of this final rule by July 19, 2027.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2 (Confidentiality of Substance Use Disorder Patient Records)",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Part 2 applies only if the district operates a federally assisted SUD program; if it does, Part 2 is stricter than HIPAA and its consent and redisclosure limits control.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.11 (part 2 program)",
+    "quote": "Part 2 program means a federally assisted program (federally assisted as defined in § 2.12(b) and program as defined in this section).",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Section 1557 of the Affordable Care Act and 45 CFR part 92",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a health program or activity receiving Federal financial assistance, so section 1557 applies; 45 CFR 92.210 also reaches patient care decision support tools.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr92",
+    "section": "45 CFR 92.2(a)(1)",
+    "quote": "Every health program or activity, any part of which receives Federal financial assistance, directly or indirectly, from the Department",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "ADA title II web accessibility (28 CFR 35.200)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a public entity and, as a special district government, had its compliance date extended to April 26, 2028.",
+   "citation": {
+    "source_id": "L1-fr-ifr-2026-07663-ada-title-ii-web-compliance-date-extension",
+    "section": "91 FR 20902 (SUMMARY)",
+    "quote": "The compliance date for public entities with a total population of less than 50,000, or any special district government, is extended from April 26, 2027, to April 26, 2028.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Section 504 web accessibility (45 CFR part 84)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district receives Federal financial assistance; recipients with 15 or more employees must comply by May 11, 2027.",
+   "citation": {
+    "source_id": "L1-fr-ifr-2026-09266-hhs-section-504-web-compliance-date-extension",
+    "section": "91 FR 25496 (SUMMARY)",
+    "quote": "The compliance date for recipients with fifteen (15) or more employees is extended from May 11, 2026, to May 11, 2027.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "FTC Health Breach Notification Rule (16 CFR part 318)",
+   "layer": "federal",
+   "applies": "no",
+   "status": "in_force",
+   "why": "The rule does not apply to HIPAA covered entities or to activities as a business associate of a covered entity.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-16cfr318",
+    "section": "16 CFR 318.1(a)",
+    "quote": "This part does not apply to HIPAA-covered entities, or to any other entity to the extent that it engages in activities as a business associate of a HIPAA-covered entity.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Medicare Conditions of Participation for hospitals and critical access hospitals (42 CFR parts 482 and 485)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "If the hospital or CAH accepts Medicare, the conditions of participation govern patient rights, records confidentiality/retention, and emergency preparedness.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr485.638",
+    "section": "42 CFR 485.638(c)",
+    "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "EMTALA (42 CFR 489.24)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "As a participating hospital with a dedicated emergency department, the district must screen and stabilize before asking about payment.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr489",
+    "section": "42 CFR 489.24(d)(4)(i)",
+    "quote": "A participating hospital may not delay providing an appropriate medical screening examination required under paragraph (a) of this section or further medical examination and treatment required under paragraph (d)(1) of this section in order to inquire about the individual's method of payment or insurance status.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Information blocking (45 CFR part 171)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "As a health care provider, the district is an actor and may not interfere with access, exchange or use of EHI except as required by law or covered by an exception.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr171",
+    "section": "45 CFR 171.103(a)",
+    "quote": "Information blocking means a practice that except as required by law or covered by an exception set forth in subparts B, C, or D of this part, is likely to interfere with access, exchange, or use of electronic health information; and",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "ONC Health IT Certification Criteria (45 CFR part 170)",
+   "layer": "federal",
+   "applies": "no",
+   "status": "in_force",
+   "why": "The certification criteria apply to health IT developers and Health IT Modules, not to the district as a user; the district should instead require certified health IT from its vendors.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr170",
+    "section": "45 CFR 170.101(a)",
+    "quote": "The standards, implementation specifications, and certification criteria adopted in this part apply to health information technology and the testing and certification of Health IT Modules.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "TEFCA (45 CFR part 172)",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "TEFCA obligations arise only if the district becomes a QHIN, Participant or Subparticipant; a hospital district that joins an HIE may be a Participant.",
+   "citation": {
+    "source_id": "L1-fr-final-2024-29163-hti2-tefca",
+    "section": "45 CFR 172.102 (Participant)",
+    "quote": "A U.S. Entity that has entered into the Participant/Subparticipant Terms of Participation in a legally binding contract with a QHIN to use the QHIN's Designated Network Services to participate in TEFCA Exchange",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas medical records privacy (HB 300, Tex. Health & Safety Code ch. 181)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "As a covered entity under Texas law the district must comply with HIPAA and with Texas-specific training, access, and authorization rules.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+    "section": "Tex. Health & Safety Code §181.004(a)",
+    "quote": "A covered entity, as that term is defined by 45 C.F.R. Section 160.103, shall comply with the Health Insurance Portability and Accountability Act and Privacy Standards.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas identity theft and breach notification (Tex. Bus. & Com. Code ch. 521)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A person who conducts business in Texas and owns or licenses computerized data with sensitive personal information must notify individuals within 60 days and the attorney general within 30 days when 250 or more residents are affected.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+    "section": "Tex. Bus. & Com. Code §521.053(b)",
+    "quote": "The disclosure shall be made without unreasonable delay and in each case not later than the 60th day after the date on which the person determines that the breach occurred",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Data Privacy and Security Act (Tex. Bus. & Com. Code ch. 541)",
+   "layer": "texas_privacy_ai",
+   "applies": "no",
+   "status": "in_force",
+   "why": "The Act does not apply to a political subdivision of this state, and protected health information of a HIPAA covered entity is exempt in any event.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch541-consumer-data-protection-tdpsa",
+    "section": "Tex. Bus. & Com. Code §541.002(b)(1)",
+    "quote": "a state agency or a political subdivision of this state;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Responsible AI Governance Act (TRAIGA, Tex. Bus. & Com. Code chs. 551-554)",
+   "layer": "texas_privacy_ai",
+   "applies": "no",
+   "status": "in_force",
+   "why": "TRAIGA's definition of 'governmental entity' expressly excludes a hospital district created under the Health and Safety Code or Article IX of the Texas Constitution, though its general AI duties (e.g., health care disclosure) still apply to the district as a person.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+    "section": "Tex. Bus. & Com. Code §552.001(3)",
+    "quote": "a hospital district created under the Health and Safety Code or Article IX, Texas Constitution",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas EHR requirements (Tex. Health & Safety Code ch. 183, SB 1188)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "As a covered entity that includes health care practitioners, the district must keep EHRs in the United States, restrict access, implement safeguards, and maintain a separate biological-sex field.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+    "section": "Tex. Health & Safety Code §183.002(a)",
+    "quote": "A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Public Information Act (Tex. Gov't Code ch. 552)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a governmental body and must produce public information promptly; PHI is not public information.",
+   "citation": {
+    "source_id": "L2-tx-gov-ch552-public-information-act",
+    "section": "Tex. Gov't Code §552.221(a)",
+    "quote": "An officer for public information of a governmental body shall promptly produce public information for inspection, duplication, or both on application by any person to the officer.",
+    "check": {
+     "quote": "bad_source",
+     "coverage": 0.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Texas Open Meetings Act (Tex. Gov't Code ch. 551)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district's governing board is a governmental body, so its meetings must be open, noticed, and recorded.",
+   "citation": {
+    "source_id": "L2-tx-gov-ch551-open-meetings-act",
+    "section": "Tex. Gov't Code §551.002",
+    "quote": "Every regular, special, or called meeting of a governmental body shall be open to the public, except as provided by this chapter.",
+    "check": {
+     "quote": "bad_source",
+     "coverage": 0.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Texas hospital licensing (Tex. Health & Safety Code ch. 241)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "As a licensed hospital, the district must meet the licensing rules, including the 10-year medical-record retention standard.",
+   "citation": {
+    "source_id": "L3-tx-hsc-ch241-hospital-licensing",
+    "section": "Tex. Health & Safety Code §241.103(a)",
+    "quote": "A hospital may authorize the disposal of any medical record on or after the 10th anniversary of the date on which the patient who is the subject of the record was last treated in the hospital.",
+    "check": {
+     "quote": "bad_source",
+     "coverage": 0.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Texas local-government AI duties (Tex. Gov't Code ch. 2054)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Local governments must review heightened-scrutiny AI systems and provide AI training and standardized notice; a hospital district is a local government for these provisions.",
+   "citation": {
+    "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+    "section": "Tex. Gov't Code §2054.0965(c)",
+    "quote": "Local governments shall complete a review of the deployment and use of heightened scrutiny artificial intelligence systems and, on request, provide the review to the department in the manner the department prescribes.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Hospital Districts in Counties of at Least 190,000 (Tex. Health & Safety Code ch. 281)",
+   "layer": "enabling_act",
+   "applies": "no",
+   "status": "in_force",
+   "why": "Chapter 281 applies only to a county with at least 190,000 inhabitants; Eastland and Runnels counties are far smaller, so it does not reach these districts.",
+   "citation": {
+    "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+    "section": "Tex. Health & Safety Code §281.002(a)",
+    "quote": "A county with at least 190,000 inhabitants that does not own or operate a hospital system for indigent or needy persons may create a countywide hospital district",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Hospital Districts in Counties of 75,000 or Less (Tex. Health & Safety Code ch. 282)",
+   "layer": "enabling_act",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Chapter 282 authorizes districts in counties of 75,000 or less, which fits Eastland and Runnels, but each district is actually governed by its own Special District Local Laws chapter.",
+   "citation": {
+    "source_id": "L3-tx-hsc-ch282-hospital-districts-counties-75k-or-less",
+    "section": "Tex. Health & Safety Code §282.002(a)",
+    "quote": "The commissioners court of a county with a population of 75,000 or less and an assessed property valuation of at least $200,000,000 may create one or more hospital districts.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Eastland Memorial Hospital District enabling act (Tex. Spec. Dist. Local Laws Code ch. 1023)",
+   "layer": "enabling_act",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "This corpus contains the Eastland district's codified enabling act; if the district is Eastland Memorial, it governs the district's powers, tax rate cap and budget procedures.",
+   "citation": {
+    "source_id": "L3-tx-sdlc-ch1023-eastland-memorial-hospital-district",
+    "section": "Tex. Spec. Dist. Local Laws Code §1023.002",
+    "quote": "The district operates and is financed as provided by Section 9, Article IX, Texas Constitution, and by this chapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "topic": "unique user identification",
+   "plan_quote": "",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The document does not appear to address unique user identification. Automated matching can miss paraphrases or content in attachments, so counsel should read the document before treating this as a real gap.",
+   "recommended_action": "Add a provision addressing unique user identification, or confirm it is handled in another document.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(i)",
+     "quote": "Assign a unique name and/or number for identifying and tracking user identity.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "empty"
+  },
+  {
+   "id": "F2",
+   "topic": "role-based access authorization",
+   "plan_quote": "",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The document does not appear to address role-based access authorization. Automated matching can miss paraphrases or content in attachments, so counsel should read the document before treating this as a real gap.",
+   "recommended_action": "Add a provision addressing role-based access authorization, or confirm it is handled in another document.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(4)(ii)(B)",
+     "quote": "Implement policies and procedures for granting access to electronic protected health information, for example, through access to a workstation, transaction, program, process, or other mechanism.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "empty"
+  },
+  {
+   "id": "F3",
+   "topic": "multi-factor authentication",
+   "plan_quote": "",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The document does not appear to address multi-factor authentication. Automated matching can miss paraphrases or content in attachments, so counsel should read the document before treating this as a real gap.",
+   "recommended_action": "Add a provision addressing multi-factor authentication, or confirm it is handled in another document.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(d)",
+     "quote": "Implement procedures to verify that a person or entity seeking access to electronic protected health information is the one claimed.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(f)(2)(ii)(A)",
+     "quote": "Deploy multi-factor authentication to all technology assets in the covered entity's or business associate's relevant electronic information systems to verify that a person seeking access to the relevant electronic information system(s) is the user that the person claims to be.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "empty"
+  },
+  {
+   "id": "F4",
+   "topic": "emergency access procedures",
+   "plan_quote": "",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The document does not appear to address emergency access procedures. Automated matching can miss paraphrases or content in attachments, so counsel should read the document before treating this as a real gap.",
+   "recommended_action": "Add a provision addressing emergency access procedures, or confirm it is handled in another document.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(ii)",
+     "quote": "Establish (and implement as needed) procedures for obtaining necessary electronic protected health information during an emergency.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "empty"
+  },
+  {
+   "id": "F5",
+   "topic": "automatic logoff after inactivity",
+   "plan_quote": "",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The document does not appear to address automatic logoff after inactivity. Automated matching can miss paraphrases or content in attachments, so counsel should read the document before treating this as a real gap.",
+   "recommended_action": "Add a provision addressing automatic logoff after inactivity, or confirm it is handled in another document.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(iii)",
+     "quote": "Implement electronic procedures that terminate an electronic session after a predetermined time of inactivity.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "empty"
+  },
+  {
+   "id": "F6",
+   "topic": "encryption of ePHI at rest and in transit",
+   "plan_quote": "",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The document does not appear to address encryption of ePHI at rest and in transit. Automated matching can miss paraphrases or content in attachments, so counsel should read the document before treating this as a real gap.",
+   "recommended_action": "Add a provision addressing encryption of ePHI at rest and in transit, or confirm it is handled in another document.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(iv)",
+     "quote": "Implement a mechanism to encrypt and decrypt electronic protected health information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(e)(1)",
+     "quote": "Implement technical security measures to guard against unauthorized access to electronic protected health information that is being transmitted over an electronic communications network.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(b)(2)",
+     "quote": "Encrypt all electronic protected health information at rest and in transit, except to the extent that an exception at paragraph (b)(3) of this section applies.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "empty"
+  },
+  {
+   "id": "F7",
+   "topic": "workforce security training",
+   "plan_quote": "Training",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The document addresses workforce security training. This is consistent with the minimum requirement in the cited federal standard; Texas or local rules may add requirements, so check the Texas citations.",
+   "recommended_action": "No action needed beyond verifying the text is current.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(5)(i)",
+     "quote": "Implement a security awareness and training program for all members of its workforce (including management).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code §181.101(b)",
+     "quote": "An employee of a covered entity must complete training described by Subsection (a) not later than the 90th day after the date the employee is hired by the covered entity.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F8",
+   "topic": "password management",
+   "plan_quote": "Passwords",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The document addresses password management. This is consistent with the minimum requirement in the cited federal standard; Texas or local rules may add requirements, so check the Texas citations.",
+   "recommended_action": "No action needed beyond verifying the text is current.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(5)(ii)(D)",
+     "quote": "Password management (Addressable). Procedures for creating, changing, and safeguarding passwords.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  }
+ ],
+ "attorney_review": [
+  {
+   "issue": "Whether 42 CFR Part 2 applies to the district's substance use disorder services",
+   "why": "Part 2 applies only to a federally assisted SUD program. If the district runs one, Part 2's consent and redisclosure limits are stricter than HIPAA and control the design of privacy, breach and BAA policies. The corpus does not establish the district's program status.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.11 (part 2 program)",
+     "quote": "Part 2 program means a federally assisted program (federally assisted as defined in § 2.12(b) and program as defined in this section).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.31(a)",
+     "quote": "A written consent to a use or disclosure under the regulations in this part may be paper or electronic and must include:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Reliance on the proposed Security Rule requirements (MFA, encryption, 72-hour restoration)",
+   "why": "These come from the January 2025 NPRM (90 FR 898) and are not law. A policy may adopt them as best practice, but should not describe them as current legal requirements.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(f)(2)(ii)(A)",
+     "quote": "Deploy multi-factor authentication to all technology assets in the covered entity's or business associate's relevant electronic information systems to verify that a person seeking access to the relevant electronic information system(s) is the user that the person claims to be.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(13)(ii)(D)",
+     "quote": "restore loss of the covered entity's or business associate's critical relevant electronic information systems and data within 72 hours of the loss",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  }
+ ],
+ "not_in_corpus": [
+  "The full text of the HIPAA Privacy Rule (45 CFR 164.500-164.530); this corpus contains later amendments and preamble discussion but not the complete Privacy Rule.",
+  "The final strengthened HIPAA Security Rule (the corpus contains the 2013 text and the January 2025 NPRM).",
+  "The district's own policy manual, board minutes and enabling act, unless it is one of the Special District Local Laws chapters included here.",
+  "Texas Medical Board rules other than 22 TAC 163.1 and 163.2.",
+  "The Texas Rules of Civil Procedure and Rules of Evidence (discovery, subpoenas, protective orders).",
+  "Court opinions referenced in the corpus (e.g., Ciox Health v. Azar, Purl v. HHS); only references to them are included.",
+  "SAMHSA guidance and consent-form templates under 42 CFR Part 2.",
+  "Whether the district's particular SUD services are 'federally assisted' under 42 CFR 2.12(b), a fact needed to apply Part 2."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

@@ -1,0 +1,39 @@
+INPUT syn01-breach-notification: status crash, exit code 1
+Traceback (most recent call last):
+  File "/tmp/chk-2jpsssvn/checker.py", line 1051, in <module>
+    sys.exit(main(sys.argv))
+             ~~~~^^^^^^^^^^
+  File "/tmp/chk-2jpsssvn/checker.py", line 1045, in main
+    result = check(text)
+  File "/tmp/chk-2jpsssvn/checker.py", line 916, in check
+    findings.append(make_finding(r, "gap", ""))
+                    ~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/tmp/chk-2jpsssvn/checker.py", line 887, in make_finding
+    fed, tx = split_citations(req_item["cites"])
+              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/chk-2jpsssvn/checker.py", line 752, in split_citations
+    c = cite(k)
+  File "/tmp/chk-2jpsssvn/checker.py", line 697, in cite
+    sid, sec, quote = CITES[key]
+                      ~~~~~^^^^^
+KeyError: 'access_hospital_rights'
+
+INPUT fictional-hospital-district-records-access-telehealth-policy: status crash, exit code 1
+Traceback (most recent call last):
+  File "/tmp/chk-5aztfqtb/checker.py", line 1051, in <module>
+    sys.exit(main(sys.argv))
+             ~~~~^^^^^^^^^^
+  File "/tmp/chk-5aztfqtb/checker.py", line 1045, in main
+    result = check(text)
+  File "/tmp/chk-5aztfqtb/checker.py", line 916, in check
+    findings.append(make_finding(r, "gap", ""))
+                    ~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/tmp/chk-5aztfqtb/checker.py", line 887, in make_finding
+    fed, tx = split_citations(req_item["cites"])
+              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/tmp/chk-5aztfqtb/checker.py", line 752, in split_citations
+    c = cite(k)
+  File "/tmp/chk-5aztfqtb/checker.py", line 697, in cite
+    sid, sec, quote = CITES[key]
+                      ~~~~~^^^^^
+KeyError: 'access_hospital_rights'

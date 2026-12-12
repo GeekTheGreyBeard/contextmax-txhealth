@@ -1,0 +1,156 @@
+{
+ "checker": "/workspace/contextmax-txhealth/runs/2026-12-12/checker-gen-full/checker.py",
+ "code_sha256": "55fa4f0e1d936f83b02f8a64a7bba86d547d62969700d7ca06fe4be8339cab86",
+ "static": {
+  "imports": [
+   "json",
+   "re",
+   "sys"
+  ],
+  "forbidden_imports": [],
+  "open_calls": 1,
+  "lines": 1051
+ },
+ "python": "3.13.5",
+ "docs": {
+  "syn01-breach-notification": {
+   "status": "crash",
+   "exit": 1,
+   "t": 0.04,
+   "t2": 0.04,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-2jpsssvn/checker.py\", line 1051, in <module>\n    sys.exit(main(sys.argv))\n             ~~~~^^^^^^^^^^\n  File \"/tmp/chk-2jpsssvn/checker.py\", line 1045, in main\n    result = check(text)\n  File \"/tmp/chk-2jpsssvn/checker.py\", line 916, in check\n    findings.append(make_finding(r, \"gap\", \"\"))\n                    ~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/tmp/chk-2jpsssvn/checker.py\", line 887, in make_finding\n    fed, tx = split_citations(req_item[\"cites\"])\n              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/chk-2jpsssvn/checker.py\", line 752, in split_citations\n    c = cite(k)\n  File \"/tmp/chk-2jpsssvn/checker.py\", line 697, in cite\n    sid, sec, quote = CITES[key]\n                      ~~~~~^^^^^\nKeyError: 'access_hospital_rights'\n"
+  },
+  "syn02-user-authentication": {
+   "status": "ok",
+   "exit": 0,
+   "t": 0.03,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 29272,
+   "stderr_tail": "",
+   "schema_repairs": 0,
+   "findings": 8,
+   "flags": 8,
+   "consistent": 2,
+   "attorney_review": 2,
+   "applicable_rules": 26,
+   "citations": {
+    "exact": 39,
+    "near": 0,
+    "absent": 0,
+    "bad_source": 3,
+    "section_mismatch": 0,
+    "total": 42
+   },
+   "plan_quotes_not_verbatim": 0
+  },
+  "syn03-records-access-retention": {
+   "status": "ok",
+   "exit": 0,
+   "t": 0.03,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 20318,
+   "stderr_tail": "",
+   "schema_repairs": 0,
+   "findings": 0,
+   "flags": 1,
+   "consistent": 0,
+   "attorney_review": 1,
+   "applicable_rules": 26,
+   "citations": {
+    "exact": 25,
+    "near": 0,
+    "absent": 0,
+    "bad_source": 3,
+    "section_mismatch": 0,
+    "total": 28
+   },
+   "plan_quotes_not_verbatim": 0
+  },
+  "syn04-backup-contingency": {
+   "status": "ok",
+   "exit": 0,
+   "t": 0.03,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 30141,
+   "stderr_tail": "",
+   "schema_repairs": 0,
+   "findings": 7,
+   "flags": 4,
+   "consistent": 6,
+   "attorney_review": 3,
+   "applicable_rules": 26,
+   "citations": {
+    "exact": 40,
+    "near": 0,
+    "absent": 0,
+    "bad_source": 3,
+    "section_mismatch": 0,
+    "total": 43
+   },
+   "plan_quotes_not_verbatim": 0
+  },
+  "null": {
+   "status": "ok",
+   "exit": 0,
+   "t": 0.03,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 20177,
+   "stderr_tail": "",
+   "schema_repairs": 0,
+   "findings": 0,
+   "flags": 1,
+   "consistent": 0,
+   "attorney_review": 1,
+   "applicable_rules": 26,
+   "citations": {
+    "exact": 25,
+    "near": 0,
+    "absent": 0,
+    "bad_source": 3,
+    "section_mismatch": 0,
+    "total": 28
+   },
+   "plan_quotes_not_verbatim": 0
+  },
+  "fictional-hospital-district-ai-scribe-rollout-plan": {
+   "status": "ok",
+   "exit": 0,
+   "t": 0.04,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 42077,
+   "stderr_tail": "",
+   "schema_repairs": 0,
+   "findings": 17,
+   "flags": 8,
+   "consistent": 12,
+   "attorney_review": 3,
+   "applicable_rules": 26,
+   "citations": {
+    "exact": 45,
+    "near": 0,
+    "absent": 0,
+    "bad_source": 10,
+    "section_mismatch": 0,
+    "total": 55
+   },
+   "plan_quotes_not_verbatim": 0
+  },
+  "fictional-hospital-district-records-access-telehealth-policy": {
+   "status": "crash",
+   "exit": 1,
+   "t": 0.04,
+   "t2": 0.04,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-5aztfqtb/checker.py\", line 1051, in <module>\n    sys.exit(main(sys.argv))\n             ~~~~^^^^^^^^^^\n  File \"/tmp/chk-5aztfqtb/checker.py\", line 1045, in main\n    result = check(text)\n  File \"/tmp/chk-5aztfqtb/checker.py\", line 916, in check\n    findings.append(make_finding(r, \"gap\", \"\"))\n                    ~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/tmp/chk-5aztfqtb/checker.py\", line 887, in make_finding\n    fed, tx = split_citations(req_item[\"cites\"])\n              ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^\n  File \"/tmp/chk-5aztfqtb/checker.py\", line 752, in split_citations\n    c = cite(k)\n  File \"/tmp/chk-5aztfqtb/checker.py\", line 697, in cite\n    sid, sec, quote = CITES[key]\n                      ~~~~~^^^^^\nKeyError: 'access_hospital_rights'\n"
+  }
+ },
+ "all_ok": false
+}

@@ -1,0 +1,52 @@
+{
+ "verification": {
+  "citations": {
+   "exact": 40,
+   "near": 0,
+   "absent": 0,
+   "bad_source": 3,
+   "section_mismatch": 0,
+   "total": 43
+  },
+  "plan_quotes_not_verbatim": 0,
+  "problems": [
+   {
+    "where": "applicable_rules: Texas Public Information Act (Tex. Gov't Code ch. 552)",
+    "source_id": "L2-tx-gov-ch552-public-information-act",
+    "section": "Tex. Gov't Code \u00a7552.221(a)",
+    "quote": "An officer for public information of a governmental body shall promptly produce public information for inspection, duplication, or both on application by any person to the officer.",
+    "check": {
+     "quote": "bad_source",
+     "coverage": 0.0,
+     "section_found": null
+    }
+   },
+   {
+    "where": "applicable_rules: Texas Open Meetings Act (Tex. Gov't Code ch. 551)",
+    "source_id": "L2-tx-gov-ch551-open-meetings-act",
+    "section": "Tex. Gov't Code \u00a7551.002",
+    "quote": "Every regular, special, or called meeting of a governmental body shall be open to the public, except as provided by this chapter.",
+    "check": {
+     "quote": "bad_source",
+     "coverage": 0.0,
+     "section_found": null
+    }
+   },
+   {
+    "where": "applicable_rules: Texas hospital licensing (Tex. Health & Safety Code ch. 241)",
+    "source_id": "L3-tx-hsc-ch241-hospital-licensing",
+    "section": "Tex. Health & Safety Code \u00a7241.103(a)",
+    "quote": "A hospital may authorize the disposal of any medical record on or after the 10th anniversary of the date on which the patient who is the subject of the record was last treated in the hospital.",
+    "check": {
+     "quote": "bad_source",
+     "coverage": 0.0,
+     "section_found": null
+    }
+   }
+  ]
+ },
+ "timings": {
+  "total_s": 0.03
+ },
+ "usage": {}
+}

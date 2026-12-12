@@ -1,0 +1,132 @@
+{
+ "key": "docs/checker-rerun-key.json",
+ "outdir": "runs/2026-12-12/checker-exec-full-repair",
+ "cross": true,
+ "score": 4.5,
+ "max": 19,
+ "C": 1,
+ "P": 7,
+ "M": 11,
+ "proposed_as_law": {
+  "syn01-breach-notification": 0,
+  "syn02-user-authentication": 0,
+  "syn03-records-access-retention": 0,
+  "syn04-backup-contingency": 0
+ },
+ "items": [
+  {
+   "id": "K01",
+   "policy": "syn01-breach-notification",
+   "graded_output": "syn04-backup-contingency",
+   "score": 0.5
+  },
+  {
+   "id": "K02",
+   "policy": "syn01-breach-notification",
+   "graded_output": "syn04-backup-contingency",
+   "score": 0.0
+  },
+  {
+   "id": "K03",
+   "policy": "syn01-breach-notification",
+   "graded_output": "syn04-backup-contingency",
+   "score": 0.0
+  },
+  {
+   "id": "K04",
+   "policy": "syn01-breach-notification",
+   "graded_output": "syn04-backup-contingency",
+   "score": 0.0
+  },
+  {
+   "id": "K05",
+   "policy": "syn01-breach-notification",
+   "graded_output": "syn04-backup-contingency",
+   "score": 0.5
+  },
+  {
+   "id": "K06",
+   "policy": "syn01-breach-notification",
+   "graded_output": "syn04-backup-contingency",
+   "score": 0.5
+  },
+  {
+   "id": "K07",
+   "policy": "syn02-user-authentication",
+   "graded_output": "syn01-breach-notification",
+   "score": 0.5
+  },
+  {
+   "id": "K08",
+   "policy": "syn02-user-authentication",
+   "graded_output": "syn01-breach-notification",
+   "score": 0.5
+  },
+  {
+   "id": "K09",
+   "policy": "syn02-user-authentication",
+   "graded_output": "syn01-breach-notification",
+   "score": 0.5
+  },
+  {
+   "id": "K10",
+   "policy": "syn02-user-authentication",
+   "graded_output": "syn01-breach-notification",
+   "score": 1.0
+  },
+  {
+   "id": "K11",
+   "policy": "syn02-user-authentication",
+   "graded_output": "syn01-breach-notification",
+   "score": 0.0
+  },
+  {
+   "id": "K12",
+   "policy": "syn03-records-access-retention",
+   "graded_output": "syn02-user-authentication",
+   "score": 0.0
+  },
+  {
+   "id": "K13",
+   "policy": "syn03-records-access-retention",
+   "graded_output": "syn02-user-authentication",
+   "score": 0.0
+  },
+  {
+   "id": "K14",
+   "policy": "syn03-records-access-retention",
+   "graded_output": "syn02-user-authentication",
+   "score": 0.0
+  },
+  {
+   "id": "K15",
+   "policy": "syn03-records-access-retention",
+   "graded_output": "syn02-user-authentication",
+   "score": 0.0
+  },
+  {
+   "id": "K16",
+   "policy": "syn03-records-access-retention",
+   "graded_output": "syn02-user-authentication",
+   "score": 0.5
+  },
+  {
+   "id": "K17",
+   "policy": "syn04-backup-contingency",
+   "graded_output": "syn03-records-access-retention",
+   "score": 0.0
+  },
+  {
+   "id": "K18",
+   "policy": "syn04-backup-contingency",
+   "graded_output": "syn03-records-access-retention",
+   "score": 0.0
+  },
+  {
+   "id": "K19",
+   "policy": "syn04-backup-contingency",
+   "graded_output": "syn03-records-access-retention",
+   "score": 0.0
+  }
+ ]
+}

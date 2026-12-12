@@ -1,0 +1,29 @@
+{
+ "name": "checker-gen-full",
+ "model": "subq-savant-1.4",
+ "started": "2026-12-12T15:35:01-0700",
+ "prompt_chars": 16907130,
+ "max_tokens": 200000,
+ "reasoning_effort": "high",
+ "prompt_version": "c2",
+ "sources": 83,
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3498850,
+  "completion_tokens": 81970,
+  "total_tokens": 3580820,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 61676
+  }
+ },
+ "timings": {
+  "total_s": 1153.41,
+  "first_token_s": 935.86,
+  "first_answer_token_s": 935.86
+ },
+ "id": "chatcmpl-mxkzurn5_xfv3px"
+}
