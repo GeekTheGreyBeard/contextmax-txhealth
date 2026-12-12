@@ -2,6 +2,7 @@
 """Generate (or repair) a checker with one Savant request; extract the longest fenced python block byte for byte.
 
     python tools/checker/gen_checker.py gen  NAME                # full context, prompt c2
+    python tools/checker/gen_checker.py gen3 NAME                # full context, prompt c3 (checker_prompt_c3.py)
     python tools/checker/gen_checker.py repair NAME FROM_NAME     # one repair round from a failing run's report
 """
 import json, os, re, sys
@@ -22,6 +23,11 @@ def main():
         corpus, ids = corpus_block()
         system, user = cp.build(corpus)
         content, rec = call(name, system, user, max_tokens=200000, meta={"prompt_version": cp.PROMPT_VERSION, "sources": len(ids)})
+    elif mode == "gen3":
+        import checker_prompt_c3 as c3
+        corpus, ids = corpus_block()
+        system, user = c3.build(corpus, ids)
+        content, rec = call(name, system, user, max_tokens=200000, meta={"prompt_version": c3.PROMPT_VERSION, "sources": len(ids)})
     else:
         src = sys.argv[3]
         code = open(os.path.join(RUNS, src, "checker.py"), encoding="utf-8").read()
