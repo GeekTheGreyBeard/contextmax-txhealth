@@ -1,0 +1,4 @@
+  File "/tmp/chk-mmv2z8qu/checker.py", line 1501
+    summary="Procedures must enable continuation of critical business processes while operating in emergency mode.
+            ^
+SyntaxError: unterminated string literal (detected at line 1501)

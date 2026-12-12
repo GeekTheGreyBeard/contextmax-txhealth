@@ -1,0 +1,81 @@
+{
+ "checker": "/workspace/contextmax-txhealth/runs/2026-12-12/checker-c3-gen/checker.py",
+ "code_sha256": "2bf372bdef57bb11164a48ec6b32017b2fbb74bce29aed02368234832dcbc8ab",
+ "static": {
+  "imports": [
+   "json",
+   "re",
+   "sys"
+  ],
+  "forbidden_imports": [],
+  "open_calls": 1,
+  "lines": 2167
+ },
+ "python": "3.13.5",
+ "docs": {
+  "syn01-breach-notification": {
+   "status": "crash",
+   "exit": 1,
+   "t": 0.03,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": "  File \"/tmp/chk-xrvdeuvo/checker.py\", line 1501\n    summary=\"Procedures must enable continuation of critical business processes while operating in emergency mode.\n            ^\nSyntaxError: unterminated string literal (detected at line 1501)\n"
+  },
+  "syn02-user-authentication": {
+   "status": "crash",
+   "exit": 1,
+   "t": 0.03,
+   "t2": 0.02,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": "  File \"/tmp/chk-mmv2z8qu/checker.py\", line 1501\n    summary=\"Procedures must enable continuation of critical business processes while operating in emergency mode.\n            ^\nSyntaxError: unterminated string literal (detected at line 1501)\n"
+  },
+  "syn03-records-access-retention": {
+   "status": "crash",
+   "exit": 1,
+   "t": 0.02,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": "  File \"/tmp/chk-fmznriv0/checker.py\", line 1501\n    summary=\"Procedures must enable continuation of critical business processes while operating in emergency mode.\n            ^\nSyntaxError: unterminated string literal (detected at line 1501)\n"
+  },
+  "syn04-backup-contingency": {
+   "status": "crash",
+   "exit": 1,
+   "t": 0.02,
+   "t2": 0.02,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": "  File \"/tmp/chk-3gya67vn/checker.py\", line 1501\n    summary=\"Procedures must enable continuation of critical business processes while operating in emergency mode.\n            ^\nSyntaxError: unterminated string literal (detected at line 1501)\n"
+  },
+  "null": {
+   "status": "crash",
+   "exit": 1,
+   "t": 0.02,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": "  File \"/tmp/chk-bxxwj9qc/checker.py\", line 1501\n    summary=\"Procedures must enable continuation of critical business processes while operating in emergency mode.\n            ^\nSyntaxError: unterminated string literal (detected at line 1501)\n"
+  },
+  "fictional-hospital-district-ai-scribe-rollout-plan": {
+   "status": "crash",
+   "exit": 1,
+   "t": 0.02,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": "  File \"/tmp/chk-wyhmlgnq/checker.py\", line 1501\n    summary=\"Procedures must enable continuation of critical business processes while operating in emergency mode.\n            ^\nSyntaxError: unterminated string literal (detected at line 1501)\n"
+  },
+  "fictional-hospital-district-records-access-telehealth-policy": {
+   "status": "crash",
+   "exit": 1,
+   "t": 0.02,
+   "t2": 0.02,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": "  File \"/tmp/chk-bwi28_2a/checker.py\", line 1501\n    summary=\"Procedures must enable continuation of critical business processes while operating in emergency mode.\n            ^\nSyntaxError: unterminated string literal (detected at line 1501)\n"
+  }
+ },
+ "all_ok": false
+}
