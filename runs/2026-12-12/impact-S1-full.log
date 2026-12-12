@@ -1,0 +1,11 @@
+impact-S1-full: streaming reasoning=0 answer=0
+impact-S1-full: streaming reasoning=0 answer=0
+impact-S1-full: streaming reasoning=0 answer=0
+impact-S1-full: streaming reasoning=0 answer=0
+impact-S1-full: streaming reasoning=0 answer=0
+impact-S1-full: streaming reasoning=0 answer=0
+impact-S1-full: streaming reasoning=0 answer=0
+impact-S1-full: streaming reasoning=0 answer=0
+impact-S1-full: streaming reasoning=1 answer=287
+impact-S1-full: streaming reasoning=1 answer=1006
+impact-S1-full ok {'prompt_tokens': 3519489, 'completion_tokens': 42903, 'total_tokens': 3562392, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 32537}}
