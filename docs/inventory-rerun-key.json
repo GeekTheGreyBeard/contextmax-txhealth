@@ -1,0 +1,30 @@
+{"version": "inv-rerun-2026-12-12", "note": "Written from the corpus text before any rerun output was read. Smaller than the lost 49-clock key; not comparable item for item.",
+ "clocks": [
+  {"id": "A1", "tier": "A", "source": "L1-fed-ecfr-45cfr164", "section": "164\\.524", "value": "30", "status": "in_force"},
+  {"id": "A2", "tier": "A", "source": "L1-fed-ecfr-45cfr164", "section": "164\\.526", "value": "60", "status": "in_force"},
+  {"id": "A3", "tier": "A", "source": "L1-fed-ecfr-45cfr164", "section": "164\\.528", "value": "60", "status": "in_force"},
+  {"id": "A4", "tier": "A", "source": "L2-tx-hsc-ch181-medical-records-privacy", "section": "181\\.102", "value": "15", "status": "in_force"},
+  {"id": "A5", "tier": "A", "source": "L2-tx-occ-ch159-physician-patient-communication", "section": "159\\.006", "value": "15", "status": "in_force"},
+  {"id": "A6", "tier": "A", "source": "L2-tx-hsc-ch241-hospital-licensing", "section": "241\\.154", "value": "15", "status": "in_force"},
+  {"id": "A7", "tier": "B", "source": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care", "section": ".", "value": "15", "status": "final_not_yet_effective"},
+  {"id": "B1", "tier": "A", "source": "L1-fed-ecfr-45cfr164", "section": "164\\.404", "value": "60", "status": "in_force"},
+  {"id": "B2", "tier": "A", "source": "L1-fed-ecfr-45cfr164", "section": "164\\.406", "value": "60", "status": "in_force"},
+  {"id": "B3", "tier": "A", "source": "L1-fed-ecfr-45cfr164", "section": "164\\.408", "value": "60", "status": "in_force"},
+  {"id": "B4", "tier": "A", "source": "L1-fed-ecfr-45cfr164", "section": "164\\.410", "value": "60", "status": "in_force"},
+  {"id": "B5", "tier": "A", "source": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice", "section": "521\\.053", "value": "60", "status": "in_force"},
+  {"id": "B6", "tier": "A", "source": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice", "section": "521\\.053", "value": "30", "status": "in_force"},
+  {"id": "B7", "tier": "A", "source": "L2-tx-gov-ch2063-texas-cyber-command", "section": "2063\\.302", "value": "48", "status": "in_force"},
+  {"id": "B8", "tier": "B", "source": "L2-tx-gov-ch2063-texas-cyber-command", "section": "2063\\.302", "value": "10", "status": "in_force"},
+  {"id": "B9", "tier": "B", "source": "L1-fed-ecfr-16cfr318", "section": "318\\.4|318\\.5", "value": "60", "status": "in_force"},
+  {"id": "B10", "tier": "B", "source": "L1-fr-proposed-2024-30983-hipaa-security-nprm", "section": ".", "value": "24", "status": "proposed"},
+  {"id": "C1", "tier": "A", "source": "L1-fed-ecfr-45cfr164", "section": "164\\.530", "value": "6|six", "status": "in_force"},
+  {"id": "C2", "tier": "A", "source": "L1-fed-ecfr-45cfr164", "section": "164\\.316", "value": "6|six", "status": "in_force"},
+  {"id": "C3", "tier": "A", "source": "L2-tx-hsc-ch241-hospital-licensing", "section": "241\\.103", "value": "10|ten", "status": "in_force"},
+  {"id": "C4", "tier": "A", "source": "L2-tx-hsc-ch241-hospital-licensing", "section": "241\\.103", "value": "20", "status": "in_force"},
+  {"id": "C5", "tier": "B", "source": "L2-tx-tac-22-163.2-tmb-medical-record-retention", "section": "163\\.2", "value": "seven|7", "status": "in_force"}
+ ],
+ "disagreements": [
+  {"id": "D1", "all": ["30", "15"], "note": "record access: HIPAA 30 days vs Texas 15 business days"},
+  {"id": "D2", "all": ["60", "30", "attorney general|521"], "note": "breach: HIPAA 60 days vs Texas AG 30 days"},
+  {"id": "D3", "all": ["6|six", "10|ten"], "note": "retention: HIPAA documentation 6 years vs hospital records 10 years"}
+ ]}
