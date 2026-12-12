@@ -124,19 +124,19 @@ scenario. Outputs: `runs/2026-12-12/impact-S1-full/`, `runs/2026-12-12/impact-S2
 | | Real status kept, scenario hypothetical | yes | yes (NPRM "proposed only") |
 | | Citations verbatim | 35/35, 22/22 | 62/62 |
 | | Spots listed (policy / corpus / code) | — | 29 (15 / 7 / 7) |
-| | Checker patch | did not apply / run | **does not apply** (4 of 5 hunks fail in `patch`, checked by hand) |
+| | Checker patch | did not apply / run | **does not apply cleanly** (3 of 5 hunks fail in `patch`, checked by hand) |
 | | Tokens | 3,553,619 prompt | 3,519,489 prompt / 42,903 completion |
 | S2 2026 Privacy Rule past compliance date | Key | 19 spots | 5 spots (policy and corpus only) |
 | | Spots found | 9/19 and 7/19 | **4/5** (missed Occ. Code 159.006 15-business-day cross-reference) |
 | | Real status kept | yes | yes (final, effective 2027-01-19, compliance 2027-07-19) |
 | | Citations verbatim | — | 32/32 |
 | | Spots listed (policy / corpus / code) | — | 18 (9 / 6 / 3) |
-| | Checker patch | 7/16 patches ran (all scenarios, retrieval and full) | **does not apply** (2 hunks fail) |
+| | Checker patch | 7/16 patches ran (all scenarios, retrieval and full) | **does not apply cleanly** (1 of 5 hunks fails) |
 | | Tokens | 3,553,619 prompt | 3,519,498 prompt / 42,651 completion |
 
 Read: scores look higher than Dec 10 (7/8, 4/5 vs 43% and 40-47%) but the keys are far smaller and easier (13 spots
 vs 56) and cover policy and corpus only, so **this is not an improvement claim**. The grader matches by target plus
 keywords, which is lenient. Unchanged from Dec 10: the model keeps the status straight and every citation is real,
-and the weakest part is code: neither generated checker patch applies, so a human or a repair step is still needed.
+and the weakest part is code: neither generated checker patch applies cleanly (3 of 5 and 1 of 5 hunks fail), so a human or a repair step is still needed.
 Also noted: S1 and S2 both list some retention issues in the records policy that are wrong today, not because of the
 scenario, so a few listed spots are not caused by the change. No retrieval arm was rerun.
