@@ -35,3 +35,14 @@ recovered, how, and what is still missing, so every claim in the repo can be tra
 - Live mode, end to end against a local stand-in for the API (dummy key, no real request): the app built and streamed a
   83-source, 16,913,251-character request, cached the answer, redirected and rendered it; the key appeared in no log or file.
 - Checker mode wiring: tested with a one-finding synthetic checker (not Savant's).
+
+## 2026-12-12 redo (afternoon)
+- Specs rewritten and frozen before output: checker `8c27a2f` (+ key/policies `55776e5`), inventory `86ed27c`,
+  change-impact `440e928`.
+- Checker regenerated from public law only and self-repaired once: `runs/2026-12-12/checker-gen-full-repair/checker.py`
+  (commit `5aa96e4`); results in `docs/checker-evaluation.md` (2026-12-12 section). The app's checker mode now uses it
+  by default.
+- Inventory full-context rerun: see `docs/inventory-evaluation.md` / `runs/2026-12-12/inventory-full/` if present.
+- Change-impact S1/S2 reruns: spec, key, runner and grader are frozen (`440e928`) but **not run yet**.
+- Retrieval arms (H, A1) cannot be rerun (they needed the GPU ranking machine).
+- Every API call is logged in `runs/2026-12-12/calls.jsonl`.

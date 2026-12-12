@@ -175,3 +175,23 @@ weakness. The automatic counter's wording test does not recognize that phrasing.
 Completed generations (10 requests: 7 conditions plus three repeats): 9.16M prompt and 810k completion tokens. Self-repair rounds (6): 178k prompt and 243k completion tokens. Not counted: the ten A1 query-planning
 calls, the stalled or cut-off attempts listed above (archived privately, never graded). No request reported any cached prompt tokens.
 
+
+## 2026-12-12 rerun (after the box restore; history above unchanged)
+
+Spec frozen first: `docs/checker-test-spec.md` (commit `8c27a2f`); synthetic policies, key (sha256 `7561e4d2...`) and
+grader frozen in `55776e5` before any checker output was read. Outputs: `runs/2026-12-12/checker-gen-full*/` and
+`runs/2026-12-12/checker-exec-full*/` (commit `5aa96e4`). Public law only, synthetic documents only.
+
+| | 2026-12-10 (lost spec, 10 licensed-template policies, 69-item key) | 2026-12-12 (4 synthetic policies, 19-item key) |
+|---|---|---|
+| Generation | full context, as generated: crashed on every input (0) | full context, 3,498,850 prompt / 81,970 completion tokens, 1,153 s: ran on 5 of 7 inputs, crashed on 2 (`KeyError` in its own citation table) |
+| Self-repair (one round) | 53.5/69; r2-repair 55/69 (80%) | ran on 7/7, deterministic, no forbidden imports; **7.0/19 (37%)**: 3 C, 8 P, 8 M |
+| Cross-policy control | not recovered | 4.5/19 (as-generated 2.0/19 before repair) |
+| Citations verbatim | 925/928 | 299/331 exact across the 7 inputs; every failure is a wrong layer prefix on the source id (e.g. `L2-tx-gov-ch552` for `L3-...`), not invented text |
+| Proposed rule stated as law | — | 0 |
+
+Read: the new checker runs offline and its quotes are real, but it is much weaker on these documents than the
+2026-12-10 checker was on its set. It returned no findings at all on the records-access/retention policy (it missed the
+Texas 15-business-day EHR deadline and the hospital 10-year / age-20 retention rule), and the control score (4.5) is
+not far below the real score (7.0), so some findings are generic rather than document-specific. The keys and documents
+differ, so the two rows are not a like-for-like comparison.

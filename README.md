@@ -123,6 +123,13 @@ python src/analyze.py samples/fictional-hospital-district-ai-scribe-rollout-plan
 python tools/grade_demo.py out-local/run1/result.json
 ```
 
+### 2026-12-12 rerun
+After a box restore the specs, keys and the original checker were lost. The tests were re-specified and frozen before
+any output (`docs/checker-test-spec.md`, `docs/inventory-spec.md`, `docs/change-impact-spec.md`) and rerun on synthetic
+policies. The regenerated checker (public law only) runs on every test input after one self-repair round, with no
+model call, but scored 7.0 of 19 on the new key, well below the Dec 10 checker's 80% on its own set; see
+`docs/checker-evaluation.md`. The local app's checker mode uses it by default. Raw outputs: `runs/2026-12-12/`.
+
 ## Local demo app
 
 `app/demo_app.py` is a small web page that runs only on your own machine (standard library only, bound to 127.0.0.1).
