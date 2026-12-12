@@ -326,6 +326,8 @@ class H(BaseHTTPRequestHandler):
 
     def _doc(self, q):
         p = q.get("doc", [""])[0]
+        if p and os.sep not in p:  # a bare file name (scripts, bookmarks) resolves to the listed document of that name
+            p = next((d for d in list_docs() if os.path.basename(d) == p), p)
         if p not in list_docs() and not (p.startswith(INPUTS) and os.path.isfile(p)):
             raise RuntimeError("Unknown document.")
         return p
