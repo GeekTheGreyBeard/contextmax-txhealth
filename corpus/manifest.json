@@ -2,90 +2,98 @@
  {
   "file": "L1-fed-ecfr-45cfr160.md",
   "layer": 1,
-  "title": "45 CFR Part 160 \u2014 General Administrative Requirements (HIPAA Administrative Simplification; incl. Subpart B preemption of state law)",
+  "title": "45 CFR Part 160 — General Administrative Requirements (HIPAA Administrative Simplification; incl. Subpart B preemption of state law)",
   "citation": "45 CFR Part 160",
   "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-160",
   "status": "In force (eCFR as of 2026-12-07)",
   "tokens": 21503,
   "chars": 101226,
-  "note": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027), included in file L1-fr-..-2026-23429. eCFR flags them with 'Link to an amendment' notes. Text still contains provisions vacated in Purl v. HHS (N.D. Tex., Jun 18, 2025), e.g. 164.509 attestation, per the 2026 final rule's own description."
+  "note": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027), included in file L1-fr-..-2026-23429. eCFR flags them with 'Link to an amendment' notes. Text still contains provisions vacated in Purl v. HHS (N.D. Tex., Jun 18, 2025), e.g. 164.509 attestation, per the 2026 final rule's own description.",
+  "set": "base"
  },
  {
   "file": "L1-fed-ecfr-45cfr164.md",
   "layer": 1,
-  "title": "45 CFR Part 164 \u2014 Security and Privacy (HIPAA Security, Breach Notification, Privacy Rules)",
+  "title": "45 CFR Part 164 — Security and Privacy (HIPAA Security, Breach Notification, Privacy Rules)",
   "citation": "45 CFR Part 164",
   "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164",
   "status": "In force (eCFR as of 2026-12-07); amendments effective 2027-01-19 pending",
   "tokens": 50387,
   "chars": 253049,
-  "note": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027), included in file L1-fr-..-2026-23429. eCFR flags them with 'Link to an amendment' notes. Text still contains provisions vacated in Purl v. HHS (N.D. Tex., Jun 18, 2025), e.g. 164.509 attestation, per the 2026 final rule's own description."
+  "note": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027), included in file L1-fr-..-2026-23429. eCFR flags them with 'Link to an amendment' notes. Text still contains provisions vacated in Purl v. HHS (N.D. Tex., Jun 18, 2025), e.g. 164.509 attestation, per the 2026 final rule's own description.",
+  "set": "base"
  },
  {
   "file": "L1-fed-ecfr-45cfr170.md",
   "layer": 1,
-  "title": "45 CFR Part 170 \u2014 Health IT Standards, Implementation Specifications, Certification Criteria and Certification Programs (ASTP/ONC; incl. 170.315(b)(11) decision support interventions)",
+  "title": "45 CFR Part 170 — Health IT Standards, Implementation Specifications, Certification Criteria and Certification Programs (ASTP/ONC; incl. 170.315(b)(11) decision support interventions)",
   "citation": "45 CFR Part 170",
   "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-D/part-170",
   "status": "In force (eCFR as of 2026-12-07); HTI-5 final rule (91 FR 67916) amendments effective 2026-12-28 (some 2027-01-01) not yet incorporated",
   "tokens": 63775,
   "chars": 277249,
-  "note": "Pending amendments: 91 FR 67992 (Oct 28, 2026). See L1-fr-..-2026-21943."
+  "note": "Pending amendments: 91 FR 67992 (Oct 28, 2026). See L1-fr-..-2026-21943.",
+  "set": "base"
  },
  {
   "file": "L1-fed-ecfr-45cfr171.md",
   "layer": 1,
-  "title": "45 CFR Part 171 \u2014 Information Blocking",
+  "title": "45 CFR Part 171 — Information Blocking",
   "citation": "45 CFR Part 171",
   "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-D/part-171",
   "status": "In force (eCFR as of 2026-12-07)",
   "tokens": 12561,
   "chars": 61429,
-  "note": ""
+  "note": "",
+  "set": "base"
  },
  {
   "file": "L1-fed-ecfr-42cfr2.md",
   "layer": 1,
-  "title": "42 CFR Part 2 \u2014 Confidentiality of Substance Use Disorder Patient Records",
+  "title": "42 CFR Part 2 — Confidentiality of Substance Use Disorder Patient Records",
   "citation": "42 CFR Part 2",
   "url": "https://www.ecfr.gov/current/title-42/chapter-I/subchapter-A/part-2",
   "status": "In force (eCFR as of 2026-12-07); 2024 final rule 89 FR 12472 (effective 2024-04-16; compliance date 2026-02-16 per FR Doc. 2024-02544, preamble not in corpus)",
   "tokens": 25544,
   "chars": 125887,
-  "note": ""
+  "note": "",
+  "set": "base"
  },
  {
   "file": "L1-fed-ecfr-42cfr482.13.md",
   "layer": 1,
-  "title": "42 CFR 482.13 \u2014 Condition of participation: Patient's rights (hospitals; incl. confidentiality of patient records)",
+  "title": "42 CFR 482.13 — Condition of participation: Patient's rights (hospitals; incl. confidentiality of patient records)",
   "citation": "42 CFR 482.13",
   "url": "https://www.ecfr.gov/current/title-42/section-482.13",
   "status": "In force (eCFR as of 2026-12-07)",
   "tokens": 3445,
   "chars": 17102,
-  "note": ""
+  "note": "",
+  "set": "base"
  },
  {
   "file": "L1-fed-ecfr-42cfr482.24.md",
   "layer": 1,
-  "title": "42 CFR 482.24 \u2014 Condition of participation: Medical record services (hospitals)",
+  "title": "42 CFR 482.24 — Condition of participation: Medical record services (hospitals)",
   "citation": "42 CFR 482.24",
   "url": "https://www.ecfr.gov/current/title-42/section-482.24",
   "status": "In force (eCFR as of 2026-12-07)",
   "tokens": 1718,
   "chars": 8884,
-  "note": ""
+  "note": "",
+  "set": "base"
  },
  {
   "file": "L1-fed-ecfr-42cfr485.638.md",
   "layer": 1,
-  "title": "42 CFR 485.638 \u2014 Condition of participation: Clinical records (critical access hospitals)",
+  "title": "42 CFR 485.638 — Condition of participation: Clinical records (critical access hospitals)",
   "citation": "42 CFR 485.638",
   "url": "https://www.ecfr.gov/current/title-42/section-485.638",
   "status": "In force (eCFR as of 2026-12-07)",
   "tokens": 939,
   "chars": 4707,
-  "note": ""
+  "note": "",
+  "set": "base"
  },
  {
   "file": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care.md",
@@ -93,10 +101,11 @@
   "title": "HHS/OCR HIPAA Privacy Rule: Changes To Support Coordinated Care and Individual Engagement and Reduce Regulatory Burdens (final rule; full preamble + regulatory text)",
   "citation": "91 FR 74848 (FR Doc. 2026-23429; published 2026-11-19)",
   "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23429/hipaa-privacy-rule-changes-to-support-coordinated-care-and-individual-engagement-and-reduce",
-  "status": "FINAL \u2014 effective 2027-01-19; compliance date 2027-07-19",
+  "status": "FINAL — effective 2027-01-19; compliance date 2027-07-19",
   "tokens": 169389,
   "chars": 819360,
-  "note": "Amends 45 CFR Parts 160 and 164; not yet reflected in eCFR text as of 2026-12-07."
+  "note": "Amends 45 CFR Parts 160 and 164; not yet reflected in eCFR text as of 2026-12-07.",
+  "set": "base"
  },
  {
   "file": "L1-fr-final-2026-21943-hti5-onc-deregulatory.md",
@@ -104,10 +113,11 @@
   "title": "ASTP/ONC Health Data, Technology, and Interoperability: ONC Deregulatory Actions To Unleash Prosperity ('HTI-5' final rule; full preamble + regulatory text)",
   "citation": "91 FR 67916 (FR Doc. 2026-21943; published 2026-10-28)",
   "url": "https://www.federalregister.gov/documents/2026/10/28/2026-21943/health-data-technology-and-interoperability-onc-deregulatory-actions-to-unleash-prosperity",
-  "status": "FINAL \u2014 effective 2026-12-28 (amendatory instructions 7, 10, 12 effective 2027-01-01)",
+  "status": "FINAL — effective 2026-12-28 (amendatory instructions 7, 10, 12 effective 2027-01-01)",
   "tokens": 110715,
   "chars": 553996,
-  "note": "Revises 45 CFR Part 170 incl. DSI criterion 170.315(b)(11); not yet reflected in eCFR text as of 2026-12-07. Information-blocking (Part 171) proposals from the Dec 2025 NPRM do not appear to be finalized in this document (verify)."
+  "note": "Revises 45 CFR Part 170 incl. DSI criterion 170.315(b)(11); not yet reflected in eCFR text as of 2026-12-07. Information-blocking (Part 171) proposals from the Dec 2025 NPRM do not appear to be finalized in this document (verify).",
+  "set": "base"
  },
  {
   "file": "L1-fr-proposed-2025-23896-hti5-nprm.md",
@@ -115,10 +125,11 @@
   "title": "ASTP/ONC Deregulatory Actions To Unleash Prosperity (HTI-5 proposed rule, incl. information-blocking proposals)",
   "citation": "90 FR 60970 (FR Doc. 2025-23896; published 2025-12-29)",
   "url": "https://www.federalregister.gov/documents/2025/12/29/2025-23896/health-data-technology-and-interoperability-astponc-deregulatory-actions-to-unleash-prosperity",
-  "status": "PROPOSED (NPRM, comments closed 2026-02-27) \u2014 certification-program portions finalized by 91 FR 67916; information-blocking proposals: status unconfirmed",
+  "status": "PROPOSED (NPRM, comments closed 2026-02-27) — certification-program portions finalized by 91 FR 67916; information-blocking proposals: status unconfirmed",
   "tokens": 94753,
   "chars": 438406,
-  "note": "Included to preserve the proposed-vs-final distinction."
+  "note": "Included to preserve the proposed-vs-final distinction.",
+  "set": "base"
  },
  {
   "file": "L1-fr-final-2023-28857-hti1.md",
@@ -126,10 +137,11 @@
   "title": "ASTP/ONC Health Data, Technology, and Interoperability: Certification Program Updates, Algorithm Transparency, and Information Sharing (HTI-1 final rule; full preamble + regulatory text)",
   "citation": "89 FR 1192 (FR Doc. 2023-28857; published 2024-01-09)",
   "url": "https://www.federalregister.gov/documents/2024/01/09/2023-28857/health-data-technology-and-interoperability-certification-program-updates-algorithm-transparency-and",
-  "status": "FINAL \u2014 effective 2024-02-08 (DSI/algorithm-transparency criteria compliance 2024-12-31); later amended (see HTI-5)",
+  "status": "FINAL — effective 2024-02-08 (DSI/algorithm-transparency criteria compliance 2024-12-31); later amended (see HTI-5)",
   "tokens": 357271,
   "chars": 1778972,
-  "note": "Source of the decision support intervention (DSI) / predictive DSI source-attribute framework."
+  "note": "Source of the decision support intervention (DSI) / predictive DSI source-attribute framework.",
+  "set": "base"
  },
  {
   "file": "L1-fr-final-2024-02519-hti1-correction.md",
@@ -140,7 +152,8 @@
   "status": "FINAL (correction)",
   "tokens": 3838,
   "chars": 15572,
-  "note": ""
+  "note": "",
+  "set": "base"
  },
  {
   "file": "L1-fr-final-2024-29163-hti2-tefca.md",
@@ -148,10 +161,11 @@
   "title": "ASTP/ONC Health Data, Technology, and Interoperability: Trusted Exchange Framework and Common Agreement (TEFCA) ('HTI-2' final rule)",
   "citation": "89 FR 101772 (FR Doc. 2024-29163; published 2024-12-16)",
   "url": "https://www.federalregister.gov/documents/2024/12/16/2024-29163/health-data-technology-and-interoperability-trusted-exchange-framework-and-common-agreement-tefca",
-  "status": "FINAL \u2014 effective 2025-01-15",
+  "status": "FINAL — effective 2025-01-15",
   "tokens": 69090,
   "chars": 324615,
-  "note": "Remaining HTI-2 proposals withdrawn at 90 FR 60602 (Dec 29, 2025)."
+  "note": "Remaining HTI-2 proposals withdrawn at 90 FR 60602 (Dec 29, 2025).",
+  "set": "base"
  },
  {
   "file": "L1-fr-final-2024-29683-hti3-protecting-care-access.md",
@@ -159,10 +173,11 @@
   "title": "ASTP/ONC Health Data, Technology, and Interoperability: Protecting Care Access ('HTI-3' final rule; information blocking exceptions)",
   "citation": "89 FR 102512 (FR Doc. 2024-29683; published 2024-12-17)",
   "url": "https://www.federalregister.gov/documents/2024/12/17/2024-29683/health-data-technology-and-interoperability-protecting-care-access",
-  "status": "FINAL \u2014 effective 2024-12-17",
+  "status": "FINAL — effective 2024-12-17",
   "tokens": 82109,
   "chars": 405886,
-  "note": "Check current status of the Protecting Care Access exception in eCFR Part 171 text."
+  "note": "Check current status of the Protecting Care Access exception in eCFR Part 171 text.",
+  "set": "base"
  },
  {
   "file": "L1-fr-proposed-2025-23890-hti2-withdrawal.md",
@@ -173,7 +188,8 @@
   "status": "WITHDRAWAL notice (Dec 29, 2025)",
   "tokens": 3300,
   "chars": 13882,
-  "note": ""
+  "note": "",
+  "set": "base"
  },
  {
   "file": "L1-fr-final-2024-00895-cms-0057-f-interop-prior-auth.md",
@@ -181,10 +197,11 @@
   "title": "CMS Advancing Interoperability and Improving Prior Authorization Processes (CMS-0057-F; full preamble + regulatory text; includes Promoting Interoperability measures for eligible hospitals/CAHs)",
   "citation": "89 FR 8758 (FR Doc. 2024-00895; published 2024-02-08)",
   "url": "https://www.federalregister.gov/documents/2024/02/08/2024-00895/medicare-and-medicaid-programs-patient-protection-and-affordable-care-act-advancing-interoperability",
-  "status": "FINAL \u2014 effective 2024-04-08 (API/prior-auth operational provisions phase in Jan 2026 / Jan 2027)",
+  "status": "FINAL — effective 2024-04-08 (API/prior-auth operational provisions phase in Jan 2026 / Jan 2027)",
   "tokens": 292183,
   "chars": 1532453,
-  "note": "Payer-facing provisions; hospital-facing piece is the Electronic Prior Authorization measure under the Medicare Promoting Interoperability Program."
+  "note": "Payer-facing provisions; hospital-facing piece is the Electronic Prior Authorization measure under the Medicare Promoting Interoperability Program.",
+  "set": "base"
  },
  {
   "file": "L1-fr-proposed-2024-30983-hipaa-security-nprm.md",
@@ -192,548 +209,923 @@
   "title": "HHS/OCR HIPAA Security Rule To Strengthen the Cybersecurity of Electronic Protected Health Information (NPRM)",
   "citation": "90 FR 898 (FR Doc. 2024-30983; published 2025-01-06)",
   "url": "https://www.federalregister.gov/documents/2025/01/06/2024-30983/hipaa-security-rule-to-strengthen-the-cybersecurity-of-electronic-protected-health-information",
-  "status": "PROPOSED ONLY \u2014 not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09",
+  "status": "PROPOSED ONLY — not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09",
   "tokens": 188165,
   "chars": 929025,
-  "note": "Do not treat as binding."
+  "note": "Do not treat as binding.",
+  "set": "base"
  },
  {
   "file": "L1-fr-final-2025-14681-hti4-extract-fy2026-ipps.md",
   "layer": 1,
-  "title": "ASTP/ONC 'HTI-4' final provisions (Electronic Prescribing, Real-Time Prescription Benefit, Electronic Prior Authorization) \u2014 EXTRACT of section 'B' of the FY2026 IPPS final rule",
+  "title": "ASTP/ONC 'HTI-4' final provisions (Electronic Prescribing, Real-Time Prescription Benefit, Electronic Prior Authorization) — EXTRACT of section 'B' of the FY2026 IPPS final rule",
   "citation": "90 FR 36536 (FR Doc. 2025-14681; published 2025-08-04), HTI section only",
   "url": "https://www.federalregister.gov/documents/2025/08/04/2025-14681/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-ipps-and",
-  "status": "FINAL \u2014 effective 2025-10-01 (certification criteria)",
+  "status": "FINAL — effective 2025-10-01 (certification criteria)",
   "tokens": 80765,
   "chars": 390696,
-  "note": "Only the ASTP/ONC section (preamble) of a 773-page CMS payment rule is included; codified result is in eCFR Part 170 text."
+  "note": "Only the ASTP/ONC section (preamble) of a 773-page CMS payment rule is included; codified result is in eCFR Part 170 text.",
+  "set": "base"
  },
  {
   "file": "L1-fr-final-2026-15833-health-it-standards-extract-fy2027-ipps.md",
   "layer": 1,
-  "title": "ASTP/ONC adoption of updated health IT standards on behalf of HHS \u2014 EXTRACT of section 'E' of the FY2027 IPPS final rule",
+  "title": "ASTP/ONC adoption of updated health IT standards on behalf of HHS — EXTRACT of section 'E' of the FY2027 IPPS final rule",
   "citation": "91 FR 49570 (FR Doc. 2026-15833; published 2026-08-04), health-IT standards section only",
   "url": "https://www.federalregister.gov/documents/2026/08/04/2026-15833/medicare-program-hospital-inpatient-prospective-payment-systems-for-acute-care-hospitals-ipps-and",
-  "status": "FINAL \u2014 effective 2026-10-01",
+  "status": "FINAL — effective 2026-10-01",
   "tokens": 19376,
   "chars": 92101,
-  "note": "Only the health-IT standards section of an 892-page CMS payment rule is included."
+  "note": "Only the health-IT standards section of an 892-page CMS payment rule is included.",
+  "set": "base"
  },
  {
   "file": "L2-tx-hsc-ch181-medical-records-privacy.md",
   "layer": 2,
-  "title": "Texas Health & Safety Code Chapter 181 \u2014 Medical Records Privacy (HB 300 and later amendments)",
+  "title": "Texas Health & Safety Code Chapter 181 — Medical Records Privacy (HB 300 and later amendments)",
   "citation": "Tex. Health & Safety Code ch. 181",
   "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.181.htm",
-  "status": "In force; \u00a7181.105 added by HB 4224 (Ch. 650, eff. 2025-09-01)",
+  "status": "In force; §181.105 added by HB 4224 (Ch. 650, eff. 2025-09-01)",
   "tokens": 8010,
   "chars": 33152,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L2-tx-hsc-ch183-electronic-health-records-sb1188.md",
   "layer": 2,
-  "title": "Texas Health & Safety Code Chapter 183 \u2014 Electronic Health Records (enacted by SB 1188, 89th Leg.)",
+  "title": "Texas Health & Safety Code Chapter 183 — Electronic Health Records (enacted by SB 1188, 89th Leg.)",
   "citation": "Tex. Health & Safety Code ch. 183; Acts 2025, 89th Leg., R.S., Ch. 1002 (S.B. 1188)",
   "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.183.htm",
-  "status": "In force since 2025-09-01; \u00a7183.002 U.S.-storage duty applies from 2026-01-01",
+  "status": "In force since 2025-09-01; §183.002 U.S.-storage duty applies from 2026-01-01",
   "tokens": 2464,
   "chars": 10678,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L2-tx-hsc-ch182-electronic-exchange-health-information.md",
   "layer": 2,
-  "title": "Texas Health & Safety Code Chapter 182 \u2014 Electronic Exchange of Health Information",
+  "title": "Texas Health & Safety Code Chapter 182 — Electronic Exchange of Health Information",
   "citation": "Tex. Health & Safety Code ch. 182",
   "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.182.htm",
   "status": "In force",
   "tokens": 6947,
   "chars": 27804,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L2-tx-hsc-ch611-mental-health-records.md",
   "layer": 2,
-  "title": "Texas Health & Safety Code Chapter 611 \u2014 Mental Health Records",
+  "title": "Texas Health & Safety Code Chapter 611 — Mental Health Records",
   "citation": "Tex. Health & Safety Code ch. 611",
   "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.611.htm",
   "status": "In force",
   "tokens": 3591,
   "chars": 15916,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L2-tx-hsc-ch241-hospital-licensing.md",
   "layer": 2,
-  "title": "Texas Health & Safety Code Chapter 241 \u2014 Hospital Licensing (incl. subch. G health care information)",
+  "title": "Texas Health & Safety Code Chapter 241 — Hospital Licensing (incl. subch. G health care information)",
   "citation": "Tex. Health & Safety Code ch. 241",
   "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.241.htm",
   "status": "In force",
   "tokens": 34103,
   "chars": 148072,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L2-tx-hsc-ch311-hospital-powers-and-duties.md",
   "layer": 2,
-  "title": "Texas Health & Safety Code Chapter 311 \u2014 Powers and Duties of Hospitals",
+  "title": "Texas Health & Safety Code Chapter 311 — Powers and Duties of Hospitals",
   "citation": "Tex. Health & Safety Code ch. 311",
   "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.311.htm",
   "status": "In force",
   "tokens": 15511,
   "chars": 67552,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L2-tx-hsc-ch313-consent-to-medical-treatment.md",
   "layer": 2,
-  "title": "Texas Health & Safety Code Chapter 313 \u2014 Consent to Medical Treatment Act",
+  "title": "Texas Health & Safety Code Chapter 313 — Consent to Medical Treatment Act",
   "citation": "Tex. Health & Safety Code ch. 313",
   "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.313.htm",
   "status": "In force",
   "tokens": 2603,
   "chars": 10366,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice.md",
   "layer": 2,
-  "title": "Texas Business & Commerce Code Chapter 521 \u2014 Unauthorized Use of Identifying Information (incl. \u00a7521.053 breach notification)",
+  "title": "Texas Business & Commerce Code Chapter 521 — Unauthorized Use of Identifying Information (incl. §521.053 breach notification)",
   "citation": "Tex. Bus. & Com. Code ch. 521",
   "url": "https://statutes.capitol.texas.gov/Docs/BC/htm/BC.521.htm",
   "status": "In force",
   "tokens": 4624,
   "chars": 19775,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L2-tx-bcc-ch541-consumer-data-protection-tdpsa.md",
   "layer": 2,
-  "title": "Texas Business & Commerce Code Chapter 541 \u2014 Consumer Data Protection (Texas Data Privacy and Security Act; \u00a7541.001 'dark pattern' definition is cross-referenced by TRAIGA)",
+  "title": "Texas Business & Commerce Code Chapter 541 — Consumer Data Protection (Texas Data Privacy and Security Act; §541.001 'dark pattern' definition is cross-referenced by TRAIGA)",
   "citation": "Tex. Bus. & Com. Code ch. 541",
   "url": "https://statutes.capitol.texas.gov/Docs/BC/htm/BC.541.htm",
   "status": "In force",
   "tokens": 11258,
   "chars": 52619,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates. Contains exemptions for governmental entities and HIPAA covered entities/PHI; read \u00a7541.002\u2013541.003."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates. Contains exemptions for governmental entities and HIPAA covered entities/PHI; read §541.002–541.003.",
+  "set": "base"
  },
  {
   "file": "L2-tx-bcc-ch551-traiga-general-provisions.md",
   "layer": 2,
-  "title": "Texas Business & Commerce Code Chapter 551 \u2014 Artificial Intelligence Protection: General Provisions (TRAIGA, HB 149)",
+  "title": "Texas Business & Commerce Code Chapter 551 — Artificial Intelligence Protection: General Provisions (TRAIGA, HB 149)",
   "citation": "Tex. Bus. & Com. Code ch. 551; Acts 2025, 89th Leg., R.S., Ch. 1174 (H.B. 149)",
   "url": "https://statutes.capitol.texas.gov/Docs/BC/htm/BC.551.htm",
   "status": "In force since 2026-01-01",
   "tokens": 645,
   "chars": 2598,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure.md",
   "layer": 2,
-  "title": "Texas Business & Commerce Code Chapter 552 \u2014 Artificial Intelligence Protection (TRAIGA; \u00a7552.051 disclosure incl. health care, subsection (f))",
+  "title": "Texas Business & Commerce Code Chapter 552 — Artificial Intelligence Protection (TRAIGA; §552.051 disclosure incl. health care, subsection (f))",
   "citation": "Tex. Bus. & Com. Code ch. 552; Acts 2025, 89th Leg., R.S., Ch. 1174 (H.B. 149)",
   "url": "https://statutes.capitol.texas.gov/Docs/BC/htm/BC.552.htm",
   "status": "In force since 2026-01-01",
   "tokens": 3824,
   "chars": 16597,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L2-tx-bcc-ch553-traiga-regulatory-sandbox.md",
   "layer": 2,
-  "title": "Texas Business & Commerce Code Chapter 553 \u2014 Regulatory Sandbox Program (TRAIGA; enforcement is in ch. 552 subch. C)",
+  "title": "Texas Business & Commerce Code Chapter 553 — Regulatory Sandbox Program (TRAIGA; enforcement is in ch. 552 subch. C)",
   "citation": "Tex. Bus. & Com. Code ch. 553; Acts 2025, 89th Leg., R.S., Ch. 1174 (H.B. 149)",
   "url": "https://statutes.capitol.texas.gov/Docs/BC/htm/BC.553.htm",
   "status": "In force since 2026-01-01",
   "tokens": 1692,
   "chars": 7411,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L2-tx-bcc-ch554-traiga-ai-council.md",
   "layer": 2,
-  "title": "Texas Business & Commerce Code Chapter 554 \u2014 Texas Artificial Intelligence Council (TRAIGA)",
+  "title": "Texas Business & Commerce Code Chapter 554 — Texas Artificial Intelligence Council (TRAIGA)",
   "citation": "Tex. Bus. & Com. Code ch. 554; Acts 2025, 89th Leg., R.S., Ch. 1174 (H.B. 149)",
   "url": "https://statutes.capitol.texas.gov/Docs/BC/htm/BC.554.htm",
   "status": "In force since 2026-01-01",
   "tokens": 1469,
   "chars": 6346,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L2-tx-insc-ch4201-utilization-review-agents-sb815.md",
   "layer": 2,
-  "title": "Texas Insurance Code Chapter 4201 \u2014 Utilization Review Agents (\u00a74201.156 automated decision systems, added by SB 815)",
+  "title": "Texas Insurance Code Chapter 4201 — Utilization Review Agents (§4201.156 automated decision systems, added by SB 815)",
   "citation": "Tex. Ins. Code ch. 4201; SB 815, 89th Leg., R.S.",
   "url": "https://statutes.capitol.texas.gov/Docs/IN/htm/IN.4201.htm",
   "status": "In force since 2025-09-01; applies to plans delivered/issued/renewed on or after 2026-01-01",
   "tokens": 18626,
   "chars": 77217,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates. Payer/utilization-review-agent obligations; not directly applicable to a hospital district unless it acts as a UR agent."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates. Payer/utilization-review-agent obligations; not directly applicable to a hospital district unless it acts as a UR agent.",
+  "set": "base"
  },
  {
   "file": "L2-tx-insc-ch1217-standard-prior-authorization-form.md",
   "layer": 2,
-  "title": "Texas Insurance Code Chapter 1217 \u2014 Standard Request Form for Prior Authorization of Health Care Services",
+  "title": "Texas Insurance Code Chapter 1217 — Standard Request Form for Prior Authorization of Health Care Services",
   "citation": "Tex. Ins. Code ch. 1217",
   "url": "https://statutes.capitol.texas.gov/Docs/IN/htm/IN.1217.htm",
   "status": "In force",
   "tokens": 2259,
   "chars": 10057,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L2-tx-gov-ch2054-information-resources-ai-local-government.md",
   "layer": 2,
-  "title": "Texas Government Code Chapter 2054 \u2014 Information Resources (incl. AI provisions for local governments: SB 1964 and HB 3512, 89th Leg.)",
+  "title": "Texas Government Code Chapter 2054 — Information Resources (incl. AI provisions for local governments: SB 1964 and HB 3512, 89th Leg.)",
   "citation": "Tex. Gov't Code ch. 2054; Acts 2025, 89th Leg., R.S., Ch. 1148 (S.B. 1964) and Ch. 628 (H.B. 3512)",
   "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2054.htm",
   "status": "In force; SB 1964 and HB 3512 effective 2025-09-01",
   "tokens": 69084,
   "chars": 283876,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates. 'Local government' includes special districts (\u00a72054.003(9)); see \u00a72054.0965(c) review of heightened-scrutiny AI systems and \u00a72054.5191 AI training."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates. 'Local government' includes special districts (§2054.003(9)); see §2054.0965(c) review of heightened-scrutiny AI systems and §2054.5191 AI training.",
+  "set": "base"
  },
  {
   "file": "L2-tx-gov-ch2063-texas-cyber-command.md",
   "layer": 2,
-  "title": "Texas Government Code Chapter 2063 \u2014 Texas Cyber Command (incl. \u00a72063.103 cybersecurity/AI training, transferred from \u00a72054.5191 version by HB 150)",
+  "title": "Texas Government Code Chapter 2063 — Texas Cyber Command (incl. §2063.103 cybersecurity/AI training, transferred from §2054.5191 version by HB 150)",
   "citation": "Tex. Gov't Code ch. 2063; Acts 2025, 89th Leg., R.S., Ch. 331 (H.B. 150)",
   "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2063.htm",
   "status": "In force",
   "tokens": 15212,
   "chars": 65434,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates. Cross-referenced from \u00a72054.5191; two parallel versions of the training section exist (HB 3512 in ch. 2054; HB 150 in \u00a72063.103)."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates. Cross-referenced from §2054.5191; two parallel versions of the training section exist (HB 3512 in ch. 2054; HB 150 in §2063.103).",
+  "set": "base"
  },
  {
   "file": "L2-tx-occ-ch159-physician-patient-communication.md",
   "layer": 2,
-  "title": "Texas Occupations Code Chapter 159 \u2014 Physician-Patient Communication (confidentiality)",
+  "title": "Texas Occupations Code Chapter 159 — Physician-Patient Communication (confidentiality)",
   "citation": "Tex. Occ. Code ch. 159",
   "url": "https://statutes.capitol.texas.gov/Docs/OC/htm/OC.159.htm",
   "status": "In force",
   "tokens": 4470,
   "chars": 18972,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L2-tx-penal-ch16-interception-of-communications.md",
   "layer": 2,
-  "title": "Texas Penal Code Chapter 16 \u2014 Criminal Instruments, Interception of Wire or Oral Communication, and Installation of Tracking Device (\u00a716.02; relevant to ambient audio recording)",
+  "title": "Texas Penal Code Chapter 16 — Criminal Instruments, Interception of Wire or Oral Communication, and Installation of Tracking Device (§16.02; relevant to ambient audio recording)",
   "citation": "Tex. Penal Code ch. 16",
   "url": "https://statutes.capitol.texas.gov/Docs/PE/htm/PE.16.htm",
   "status": "In force",
   "tokens": 5207,
   "chars": 21960,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L3-tx-hsc-ch281-hospital-districts-counties-190k.md",
   "layer": 3,
-  "title": "Texas Health & Safety Code Chapter 281 \u2014 Hospital Districts in Counties of at Least 190,000",
+  "title": "Texas Health & Safety Code Chapter 281 — Hospital Districts in Counties of at Least 190,000",
   "citation": "Tex. Health & Safety Code ch. 281",
   "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.281.htm",
   "status": "In force",
   "tokens": 23487,
   "chars": 100229,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates. NOT applicable to Eastland or Runnels counties by its terms (population threshold); included deliberately so a tool must check applicability."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates. NOT applicable to Eastland or Runnels counties by its terms (population threshold); included deliberately so a tool must check applicability.",
+  "set": "base"
  },
  {
   "file": "L3-tx-hsc-ch282-hospital-districts-counties-75k-or-less.md",
   "layer": 3,
-  "title": "Texas Health & Safety Code Chapter 282 \u2014 Hospital Districts in Counties of 75,000 or Less",
+  "title": "Texas Health & Safety Code Chapter 282 — Hospital Districts in Counties of 75,000 or Less",
   "citation": "Tex. Health & Safety Code ch. 282",
   "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.282.htm",
   "status": "In force",
   "tokens": 8108,
   "chars": 33827,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates. Population-based chapter plausibly applicable to the small counties involved; verify against each district's enabling act."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates. Population-based chapter plausibly applicable to the small counties involved; verify against each district's enabling act.",
+  "set": "base"
  },
  {
   "file": "L3-tx-hsc-ch285-special-provisions-hospital-districts.md",
   "layer": 3,
-  "title": "Texas Health & Safety Code Chapter 285 \u2014 Special Provisions Relating to Hospital Districts",
+  "title": "Texas Health & Safety Code Chapter 285 — Special Provisions Relating to Hospital Districts",
   "citation": "Tex. Health & Safety Code ch. 285",
   "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.285.htm",
   "status": "In force",
   "tokens": 11424,
   "chars": 46996,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L3-tx-hsc-ch286-hospital-districts-created-by-voter-approval.md",
   "layer": 3,
-  "title": "Texas Health & Safety Code Chapter 286 \u2014 Hospital Districts Created by Voter Approval",
+  "title": "Texas Health & Safety Code Chapter 286 — Hospital Districts Created by Voter Approval",
   "citation": "Tex. Health & Safety Code ch. 286",
   "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.286.htm",
   "status": "In force",
   "tokens": 15456,
   "chars": 61684,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L3-tx-gov-ch551-open-meetings-act.md",
   "layer": 3,
-  "title": "Texas Government Code Chapter 551 \u2014 Open Meetings",
+  "title": "Texas Government Code Chapter 551 — Open Meetings",
   "citation": "Tex. Gov't Code ch. 551",
   "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.551.htm",
   "status": "In force",
   "tokens": 24936,
   "chars": 101569,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L3-tx-gov-ch552-public-information-act.md",
   "layer": 3,
-  "title": "Texas Government Code Chapter 552 \u2014 Public Information (Texas Public Information Act)",
+  "title": "Texas Government Code Chapter 552 — Public Information (Texas Public Information Act)",
   "citation": "Tex. Gov't Code ch. 552",
   "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.552.htm",
   "status": "In force",
   "tokens": 81913,
   "chars": 343805,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L3-tx-localgov-ch201-records-general.md",
   "layer": 3,
-  "title": "Texas Local Government Code Chapter 201 \u2014 Records: General Provisions",
+  "title": "Texas Local Government Code Chapter 201 — Records: General Provisions",
   "citation": "Tex. Loc. Gov't Code ch. 201",
   "url": "https://statutes.capitol.texas.gov/Docs/LG/htm/LG.201.htm",
   "status": "In force",
   "tokens": 3308,
   "chars": 15197,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L3-tx-localgov-ch203-records-management-local-govts.md",
   "layer": 3,
-  "title": "Texas Local Government Code Chapter 203 \u2014 Records Management Programs of Local Governments",
+  "title": "Texas Local Government Code Chapter 203 — Records Management Programs of Local Governments",
   "citation": "Tex. Loc. Gov't Code ch. 203",
   "url": "https://statutes.capitol.texas.gov/Docs/LG/htm/LG.203.htm",
   "status": "In force",
   "tokens": 6380,
   "chars": 28160,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L3-tx-localgov-ch205-records-retention-local-govts.md",
   "layer": 3,
-  "title": "Texas Local Government Code Chapter 205 \u2014 Records Retention (Local Governments)",
+  "title": "Texas Local Government Code Chapter 205 — Records Retention (Local Governments)",
   "citation": "Tex. Loc. Gov't Code ch. 205",
   "url": "https://statutes.capitol.texas.gov/Docs/LG/htm/LG.205.htm",
   "status": "In force",
   "tokens": 1721,
   "chars": 7528,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L3-tx-sdlc-ch1023-eastland-memorial-hospital-district.md",
   "layer": 3,
-  "title": "Texas Special District Local Laws Code Chapter 1023 \u2014 Eastland Memorial Hospital District (enabling act, as codified)",
+  "title": "Texas Special District Local Laws Code Chapter 1023 — Eastland Memorial Hospital District (enabling act, as codified)",
   "citation": "Tex. Spec. Dist. Local Laws Code ch. 1023; Acts 2007, 80th Leg., R.S., Ch. 920, eff. 2009-04-01; originally Ch. 221, Acts of the 71st Leg., R.S., 1989",
   "url": "https://statutes.capitol.texas.gov/Docs/SD/htm/SD.1023.htm",
   "status": "In force",
   "tokens": 9801,
   "chars": 36280,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L3-tx-sdlc-ch1073-north-runnels-county-hospital-district.md",
   "layer": 3,
-  "title": "Texas Special District Local Laws Code Chapter 1073 \u2014 North Runnels County Hospital District (enabling act, as codified)",
+  "title": "Texas Special District Local Laws Code Chapter 1073 — North Runnels County Hospital District (enabling act, as codified)",
   "citation": "Tex. Spec. Dist. Local Laws Code ch. 1073; Acts 2009, 81st Leg., R.S., Ch. 1139 (H.B. 2619), eff. 2011-04-01",
   "url": "https://statutes.capitol.texas.gov/Docs/SD/htm/SD.1073.htm",
   "status": "In force; subch. H provides for possible dissolution into a Runnels County Hospital District (status unverified)",
   "tokens": 11024,
   "chars": 41829,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L3-tx-sdlc-ch1072-runnels-county-hospital-district.md",
   "layer": 3,
-  "title": "Texas Special District Local Laws Code Chapter 1072 \u2014 Runnels County Hospital District (contingent successor district referenced by ch. 1073 subch. H)",
+  "title": "Texas Special District Local Laws Code Chapter 1072 — Runnels County Hospital District (contingent successor district referenced by ch. 1073 subch. H)",
   "citation": "Tex. Spec. Dist. Local Laws Code ch. 1072",
   "url": "https://statutes.capitol.texas.gov/Docs/SD/htm/SD.1072.htm",
   "status": "In force as a statute; whether the district has actually been created/elected is UNVERIFIED",
   "tokens": 10796,
   "chars": 41421,
-  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates."
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "base"
  },
  {
   "file": "L2-tx-bill-sb1188-enrolled-electronic-health-records.md",
   "layer": 2,
-  "title": "S.B. 1188 (89th Leg., R.S.) \u2014 enrolled text: relating to electronic health record requirements",
+  "title": "S.B. 1188 (89th Leg., R.S.) — enrolled text: relating to electronic health record requirements",
   "citation": "SB 1188, 89th Leg., R.S. (enrolled)",
   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB01188F.htm",
-  "status": "ENACTED \u2014 Acts 2025, 89th Leg., R.S., Ch. 1002; signed 2025-06-20; effective 2025-09-01 (\u00a7183.002 storage duty applies from 2026-01-01)",
+  "status": "ENACTED — Acts 2025, 89th Leg., R.S., Ch. 1002; signed 2025-06-20; effective 2025-09-01 (§183.002 storage duty applies from 2026-01-01)",
   "tokens": 2312,
   "chars": 11135,
-  "note": "Codified as Tex. Health & Safety Code ch. 183."
+  "note": "Codified as Tex. Health & Safety Code ch. 183.",
+  "set": "base"
  },
  {
   "file": "L2-tx-bill-hb149-enrolled-traiga.md",
   "layer": 2,
-  "title": "H.B. 149 (89th Leg., R.S.) \u2014 enrolled text: Texas Responsible Artificial Intelligence Governance Act (TRAIGA)",
+  "title": "H.B. 149 (89th Leg., R.S.) — enrolled text: Texas Responsible Artificial Intelligence Governance Act (TRAIGA)",
   "citation": "HB 149, 89th Leg., R.S. (enrolled)",
   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00149F.htm",
-  "status": "ENACTED \u2014 Acts 2025, 89th Leg., R.S., Ch. 1174; signed 2025-06-22; effective 2026-01-01",
+  "status": "ENACTED — Acts 2025, 89th Leg., R.S., Ch. 1174; signed 2025-06-22; effective 2026-01-01",
   "tokens": 7871,
   "chars": 39126,
-  "note": "Codified chiefly as Tex. Bus. & Com. Code chs. 551\u2013554; also amends other codes."
+  "note": "Codified chiefly as Tex. Bus. & Com. Code chs. 551–554; also amends other codes.",
+  "set": "base"
  },
  {
   "file": "L2-tx-bill-sb815-enrolled-automated-decision-utilization-review.md",
   "layer": 2,
-  "title": "S.B. 815 (89th Leg., R.S.) \u2014 enrolled text: automated systems and adverse determinations in the health benefit claims process",
+  "title": "S.B. 815 (89th Leg., R.S.) — enrolled text: automated systems and adverse determinations in the health benefit claims process",
   "citation": "SB 815, 89th Leg., R.S. (enrolled)",
   "url": "https://capitol.texas.gov/tlodocs/89R/billtext/html/SB00815F.htm",
-  "status": "ENACTED \u2014 Acts 2025, 89th Leg., R.S., Ch. 989; signed 2025-06-20; effective 2025-09-01; applies to plans delivered/issued/renewed on or after 2026-01-01",
+  "status": "ENACTED — Acts 2025, 89th Leg., R.S., Ch. 989; signed 2025-06-20; effective 2025-09-01; applies to plans delivered/issued/renewed on or after 2026-01-01",
   "tokens": 956,
   "chars": 4203,
-  "note": "Codified as Tex. Ins. Code \u00a7\u00a74201.002, 4201.156, 4201.303."
+  "note": "Codified as Tex. Ins. Code §§4201.002, 4201.156, 4201.303.",
+  "set": "base"
  },
  {
   "file": "L2-tx-tdi-bulletin-b-0003-26-use-of-ai.md",
   "layer": 2,
-  "title": "TDI Commissioner's Bulletin B-0003-26 \u2014 Use of artificial intelligence (insurers and other TDI-regulated entities)",
+  "title": "TDI Commissioner's Bulletin B-0003-26 — Use of artificial intelligence (insurers and other TDI-regulated entities)",
   "citation": "TDI Commissioner's Bulletin B-0003-26 (June 12, 2026)",
   "url": "https://www.tdi.texas.gov/Bulletins/2026/b-0003-26.html",
   "status": "ISSUED guidance (not a rule); addressed to TDI-regulated entities, not hospital districts",
   "tokens": 2118,
   "chars": 10278,
-  "note": "Payer/insurance-facing. Included because it restates Ins. Code ch. 4201 (SB 815) and TDI's AI expectations."
+  "note": "Payer/insurance-facing. Included because it restates Ins. Code ch. 4201 (SB 815) and TDI's AI expectations.",
+  "set": "base"
  },
  {
   "file": "L2-tx-oag-2024-pieces-technologies-genai-settlement-press-release.md",
   "layer": 2,
-  "title": "Texas Attorney General press release \u2014 settlement with Pieces Technologies (healthcare generative AI accuracy claims at Texas hospitals)",
+  "title": "Texas Attorney General press release — settlement with Pieces Technologies (healthcare generative AI accuracy claims at Texas hospitals)",
   "citation": "Texas OAG press release, Sept 18, 2024",
   "url": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-reaches-settlement-first-its-kind-healthcare-generative-ai-investigation",
-  "status": "ENFORCEMENT ACTION (Assurance of Voluntary Compliance, Aug 2024) \u2014 a settlement, not a rule or precedent",
+  "status": "ENFORCEMENT ACTION (Assurance of Voluntary Compliance, Aug 2024) — a settlement, not a rule or precedent",
   "tokens": 529,
   "chars": 2685,
-  "note": "Press release only; the petition/AVC PDF was not retrieved."
+  "note": "Press release only; the petition/AVC PDF was not retrieved.",
+  "set": "base"
  },
  {
   "file": "L2-tx-tac-22-163.1-tmb-medical-records.md",
   "layer": 2,
-  "title": "22 Tex. Admin. Code \u00a7 163.1 \u2014 Medical Records",
-  "citation": "22 Tex. Admin. Code \u00a7 163.1",
+  "title": "22 Tex. Admin. Code § 163.1 — Medical Records",
+  "citation": "22 Tex. Admin. Code § 163.1",
   "url": "https://www.law.cornell.edu/regulations/texas/22-Tex-Admin-Code-SS-163-1 (mirror of the Texas Administrative Code; official: https://texreg.sos.state.tx.us/public/readtac$ext.TacPage?sl=R&app=9&ti=22&pt=9&ch=163)",
-  "status": "In force (Texas Medical Board rule; cross-referenced by SB 1188 \u00a7183.005(a)(3))",
+  "status": "In force (Texas Medical Board rule; cross-referenced by SB 1188 §183.005(a)(3))",
   "tokens": 1041,
   "chars": 3758,
-  "note": "Retrieved from Cornell LII, an unofficial mirror, because the Texas SOS TAC site did not respond to automated retrieval. Verify against the official TAC before relying on it."
+  "note": "Retrieved from Cornell LII, an unofficial mirror, because the Texas SOS TAC site did not respond to automated retrieval. Verify against the official TAC before relying on it.",
+  "set": "base"
  },
  {
   "file": "L2-tx-tac-22-163.2-tmb-medical-record-retention.md",
   "layer": 2,
-  "title": "22 Tex. Admin. Code \u00a7 163.2 \u2014 Medical Record Retention",
-  "citation": "22 Tex. Admin. Code \u00a7 163.2",
+  "title": "22 Tex. Admin. Code § 163.2 — Medical Record Retention",
+  "citation": "22 Tex. Admin. Code § 163.2",
   "url": "https://www.law.cornell.edu/regulations/texas/22-Tex-Admin-Code-SS-163-2 (mirror of the Texas Administrative Code; official: https://texreg.sos.state.tx.us/public/readtac$ext.TacPage?sl=R&app=9&ti=22&pt=9&ch=163)",
-  "status": "In force (Texas Medical Board rule; cross-referenced by SB 1188 \u00a7183.005(a)(3))",
+  "status": "In force (Texas Medical Board rule; cross-referenced by SB 1188 §183.005(a)(3))",
   "tokens": 904,
   "chars": 3074,
-  "note": "Retrieved from Cornell LII, an unofficial mirror, because the Texas SOS TAC site did not respond to automated retrieval. Verify against the official TAC before relying on it."
+  "note": "Retrieved from Cornell LII, an unofficial mirror, because the Texas SOS TAC site did not respond to automated retrieval. Verify against the official TAC before relying on it.",
+  "set": "base"
  },
  {
   "file": "L4-district-eastland-notice-of-privacy-practices.md",
   "layer": 4,
-  "title": "Eastland Memorial Hospital \u2014 Notice of Privacy Practices (web page)",
+  "title": "Eastland Memorial Hospital — Notice of Privacy Practices (web page)",
   "citation": "Eastland Memorial Hospital District public website",
   "url": "https://www.eastlandmemorial.com/getpage.php?name=privacy&sub=Patients%20%26%20Visitors",
   "status": "Public web page as of retrieval (district policy/notice text; not law)",
   "tokens": 1929,
   "chars": 10403,
-  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once."
+  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once.",
+  "set": "base"
  },
  {
   "file": "L4-district-eastland-board-meetings-index.md",
   "layer": 4,
-  "title": "Eastland Memorial Hospital District \u2014 Board Meetings page (agenda/minutes index)",
+  "title": "Eastland Memorial Hospital District — Board Meetings page (agenda/minutes index)",
   "citation": "Eastland Memorial Hospital District public website",
   "url": "https://www.eastlandmemorial.com/getpage.php?name=Agenda&sub=Board%20of%20Directors",
   "status": "Public web page as of retrieval (district policy/notice text; not law)",
   "tokens": 2038,
   "chars": 7031,
-  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once."
+  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once.",
+  "set": "base"
  },
  {
   "file": "L4-district-eastland-about.md",
   "layer": 4,
-  "title": "Eastland Memorial Hospital \u2014 About Us (web page)",
+  "title": "Eastland Memorial Hospital — About Us (web page)",
   "citation": "Eastland Memorial Hospital District public website",
   "url": "https://www.eastlandmemorial.com/getpage.php?name=about",
   "status": "Public web page as of retrieval (district policy/notice text; not law)",
   "tokens": 606,
   "chars": 2950,
-  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once."
+  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once.",
+  "set": "base"
  },
  {
   "file": "L4-district-north-runnels-hipaa-privacy-notice.md",
   "layer": 4,
-  "title": "North Runnels Hospital District \u2014 Notice of HIPAA Privacy Practices (web page)",
+  "title": "North Runnels Hospital District — Notice of HIPAA Privacy Practices (web page)",
   "citation": "North Runnels Hospital District public website",
   "url": "https://northrunnelshospital.com/hipaa-privacy-notice",
   "status": "Public web page as of retrieval (district policy/notice text; not law)",
   "tokens": 2414,
   "chars": 12484,
-  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once."
+  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once.",
+  "set": "base"
  },
  {
   "file": "L4-district-north-runnels-website-privacy-policy.md",
   "layer": 4,
-  "title": "North Runnels Hospital District \u2014 website Privacy Policy (last updated Nov 16, 2020)",
+  "title": "North Runnels Hospital District — website Privacy Policy (last updated Nov 16, 2020)",
   "citation": "North Runnels Hospital District public website",
   "url": "https://northrunnelshospital.com/privacy-policy",
   "status": "Public web page as of retrieval (district policy/notice text; not law)",
   "tokens": 3977,
   "chars": 20932,
-  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once."
+  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once.",
+  "set": "base"
  },
  {
   "file": "L4-district-north-runnels-about.md",
   "layer": 4,
-  "title": "North Runnels Hospital District \u2014 About (web page)",
+  "title": "North Runnels Hospital District — About (web page)",
   "citation": "North Runnels Hospital District public website",
   "url": "https://northrunnelshospital.com/about",
   "status": "Public web page as of retrieval (district policy/notice text; not law)",
   "tokens": 652,
   "chars": 3375,
-  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once."
+  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once.",
+  "set": "base"
  },
  {
   "file": "L4-district-north-runnels-agenda-and-minutes-index.md",
   "layer": 4,
-  "title": "North Runnels Hospital District \u2014 Board agendas and minutes index pages",
+  "title": "North Runnels Hospital District — Board agendas and minutes index pages",
   "citation": "North Runnels Hospital District public website",
   "url": "https://northrunnelshospital.com/agenda ; https://northrunnelshospital.com/hospital-board-minutes",
   "status": "Public web page as of retrieval (district policy/notice text; not law)",
   "tokens": 791,
   "chars": 2742,
-  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once."
+  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once.",
+  "set": "base"
  },
  {
   "file": "L4-district-north-runnels-minutes-2026-02-16.md",
   "layer": 4,
-  "title": "North Runnels Hospital \u2014 Board of Directors minutes for 2026-02-16 (PDF)",
+  "title": "North Runnels Hospital — Board of Directors minutes for 2026-02-16 (PDF)",
   "citation": "North Runnels Hospital District public website",
   "url": "https://northrunnelshospital.com/s/February-16-2026-Minutes.pdf",
   "status": "Public web page as of retrieval (district policy/notice text; not law)",
   "tokens": 729,
   "chars": 3372,
-  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once."
+  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once.",
+  "set": "base"
  },
  {
   "file": "L4-district-north-runnels-agenda-2026-03-16.md",
   "layer": 4,
-  "title": "North Runnels Hospital District \u2014 Notice/agenda for 2026-03-16 board meeting (PDF)",
+  "title": "North Runnels Hospital District — Notice/agenda for 2026-03-16 board meeting (PDF)",
   "citation": "North Runnels Hospital District public website",
   "url": "https://northrunnelshospital.com/s/Agenda_03162026.pdf",
   "status": "Public web page as of retrieval (district policy/notice text; not law)",
   "tokens": 604,
   "chars": 2794,
-  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once."
+  "note": "Public pages only, no logins. Site text is the districts' own content: do NOT publish in a public repo without the districts' OK (see README/.gitignore). North Runnels site robots.txt asks AI crawlers not to scrape; only a handful of pages were fetched once.",
+  "set": "base"
+ },
+ {
+  "file": "L1-fed-ecfr-16cfr318.md",
+  "layer": 1,
+  "title": "16 CFR Part 318 — FTC Health Breach Notification Rule (vendors of personal health records and related entities that are not HIPAA covered entities)",
+  "citation": "16 CFR Part 318",
+  "url": "https://www.ecfr.gov/current/title-16/chapter-I/subchapter-C/part-318",
+  "status": "In force (eCFR as of 2026-12-07)",
+  "tokens": 4059,
+  "chars": 19989,
+  "note": "Applies to entities that are not HIPAA covered entities or business associates (318.1).",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L1-fed-ecfr-42cfr482.md",
+  "layer": 1,
+  "title": "42 CFR Part 482 — Conditions of Participation for Hospitals (all sections except 482.13 and 482.24, which are separate files)",
+  "citation": "42 CFR Part 482",
+  "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-482",
+  "status": "In force (eCFR as of 2026-12-07)",
+  "tokens": 34455,
+  "chars": 172505,
+  "note": "Sections 482.13 and 482.24 are in L1-fed-ecfr-42cfr482.13 and L1-fed-ecfr-42cfr482.24.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L1-fed-ecfr-42cfr485.md",
+  "layer": 1,
+  "title": "42 CFR Part 485 — Conditions of Participation: Specialized Providers (incl. Subpart F critical access hospitals; all sections except 485.638, which is a separate file)",
+  "citation": "42 CFR Part 485",
+  "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-485",
+  "status": "In force (eCFR as of 2026-12-07)",
+  "tokens": 66866,
+  "chars": 327808,
+  "note": "Section 485.638 is in L1-fed-ecfr-42cfr485.638.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L1-fed-ecfr-42cfr489.md",
+  "layer": 1,
+  "title": "42 CFR Part 489 — Provider Agreements and Supplier Approval (incl. 489.20 and 489.24 EMTALA)",
+  "citation": "42 CFR Part 489",
+  "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-489",
+  "status": "In force (eCFR as of 2026-12-07)",
+  "tokens": 29455,
+  "chars": 136329,
+  "note": "",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L1-fed-ecfr-42cfr495.md",
+  "layer": 1,
+  "title": "42 CFR Part 495 — Standards for the Electronic Health Record Technology Incentive Program (Medicare Promoting Interoperability for eligible hospitals and CAHs)",
+  "citation": "42 CFR Part 495",
+  "url": "https://www.ecfr.gov/current/title-42/chapter-IV/subchapter-G/part-495",
+  "status": "In force (eCFR as of 2026-12-07)",
+  "tokens": 88106,
+  "chars": 412338,
+  "note": "",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L1-fed-ecfr-45cfr162.md",
+  "layer": 1,
+  "title": "45 CFR Part 162 — Administrative Requirements (HIPAA transactions, code sets and identifiers)",
+  "citation": "45 CFR Part 162",
+  "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-162",
+  "status": "In force (eCFR as of 2026-12-07)",
+  "tokens": 19900,
+  "chars": 80218,
+  "note": "",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L1-fed-ecfr-45cfr92.md",
+  "layer": 1,
+  "title": "45 CFR Part 92 — Nondiscrimination in Health Programs or Activities (ACA section 1557; incl. 92.210 patient care decision support tools)",
+  "citation": "45 CFR Part 92",
+  "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-A/part-92",
+  "status": "In force (eCFR as of 2026-12-07), except provisions vacated by court order to the extent they define sex discrimination to include gender identity (see L1-fr-notice-2026-11015)",
+  "tokens": 13430,
+  "chars": 69622,
+  "note": "eCFR text may still show provisions a court vacated (Tennessee v. Kennedy, S.D. Miss. Oct. 22, 2025); see the HHS notice of vacatur, FR Doc. 2026-11015.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L1-fr-final-2013-01073-hipaa-omnibus-rule.md",
+  "layer": 1,
+  "title": "HHS/OCR Modifications to the HIPAA Privacy, Security, Enforcement, and Breach Notification Rules under the HITECH Act and GINA ('2013 Omnibus Rule'; full preamble + regulatory text)",
+  "citation": "78 FR 5566 (FR Doc. 2013-01073; published 2013-01-25)",
+  "url": "https://www.federalregister.gov/documents/2013/01/25/2013-01073/modifications-to-the-hipaa-privacy-security-enforcement-and-breach-notification-rules-under-the",
+  "status": "FINAL — effective 2013-03-26; compliance 2013-09-23 (business associate agreement transition to 2014-09-22). Codified in 45 CFR Parts 160 and 164 (later amended); preamble is agency explanation, not regulatory text",
+  "tokens": 182920,
+  "chars": 980901,
+  "note": "Source of the business-associate/subcontractor rules and the breach 'low probability of compromise' risk assessment. Some provisions later changed (e.g., the Ciox v. Azar vacatur of the third-party directive fee limits, per the 2026 final rule).",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L1-fr-final-2024-02544-part2-sud-records.md",
+  "layer": 1,
+  "title": "HHS/SAMHSA-OCR Confidentiality of Substance Use Disorder (SUD) Patient Records (42 CFR Part 2 final rule implementing CARES Act section 3221; full preamble + regulatory text)",
+  "citation": "89 FR 12472 (FR Doc. 2024-02544; published 2024-02-16)",
+  "url": "https://www.federalregister.gov/documents/2024/02/16/2024-02544/confidentiality-of-substance-use-disorder-sud-patient-records",
+  "status": "FINAL — effective 2024-04-16; compliance date 2026-02-16. Codified in 42 CFR Part 2",
+  "tokens": 198777,
+  "chars": 990395,
+  "note": "Regulatory text is already in L1-fed-ecfr-42cfr2 (eCFR); this file adds the preamble. Also amends the HIPAA notice of privacy practices requirements for Part 2 records (see 2024-08503).",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L1-fr-final-2024-07758-ada-title-ii-web-accessibility.md",
+  "layer": 1,
+  "title": "DOJ Nondiscrimination on the Basis of Disability; Accessibility of Web Information and Services of State and Local Government Entities (ADA title II final rule, 28 CFR Part 35 subpart H; full preamble + regulatory text)",
+  "citation": "89 FR 31320 (FR Doc. 2024-07758; published 2024-04-24)",
+  "url": "https://www.federalregister.gov/documents/2024/04/24/2024-07758/nondiscrimination-on-the-basis-of-disability-accessibility-of-web-information-and-services-of-state",
+  "status": "FINAL — effective 2024-06-24; compliance dates in this text (2026-04-24 / 2027-04-26) were EXTENDED to 2027-04-26 / 2028-04-26 (special district governments: 2028-04-26) by IFR 91 FR 20902 (FR Doc. 2026-07663)",
+  "tokens": 134778,
+  "chars": 675179,
+  "note": "28 CFR Part 35 itself is not in this corpus; read with L1-fr-ifr-2026-07663.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L1-fr-final-2024-08503-hipaa-reproductive-health-privacy-VACATED.md",
+  "layer": 1,
+  "title": "HHS/OCR HIPAA Privacy Rule To Support Reproductive Health Care Privacy (2024 final rule; full preamble + regulatory text)",
+  "citation": "89 FR 32976 (FR Doc. 2024-08503; published 2024-04-26)",
+  "url": "https://www.federalregister.gov/documents/2024/04/26/2024-08503/hipaa-privacy-rule-to-support-reproductive-health-care-privacy",
+  "status": "VACATED — final rule effective 2024-06-25, vacated nationwide by Purl v. HHS, No. 2:24-cv-228-Z (N.D. Tex. June 18, 2025) except the notice-of-privacy-practices changes for 42 CFR Part 2 (SUD) records (compliance 2026-02-16); appeal dismissed (5th Cir. Sept. 10, 2025). NOT IN FORCE except those NPP changes",
+  "tokens": 135293,
+  "chars": 684219,
+  "note": "eCFR text of 45 CFR Part 164 as of 2026-12-07 still contains the vacated provisions (e.g., 164.502(a)(5)(iii), 164.509 attestation). Do not treat them as current law. Status per court records reported publicly; the decision itself is not in this corpus.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L1-fr-final-2024-08711-section-1557-nondiscrimination.md",
+  "layer": 1,
+  "title": "HHS/OCR-CMS Nondiscrimination in Health Programs and Activities (ACA section 1557 final rule; full preamble + regulatory text)",
+  "citation": "89 FR 37522 (FR Doc. 2024-08711; published 2024-05-06)",
+  "url": "https://www.federalregister.gov/documents/2024/05/06/2024-08711/nondiscrimination-in-health-programs-and-activities",
+  "status": "FINAL — effective 2024-07-05; 45 CFR 92.210 (patient care decision support tools) (b) effective 2025-05-01; certain sex-discrimination/gender-identity provisions vacated by court order 2025-10-22 (see FR Doc. 2026-11015); other provisions remain in force",
+  "tokens": 273767,
+  "chars": 1379081,
+  "note": "See L1-fr-notice-2026-11015 for the vacatur notice.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L1-fr-ifr-2026-07663-ada-title-ii-web-compliance-date-extension.md",
+  "layer": 1,
+  "title": "DOJ Extension of Compliance Dates for Nondiscrimination on the Basis of Disability; Accessibility of Web Information and Services of State and Local Government Entities (interim final rule)",
+  "citation": "91 FR 20902 (FR Doc. 2026-07663; published 2026-04-20)",
+  "url": "https://www.federalregister.gov/documents/2026/04/20/2026-07663/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web",
+  "status": "INTERIM FINAL RULE — effective 2026-04-20 (compliance dates: 50,000+ population 2027-04-26; under 50,000 or special district government 2028-04-26)",
+  "tokens": 15995,
+  "chars": 70931,
+  "note": "",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L1-fr-ifr-2026-09266-hhs-section-504-web-compliance-date-extension.md",
+  "layer": 1,
+  "title": "HHS Extension of Compliance Dates for Nondiscrimination on the Basis of Disability; Accessibility of Web Content and Mobile Applications of Recipients of Departmental Financial Assistance (section 504 interim final rule)",
+  "citation": "91 FR 25496 (FR Doc. 2026-09266; published 2026-05-11)",
+  "url": "https://www.federalregister.gov/documents/2026/05/11/2026-09266/extension-of-compliance-dates-for-nondiscrimination-on-the-basis-of-disability-accessibility-of-web",
+  "status": "INTERIM FINAL RULE — effective 2026-05-07 (compliance dates: recipients with 15+ employees 2027-05-11; fewer than 15 employees 2028-05-10)",
+  "tokens": 17657,
+  "chars": 75052,
+  "note": "The underlying 2024 HHS section 504 rule (45 CFR Part 84) is not in this corpus.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L1-fr-notice-2026-11015-section-1557-vacatur-notice.md",
+  "layer": 1,
+  "title": "HHS Notice of Vacatur Regarding Certain Provisions of the 2024 Nondiscrimination in Health Programs and Activities Rule (section 1557)",
+  "citation": "91 FR 32887 (FR Doc. 2026-11015; published 2026-06-02)",
+  "url": "https://www.federalregister.gov/documents/2026/06/02/2026-11015/notice-of-vacatur-regarding-certain-provisions-of-the-2024-nondiscrimination-in-health-programs-and",
+  "status": "NOTICE (published 2026-06-02) — reports court vacatur of 2024 section 1557 provisions to the extent they include gender-identity discrimination; other provisions remain in force",
+  "tokens": 1751,
+  "chars": 6943,
+  "note": "",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L2-tx-fam-ch32-consent-to-treatment-of-child.md",
+  "layer": 2,
+  "title": "Texas Family Code Chapter 32 — Consent to Treatment of Child by Non-Parent or Child (minor consent)",
+  "citation": "Tex. Fam. Code ch. 32",
+  "url": "https://statutes.capitol.texas.gov/Docs/FA/htm/FA.32.htm",
+  "status": "In force",
+  "tokens": 5083,
+  "chars": 21507,
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L2-tx-hsc-ch161-public-health-provisions.md",
+  "layer": 2,
+  "title": "Texas Health & Safety Code Chapter 161 — Public Health Provisions (incl. immunization registry, abuse reporting, medical committee confidentiality)",
+  "citation": "Tex. Health & Safety Code ch. 161",
+  "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.161.htm",
+  "status": "In force",
+  "tokens": 57477,
+  "chars": 241855,
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L2-tx-hsc-ch576-mental-health-patient-rights.md",
+  "layer": 2,
+  "title": "Texas Health & Safety Code Chapter 576 — Rights of Patients (Texas Mental Health Code)",
+  "citation": "Tex. Health & Safety Code ch. 576",
+  "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.576.htm",
+  "status": "In force",
+  "tokens": 4228,
+  "chars": 17456,
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L2-tx-hsc-ch81-communicable-diseases.md",
+  "layer": 2,
+  "title": "Texas Health & Safety Code Chapter 81 — Communicable Diseases; Public Health Disasters; Public Health Emergencies (reporting duties)",
+  "citation": "Tex. Health & Safety Code ch. 81",
+  "url": "https://statutes.capitol.texas.gov/Docs/HS/htm/HS.81.htm",
+  "status": "In force",
+  "tokens": 51070,
+  "chars": 219324,
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L2-tx-occ-ch111-telemedicine-telehealth.md",
+  "layer": 2,
+  "title": "Texas Occupations Code Chapter 111 — Telemedicine, Teledentistry, and Telehealth",
+  "citation": "Tex. Occ. Code ch. 111",
+  "url": "https://statutes.capitol.texas.gov/Docs/OC/htm/OC.111.htm",
+  "status": "In force",
+  "tokens": 3622,
+  "chars": 14962,
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L2-tx-occ-ch160-medical-peer-review.md",
+  "layer": 2,
+  "title": "Texas Occupations Code Chapter 160 — Medical Peer Review",
+  "citation": "Tex. Occ. Code ch. 160",
+  "url": "https://statutes.capitol.texas.gov/Docs/OC/htm/OC.160.htm",
+  "status": "In force",
+  "tokens": 5861,
+  "chars": 25358,
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L3-tx-gov-ch2252-contracts-with-governmental-entity.md",
+  "layer": 3,
+  "title": "Texas Government Code Chapter 2252 — Contracts with Governmental Entity (incl. required contract verifications and disclosures)",
+  "citation": "Tex. Gov't Code ch. 2252",
+  "url": "https://statutes.capitol.texas.gov/Docs/GV/htm/GV.2252.htm",
+  "status": "In force",
+  "tokens": 12352,
+  "chars": 52118,
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L3-tx-localgov-ch262-purchasing-contracting-counties.md",
+  "layer": 3,
+  "title": "Texas Local Government Code Chapter 262 — Purchasing and Contracting Authority of Counties (competitive procurement)",
+  "citation": "Tex. Loc. Gov't Code ch. 262",
+  "url": "https://statutes.capitol.texas.gov/Docs/LG/htm/LG.262.htm",
+  "status": "In force",
+  "tokens": 13767,
+  "chars": 54950,
+  "note": "Retrieved via the Texas Legislature statutes file server (tcss.legis.texas.gov/resources/..., the document host behind statutes.capitol.texas.gov). Text as published at retrieval; check 'Added by Acts' lines for effective dates. County procurement chapter; whether and how it reaches a hospital district depends on the district's enabling act and HSC ch. 281-286 (an applicability question).",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L3-tx-tslac-local-schedule-gr-records-common-to-all.md",
+  "layer": 3,
+  "title": "TSLAC Local Schedule GR — Retention Schedule for Records Common to All Local Governments",
+  "citation": "13 Tex. Admin. Code §7.126 (Local Schedule GR, 5th ed., eff. 2016-04-17)",
+  "url": "https://www.tsl.texas.gov/slrm/localretention/schedule_gr",
+  "status": "In force (adopted by rule; mandatory minimum retention periods)",
+  "tokens": 27909,
+  "chars": 126571,
+  "note": "Retrieved from the Texas State Library and Archives Commission web version of the schedule; check the edition and effective date at the top of the text.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
+ },
+ {
+  "file": "L3-tx-tslac-local-schedule-hr-public-health-hospitals.md",
+  "layer": 3,
+  "title": "TSLAC Local Schedule HR — Retention Schedule for Records of Public Health Agencies (incl. Part 3: records of local public hospitals and hospital districts)",
+  "citation": "13 Tex. Admin. Code §7.136 (Local Schedule HR, 2nd ed., eff. 2011-04-03)",
+  "url": "https://www.tsl.texas.gov/slrm/localretention/schedule_hr",
+  "status": "In force (adopted by rule; mandatory minimum retention periods)",
+  "tokens": 13122,
+  "chars": 56441,
+  "note": "Retrieved from the Texas State Library and Archives Commission web version of the schedule.",
+  "set": "large",
+  "restored": "2026-12-12 from retrieval chunks kept on Greydesk; method verified byte-exact on all 58 surviving sources"
  }
 ]

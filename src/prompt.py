@@ -127,10 +127,21 @@ def load_manifest():
     return {e["file"]: e for e in json.load(open(os.path.join(CORPUS, "manifest.json"), encoding="utf-8"))}
 
 
+def corpus_set():
+    """CONTEXTMAX_CORPUS=base -> only the files of the earlier 2.09M corpus (manifest set 'base'); default: all files."""
+    return os.environ.get("CONTEXTMAX_CORPUS", "all")
+
+
+def in_set(entry):
+    return corpus_set() != "base" or entry.get("set", "base") == "base"
+
+
 def source_files(layers):
+    man = load_manifest()
     files = []
     for layer in layers:
-        files += sorted(glob.glob(os.path.join(CORPUS, f"L{layer}-*.md")))
+        files += [f for f in sorted(glob.glob(os.path.join(CORPUS, f"L{layer}-*.md")))
+                  if in_set(man.get(os.path.basename(f), {}))]
     return files
 
 
