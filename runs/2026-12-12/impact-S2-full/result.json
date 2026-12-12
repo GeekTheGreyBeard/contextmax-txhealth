@@ -1,0 +1,347 @@
+{
+ "real_status": "The 2026 HIPAA Privacy Rule final rule (91 FR 74848, Nov. 19, 2026) is final but not yet effective: effective January 19, 2027, with a compliance date of July 19, 2027 for covered entities. The hypothetical premise that 'today is after the compliance date' does not match the record; the corpus eCFR text of 45 CFR 164.524(b)(2)(i) still states the 30-day limit because it predates the amendments. Adopting the 15-calendar-day deadline now would be early adoption, and regulated entities may comply earlier, but the 15-day limit is not yet the legally operative outer limit. The rule also cannot be treated as already in force for the Notice of Privacy Practices or fee-schedule changes.",
+ "spots": [
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§ 1 (Requests for access), the deadline sentence",
+   "change": "The policy states 30 days plus one 30-day extension. On July 19, 2027, 45 CFR 164.524(b)(2)(i) becomes an 'as soon as practicable' duty with a 15-calendar-day outer limit and the same one-time 30-day extension. The policy should add the shorter-period rule (new 164.524(b)(2)(iii)). Note that Tex. Health & Safety Code §181.102(a) already requires electronic records within 15 business days, so the 30-day statement is longer than Texas law allows today as well.",
+   "tier": "must_change",
+   "replacement": "Patients may request copies of their records in writing, electronically or on paper; the request itself documents the request and no particular form is required. Health Information Management (HIM) acts on each request as soon as practicable and no later than 15 calendar days after receiving it. HIM may extend that period once by no more than 30 calendar days if, before the initial period ends, it gives the patient a written statement of the reasons for the delay and the date by which it will respond. If another federal or state law requires a shorter period, HIM meets the shorter period. HIM may not impose a measure that impedes a request when a less burdensome measure is practicable.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code §181.102(a)",
+     "quote": "the health care provider, not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(iii)",
+     "quote": "Where another federal or state law requires a covered entity to provide an individual with access to the protected health information requested in less than 15 calendar days, that shorter time period is deemed practicable"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§ 1, sentence beginning 'This applies to paper and electronic records...'",
+   "change": "The 2026 rule codifies the right of access to direct (electronic copies of PHI in an electronic health record to a designated person), limited as the Ciox court required, adds definitions of 'electronic health record' and 'personal health application', and treats a request through a patient-chosen app as the patient's own access request. The policy should distinguish that right from the general right of access, which still covers paper records.",
+   "tier": "should_review",
+   "replacement": "This section applies to all protected health information in the District's designated record sets, whether paper or electronic. A request to send an electronic copy of protected health information in an electronic health record to a person the patient designates is handled under the right of access to direct in 45 CFR 164.524(d), which is limited to electronic copies. A request made through a personal health application chosen by the patient is treated as the patient's own request for access.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(d)(1)",
+     "quote": "an individual has the right of access to direct a covered entity to transmit an electronic copy of protected health information about the individual"
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr482.13",
+     "section": "42 CFR 482.13(d)(2)",
+     "quote": "The patient has the right to access their medical records, including current medical records, upon an oral or written request, in the form and format requested by the individual, if it is readily producible in such form and format"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§ 2 (Denials)",
+   "change": "The 2026 rule consolidates denial procedures in 164.524(e) and extends the right to review a denial on reviewable grounds to denials of the right of access to direct. The policy should state the written-denial content and the review route for both kinds of request.",
+   "tier": "should_review",
+   "replacement": "Requests are denied only for reasons HIPAA allows. The written denial states the basis, tells the patient how to have the denial reviewed by a licensed health care professional who did not take part in it, and how to complain to the District and to the Secretary. A denial of a request to direct an electronic copy to a designated person is reviewed in the same way.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(a)(3)",
+     "quote": "A covered entity may deny an individual access, provided that the individual is given a right to have such denials reviewed, as required by paragraph (a)(4) of this section, in the following circumstances"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§ 3 (Fees)",
+   "change": "The 2026 rule adds 45 CFR 164.525, requiring a posted fee schedule for access and authorization copies, and limits fees for electronic copies of PHI in an electronic health record on electronic media to labor costs only (no media or postage). The rule also bars fees for inspection and for internet-based access, and supersedes the old $6.50 flat-fee guidance. The policy should be revised by July 19, 2027.",
+   "tier": "must_change",
+   "replacement": "The District charges only a reasonable, cost-based fee for copies, limited to labor for copying, supplies for a non-electronic copy, postage if mailed, and any summary or explanation the patient agrees to in advance. It charges no fee when a patient inspects records or accesses electronic protected health information through an internet-based method, such as a personal health application. For an electronic copy of protected health information in an electronic health record provided on electronic media, it charges labor only, not media or postage. The District posts its fee schedule on its website and makes it available at the point of service and on request, listing the types of access that are free and its standard fees for access copies, directed copies, and copies under an authorization.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.525",
+     "quote": "the covered entity must post a fee schedule on its website, if it has one, and make the fee schedule available to individuals at the point of service and upon request"
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(4)",
+     "quote": "If an individual requests a copy of the protected health information or agrees to a summary or explanation of such information, the covered entity may impose a reasonable, cost-based fee, provided that the fee includes only the cost of:"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§ 4 (Retention and destruction), first sentence",
+   "change": "Five years after the last visit is shorter than what Texas requires. TSLAC Local Schedule HR (HR4800-04) requires 10 years past the last service or the 21st birthday, whichever is later, and Tex. Health & Safety Code §241.103(a) allows disposal only on or after the 10th anniversary of last treatment. The Texas Medical Board requires 7 years for physician records. This conflict exists now, independently of the 2026 Privacy Rule.",
+   "tier": "must_change",
+   "replacement": "Hospital patient medical records are retained at least 10 years after the last date on which service was given, or until the patient's 21st birthday, whichever is later (TSLAC Local Schedule HR, item HR4800-04; Tex. Health & Safety Code §241.103). Clinic and physician records are retained at least seven years after the last treatment (22 TAC §163.2(c)(1)). Records that may be needed for litigation, a public information request, an audit, or an administrative review are not destroyed until the matter is resolved.",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Tex. Health & Safety Code §241.103(a)",
+     "quote": "A hospital may authorize the disposal of any medical record on or after the 10th anniversary of the date on which the patient who is the subject of the record was last treated in the hospital."
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+    },
+    {
+     "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+     "section": "22 Tex. Admin. Code §163.2(c)(1)",
+     "quote": "The standard retention period is at least seven years from the date of last treatment by the physician or longer if required by other federal or state law."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§ 4, sentence about patients treated as minors",
+   "change": "Destruction at age 18 is earlier than both the 21st-birthday standard in TSLAC Local Schedule HR and the Texas Medical Board rule requiring retention until age 21 or seven years, whichever is longer.",
+   "tier": "must_change",
+   "replacement": "For patients treated as minors, records are retained until the patient's 21st birthday or seven years after the last treatment, whichever is longer.",
+   "citations": [
+    {
+     "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+     "section": "22 Tex. Admin. Code §163.2(c)(2)",
+     "quote": "The retention period for a patient under 18 years old is until the patient reaches age 21 years old or seven years from the date of last treatment, whichever is longer."
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§ 4, sentence 'The District does not give patients any notice about when their records may be destroyed.'",
+   "change": "Tex. Health & Safety Code §241.103(d) requires a hospital to give the patient or the patient's legally authorized representative written notice that records may be disposed of after the retention periods, at treatment or as soon as practicable after emergency treatment.",
+   "tier": "must_change",
+   "replacement": "At the time of treatment, or as soon as reasonably practicable after emergency treatment, the District gives the patient or the patient's legally authorized representative written notice that the records may be disposed of after the applicable retention period.",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Tex. Health & Safety Code §241.103(d)",
+     "quote": "A hospital shall provide written notice to a patient, or a patient's legally authorized representative"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§ 5 (HIPAA documentation)",
+   "change": "HIPAA requires six years of documentation retention, not three. This is a present conflict under 45 CFR 164.316(b)(2)(i) and 164.530(j)(2), independent of the 2026 rule.",
+   "tier": "must_change",
+   "replacement": "HIPAA privacy and security documentation, including policies, notices, signed authorizations, and records of required actions, activities, and assessments, is retained for six years from the date of creation or the date it was last in effect, whichever is later.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.316(b)(2)(i)",
+     "quote": "Retain the documentation required by paragraph (b)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(j)(2)",
+     "quote": "A covered entity must retain the documentation required by paragraph (j)(1) of this section for six years from the date of its creation or the date when it last was in effect, whichever is later."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§ 5 and any Notice of Privacy Practices procedure",
+   "change": "The 2026 rule revises 45 CFR 164.520: new header, access-rights description, designated contact person or office with email, right to discuss the notice, removal of the written acknowledgment, and removal of the inmate exception. The NPP and the acknowledgment workflow must be revised by July 19, 2027.",
+   "tier": "should_review",
+   "replacement": "The District's Notice of Privacy Practices is updated to reflect 45 CFR 164.520 as amended, including the revised header, the description of the right to access and how to exercise it, the right to discuss the notice with a designated person or office (with telephone number and email), and the statement that a paper copy is available. The District no longer requires a written acknowledgment of receipt of the notice and no longer excludes inmates from receiving it.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.520(c)(2)(ii) (removal)",
+     "quote": "we are removing the requirement at 45 CFR 164.520(c)(2)(ii) for a covered health care provider with a direct treatment relationship to an individual to obtain a written acknowledgment"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "91 FR 74848 (DATES)",
+     "quote": "Persons subject to this regulation must comply with the applicable requirements of this final rule by July 19, 2027."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "45 CFR 164.524(b)(2)(i) (eCFR text as of 2026-12-07)",
+   "change": "The eCFR text still states the 30-day outer limit. 91 FR 74848 amends it to 15 calendar days, effective 2027-01-19 with compliance by 2027-07-19. Any policy, checklist, or checker citation that relies on the quoted 30-day sentence must note that it is superseded on the compliance date.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "Except as provided in paragraph (b)(2)(ii) of this section, the covered entity must act on a request for access no later than 30 days after receipt of the request as follows."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L2-tx-hsc-ch181-medical-records-privacy",
+   "location": "Tex. Health & Safety Code §181.102(a)",
+   "change": "Texas requires electronic health records within 15 business days, which today is shorter than HIPAA's 30 calendar days but longer than the 15 calendar days that applies after 2027-07-19. The controlling deadline therefore flips on that date; the District should meet whichever period is shortest at the time and should not treat the Texas period as the outer limit after the flip.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code §181.102(a)",
+     "quote": "the health care provider, not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(iii)",
+     "quote": "Where another federal or state law requires a covered entity to provide an individual with access to the protected health information requested in less than 15 calendar days, that shorter time period is deemed practicable"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-42cfr482.13",
+   "location": "42 CFR 482.13(d)(2)",
+   "change": "The hospital patient-rights condition independently requires access on request in the form and format requested if readily producible. It is not displaced by the 2026 Privacy Rule, and the access procedure should be reconciled with both. The CAH analog is 42 CFR 485.638(a) and (b) for confidentiality and safeguards.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr482.13",
+     "section": "42 CFR 482.13(d)(2)",
+     "quote": "The patient has the right to access their medical records, including current medical records, upon an oral or written request, in the form and format requested by the individual, if it is readily producible in such form and format"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-42cfr485.638",
+   "location": "42 CFR 485.638(c)",
+   "change": "The CAH condition requires retention for at least six years from the last entry and longer if State statute requires. TSLAC Local Schedule HR requires 10 years for hospital patient records, so the State period controls and the policy's five-year period fails both.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(c)",
+     "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "45 CFR 164.520 (Notice of Privacy Practices)",
+   "change": "The NPP text in the corpus predates the 2026 amendments. Covered entities must revise their NPP and distribution practices by July 19, 2027 (new header, access description, contact person or office with email, right to discuss, no acknowledgment, no inmate exception).",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.520(c)(2)(ii) (removal)",
+     "quote": "we are removing the requirement at 45 CFR 164.520(c)(2)(ii) for a covered health care provider with a direct treatment relationship to an individual to obtain a written acknowledgment"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "45 CFR 164.532(e) (transition provisions)",
+   "change": "The 2026 rule replaces the transition provision: an existing qualifying business associate agreement remains deemed compliant until the earlier of renewal or modification, or January 18, 2028. The District can plan BAA revisions around that window rather than rushing them by July 19, 2027.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.532(e)(1)(ii)",
+     "quote": "The contract or other arrangement is not renewed or modified from January 19, 2027, until July 19, 2027."
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "POLICY_TYPES, 'privacy' entry (strong patterns)",
+   "change": "The privacy detector would not fire on an access-and-retention policy because none of its strong patterns appear, so all privacy-type requirements would be skipped. The patch adds 'patient access' and 'health information management' to the strong patterns (hunk 2).",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr482.13",
+     "section": "42 CFR 482.13(d)(2)",
+     "quote": "The patient has the right to access their medical records, including current medical records, upon an oral or written request, in the form and format requested by the individual, if it is readily producible in such form and format"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "CITES['access_request'] and check()",
+   "change": "The only access citation is the superseded 30-day eCFR text, and no deadline check exists for access requests. The patch adds the 2026 citation and fee-schedule citation (hunk 3) and a max_days=15 requirement gated on PRIVACY_2026_EFFECTIVE so that it activates after 2027-07-19 and does not mislabel a currently compliant 30-day policy as wrong (hunks 1 and 5).",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "Except as provided in paragraph (b)(2)(ii) of this section, the covered entity must act on a request for access no later than 30 days after receipt of the request as follows."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "retention_min() and REQUIREMENTS ('records_retention')",
+   "change": "retention_min() has no branch for HIPAA documentation (6 years), and the single records_retention requirement only inspects the first 'retention' match in the document, so the five-year patient-record and three-year documentation statements are never evaluated. The patch adds a documentation branch (hunk 4) and two targeted retention requirements (hunk 5). It still cannot detect the 'turns 18' minor-retention conflict, which has no numeric 'years' value.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(j)(2)",
+     "quote": "A covered entity must retain the documentation required by paragraph (j)(1) of this section for six years from the date of its creation or the date when it last was in effect, whichever is later."
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+    }
+   ]
+  }
+ ],
+ "checker_patch": "--- a/checker.py\n+++ b/checker.py\n@@ -33,5 +33,10 @@\n \n ESC = \"\\u00a7\"\n \n+# 91 FR 74848 (Nov. 19, 2026): effective 2027-01-19, compliance 2027-07-19.\n+# Flip PRIVACY_2026_EFFECTIVE after that date to activate the 15-day check.\n+PRIVACY_2026_COMPLIANCE_DATE = \"2027-07-19\"\n+PRIVACY_2026_EFFECTIVE = False\n+\n # --------------------------------------------------------------------------\n # Corpus quotes.  Each entry: (source_id, section, verbatim quote)\n@@ -105,3 +110,9 @@\n     \"access_request\": (\"L1-fed-ecfr-45cfr164\", \"45 CFR 164.524(b)(2)(i)\",\n         \"Except as provided in paragraph (b)(2)(ii) of this section, the covered entity must act on a request for access no later than 30 days after receipt of the request as follows.\"),\n+    # The eCFR text still shows the 30-day limit; 91 FR 74848 replaces it with\n+    # 15 calendar days, effective 2027-01-19 with compliance by 2027-07-19.\n+    \"access_request_2026\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.524(b)(2)(i)\",\n+        \"the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request\"),\n+    \"access_fee_schedule\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.525\",\n+        \"the covered entity must post a fee schedule on its website, if it has one, and make the fee schedule available to individuals at the point of service and upon request\"),\n     \"sanction_privacy\": (\"L1-fed-ecfr-45cfr164\", \"45 CFR 164.530(e)(1)\",\n@@ -267,6 +272,7 @@\n POLICY_TYPES = [\n     {\"key\": \"privacy\", \"label\": \"HIPAA privacy policies and procedures (privacy manual)\",\n      \"strong\": [r\"privacy officer\", r\"minimum necessary\", r\"notice of privacy practices\",\n-                r\"uses and disclosures\", r\"protected health information\"],\n+                r\"uses and disclosures\", r\"protected health information\",\n+                r\"patient access\", r\"health information management\"],\n      \"weak\": [r\"\\bprivacy\\b\", r\"patient rights\", r\"authorization\"]},\n     {\"key\": \"baa\", \"label\": \"business associate agreement\",\n@@ -515,2 +531,20 @@\n req(\"tx_records_15_days\", \"15-business-day access to electronic health records\", [\"privacy\"],\n     r\"request|access\", [\"tx_access_15\"], severity=\"medium\", also_needs=[\"records_law\"])\n+\n+# 45 CFR 164.524(b)(2)(i) is 15 calendar days (not 15 business days) on and\n+# after 2027-07-19; before that date Tex. Health & Safety Code 181.102(a)\n+# sets the shorter deadline for electronic health records.\n+if PRIVACY_2026_EFFECTIVE:\n+    req(\"access_2026_limit\", \"the 15-calendar-day access deadline\", [\"privacy\"],\n+        r\"request for access|access request|responds? within\",\n+        [\"access_request_2026\"], severity=\"high\", kind=\"max_days\", limit=15)\n+\n+req(\"patient_record_retention\", \"retention of hospital patient records\", [\"*\"],\n+    r\"medical records? (are|is) destroyed|destroyed [^.]{0,40} after the patient\",\n+    [\"tx_hosp_record_retention\", \"tslac_hr_patient_records\", \"tmb_retention\"],\n+    severity=\"high\", kind=\"retention\", only_if_present=True)\n+\n+req(\"hipaa_doc_retention\", \"retention of HIPAA documentation\", [\"*\"],\n+    r\"privacy polic|signed authorization|hipaa documentation\",\n+    [\"doc_retention_6y\", \"privacy_doc_retention\"], severity=\"high\",\n+    kind=\"retention\", only_if_present=True)\n@@ -560,9 +576,11 @@\n def retention_min(span):\n     low = span.lower()\n     if re.search(r\"medical record|patient record|clinical record|health record\", low):\n         if re.search(r\"hospital|inpatient|patient\", low):\n             return 10\n         return 7\n+    if re.search(r\"privacy polic|signed authorization|hipaa documentation\", low):\n+        return 6\n     if re.search(r\"financial|billing|payroll|accounting|bank|audit\", low):\n         return 5\n     return None",
+ "disclaimer": "Research output, not legal advice."
+}

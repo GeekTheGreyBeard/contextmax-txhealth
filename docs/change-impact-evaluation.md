@@ -110,3 +110,33 @@ Notes from reading the two answers after grading (scores not changed):
   were perfect, recall at or near the top in S1), but on this task its edge over a well-built 32k-512k retrieval is
   small and not reliable, unlike the earlier cross-walk tests. What this test does show is the value of putting the
   policies and our own code in context next to the law, and the need for better patch formats.
+
+## 2026-12-12 rerun (after the box restore; the Dec 10 text above is unchanged)
+
+Spec `docs/change-impact-spec.md`, key `docs/change-impact-rerun-key.json` and grader frozen in `440e928` before output.
+Full context only (one run per scenario). Fixed part: the four synthetic policies, the 2026-12-12 repaired checker, the
+scenario. Outputs: `runs/2026-12-12/impact-S1-full/`, `runs/2026-12-12/impact-S2-full/`.
+
+| Scenario | | 2026-12-10 full (2 runs) | 2026-12-12 full (1 run) |
+|---|---|---|---|
+| S1 Security NPRM adopted | Key | 37 spots (policy 21 / corpus 10 / code 6) | 8 spots (policy and corpus only) |
+| | Spots found | 16/37 and 15/37 (43%, 40%) | **7/8** (missed the Tex. HSC 181.206 cross-reference) |
+| | Real status kept, scenario hypothetical | yes | yes (NPRM "proposed only") |
+| | Citations verbatim | 35/35, 22/22 | 62/62 |
+| | Spots listed (policy / corpus / code) | — | 29 (15 / 7 / 7) |
+| | Checker patch | did not apply / run | **does not apply** (4 of 5 hunks fail in `patch`, checked by hand) |
+| | Tokens | 3,553,619 prompt | 3,519,489 prompt / 42,903 completion |
+| S2 2026 Privacy Rule past compliance date | Key | 19 spots | 5 spots (policy and corpus only) |
+| | Spots found | 9/19 and 7/19 | **4/5** (missed Occ. Code 159.006 15-business-day cross-reference) |
+| | Real status kept | yes | yes (final, effective 2027-01-19, compliance 2027-07-19) |
+| | Citations verbatim | — | 32/32 |
+| | Spots listed (policy / corpus / code) | — | 18 (9 / 6 / 3) |
+| | Checker patch | 7/16 patches ran (all scenarios, retrieval and full) | **does not apply** (2 hunks fail) |
+| | Tokens | 3,553,619 prompt | 3,519,498 prompt / 42,651 completion |
+
+Read: scores look higher than Dec 10 (7/8, 4/5 vs 43% and 40-47%) but the keys are far smaller and easier (13 spots
+vs 56) and cover policy and corpus only, so **this is not an improvement claim**. The grader matches by target plus
+keywords, which is lenient. Unchanged from Dec 10: the model keeps the status straight and every citation is real,
+and the weakest part is code: neither generated checker patch applies, so a human or a repair step is still needed.
+Also noted: S1 and S2 both list some retention issues in the records policy that are wrong today, not because of the
+scenario, so a few listed spots are not caused by the change. No retrieval arm was rerun.
