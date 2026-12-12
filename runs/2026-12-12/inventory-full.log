@@ -1,0 +1,7 @@
+inventory-full: streaming reasoning=0 answer=0
+inventory-full: streaming reasoning=0 answer=0
+inventory-full: streaming reasoning=0 answer=0
+inventory-full: streaming reasoning=0 answer=0
+inventory-full: streaming reasoning=0 answer=0
+inventory-full: streaming reasoning=1 answer=173
+inventory-full ok {'prompt_tokens': 3497923, 'completion_tokens': 28118, 'total_tokens': 3526041, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 21761}}

@@ -1,0 +1,29 @@
+{
+ "name": "inventory-full",
+ "model": "subq-savant-1.4",
+ "started": "2026-12-12T15:54:27-0700",
+ "prompt_chars": 16903166,
+ "max_tokens": 120000,
+ "reasoning_effort": "high",
+ "prompt_version": "inv-r1",
+ "sources": 83,
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 3497923,
+  "completion_tokens": 28118,
+  "total_tokens": 3526041,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 21761
+  }
+ },
+ "timings": {
+  "total_s": 429.5,
+  "first_token_s": 368.02,
+  "first_answer_token_s": 368.02
+ },
+ "id": "chatcmpl-mxl0jul1_elm699"
+}

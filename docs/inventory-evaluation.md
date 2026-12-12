@@ -72,3 +72,25 @@ while other runs were in flight, so it is only rough.
 - The grader is mechanical (source + section regex + value regex); a correct clock cited to an unexpected section would
   count as missed. Spot checks of the misses found no such case in the full run.
 - Retrieval wall times were measured while a full-context request was also in flight.
+
+## 2026-12-12 rerun (after the box restore; the Dec 10 text above is unchanged)
+
+Spec `docs/inventory-spec.md` (commit `86ed27c`), key `docs/inventory-rerun-key.json` (22 clocks, tier A 17 / B 5, 3
+disagreements) and grader frozen before output. Full context only, one call: 3,497,923 prompt / 28,118 completion tokens
+(21,761 reasoning). Outputs: `runs/2026-12-12/inventory-full/` (raw answer, reasoning, stats, result.json, grade.json).
+
+| | 2026-12-10 full (2 runs) | 2026-12-12 full (1 run) |
+|---|---|---|
+| Key | 49 clocks (A 26 / B 23), lost | 22 clocks (A 17 / B 5), new, written by hand from the corpus |
+| Key clocks found | 39/49 in both runs (25 and 26 of 26 tier A) | **22/22** (17/17 A, 5/5 B); also 22/22 with the stricter rule (section field and value field only) |
+| Status labelled correctly | all matched clocks | 22/22; 0 proposed clocks labelled in_force |
+| Clocks listed | 80 / 68 | 52 |
+| Disagreements | 3/4 | 3/3 |
+| Citations verbatim | 79/80 and 50/68 (shortened source ids) | **52/52** (no id slip this time) |
+
+Read: on the new, smaller key full context found everything and cited verbatim. The score is **not** evidence of an
+improvement over Dec 10: the key is easier (22 mostly headline clocks vs 49 that included many obscure ones), it was
+written by the same person who built the checker spec, and there is one run. What it does support is that the earlier
+full-context result was reproducible in kind (stable, correct values, correct statuses), and the shortened-id slip seen
+in `full-r2` did not recur. No retrieval arm was rerun, so this adds nothing new to the long-context vs retrieval
+comparison beyond the Dec 10 table.
