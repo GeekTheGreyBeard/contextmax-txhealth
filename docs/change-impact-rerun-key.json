@@ -1,0 +1,16 @@
+{"version": "ci-rerun-2026-12-12", "note": "Policy and corpus spots only, written before any output. Code spots are hand-checked against the generated checker and reported separately.",
+ "spots": [
+  {"id": "S1-P1", "scen": "S1", "target": "syn02-user-authentication", "words": "multi-?factor|MFA"},
+  {"id": "S1-P2", "scen": "S1", "target": "syn02-user-authentication", "words": "one hour|1 hour|1-hour"},
+  {"id": "S1-P3", "scen": "S1", "target": "syn04-backup-contingency", "words": "72"},
+  {"id": "S1-P4", "scen": "S1", "target": "syn04-backup-contingency", "words": "test"},
+  {"id": "S1-P5", "scen": "S1", "target": "syn02-user-authentication", "words": "log ?off|session|unique|shared"},
+  {"id": "S1-P6", "scen": "S1", "target": "syn04-backup-contingency", "words": "encrypt|criticality|emergency"},
+  {"id": "S1-C1", "scen": "S1", "target": "L1-fed-ecfr-45cfr164", "words": "164\\.3(0[68]|1[02-6])"},
+  {"id": "S1-C2", "scen": "S1", "target": "L2-tx-hsc-ch181-medical-records-privacy", "words": "."},
+  {"id": "S2-P1", "scen": "S2", "target": "syn03-records-access-retention", "words": "15"},
+  {"id": "S2-P2", "scen": "S2", "target": "syn03-records-access-retention", "words": "fee"},
+  {"id": "S2-C1", "scen": "S2", "target": "L1-fed-ecfr-45cfr164", "words": "164\\.524"},
+  {"id": "S2-C2", "scen": "S2", "target": "L2-tx-hsc-ch181-medical-records-privacy", "words": "181\\.102|15"},
+  {"id": "S2-C3", "scen": "S2", "target": "L2-tx-occ-ch159-physician-patient-communication", "words": "159\\.006|15"}
+ ]}
