@@ -10,14 +10,14 @@ Three ways to get a cross-walk for a document:
            samples ship with their full-context and retrieval-baseline answers in samples/demo-output/). Quotes are
            re-checked against corpus/ every time, so the check is live even when the answer is cached.
   checker  Offline, no model at run time. Runs a standalone policy checker that Savant wrote from the whole corpus
-           (see docs/checker-evaluation.md) in a temp dir with no network. The checker code is NOT in this repository;
-           point CONTEXTMAX_CHECKER (or --checker) at your copy.
+           (see docs/checker-evaluation.md) in a temp dir with no network. Default: the checker generated on 2026-12-12
+           from public law only (runs/2026-12-12/checker-gen-full*/checker.py); CONTEXTMAX_CHECKER or --checker overrides.
   live     One full-context SubQ Savant request (~3.5M input tokens, roughly 15-30 minutes). Needs
            SUBQ_CONTEST_API_KEY in the environment; the key is read by src/savant.py only and never printed or saved.
            The answer is cached under out-local/app-runs/, so the next look at the same document is offline.
 
 Optional local settings (environment):
-  CONTEXTMAX_CHECKER      path to a Savant-generated checker.py
+  CONTEXTMAX_CHECKER      path to a Savant-generated checker.py (overrides the committed 2026-12-12 checker)
   CONTEXTMAX_LOCAL_DOCS   extra folder of your own fictional .md documents to list in the picker
   CONTEXTMAX_SAVED_RUNS   extra folder of earlier runs named <document-stem>-<variant>/result.json
 
@@ -108,9 +108,16 @@ def load_saved(path, variant):
 
 # ---------------------------------------------------------------- checker (Savant-written, offline)
 
+# The checker Savant generated on 2026-12-12 from public law only (docs/checker-test-spec.md). The repaired one is
+# preferred when a repair round was needed. CONTEXTMAX_CHECKER or --checker overrides.
+DEFAULT_CHECKERS = [os.path.join(ROOT, "runs", "2026-12-12", n, "checker.py") for n in ("checker-gen-full-repair", "checker-gen-full")]
+
+
 def checker_path(cli=None):
     p = cli or os.environ.get("CONTEXTMAX_CHECKER")
-    return p if p and os.path.isfile(p) else None
+    if p:
+        return p if os.path.isfile(p) else None
+    return next((c for c in DEFAULT_CHECKERS if os.path.isfile(c)), None)
 
 
 def run_checker(code_path, doc_path):
@@ -296,7 +303,7 @@ def home_html(msg=""):
 <h3>2. How to get the cross-walk</h3>
 <label><input type='radio' name='mode' value='saved' checked> <b>Saved Savant answer</b>: offline. Quotes are re-checked against the corpus now. Choose a variant on the next page.</label>
 <label><input type='radio' name='mode' value='checker' {'' if cp else 'disabled'}> <b>Savant-written checker</b>: offline, no model call, under a second.
- {'' if cp else '<span class="muted">(set CONTEXTMAX_CHECKER to enable; the checker is not in this repository)</span>'}</label>
+ {'' if cp else '<span class="muted">(no checker found; set CONTEXTMAX_CHECKER)</span>'}</label>
 <label><input type='radio' name='mode' value='live' {'' if key else 'disabled'}> <b>Live full-context Savant request</b>: whole 3.5M-token corpus in one request, about 15-30 minutes.
  {'' if key else '<span class="muted">(set SUBQ_CONTEST_API_KEY to enable)</span>'}</label>
 <label class='muted'><input type='checkbox' name='confirm' value='1'> I understand a live run sends about 3.5M input tokens to the SubQ API.</label>
