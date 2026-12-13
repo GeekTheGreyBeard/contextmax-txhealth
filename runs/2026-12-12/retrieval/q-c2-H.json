@@ -1,0 +1,53 @@
+{
+ "variant": "c2-H",
+ "queries": [
+  {
+   "qid": "p0",
+   "text": "The user is a Texas hospital district (a political subdivision created under the Texas Health and Safety Code and its enabling act) that operates a critical access hospital and a rural health clinic, is a HIPAA covered entity, may operate a federally assisted substance use disorder program, and is subject to the Public Information Act, Open Meetings Act and local-government records law. Its compliance office maintains these ten policy types:"
+  },
+  {
+   "qid": "p1",
+   "text": "HIPAA privacy policies and procedures (privacy manual)"
+  },
+  {
+   "qid": "p2",
+   "text": "business associate agreement"
+  },
+  {
+   "qid": "p3",
+   "text": "workforce sanctions policy"
+  },
+  {
+   "qid": "p4",
+   "text": "user identification and authentication policy"
+  },
+  {
+   "qid": "p5",
+   "text": "audit logging and review policy"
+  },
+  {
+   "qid": "p6",
+   "text": "workstation and device use policy"
+  },
+  {
+   "qid": "p7",
+   "text": "breach notification policy"
+  },
+  {
+   "qid": "p8",
+   "text": "security incident response policy"
+  },
+  {
+   "qid": "p9",
+   "text": "data backup policy"
+  },
+  {
+   "qid": "p10",
+   "text": "contingency planning (disaster recovery / emergency mode) policy"
+  },
+  {
+   "qid": "doc",
+   "text": "The user is a Texas hospital district (a political subdivision created under the Texas Health and Safety Code and its enabling act) that operates a critical access hospital and a rural health clinic, is a HIPAA covered entity, may operate a federally assisted substance use disorder program, and is subject to the Public Information Act, Open Meetings Act and local-government records law. Its compliance office maintains these ten policy types:\n  1. HIPAA privacy policies and procedures (privacy manual)\n  2. business associate agreement\n  3. workforce sanctions policy\n  4. user identification and authentication policy\n  5. audit logging and review policy\n  6. workstation and device use policy\n  7. breach notification policy\n  8. security incident response policy\n  9. data backup policy\n  10. contingency planning (disaster recovery / emergency mode) policy"
+  }
+ ]
+}

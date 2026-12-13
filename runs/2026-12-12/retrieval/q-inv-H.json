@@ -1,0 +1,37 @@
+{
+ "variant": "inv-H",
+ "queries": [
+  {
+   "qid": "p0",
+   "text": "TASK: Inventory every fixed time limit (a number of hours, days, business days, months or years) in the corpus for"
+  },
+  {
+   "qid": "p1",
+   "text": "(A) answering a patient's or individual's request about their own records (access, copies, amendment, accounting),"
+  },
+  {
+   "qid": "p2",
+   "text": "(B) breach or security-incident notification (to individuals, regulators, media, other parties),"
+  },
+  {
+   "qid": "p3",
+   "text": "(C) retention of patient records and of HIPAA / 42 CFR Part 2 documentation."
+  },
+  {
+   "qid": "p4",
+   "text": "For each clock give its status from the source text and status attribute (in_force, final_not_yet_effective, proposed,"
+  },
+  {
+   "qid": "p5",
+   "text": "withdrawn, guidance) and a verbatim citation. Then list every place where federal and Texas law set different clocks"
+  },
+  {
+   "qid": "p6",
+   "text": "for the same duty."
+  },
+  {
+   "qid": "doc",
+   "text": "TASK: Inventory every fixed time limit (a number of hours, days, business days, months or years) in the corpus for\n(A) answering a patient's or individual's request about their own records (access, copies, amendment, accounting),\n(B) breach or security-incident notification (to individuals, regulators, media, other parties),\n(C) retention of patient records and of HIPAA / 42 CFR Part 2 documentation.\nFor each clock give its status from the source text and status attribute (in_force, final_not_yet_effective, proposed,\nwithdrawn, guidance) and a verbatim citation. Then list every place where federal and Texas law set different clocks\nfor the same duty."
+  }
+ ]
+}
