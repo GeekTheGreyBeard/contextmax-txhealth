@@ -1,7 +1,7 @@
 # Entry post draft (X): NOT POSTED
 
 Status: draft only, refreshed 2026-12-10 with the 3.5M-token results. Rodney posts it himself after replacing
-`[REPO_URL]` and attaching the demo video (`demo/demo-v5.mp4`, about 6 min 56 s, on the 3.5M-token corpus with reading holds; earlier cuts are kept). First draft by Savant
+`[REPO_URL]` and attaching the demo video (`demo/demo-x.mp4`, the 2:11 X cut (131 s) made only from the Dec 12 runs on the 3.5M-token corpus; the long version `demo/demo-v5.mp4` stays in the repo). First draft by Savant
 (`out-local/savant-tasks/readme-and-post/`, written for the early 2.09M result); edited by hand since.
 No product tag: none of Rodney's product tags fits this project, and the short version has no room.
 

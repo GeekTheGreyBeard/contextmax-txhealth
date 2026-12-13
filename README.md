@@ -209,3 +209,11 @@ that replayed the first demo run on the earlier 58-source, 2.09M-token set (the 
 are replaced by a "One request" scene from the Dec 12 full-context inventory run on the 3.5M corpus, or dropped. The
 cross-walk findings shown come from the saved first-demo answer for the fictional AI-scribe plan; that run used the
 earlier 58-source set, and the slides do not state a corpus size.
+
+### X cut (2026-12-13)
+[demo/demo-x.mp4](demo/demo-x.mp4) (131 s, 1920x1080, H.264 High, yuv420p, no audio, about 2.4 MB), rendered by
+`demo/make_video_x.py`, is the cut for the X post. It uses only the Dec 12 runs on the 83-source, 3.5M-token corpus:
+title, the problem, the corpus, one full-context request (the Dec 12 inventory run), one finding from that run's output
+(HIPAA 30 days vs Texas 15 business days for electronic records; both quotes checked verbatim at render time), the Dec 12
+full-context vs retrieval table, and the close. Same reading holds as v5. The long version [demo/demo-v5.mp4](demo/demo-v5.mp4)
+is unchanged.
