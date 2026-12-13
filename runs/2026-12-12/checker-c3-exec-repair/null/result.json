@@ -1,0 +1,497 @@
+{
+ "document_summary": "The document is empty. No policy type was identified and no legal cross-walk could be applied.",
+ "entity_type_analysis": "The entity is a Texas hospital district, a political subdivision of the State, operating a critical access hospital and rural health clinic. Under HIPAA it is a covered entity if it transmits health information electronically in connection with a standard transaction, and its vendors handling PHI for it are business associates. Under Texas law it is a local government for the Public Information Act, Open Meetings Act, and Local Government Records Act, and a public entity for ADA title II. The document does not identify which hospital district or enabling act applies; Chapters 281, 282, 285, and 286 of the Health and Safety Code and a special-law chapter may be relevant depending on population and creation. A federally assisted substance use disorder program would separately be a 42 CFR Part 2 program, and TRAIGA's 'governmental entity' definition expressly excludes hospital districts from some, but not all, of its provisions.",
+ "applicable_rules": [
+  {
+   "law": "Medicare Critical Access Hospital Conditions of Participation (42 CFR Part 485, subpart F)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district operates a critical access hospital, so the CAH conditions of participation, including clinical records and emergency preparedness, apply.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr485.638",
+    "section": "42 CFR 485.638(c)",
+    "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Breach Notification Rule (45 CFR Part 164, subpart D)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district must notify affected individuals, the media where applicable, and the Secretary following a breach of unsecured PHI.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.404(b)",
+    "quote": "a covered entity shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Privacy Rule (45 CFR Parts 160 and 164, subpart E)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a covered entity if it transmits health information electronically in connection with a standard transaction, and the Privacy Rule governs its uses and disclosures of PHI.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.502(a)",
+    "quote": "A covered entity or business associate may not use or disclose protected health information, except as permitted or required by this subpart or by subpart C of part 160 of this subchapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule (45 CFR Part 160 and Part 164, subpart C)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The Security Rule applies to ePHI that the district creates, receives, maintains, or transmits, and to business associates acting for it.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.308(a)(1)(ii)(A)",
+    "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Medicare Hospital Conditions of Participation (42 CFR Part 482)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district operates a hospital and must meet the Medicare conditions of participation, including patient rights and medical-record requirements.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr482.13",
+    "section": "42 CFR 482.13(d)(2)",
+    "quote": "The patient has the right to access their medical records, including current medical records, upon an oral or written request",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "ACA § 1557 (45 CFR Part 92)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "As a recipient of Federal financial assistance from HHS, the district must provide nondiscriminatory access, language assistance, and effective communication.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr92",
+    "section": "45 CFR 92.201(a)",
+    "quote": "A covered entity must take reasonable steps to provide meaningful access to each individual with limited English proficiency (including companions with limited English proficiency) eligible to be served or likely to be directly affected by its health programs and activities.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Identity Theft Enforcement and Protection Act (Tex. Bus. & Com. Code Chapter 521)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district conducts business in Texas and maintains computerized data containing sensitive personal information, so the breach notification and protection duties apply.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+    "section": "Tex. Bus. & Com. Code § 521.053(b)",
+    "quote": "The disclosure shall be made without unreasonable delay and in each case not later than the 60th day after the date on which the person determines that the breach occurred",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Medical Records Privacy Act (Tex. Health & Safety Code Chapter 181)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a covered entity under Texas HB 300 when it handles protected health information, and Chapter 181 imposes training, authorization, access, and enforcement duties.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+    "section": "Tex. Health & Safety Code § 181.101(a)",
+    "quote": "Each covered entity shall provide training to employees of the covered entity regarding the state and federal law concerning protected health information",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Local Government Records Act (Tex. Loc. Gov't Code Chapters 201-205)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a local government required to maintain a records management program and follow TSLAC retention schedules.",
+   "citation": {
+    "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+    "section": "Tex. Loc. Gov't Code § 203.026(a)",
+    "quote": "each governing body by ordinance or order, as appropriate, shall establish a records management program to be administered by the records management officer.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Public Information Act (Tex. Gov't Code Chapter 552)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a governmental body subject to the Public Information Act, and PHI is not public information.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch552-public-information-act",
+    "section": "Tex. Gov't Code § 552.002(d)",
+    "quote": "\"Protected health information\" as defined by Section 181.006, Health and Safety Code, is not public information and is not subject to disclosure under this chapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2 (Confidentiality of Substance Use Disorder Patient Records)",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Part 2 applies only if the district operates a federally assisted SUD program; the document alone may not establish that status.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.13(a)",
+    "quote": "may be used or disclosed only as permitted by the regulations in this part and may not otherwise be used or disclosed in any civil, criminal, administrative, or legislative proceedings",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA preemption (45 CFR Part 160, subpart B)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "HIPAA is a floor, not a ceiling; more stringent Texas privacy laws generally are not preempted.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr160",
+    "section": "45 CFR 160.203(b)",
+    "quote": "relates to the privacy of individually identifiable health information and is more stringent than a standard, requirement, or implementation specification adopted under subpart E of part 164",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Open Meetings Act (Tex. Gov't Code Chapter 551)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district's governing body is a governmental body subject to the Open Meetings Act.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch551-open-meetings-act",
+    "section": "Tex. Gov't Code § 551.041",
+    "quote": "A governmental body shall give written notice of the date, hour, place, and subject of each meeting held by the governmental body.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas hospital-district enabling statutes (Tex. Health & Safety Code Chapters 281-286)",
+   "layer": "enabling_act",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Which chapter applies depends on the district's population and creation; the document may not identify the district's enabling act.",
+   "citation": {
+    "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+    "section": "Tex. Health & Safety Code § 281.002(a)",
+    "quote": "A county with at least 190,000 inhabitants that does not own or operate a hospital system for indigent or needy persons may create a countywide hospital district",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Eastland Memorial Hospital District enabling act (Tex. Spec. Dist. Local Laws Code Chapter 1023)",
+   "layer": "enabling_act",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "This chapter applies only if the district is the Eastland Memorial Hospital District, which the document may or may not identify.",
+   "citation": {
+    "source_id": "L3-tx-sdlc-ch1023-eastland-memorial-hospital-district",
+    "section": "Tex. Spec. Dist. Local Laws Code § 1023.101",
+    "quote": "The district has full responsibility for: (1) operating hospital facilities; and (2) providing medical and hospital care for the district's needy inhabitants.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "North Runnels County Hospital District enabling act (Tex. Spec. Dist. Local Laws Code Chapter 1073)",
+   "layer": "enabling_act",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "This chapter applies only if the district is the North Runnels County Hospital District; subchapter H provides for a possible dissolution into a Runnels County Hospital District.",
+   "citation": {
+    "source_id": "L3-tx-sdlc-ch1073-north-runnels-county-hospital-district",
+    "section": "Tex. Spec. Dist. Local Laws Code § 1073.116(a)",
+    "quote": "The district, through the board, may sue and be sued.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Runnels County Hospital District enabling act (Tex. Spec. Dist. Local Laws Code Chapter 1072)",
+   "layer": "enabling_act",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "This chapter applies only if the district is the Runnels County Hospital District, and whether that district has been created is unverified.",
+   "citation": {
+    "source_id": "L3-tx-sdlc-ch1072-runnels-county-hospital-district",
+    "section": "Tex. Spec. Dist. Local Laws Code § 1072.115",
+    "quote": "The board may sue and be sued on behalf of the district.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "EMTALA (42 CFR 489.24)",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "If the hospital has an emergency department or dedicated emergency department, EMTALA imposes screening and stabilization duties; the policy document may not establish that fact.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr489",
+    "section": "42 CFR 489.24(a)(1)(i)",
+    "quote": "Provide an appropriate medical screening examination within the capability of the hospital's emergency department",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "topic": "Empty policy document",
+   "plan_quote": "",
+   "category": "gap",
+   "severity": "low",
+   "analysis": "The document is empty, so no policy type or requirement could be identified.",
+   "recommended_action": "Provide the policy text to the checker.",
+   "federal_citations": [],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "empty"
+  }
+ ],
+ "attorney_review": [
+  {
+   "issue": "Proposed HIPAA Security Rule enhancements are not in force.",
+   "why": "The Security Rule NPRM would impose new requirements for asset inventories, risk analysis, encryption, MFA, vulnerability management, incident response, contingency planning, business-associate verification, and compliance audits, but it remains a proposed rule. Do not represent these as current legal requirements.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "III. Justification",
+     "quote": "the proposed modifications would explicitly codify those activities that are critical to protecting the security of ePHI as requirements and provide greater detail for such requirements in the regulatory text.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Whether the district is a federally assisted SUD program subject to 42 CFR Part 2.",
+   "why": "Part 2 applicability depends on whether the district provides SUD diagnosis, treatment, or referral and is federally assisted. If it applies, consent, redisclosure, patient rights, security, and breach rules are stricter and require Part 2-specific forms and workflows.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.13(a)",
+     "quote": "may be used or disclosed only as permitted by the regulations in this part and may not otherwise be used or disclosed in any civil, criminal, administrative, or legislative proceedings",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(a)",
+     "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information and to protect against reasonably anticipated threats or hazards to the security of patient identifying information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.11",
+     "quote": "Qualified service organization includes a person who meets the definition of business associate in 45 CFR 160.103",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Which Texas hospital-district enabling act governs.",
+   "why": "The specific statute may be one of the general chapters (281, 282, 285, or 286) or a special-law chapter such as Eastland or Runnels. The document may not identify the district, and the checker cannot assume one.",
+   "citations": [
+    {
+     "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+     "section": "Tex. Health & Safety Code § 281.002(a)",
+     "quote": "A county with at least 190,000 inhabitants that does not own or operate a hospital system for indigent or needy persons may create a countywide hospital district",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-hsc-ch282-hospital-districts-counties-75k-or-less",
+     "section": "Tex. Health & Safety Code § 282.002(a)",
+     "quote": "The commissioners court of a county with a population of 75,000 or less and an assessed property valuation of at least $200,000,000 may create one or more hospital districts.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-sdlc-ch1023-eastland-memorial-hospital-district",
+     "section": "Tex. Spec. Dist. Local Laws Code § 1023.101",
+     "quote": "The district has full responsibility for: (1) operating hospital facilities; and (2) providing medical and hospital care for the district's needy inhabitants.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-sdlc-ch1073-north-runnels-county-hospital-district",
+     "section": "Tex. Spec. Dist. Local Laws Code § 1073.116(a)",
+     "quote": "The district, through the board, may sue and be sued.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Whether AI systems used in care are 'patient care decision support tools' and how to mitigate discrimination.",
+   "why": "Section 155.210 requires reasonable efforts to identify tools that use race, color, national origin, sex, age, or disability and to mitigate discrimination. Whether a particular model is in scope, and what mitigation is reasonable, are fact-specific. TRAIGA and SB 1188 add disclosure and documentation duties.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr92",
+     "section": "45 CFR 92.210(b)",
+     "quote": "has an ongoing duty to make reasonable efforts to identify uses of patient care decision support tools in its health programs or activities",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr92",
+     "section": "45 CFR 92.210(c)",
+     "quote": "must make reasonable efforts to mitigate the risk of discrimination resulting from the tool's use in the covered entity's health programs or activities",
+     "check": {
+      "quote": "absent",
+      "coverage": 0.86,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Tex. Bus. & Com. Code § 552.051(f)",
+     "quote": "the provider of the service or treatment shall provide the disclosure under Subsection (b) to the recipient of the service or treatment or the recipient's personal representative",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Tex. Health & Safety Code § 183.005(b)",
+     "quote": "must disclose the practitioner's use of that technology to the practitioner's patients.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Whether SB 815's automated adverse-determination prohibition applies to the district.",
+   "why": "SB 815 applies to utilization review agents and insurers. A hospital district is covered only if it acts in that role or operates a health plan subject to Chapter 4201.",
+   "citations": [
+    {
+     "source_id": "L2-tx-insc-ch4201-utilization-review-agents-sb815",
+     "section": "Tex. Ins. Code § 4201.156(a)",
+     "quote": "A utilization review agent may not use an automated decision system to make, wholly or partly, an adverse determination.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  }
+ ],
+ "not_in_corpus": [
+  "Whether the district operates a federally assisted substance use disorder program, which determines 42 CFR Part 2 applicability.",
+  "The district's specific enabling act, tax rate, board structure, and current managed-care or payer contracts.",
+  "Whether the district participates in TEFCA or which ONC-certified health IT products it uses.",
+  "The full text of WCAG 2.1 and of the ADA title II and section 504 web rules; the corpus contains the adopting rules, not the incorporated standards.",
+  "Whether TDI has jurisdiction over any health plan the district operates."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

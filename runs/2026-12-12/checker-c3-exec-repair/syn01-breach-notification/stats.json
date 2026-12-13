@@ -1,0 +1,41 @@
+{
+ "verification": {
+  "citations": {
+   "exact": 82,
+   "near": 1,
+   "absent": 2,
+   "bad_source": 0,
+   "section_mismatch": 0,
+   "total": 85
+  },
+  "plan_quotes_not_verbatim": 0,
+  "problems": [
+   {
+    "where": "finding F11",
+    "source_id": "L1-fed-ecfr-45cfr92",
+    "section": "45 CFR 92.210(c)",
+    "quote": "must make reasonable efforts to mitigate the risk of discrimination resulting from the tool's use in the covered entity's health programs or activities",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.86,
+     "section_found": true
+    }
+   },
+   {
+    "where": "attorney_review: Whether AI systems used in care are 'patient care decision s",
+    "source_id": "L1-fed-ecfr-45cfr92",
+    "section": "45 CFR 92.210(c)",
+    "quote": "must make reasonable efforts to mitigate the risk of discrimination resulting from the tool's use in the covered entity's health programs or activities",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.86,
+     "section_found": true
+    }
+   }
+  ]
+ },
+ "timings": {
+  "total_s": 0.04
+ },
+ "usage": {}
+}

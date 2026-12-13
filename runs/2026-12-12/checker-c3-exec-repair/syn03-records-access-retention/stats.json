@@ -1,0 +1,74 @@
+{
+ "verification": {
+  "citations": {
+   "exact": 89,
+   "near": 3,
+   "absent": 5,
+   "bad_source": 0,
+   "section_mismatch": 0,
+   "total": 97
+  },
+  "plan_quotes_not_verbatim": 0,
+  "problems": [
+   {
+    "where": "finding F11",
+    "source_id": "L1-fed-ecfr-45cfr92",
+    "section": "45 CFR 92.210(c)",
+    "quote": "must make reasonable efforts to mitigate the risk of discrimination resulting from the tool's use in the covered entity's health programs or activities",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.86,
+     "section_found": true
+    }
+   },
+   {
+    "where": "finding F14",
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.524(c)(2)(i)",
+    "quote": "the covered entity must provide an individual with access to the protected health information in the form and format requested by the individual, if it is readily producible in such form and format",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.83,
+     "section_found": true
+    }
+   },
+   {
+    "where": "finding F14",
+    "source_id": "L1-fed-ecfr-45cfr170",
+    "section": "45 CFR 170.315(e)(1)(i)",
+    "quote": "Patients (and their authorized representatives) must be able to use internet-based technology to view, download, and transmit their health information to a 3rd party in the manner specified in this paragraph",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.89,
+     "section_found": true
+    }
+   },
+   {
+    "where": "finding F15",
+    "source_id": "L2-tx-hsc-ch161-public-health-provisions",
+    "section": "Tex. Health & Safety Code \u00a7 161.202",
+    "quote": "A hospital or physician may not charge a fee for copies of medical records that are requested for the purpose of supporting a claim for disability benefits under a federal or state program.",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.07,
+     "section_found": true
+    }
+   },
+   {
+    "where": "attorney_review: Whether AI systems used in care are 'patient care decision s",
+    "source_id": "L1-fed-ecfr-45cfr92",
+    "section": "45 CFR 92.210(c)",
+    "quote": "must make reasonable efforts to mitigate the risk of discrimination resulting from the tool's use in the covered entity's health programs or activities",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.86,
+     "section_found": true
+    }
+   }
+  ]
+ },
+ "timings": {
+  "total_s": 0.04
+ },
+ "usage": {}
+}

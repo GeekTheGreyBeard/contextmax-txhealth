@@ -1,0 +1,5 @@
+checker-c3-gen-repair: streaming reasoning=0 answer=0
+checker-c3-gen-repair: streaming reasoning=1 answer=1118
+checker-c3-gen-repair: streaming reasoning=1 answer=3358
+checker-c3-gen-repair: streaming reasoning=1 answer=5156
+{"name": "checker-c3-gen-repair", "lines": 2171, "usage": {"prompt_tokens": 34572, "completion_tokens": 38777, "total_tokens": 73349, "prompt_tokens_details": {"cached_tokens": 0}, "completion_tokens_details": {"reasoning_tokens": 4765}}, "timings": {"total_s": 198.75, "first_token_s": 31.67, "first_answer_token_s": 31.67}}

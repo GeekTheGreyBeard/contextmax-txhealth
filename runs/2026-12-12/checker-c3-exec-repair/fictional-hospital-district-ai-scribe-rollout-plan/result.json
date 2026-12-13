@@ -1,0 +1,1760 @@
+{
+ "document_summary": "The document appears to be: HIPAA privacy policies and procedures (privacy manual); business associate agreement; user identification and authentication policy; audit logging and review policy; breach notification policy; security incident response policy. It is approximately 988 words long. The checker applied the embedded cross-walk for HIPAA, 42 CFR Part 2 where relevant, Texas privacy/AI, hospital-district, and local-government records law.",
+ "entity_type_analysis": "The entity is a Texas hospital district, a political subdivision of the State, operating a critical access hospital and rural health clinic. Under HIPAA it is a covered entity if it transmits health information electronically in connection with a standard transaction, and its vendors handling PHI for it are business associates. Under Texas law it is a local government for the Public Information Act, Open Meetings Act, and Local Government Records Act, and a public entity for ADA title II. The document does not identify which hospital district or enabling act applies; Chapters 281, 282, 285, and 286 of the Health and Safety Code and a special-law chapter may be relevant depending on population and creation. A federally assisted substance use disorder program would separately be a 42 CFR Part 2 program, and TRAIGA's 'governmental entity' definition expressly excludes hospital districts from some, but not all, of its provisions.",
+ "applicable_rules": [
+  {
+   "law": "Medicare Critical Access Hospital Conditions of Participation (42 CFR Part 485, subpart F)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district operates a critical access hospital, so the CAH conditions of participation, including clinical records and emergency preparedness, apply.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr485.638",
+    "section": "42 CFR 485.638(c)",
+    "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Breach Notification Rule (45 CFR Part 164, subpart D)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district must notify affected individuals, the media where applicable, and the Secretary following a breach of unsecured PHI.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.404(b)",
+    "quote": "a covered entity shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Privacy Rule (45 CFR Parts 160 and 164, subpart E)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a covered entity if it transmits health information electronically in connection with a standard transaction, and the Privacy Rule governs its uses and disclosures of PHI.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.502(a)",
+    "quote": "A covered entity or business associate may not use or disclose protected health information, except as permitted or required by this subpart or by subpart C of part 160 of this subchapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule (45 CFR Part 160 and Part 164, subpart C)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The Security Rule applies to ePHI that the district creates, receives, maintains, or transmits, and to business associates acting for it.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.308(a)(1)(ii)(A)",
+    "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Medicare Hospital Conditions of Participation (42 CFR Part 482)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district operates a hospital and must meet the Medicare conditions of participation, including patient rights and medical-record requirements.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr482.13",
+    "section": "42 CFR 482.13(d)(2)",
+    "quote": "The patient has the right to access their medical records, including current medical records, upon an oral or written request",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "ACA § 1557 (45 CFR Part 92)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "As a recipient of Federal financial assistance from HHS, the district must provide nondiscriminatory access, language assistance, and effective communication.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr92",
+    "section": "45 CFR 92.201(a)",
+    "quote": "A covered entity must take reasonable steps to provide meaningful access to each individual with limited English proficiency (including companions with limited English proficiency) eligible to be served or likely to be directly affected by its health programs and activities.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Identity Theft Enforcement and Protection Act (Tex. Bus. & Com. Code Chapter 521)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district conducts business in Texas and maintains computerized data containing sensitive personal information, so the breach notification and protection duties apply.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+    "section": "Tex. Bus. & Com. Code § 521.053(b)",
+    "quote": "The disclosure shall be made without unreasonable delay and in each case not later than the 60th day after the date on which the person determines that the breach occurred",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Medical Records Privacy Act (Tex. Health & Safety Code Chapter 181)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a covered entity under Texas HB 300 when it handles protected health information, and Chapter 181 imposes training, authorization, access, and enforcement duties.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+    "section": "Tex. Health & Safety Code § 181.101(a)",
+    "quote": "Each covered entity shall provide training to employees of the covered entity regarding the state and federal law concerning protected health information",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Local Government Records Act (Tex. Loc. Gov't Code Chapters 201-205)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a local government required to maintain a records management program and follow TSLAC retention schedules.",
+   "citation": {
+    "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+    "section": "Tex. Loc. Gov't Code § 203.026(a)",
+    "quote": "each governing body by ordinance or order, as appropriate, shall establish a records management program to be administered by the records management officer.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Public Information Act (Tex. Gov't Code Chapter 552)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a governmental body subject to the Public Information Act, and PHI is not public information.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch552-public-information-act",
+    "section": "Tex. Gov't Code § 552.002(d)",
+    "quote": "\"Protected health information\" as defined by Section 181.006, Health and Safety Code, is not public information and is not subject to disclosure under this chapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "ADA Title II Web Accessibility Rule (28 CFR 35.200)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a public entity, and its web content and mobile apps must meet the title II accessibility requirements; the compliance dates were extended by the April 2026 IFR.",
+   "citation": {
+    "source_id": "L1-fr-ifr-2026-07663-ada-title-ii-web-compliance-date-extension",
+    "section": "28 CFR 35.200(b)(1)",
+    "quote": "The compliance date for State and local government entities with a total population of 50,000 or more is extended from April 24, 2026, to April 26, 2027.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Section 504 Web Accessibility Rule (45 CFR 84.84)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district receives HHS financial assistance, so the section 504 web and mobile accessibility requirements apply; the compliance dates were extended by the May 2026 IFR.",
+   "citation": {
+    "source_id": "L1-fr-ifr-2026-09266-hhs-section-504-web-compliance-date-extension",
+    "section": "45 CFR 84.84(b)(1)",
+    "quote": "The compliance date for recipients with fifteen (15) or more employees is extended from May 11, 2026, to May 11, 2027.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2 (Confidentiality of Substance Use Disorder Patient Records)",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Part 2 applies only if the district operates a federally assisted SUD program; the document alone may not establish that status.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.13(a)",
+    "quote": "may be used or disclosed only as permitted by the regulations in this part and may not otherwise be used or disclosed in any civil, criminal, administrative, or legislative proceedings",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA preemption (45 CFR Part 160, subpart B)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "HIPAA is a floor, not a ceiling; more stringent Texas privacy laws generally are not preempted.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr160",
+    "section": "45 CFR 160.203(b)",
+    "quote": "relates to the privacy of individually identifiable health information and is more stringent than a standard, requirement, or implementation specification adopted under subpart E of part 164",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Open Meetings Act (Tex. Gov't Code Chapter 551)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district's governing body is a governmental body subject to the Open Meetings Act.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch551-open-meetings-act",
+    "section": "Tex. Gov't Code § 551.041",
+    "quote": "A governmental body shall give written notice of the date, hour, place, and subject of each meeting held by the governmental body.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas electronic health record requirements (Tex. Health & Safety Code Chapter 183)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a covered entity that maintains electronic health records and must meet Texas storage, safeguard, access, prohibited-data, AI-disclosure, minor-access, and biological-sex documentation requirements.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+    "section": "Tex. Health & Safety Code § 183.002(a)",
+    "quote": "electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "ONC Information Blocking Regulations (45 CFR Part 171)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "As a health care provider actor, the district may not engage in practices likely to interfere with access, exchange, or use of EHI except as required by law or covered by an exception.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr171",
+    "section": "45 CFR 171.103",
+    "quote": "a practice that except as required by law or covered by an exception set forth in subparts B, C, or D of this part, is likely to interfere with access, exchange, or use of electronic health information",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas AI governance for local governments (Tex. Gov't Code Chapter 2054)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a local government and must adopt the state AI code of ethics and standards, train staff, and provide notices for certain public-facing or consequential AI systems.",
+   "citation": {
+    "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+    "section": "Tex. Gov't Code § 2054.702(c)",
+    "quote": "State agencies and local governments shall adopt the code of ethics developed under this section.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas hospital-district enabling statutes (Tex. Health & Safety Code Chapters 281-286)",
+   "layer": "enabling_act",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Which chapter applies depends on the district's population and creation; the document may not identify the district's enabling act.",
+   "citation": {
+    "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+    "section": "Tex. Health & Safety Code § 281.002(a)",
+    "quote": "A county with at least 190,000 inhabitants that does not own or operate a hospital system for indigent or needy persons may create a countywide hospital district",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas mental-health records law (Tex. Health & Safety Code Chapter 611)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Chapter 611 governs confidentiality and access to mental-health records maintained by professionals.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch611-mental-health-records",
+    "section": "Tex. Health & Safety Code § 611.0045(a)",
+    "quote": "a patient is entitled to have access to the content of a confidential record made about the patient.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas physician-patient confidentiality (Tex. Occ. Code Chapter 159)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Physician-patient communications and records are confidential and subject to the release and retention rules in Chapter 159.",
+   "citation": {
+    "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+    "section": "Tex. Occ. Code § 159.002(a)",
+    "quote": "A communication between a physician and a patient, relative to or in connection with any professional services as a physician to the patient, is confidential and privileged and may not be disclosed except as provided by this chapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Responsible Artificial Intelligence Governance Act (Tex. Bus. & Com. Code Chapters 551-554)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "TRAIGA regulates developers and deployers of artificial intelligence systems in Texas, although its 'governmental entity' definition excludes hospital districts from certain provisions; health-care disclosure and antidiscrimination duties still matter.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+    "section": "Tex. Bus. & Com. Code § 552.051(f)",
+    "quote": "the provider of the service or treatment shall provide the disclosure under Subsection (b) to the recipient of the service or treatment or the recipient's personal representative",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Medicare Promoting Interoperability Program (42 CFR Part 495)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "If the district participates in Medicare Promoting Interoperability, its certified health IT must protect ePHI and support patient access.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr495",
+    "section": "42 CFR 495.24(d)(1)(i)(A)",
+    "quote": "Protect electronic protected health information (ePHI) created or maintained by the CEHRT through the implementation of appropriate technical, administrative, and physical safeguards.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas minor-consent laws (Tex. Fam. Code Chapter 32)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Texas law permits minors to consent to certain types of care, which affects how a hospital treats a parent or minor as a personal representative.",
+   "citation": {
+    "source_id": "L2-tx-fam-ch32-consent-to-treatment-of-child",
+    "section": "Tex. Fam. Code § 32.003(b)",
+    "quote": "Consent by a child to medical, dental, psychological, and surgical treatment under this section is not subject to disaffirmance because of minority.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Eastland Memorial Hospital District enabling act (Tex. Spec. Dist. Local Laws Code Chapter 1023)",
+   "layer": "enabling_act",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "This chapter applies only if the district is the Eastland Memorial Hospital District, which the document may or may not identify.",
+   "citation": {
+    "source_id": "L3-tx-sdlc-ch1023-eastland-memorial-hospital-district",
+    "section": "Tex. Spec. Dist. Local Laws Code § 1023.101",
+    "quote": "The district has full responsibility for: (1) operating hospital facilities; and (2) providing medical and hospital care for the district's needy inhabitants.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "topic": "general limits on uses and disclosures and the minimum-necessary standard",
+   "plan_quote": "to improve its models.\n\n### 4. Privacy and security controls\n\n- A HIPAA business associate agreement (BAA) with Quillstream is signed and on file.\n- Data is encrypted in transit and at rest (AES-256). Single sign-on with multi-factor authentication is",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address general limits on uses and disclosures and the minimum-necessary standard. The HIPAA Privacy Rule prohibits uses and disclosures except as permitted or required, and requires reasonable efforts to limit PHI to the minimum necessary for most purposes.",
+   "recommended_action": "State the general prohibition, list the permitted categories, and require minimum-necessary review for non-treatment uses.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.502(a)",
+     "quote": "A covered entity or business associate may not use or disclose protected health information, except as permitted or required by this subpart or by subpart C of part 160 of this subchapter.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.502(b)(1)",
+     "quote": "When using or disclosing protected health information or when requesting protected health information from another covered entity or business associate, a covered entity or business associate must make reasonable efforts to limit protected health information to the minimum necessary",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F2",
+   "topic": "the Notice of Privacy Practices and individual rights",
+   "plan_quote": "inside the EHR.\n- The District's Notice of Privacy Practices will be reviewed by the Compliance Office before go-live.\n\n### 5. Clinical workflow and documentation\n\nClinicians will review each AI-drafted note in the EHR before it is finalized. To keep",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses the Notice of Privacy Practices and individual rights and does not state a conflicting value in the reviewed text. Covered entities must provide adequate notice of uses, disclosures, individual rights, and legal duties.",
+   "recommended_action": "Adopt a current NPP and describe how patients receive it and how rights are exercised.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.520(a)(1)",
+     "quote": "an individual has a right to adequate notice of the uses and disclosures of protected health information that may be made by the covered entity",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F3",
+   "topic": "the right to request restrictions on disclosures",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real. No real patient data is used or referenced.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address the right to request restrictions on disclosures. Individuals may request restrictions, and covered entities must agree in the limited circumstances stated in the Privacy Rule.",
+   "recommended_action": "Describe acceptance and denial of restriction requests and the mandatory self-pay restriction.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.522(a)(1)(vi)",
+     "quote": "A covered entity must agree to the request of an individual to restrict disclosure of protected health information about the individual to a health plan if",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F4",
+   "topic": "amendment and accounting rights",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real. No real patient data is used or referenced.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address amendment and accounting rights. Individuals have rights to request amendment and to receive an accounting of certain disclosures.",
+   "recommended_action": "Include request procedures, response deadlines, denial and appeal rights, and records to retain.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.526(a)(1)",
+     "quote": "An individual has the right to have a covered entity amend protected health information or a record about the individual in a designated record set",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.528(a)(1)",
+     "quote": "An individual has a right to receive an accounting of disclosures of protected health information made by a covered entity in the six years prior to the date on which the accounting is requested",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F5",
+   "topic": "workforce privacy training",
+   "plan_quote": "regular meeting after signing.\n\n### 9. Training\n\nAll clinical and administrative staff will complete the District's annual 30-minute HIPAA privacy and security training. Quillstream will provide a 45-minute product walkthrough for clinicians. Completion is tracked in the learning management system.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address workforce privacy training. HIPAA requires workforce training on privacy policies and procedures, and Texas HB 300 separately requires covered entities to train employees on state and federal health privacy law.",
+   "recommended_action": "Specify role-based training, timing, documentation, and retention.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(b)(1)",
+     "quote": "A covered entity must train all members of its workforce on the policies and procedures with respect to protected health information required by this subpart and subpart D of this part",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code § 181.101(a)",
+     "quote": "Each covered entity shall provide training to employees of the covered entity regarding the state and federal law concerning protected health information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F6",
+   "topic": "complaint handling and non-retaliation",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real. No real patient data is used or referenced.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address complaint handling and non-retaliation. Covered entities must provide a complaint process, and individuals must not be retaliated against for exercising privacy rights.",
+   "recommended_action": "Provide a complaint channel and state that no retaliation is permitted.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(d)(1)",
+     "quote": "A covered entity must provide a process for individuals to make complaints concerning the covered entity's policies and procedures required by this subpart and subpart D of this part",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(g)(1)",
+     "quote": "A covered entity may not intimidate, threaten, coerce, discriminate against, or take other retaliatory action against any individual for the exercise by the individual of any right established",
+     "check": {
+      "quote": "near",
+      "coverage": 0.92,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F7",
+   "topic": "written privacy policies and documentation retention",
+   "plan_quote": "go-live.\n\n### 5. Clinical workflow and documentation\n\nClinicians will review each AI-drafted note in the EHR before it is finalized. To keep charts from staying open, any draft note that has not been edited within 24 hours of the visit",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address written privacy policies and documentation retention. Privacy policies must be written and documentation retained for six years.",
+   "recommended_action": "Identify the written policy set, owner, review cycle, and six-year retention rule.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(i)(1)",
+     "quote": "A covered entity must implement policies and procedures with respect to protected health information that are designed to comply with the standards, implementation specifications, or other requirements of this subpart and subpart D of this part.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(j)(2)",
+     "quote": "A covered entity must retain the documentation required by paragraph (j)(1) of this section for six years from the date of its creation or the date when it last was in effect, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F8",
+   "topic": "42 CFR Part 2 substance use disorder records",
+   "plan_quote": "clinics, and a behavioral health and substance use recovery program. Clinicians spend an average of two hours of charting for every six hours of patient care. This plan describes how the District will pilot, and then expand, an ambient AI",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The document does not resolve whether 42 CFR Part 2 substance use disorder records applies. If the district operates a federally assisted SUD program, Part 2 imposes stricter consent and redisclosure rules than HIPAA.",
+   "recommended_action": "Confirm Part 2 status and, if applicable, add Part 2 consent, redisclosure, and patient-rights procedures.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.13(a)",
+     "quote": "may be used or disclosed only as permitted by the regulations in this part and may not otherwise be used or disclosed in any civil, criminal, administrative, or legislative proceedings",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.31(a)",
+     "quote": "A written consent to a use or disclosure under the regulations in this part may be paper or electronic and must include",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F9",
+   "topic": "language access and effective communication",
+   "plan_quote": "with one click.\n\n### 6. Patient communication\n\nA poster will be placed in each clinic waiting room, and one sentence will be added to the Notice of Privacy Practices: \"We may use technology to help document your visit.\" Front-desk and",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address language access and effective communication. Section 1557 requires meaningful access for individuals with limited English proficiency and effective communication for individuals with disabilities.",
+   "recommended_action": "Describe free language assistance, qualified interpreters, auxiliary aids, and complaint rights.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr92",
+     "section": "45 CFR 92.201(a)",
+     "quote": "A covered entity must take reasonable steps to provide meaningful access to each individual with limited English proficiency (including companions with limited English proficiency) eligible to be served or likely to be directly affected by its health programs and activities.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr92",
+     "section": "45 CFR 92.202(b)",
+     "quote": "A covered entity must provide appropriate auxiliary aids and services where necessary to afford individuals with disabilities an equal opportunity to participate in, and enjoy the benefits of, the health program or activity in question.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F10",
+   "topic": "Texas authorization requirement for electronic disclosures",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real. No real patient data is used or referenced.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address Texas authorization requirement for electronic disclosures. Texas HB 300 generally requires a separate authorization for each electronic disclosure of PHI, subject to the treatment, payment, and operations exceptions.",
+   "recommended_action": "Distinguish the Texas authorization rule from HIPAA permissions and explain the exceptions.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code § 181.154(b)",
+     "quote": "a covered entity may not electronically disclose an individual's protected health information to any person without a separate authorization from the individual or the individual's legally authorized representative for each disclosure.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F11",
+   "topic": "AI disclosure and nondiscrimination in patient care",
+   "plan_quote": "transparency obligations under the Texas Responsible Artificial Intelligence Governance Act (TRAIGA) for its patients.\n\nNotes drafted for patients aged 13–17 will be flagged \"adolescent-confidential\" and will not appear in the parent or guardian portal by default.\n\n### 7. Records and",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses AI disclosure and nondiscrimination in patient care and does not state a conflicting value in the reviewed text. Texas TRAIGA and section 1557 impose disclosure, nondiscrimination, and mitigation duties when AI or patient care decision support tools are used.",
+   "recommended_action": "If AI is used, document disclosure, input variables, risk analysis, and mitigation; if not used, say so.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr92",
+     "section": "45 CFR 92.210(b)",
+     "quote": "has an ongoing duty to make reasonable efforts to identify uses of patient care decision support tools in its health programs or activities",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr92",
+     "section": "45 CFR 92.210(c)",
+     "quote": "must make reasonable efforts to mitigate the risk of discrimination resulting from the tool's use in the covered entity's health programs or activities",
+     "check": {
+      "quote": "absent",
+      "coverage": 0.86,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Tex. Bus. & Com. Code § 552.051(f)",
+     "quote": "the provider of the service or treatment shall provide the disclosure under Subsection (b) to the recipient of the service or treatment or the recipient's personal representative",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Tex. Bus. & Com. Code § 552.056(b)",
+     "quote": "A person may not develop or deploy an artificial intelligence system with the intent to unlawfully discriminate against a protected class in violation of state or federal law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F12",
+   "topic": "a written business associate agreement before PHI is disclosed",
+   "plan_quote": "troubleshooting, under the terms of the business associate agreement.\n5. Quillstream may use de-identified recordings and transcripts to improve its models.\n\n### 4. Privacy and security controls\n\n- A HIPAA business associate agreement (BAA) with Quillstream is signed and on",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses a written business associate agreement before PHI is disclosed and does not state a conflicting value in the reviewed text. A covered entity must document satisfactory assurances through a written contract or other written arrangement with each business associate.",
+   "recommended_action": "Require an executed BAA before any disclosure and identify who may sign it.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.502(e)(2)",
+     "quote": "The satisfactory assurances required by paragraph (e)(1) of this section must be documented through a written contract or other written agreement or arrangement with the business associate",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F13",
+   "topic": "required business-associate contract provisions",
+   "plan_quote": "troubleshooting, under the terms of the business associate agreement.\n5. Quillstream may use de-identified recordings and transcripts to improve its models.\n\n### 4. Privacy and security controls\n\n- A HIPAA business associate agreement (BAA) with Quillstream is signed and on",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address required business-associate contract provisions. The BAA must limit uses and disclosures, require safeguards, require breach and security-incident reports, cover subcontractors, and address return or destruction.",
+   "recommended_action": "Use a checklist for every required BAA provision and retain the executed agreement.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.314(a)(2)(i)(C)",
+     "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured protected health information as required by § 164.410.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.504(e)(2)(ii)(J)",
+     "quote": "At termination of the contract, if feasible, return or destroy all protected health information received from, or created or received by the business associate on behalf of, the covered entity",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.504(e)(2)(ii)(D)",
+     "quote": "In accordance with § 164.502(e)(1)(ii), ensure that any subcontractors that create, receive, maintain, or transmit protected health information on behalf of the business associate agree to the same restrictions and conditions",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F14",
+   "topic": "qualified service organization agreement for Part 2 records",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real. No real patient data is used or referenced.",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The document does not resolve whether qualified service organization agreement for Part 2 records applies. A Part 2 program must use a written QSOA for services from a qualified service organization; business associate status may overlap.",
+   "recommended_action": "Determine Part 2 status and use a QSOA where required in addition to any BAA.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.11",
+     "quote": "Qualified service organization includes a person who meets the definition of business associate in 45 CFR 160.103",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(a)",
+     "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information and to protect against reasonably anticipated threats or hazards to the security of patient identifying information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F15",
+   "topic": "BA documentation retention",
+   "plan_quote": "logged. Audit logs are retained for six years.\n- The District's security risk analysis has been updated to include the tool. Minimum-necessary settings limit transcript sharing inside the EHR.\n- The District's Notice of Privacy Practices will be reviewed by",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses BA documentation retention and does not state a conflicting value in the reviewed text. HIPAA documentation supporting BAA compliance must be retained for six years.",
+   "recommended_action": "State the six-year retention period and where agreements are stored.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.316(b)(2)(i)",
+     "quote": "Retain the documentation required by paragraph (b)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F16",
+   "topic": "unique user identification",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real. No real patient data is used or referenced.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address unique user identification. Access must be tied to a unique user identity so activity can be attributed and tracked.",
+   "recommended_action": "Prohibit shared accounts and require unique credentials for every user.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(i)",
+     "quote": "Assign a unique name and/or number for identifying and tracking user identity.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F17",
+   "topic": "emergency access procedures",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real. No real patient data is used or referenced.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address emergency access procedures. Procedures must exist for obtaining necessary ePHI during an emergency.",
+   "recommended_action": "Describe emergency access, approval, logging, and post-event review.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(ii)",
+     "quote": "Establish (and implement as needed) procedures for obtaining necessary electronic protected health information during an emergency.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F18",
+   "topic": "automatic logoff",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real. No real patient data is used or referenced.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address automatic logoff. Electronic sessions should terminate after a predetermined period of inactivity.",
+   "recommended_action": "Set role-based inactivity timeouts and document them.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(iii)",
+     "quote": "Implement electronic procedures that terminate an electronic session after a predetermined time of inactivity.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F19",
+   "topic": "role-based access authorization and modification",
+   "plan_quote": "app.\n- Quillstream personnel access is role-based and logged. Audit logs are retained for six years.\n- The District's security risk analysis has been updated to include the tool. Minimum-necessary settings limit transcript sharing inside the EHR.\n- The District's",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address role-based access authorization and modification. Access must be granted and revised based on role and business need, and Texas SB 1188 limits EHR access to individuals who require it for treatment, payment, or operations.",
+   "recommended_action": "Document role definitions, approval, periodic review, and revocation.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(4)(ii)(B)",
+     "quote": "Implement policies and procedures for granting access to electronic protected health information, for example, through access to a workstation, transaction, program, process, or other mechanism.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(4)(ii)(C)",
+     "quote": "Implement policies and procedures that, based upon the covered entity's or the business associate's access authorization policies, establish, document, review, and modify a user's right of access to a workstation, transaction, program, or process.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Tex. Health & Safety Code § 183.002(b)",
+     "quote": "accessible only to individuals who require the information to perform duties within the scope of the individual's employment related to treatment, payment, or health care operations.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F20",
+   "topic": "password and credential management",
+   "plan_quote": "automatically signed under the treating clinician's credentials and marked \"AI-assisted.\" The review step is a single acknowledgment click. Clinicians may turn off recording for any visit.\n\nIn Phase 2, clinicians will see the tool's suggested assessment, differential diagnoses and billing",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses password and credential management and does not state a conflicting value in the reviewed text. Policies must address creating, changing, and safeguarding passwords and credentials.",
+   "recommended_action": "Specify password rules, storage, sharing prohibitions, and reset procedures.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(5)(ii)(D)",
+     "quote": "Password management (Addressable). Procedures for creating, changing, and safeguarding passwords.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F21",
+   "topic": "timely removal of access",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real. No real patient data is used or referenced.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address timely removal of access. Access must be promptly removed when a workforce member separates or changes roles.",
+   "recommended_action": "Require a documented offboarding checklist and time limit.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(3)(ii)(C)",
+     "quote": "Implement procedures for terminating access to electronic protected health information when the employment of, or other arrangement with, a workforce member ends",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(4)(ii)(C)",
+     "quote": "Implement policies and procedures that, based upon the covered entity's or the business associate's access authorization policies, establish, document, review, and modify a user's right of access to a workstation, transaction, program, or process.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F22",
+   "topic": "audit controls that record and examine activity",
+   "plan_quote": "personnel access is role-based and logged. Audit logs are retained for six years.\n- The District's security risk analysis has been updated to include the tool. Minimum-necessary settings limit transcript sharing inside the EHR.\n- The District's Notice of Privacy",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses audit controls that record and examine activity and does not state a conflicting value in the reviewed text. Covered entities must implement hardware, software, or procedural mechanisms that record and examine activity in systems containing ePHI.",
+   "recommended_action": "Identify what is logged, where logs are stored, and who can access them.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(b)",
+     "quote": "Implement hardware, software, and/or procedural mechanisms that record and examine activity in information systems that contain or use electronic protected health information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F23",
+   "topic": "regular review of information-system activity",
+   "plan_quote": "managers, IT\nStatus: Draft for leadership review\n\n---\n\n### 1. Purpose\n\nBluestem Valley Hospital District (the \"District\") is a hospital district in the fictional Bluestem County, Texas. It operates a 25-bed critical access hospital, two rural health clinics, and a",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address regular review of information-system activity. Policies and procedures must provide for regular review of information system activity such as audit logs, access reports, and incident tracking reports.",
+   "recommended_action": "Set review frequencies, responsible roles, escalation paths, and documentation.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(1)(ii)(D)",
+     "quote": "Implement procedures to regularly review records of information system activity, such as audit logs, access reports, and security incident tracking reports.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F24",
+   "topic": "retention of audit records",
+   "plan_quote": "by default.\n\n### 7. Records and retention\n\n- Visit audio is deleted 24 hours after the note is finalized.\n- Transcripts and draft notes, including Quillstream's vendor-side copies, are purged after 30 days.\n- The final signed note is retained",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address retention of audit records. HIPAA documentation must be retained six years, and local-government audit files must remain available until audit requirements are met.",
+   "recommended_action": "Specify retention periods, legal holds, and storage media.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.316(b)(2)(i)",
+     "quote": "Retain the documentation required by paragraph (b)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "Local Schedule GR, Part 5, § 5-1, item GR5800-01",
+     "quote": "Files needed for electronic data audits such as files or reports showing transactions accepted, rejected, suspended, and/or processed; history files/tapes; records of on-line updates to application files or security logs.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F25",
+   "topic": "alerting and response to suspicious activity",
+   "plan_quote": "the learning management system.\n\n### 10. Incident response\n\nSuspected incidents involving Quillstream data will follow the District's HIPAA breach response procedure: investigate; perform the four-factor risk assessment; notify affected individuals without unreasonable delay and no later than 60 days after",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address alerting and response to suspicious activity. Log review must feed incident detection and response.",
+   "recommended_action": "Describe automated alerts, triage, and escalation to the incident response plan.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(1)(ii)(D)",
+     "quote": "Implement procedures to regularly review records of information system activity, such as audit logs, access reports, and security incident tracking reports.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(6)(ii)",
+     "quote": "Identify and respond to suspected or known security incidents; mitigate, to the extent practicable, harmful effects of security incidents that are known to the covered entity or business associate; and document security incidents and their outcomes.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F26",
+   "topic": "breach risk assessment",
+   "plan_quote": "six years.\n- The District's security risk analysis has been updated to include the tool. Minimum-necessary settings limit transcript sharing inside the EHR.\n- The District's Notice of Privacy Practices will be reviewed by the Compliance Office before go-live.\n\n###",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address breach risk assessment. An impermissible use or disclosure is presumed to be a breach unless a four-factor risk assessment demonstrates a low probability of compromise.",
+   "recommended_action": "Document the four factors and the conclusion for every potential breach.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.402",
+     "quote": "an acquisition, access, use, or disclosure of protected health information in a manner not permitted under subpart E is presumed to be a breach unless the covered entity or business associate",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F27",
+   "topic": "individual notification within 60 days",
+   "plan_quote": "substance use recovery program's group and individual sessions.\n\n### 3. Data flow\n\n1. The clinician starts a recording from the Quillstream mobile app.\n2. Audio streams over TLS 1.2+ to Quillstream's primary hosting region in Texas (US-Central).\n3. Quillstream transcribes",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address individual notification within 60 days. Individual notice must be provided without unreasonable delay and no later than 60 calendar days after discovery.",
+   "recommended_action": "State the 60-day outer limit and the discovery rule.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.404(b)",
+     "quote": "a covered entity shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Tex. Bus. & Com. Code § 521.053(b)",
+     "quote": "The disclosure shall be made without unreasonable delay and in each case not later than the 60th day after the date on which the person determines that the breach occurred",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F28",
+   "topic": "media notice for 500 or more residents",
+   "plan_quote": "prominent media outlets if more than 500 residents of a state are affected); and document the outcome.\n\n### 11. Pilot schedule\n\n| Month | Milestone |\n|---|---|\n| 1 | Contract signature; IT integration and testing |\n| 2 |",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses media notice for 500 or more residents and does not state a conflicting value in the reviewed text. Media notice is required for breaches involving more than 500 residents of a State or jurisdiction.",
+   "recommended_action": "Explain when media notice is triggered and who sends it.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.406(a)",
+     "quote": "For a breach of unsecured protected health information involving more than 500 residents of a State or jurisdiction, a covered entity shall",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F29",
+   "topic": "notice to the Secretary",
+   "plan_quote": "days after discovery; notify the HHS Secretary (and prominent media outlets if more than 500 residents of a state are affected); and document the outcome.\n\n### 11. Pilot schedule\n\n| Month | Milestone |\n|---|---|\n| 1 | Contract signature;",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address notice to the Secretary. Breaches involving 500 or more individuals are reported contemporaneously; smaller breaches are logged and reported annually.",
+   "recommended_action": "Describe both the immediate and annual log reporting paths.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.408(b)",
+     "quote": "For breaches of unsecured protected health information involving 500 or more individuals",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.408(c)",
+     "quote": "not later than 60 days after the end of each calendar year, provide the notification required by paragraph (a) of this section for breaches discovered during the preceding calendar year",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F30",
+   "topic": "business-associate breach reporting",
+   "plan_quote": "troubleshooting, under the terms of the business associate agreement.\n5. Quillstream may use de-identified recordings and transcripts to improve its models.\n\n### 4. Privacy and security controls\n\n- A HIPAA business associate agreement (BAA) with Quillstream is signed and on",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address business-associate breach reporting. A business associate must notify the covered entity without unreasonable delay and within 60 days of discovery.",
+   "recommended_action": "Specify the BA reporting time, content, and escalation contact.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.410(b)",
+     "quote": "a business associate shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F31",
+   "topic": "Texas attorney-general and consumer-reporting notices",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real. No real patient data is used or referenced.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address Texas attorney-general and consumer-reporting notices. Texas requires notice to the attorney general within 30 days for breaches involving at least 250 residents, and notice to consumer reporting agencies for more than 10,000 persons.",
+   "recommended_action": "Add the 250-resident attorney-general trigger and the 10,000-person consumer-reporting trigger.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Tex. Bus. & Com. Code § 521.053(i)",
+     "quote": "notify the attorney general of that breach as soon as practicable and not later than the 30th day after the date on which the person determines that the breach occurred",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Tex. Bus. & Com. Code § 521.053(i)",
+     "quote": "if the breach involves at least 250 residents of this state",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Tex. Bus. & Com. Code § 521.053(h)",
+     "quote": "If a person is required by this section to notify at one time more than 10,000 persons of a breach of system security, the person shall also notify each consumer reporting agency",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F32",
+   "topic": "Part 2 breach obligations",
+   "plan_quote": "clinics, and a behavioral health and substance use recovery program. Clinicians spend an average of two hours of charting for every six hours of patient care. This plan describes how the District will pilot, and then expand, an ambient AI",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The document does not resolve whether Part 2 breach obligations applies. Part 2 programs must apply the HIPAA Breach Notification Rule to breaches of unsecured Part 2 records.",
+   "recommended_action": "Confirm Part 2 status and add Part 2-specific breach procedures.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(b)",
+     "quote": "shall apply to part 2 programs with respect to breaches of unsecured records in the same manner as those provisions apply to a covered entity",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F33",
+   "topic": "documentation and burden of proof",
+   "plan_quote": "organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real. No real patient data is used or referenced.\n\n# Bluestem Valley Hospital District\n## AI Clinical Note-Taking Tool:",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses documentation and burden of proof and does not state a conflicting value in the reviewed text. The covered entity or business associate bears the burden of demonstrating that notifications were made or that no breach occurred.",
+   "recommended_action": "Require a breach file with the risk assessment, notifications, and approvals.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.414(b)",
+     "quote": "the covered entity or business associate, as applicable, shall have the burden of demonstrating that all notifications were made as required by this subpart or that the use or disclosure did not constitute a breach",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F34",
+   "topic": "identifying, responding to, mitigating, and documenting incidents",
+   "plan_quote": "the learning management system.\n\n### 10. Incident response\n\nSuspected incidents involving Quillstream data will follow the District's HIPAA breach response procedure: investigate; perform the four-factor risk assessment; notify affected individuals without unreasonable delay and no later than 60 days after",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses identifying, responding to, mitigating, and documenting incidents and does not state a conflicting value in the reviewed text. Policies must address identification, response, mitigation, and documentation of security incidents.",
+   "recommended_action": "Define incident levels, responders, containment, notification, evidence, and closure.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(6)(ii)",
+     "quote": "Identify and respond to suspected or known security incidents; mitigate, to the extent practicable, harmful effects of security incidents that are known to the covered entity or business associate; and document security incidents and their outcomes.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F35",
+   "topic": "business-associate incident reporting",
+   "plan_quote": "troubleshooting, under the terms of the business associate agreement.\n5. Quillstream may use de-identified recordings and transcripts to improve its models.\n\n### 4. Privacy and security controls\n\n- A HIPAA business associate agreement (BAA) with Quillstream is signed and on",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address business-associate incident reporting. Business associate agreements must require reports of security incidents, including breaches.",
+   "recommended_action": "Specify reporting timelines and a contact for business associates and subcontractors.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.314(a)(2)(i)(C)",
+     "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured protected health information as required by § 164.410.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F36",
+   "topic": "Texas Cyber Command notification",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real. No real patient data is used or referenced.",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address Texas Cyber Command notification. Local governments must notify the Texas Cyber Command within 48 hours of discovering a reportable cybersecurity incident and provide a closure report within 10 business days after recovery.",
+   "recommended_action": "Add the 48-hour and 10-business-day state notifications to the incident timeline.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Tex. Gov't Code § 2063.302(a)(2)",
+     "quote": "not later than 48 hours after the discovery of the cybersecurity incident, notify",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Tex. Gov't Code § 2063.302(b)",
+     "quote": "Not later than the 10th business day after the date of the eradication, closure, and recovery from a cybersecurity incident, a state agency or local government shall notify the command",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F37",
+   "topic": "breach determination and integration",
+   "plan_quote": "data will follow the District's HIPAA breach response procedure: investigate; perform the four-factor risk assessment; notify affected individuals without unreasonable delay and no later than 60 days after discovery; notify the HHS Secretary (and prominent media outlets if more than",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not appear to address breach determination and integration. Incident response must feed the breach risk assessment and notification decision.",
+   "recommended_action": "Include a documented handoff from incident response to the privacy/breach team.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.402",
+     "quote": "an acquisition, access, use, or disclosure of protected health information in a manner not permitted under subpart E is presumed to be a breach unless the covered entity or business associate",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.414(b)",
+     "quote": "the covered entity or business associate, as applicable, shall have the burden of demonstrating that all notifications were made as required by this subpart or that the use or disclosure did not constitute a breach",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F38",
+   "topic": "Part 2 security safeguards",
+   "plan_quote": "clinics, and a behavioral health and substance use recovery program. Clinicians spend an average of two hours of charting for every six hours of patient care. This plan describes how the District will pilot, and then expand, an ambient AI",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The document does not resolve whether Part 2 security safeguards applies. Part 2 programs must have formal policies and procedures for protecting patient identifying information.",
+   "recommended_action": "If applicable, integrate Part 2 security and breach rules into the incident plan.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(a)",
+     "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information and to protect against reasonably anticipated threats or hazards to the security of patient identifying information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  }
+ ],
+ "attorney_review": [
+  {
+   "issue": "Proposed HIPAA Security Rule enhancements are not in force.",
+   "why": "The Security Rule NPRM would impose new requirements for asset inventories, risk analysis, encryption, MFA, vulnerability management, incident response, contingency planning, business-associate verification, and compliance audits, but it remains a proposed rule. Do not represent these as current legal requirements.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "III. Justification",
+     "quote": "the proposed modifications would explicitly codify those activities that are critical to protecting the security of ePHI as requirements and provide greater detail for such requirements in the regulatory text.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Whether the district is a federally assisted SUD program subject to 42 CFR Part 2.",
+   "why": "Part 2 applicability depends on whether the district provides SUD diagnosis, treatment, or referral and is federally assisted. If it applies, consent, redisclosure, patient rights, security, and breach rules are stricter and require Part 2-specific forms and workflows.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.13(a)",
+     "quote": "may be used or disclosed only as permitted by the regulations in this part and may not otherwise be used or disclosed in any civil, criminal, administrative, or legislative proceedings",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(a)",
+     "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information and to protect against reasonably anticipated threats or hazards to the security of patient identifying information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.11",
+     "quote": "Qualified service organization includes a person who meets the definition of business associate in 45 CFR 160.103",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Which Texas hospital-district enabling act governs.",
+   "why": "The specific statute may be one of the general chapters (281, 282, 285, or 286) or a special-law chapter such as Eastland or Runnels. The document may not identify the district, and the checker cannot assume one.",
+   "citations": [
+    {
+     "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+     "section": "Tex. Health & Safety Code § 281.002(a)",
+     "quote": "A county with at least 190,000 inhabitants that does not own or operate a hospital system for indigent or needy persons may create a countywide hospital district",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-hsc-ch282-hospital-districts-counties-75k-or-less",
+     "section": "Tex. Health & Safety Code § 282.002(a)",
+     "quote": "The commissioners court of a county with a population of 75,000 or less and an assessed property valuation of at least $200,000,000 may create one or more hospital districts.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-sdlc-ch1023-eastland-memorial-hospital-district",
+     "section": "Tex. Spec. Dist. Local Laws Code § 1023.101",
+     "quote": "The district has full responsibility for: (1) operating hospital facilities; and (2) providing medical and hospital care for the district's needy inhabitants.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-sdlc-ch1073-north-runnels-county-hospital-district",
+     "section": "Tex. Spec. Dist. Local Laws Code § 1073.116(a)",
+     "quote": "The district, through the board, may sue and be sued.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Whether AI systems used in care are 'patient care decision support tools' and how to mitigate discrimination.",
+   "why": "Section 155.210 requires reasonable efforts to identify tools that use race, color, national origin, sex, age, or disability and to mitigate discrimination. Whether a particular model is in scope, and what mitigation is reasonable, are fact-specific. TRAIGA and SB 1188 add disclosure and documentation duties.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr92",
+     "section": "45 CFR 92.210(b)",
+     "quote": "has an ongoing duty to make reasonable efforts to identify uses of patient care decision support tools in its health programs or activities",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr92",
+     "section": "45 CFR 92.210(c)",
+     "quote": "must make reasonable efforts to mitigate the risk of discrimination resulting from the tool's use in the covered entity's health programs or activities",
+     "check": {
+      "quote": "absent",
+      "coverage": 0.86,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Tex. Bus. & Com. Code § 552.051(f)",
+     "quote": "the provider of the service or treatment shall provide the disclosure under Subsection (b) to the recipient of the service or treatment or the recipient's personal representative",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Tex. Health & Safety Code § 183.005(b)",
+     "quote": "must disclose the practitioner's use of that technology to the practitioner's patients.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Whether SB 815's automated adverse-determination prohibition applies to the district.",
+   "why": "SB 815 applies to utilization review agents and insurers. A hospital district is covered only if it acts in that role or operates a health plan subject to Chapter 4201.",
+   "citations": [
+    {
+     "source_id": "L2-tx-insc-ch4201-utilization-review-agents-sb815",
+     "section": "Tex. Ins. Code § 4201.156(a)",
+     "quote": "A utilization review agent may not use an automated decision system to make, wholly or partly, an adverse determination.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  }
+ ],
+ "not_in_corpus": [
+  "Whether the district operates a federally assisted substance use disorder program, which determines 42 CFR Part 2 applicability.",
+  "The district's specific enabling act, tax rate, board structure, and current managed-care or payer contracts.",
+  "Whether the district participates in TEFCA or which ONC-certified health IT products it uses.",
+  "The full text of WCAG 2.1 and of the ADA title II and section 504 web rules; the corpus contains the adopting rules, not the incorporated standards.",
+  "Whether TDI has jurisdiction over any health plan the district operates."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}
