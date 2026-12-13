@@ -1,0 +1,307 @@
+{
+ "real_status": "The 2026 HIPAA Privacy Rule amendments (91 FR 74848, FR Doc. 2026-23429) are final but not yet effective. They are effective 2027-01-19, with a compliance date of 2027-07-19, and the eCFR text as of 2026-12-07 does not incorporate them. Everything below assumes a hypothetical review date after that compliance date; it is not the current legal status.",
+ "spots": [
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "Section 1. Requests for access",
+   "change": "Must change under the hypothetical. Section 1 still uses the pre-amendment access clock: respond within 30 days, with one 30-day extension, for paper and electronic records. After the compliance date the 2026 amendments shorten access deadlines and are the operative federal standard; the unamended eCFR text is not. The retrieved preamble treats a period of less than 15 calendar days required by other law as practicable for the amended access rule, discusses a 15-calendar-day extension only if a written policy prioritizes urgent or high-priority requests, and states that clarification discussions do not extend the clock. The retrieved 'Final Rule' text confirms adoption, with modification, of the written-request clarification, but is truncated before the final day-count, so counsel must confirm that number in the amendatory text before locking it. The relation to Tex. Health & Safety Code §181.102 also flips if the federal period becomes 15 calendar days: 15 business days is longer than 15 calendar days, so §181.102 would no longer be the tighter EHR clock and would not be a 'less than 15 calendar days' law that further shortens the federal period.",
+   "tier": "must_change",
+   "replacement": "Patients may request copies of their records in writing. Health Information Management acts on each request no later than the access period required by the HIPAA Privacy Rule as amended by 91 FR 74848, and no later than any shorter period that another federal or state law makes practicable. Discussions to clarify the scope, format, or other aspects of a request do not extend that time limit. The District does not use the pre-amendment 30-day period or the pre-amendment 30-day extension. Any extension the amended rule allows is used only for the shorter extension period that rule sets, and only if the District maintains a written policy that prioritizes urgent or other high-priority access requests, including requests for health and safety and to support treatment decisions. This applies to paper and electronic records, including an electronic copy of records kept in the electronic health record. For an electronic health record, the District also meets the 15th-business-day period in Texas Health and Safety Code §181.102 when that period is the shorter applicable period. A requested electronic form and format is treated as readily producible when other federal or state law requires a technology or policy that provides access in that form and format, unless the requested mode of transmission would present an unacceptable security risk to electronic protected health information on the District's systems.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, access timeliness",
+     "quote": "where another Federal or state law requires a covered entity to provide individuals with access to the PHI requested in less than 15 calendar days"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, access extension",
+     "quote": "that would require a covered entity to establish a written policy to prioritize urgent or other high-priority access requests"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, 45 CFR 164.524(c)(3) and 164.525(b)",
+     "quote": "discussions to clarify the scope, format, and other aspects of the request would not extend the time limit for providing access"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, Final Rule",
+     "quote": "We are adopting, with modification, the proposal to clarify the ability of covered entities to require individuals to make requests for access in writing."
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code §181.102(a)",
+     "quote": "the health care provider, not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "Section 5. HIPAA documentation",
+   "change": "Should review under the hypothetical. Once the compliance date has passed, a change in law that materially affects the Notice of Privacy Practices must be implemented promptly and the notice revised. Section 5 keeps privacy policies, notices, and authorizations for three years and does not require a notice revision when the 2026 amendments take effect. The six-year HIPAA documentation period is already the rule; the scenario-specific point is that a revised notice starts a new 'last in effect' clock, and a three-year purge would drop that notice too soon. Revised notice text must not copy vacated reproductive-health attestation language that the unamended eCFR still prints.",
+   "tier": "should_review",
+   "replacement": "Privacy policies, notices, and signed authorizations are kept for six years from the date of creation or the date last in effect, whichever is later. When a change in law materially affects the Notice of Privacy Practices, including the HIPAA Privacy Rule amendments in 91 FR 74848, the District promptly documents and implements the revised policy and promptly revises the notice. Revised notices are retained for six years after they cease to be in effect. Notice revisions follow the amendments that are actually in force and do not restore vacated attestation or reproductive-health prohibition language.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(i)(3)",
+     "quote": "Whenever there is a change in law that necessitates a change to the covered entity's policies or procedures, the covered entity must promptly document and implement the revised policy or procedure."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(i)(3)",
+     "quote": "the covered entity must promptly make the appropriate revisions to the notice in accordance with"
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Status note",
+     "quote": "Text still contains provisions vacated in Purl v. HHS (N.D. Tex., Jun 18, 2025), e.g. 164.509 attestation"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "Section 5. Training",
+   "change": "Should review under the hypothetical. Compliance with the 2026 amendments is a change in law that requires revised privacy policies. Workforce members whose functions are affected must be trained within a reasonable period after that material change becomes effective. Section 5 trains new employees only during the first year, says Texas privacy training is unnecessary because HIPAA is stricter, and requires no further privacy retraining. That statement would also miss the post-compliance notice and access-clock changes.",
+   "tier": "should_review",
+   "replacement": "New employees receive HIPAA privacy and security training during onboarding. When privacy policies or procedures change to comply with the HIPAA Privacy Rule amendments in 91 FR 74848, or when any other material change in those policies becomes effective, each workforce member whose functions are affected is trained on the revised policies within a reasonable period after the change becomes effective. The statement that Texas privacy training is unnecessary because HIPAA is the stricter law is withdrawn; it is not a reason to skip training on the amended federal standards or on more stringent state duties.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(b)(2)(i)(C)",
+     "quote": "whose functions are affected by a material change in the policies or procedures required by this subpart or subpart D of this part, within a reasonable period of time"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Note",
+     "quote": "Amends 45 CFR Parts 160 and 164; not yet reflected in eCFR text as of 2026-12-07."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "Section 2. Discovery and risk assessment",
+   "change": "Should review under the hypothetical. The 2026 amendments revise care-coordination provisions. A disclosure the amended Privacy Rule permits is not, by itself, a breach. That permission does not flip Part 2: where both apply, a Privacy Rule permission to disclose to family, caregivers, or others does not replace Part 2 written consent. Section 2 runs a four-factor assessment for every incident and does not separate newly permitted care-coordination disclosures from still-impermissible Part 2 disclosures. Breach-notification day counts in sections 3 through 6 are not amended by this Privacy Rule and are not retimed by this scenario.",
+   "tier": "should_review",
+   "replacement": "A breach is treated as discovered on the first day it is known to the District or, by exercising reasonable diligence, would have been known. The Privacy Officer completes a four-factor risk assessment for every acquisition, access, use, or disclosure that is not permitted. A use or disclosure that the HIPAA Privacy Rule, as amended by 91 FR 74848, permits for care coordination is not treated as a breach solely because it is a care-coordination disclosure. If the record is subject to 42 CFR Part 2, a Privacy Rule permission to disclose to family members, caregivers, or others does not replace Part 2 written consent, and an impermissible Part 2 disclosure is assessed under both Part 2 and the Breach Notification Rule.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, Part 2 interaction",
+     "quote": "the Privacy Rule permissions for disclosure without authorization to family members, caregivers, and others do not negate Part 2's general requirement to obtain a patient's written consent"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, Part 2 interaction",
+     "quote": "a covered entity that is also subject to Part 2 can be in compliance with both regulations when it makes the more limited disclosure permitted by Part 2"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "Source status and Note",
+   "change": "Must change under the hypothetical. The status still says the amendments effective 2027-01-19 are pending, and the note says the eCFR text does not incorporate 91 FR 74848. After the compliance date that note would be false as an operational instruction: unamended excerpts, including any access or notice text still printed from the pre-amendment eCFR, are not the current standard for sections the final rule amends. Vacated Purl provisions that this file still prints remain not in force and must not be revived when notice text is updated.",
+   "tier": "must_change",
+   "replacement": "Status note for a post-compliance review date: the amendments in 91 FR 74848 (effective Jan 19, 2027; compliance Jul 19, 2027) are past their compliance date. Do not use this unamended eCFR excerpt as the current text of any section that rule amends, including access timeliness and notice provisions. Provisions vacated in Purl v. HHS, including 164.509 attestation text still printed here, remain not in force.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Note",
+     "quote": "does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027)"
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Note",
+     "quote": "Text still contains provisions vacated in Purl v. HHS (N.D. Tex., Jun 18, 2025), e.g. 164.509 attestation"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "location": "Source status and Note",
+   "change": "Must change the operational reading, not the historical dates. The note says the amendments are not yet reflected in the eCFR as of 2026-12-07. After the compliance date, that fact means the Federal Register text controls over the unamended eCFR excerpt; it no longer means the amendments are pending. The effective date (2027-01-19) and compliance date (2027-07-19) stay historical facts. The retrieved excerpt does not include the final amendatory text of 45 CFR 164.524, so the 15-calendar-day figure in the preamble is a benchmark for review, not a substitute for the amendatory instructions.",
+   "tier": "must_change",
+   "replacement": "Operational note under the hypothetical post-compliance date: 91 FR 74848 is final, its effective date of 2027-01-19 has passed, and the July 19, 2027 compliance date has passed. The Federal Register amendatory text controls over unamended eCFR text for every section this rule amends. Confirm the final access day-count in the amendatory instructions; the retrieved preamble uses less than 15 calendar days as the practicable-period benchmark and does not reprint the final 164.524 text.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Note",
+     "quote": "Amends 45 CFR Parts 160 and 164; not yet reflected in eCFR text as of 2026-12-07."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, access timeliness",
+     "quote": "where another Federal or state law requires a covered entity to provide individuals with access to the PHI requested in less than 15 calendar days"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L2-tx-hsc-ch181-medical-records-privacy",
+   "location": "§181.102(a)",
+   "change": "Should review because the deadline relation flips if the amended federal access period is the 15-calendar-day benchmark in the 2026 preamble. Today, before that rule is effective, §181.102's 15th business day is shorter than the unamended federal 30-day access practice and is the more stringent clock for an electronic health record. After compliance, 15 business days is longer than 15 calendar days, so §181.102 would not be a state law requiring access in less than 15 calendar days, and it would no longer set the outer limit. It would remain a duty the District must still meet when it is the shorter period. More-stringent-state-law preemption does not change; only which period is shorter changes.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code §181.102(a)",
+     "quote": "the health care provider, not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, preemption",
+     "quote": "HIPAA excepts from its general preemption authority contrary provisions of state law that impose requirements, standards, or implementation specifications that are more stringent than those of the Privacy Rule."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, access timeliness",
+     "quote": "where another Federal or state law requires a covered entity to provide individuals with access to the PHI requested in less than 15 calendar days"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L2-tx-hsc-ch241-hospital-licensing",
+   "location": "§241.154(a)",
+   "change": "Should review the cross-reference after the compliance date. Section 241.154 requires the hospital to make recorded health care information available as promptly as required but not later than the 15th day after the request and authorized payment are received. That trigger (request plus payment) is not the same as the HIPAA access clock, which the 2026 amendments shorten and which does not treat clarification talks as extending time. After compliance, compare the 15th-day hospital period with the amended federal period rather than with the old 30-day period, and do not treat payment as a condition that pauses the HIPAA access clock.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Tex. Health & Safety Code §241.154(a)",
+     "quote": "as promptly as required under the circumstances but not later than the 15th day after the date the request and payment"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, 45 CFR 164.524(c)(3) and 164.525(b)",
+     "quote": "discussions to clarify the scope, format, and other aspects of the request would not extend the time limit for providing access"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-42cfr2",
+   "location": "Part 2 consent and redisclosure, cross-read with 91 FR 74848",
+   "change": "Should review; the relation does not flip. The 2026 preamble confirms that Privacy Rule care-coordination permissions do not negate Part 2 written consent, and that a covered entity subject to both complies by making the more limited Part 2 disclosure. After the compliance date, do not read the amended Privacy Rule as authorizing Part 2 disclosures to family, caregivers, or others without consent. Part 2 breach-notification alignment with 45 CFR subpart D is a separate, already-final Part 2 duty and is not retimed by 91 FR 74848.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, Part 2 interaction",
+     "quote": "the Privacy Rule permissions for disclosure without authorization to family members, caregivers, and others do not negate Part 2's general requirement to obtain a patient's written consent"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, Part 2 interaction",
+     "quote": "a covered entity that is also subject to Part 2 can be in compliance with both regulations when it makes the more limited disclosure permitted by Part 2"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2024-08503-hipaa-reproductive-health-privacy-VACATED",
+   "location": "45 CFR 164.520(b)(1)(ii)(F) and (G), as printed",
+   "change": "Should review the notice cross-reference. The 2026 amendments revise notice provisions and, after the compliance date, require a prompt notice revision if content is materially affected. The 2024 reproductive-health rule was vacated except the Part 2 notice-of-privacy-practices changes. Notice text updated for 91 FR 74848 must not copy the vacated attestation element still printed in the eCFR and in this final-rule text. The surviving Part 2 notice changes (compliance 2026-02-16) remain and stack with the 2026 notice revisions; they are not superseded by the vacatur.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2024-08503-hipaa-reproductive-health-privacy-VACATED",
+     "section": "45 CFR 164.520(b)(1)(ii)(G)",
+     "quote": "types of uses and disclosures for which an attestation is required under § 164.509"
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Note",
+     "quote": "Text still contains provisions vacated in Purl v. HHS (N.D. Tex., Jun 18, 2025), e.g. 164.509 attestation"
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(i)(3)",
+     "quote": "the covered entity must promptly make the appropriate revisions to the notice in accordance with"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "build_applicable_rules, add() for HIPAA Privacy Rule amendments (91 FR 74848)",
+   "change": "Must change under the hypothetical. The checker labels 91 FR 74848 final_not_yet_effective and tells the user compliance is not required until July 19, 2027. After the compliance date that status and explanation are wrong: the shortened access deadlines and revised notice and care-coordination provisions are binding, and unamended eCFR text is not the operative standard for amended sections.",
+   "tier": "must_change",
+   "replacement": "add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", \"in_force\", \"Hypothetical review date is after the July 19, 2027 compliance date, so the shortened access deadlines and revised notice and care-coordination provisions are binding. Do not treat unamended eCFR text as the operative standard for amended sections. Confirm the final access day-count in the amendatory text; the retrieved preamble uses a 15-calendar-day practicable-period benchmark.\", \"privacy_2026_compliance\")",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Note",
+     "quote": "Amends 45 CFR Parts 160 and 164; not yet reflected in eCFR text as of 2026-12-07."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Note",
+     "quote": "does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027)"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "CITES access_request; req priv_access; new priv_access_clock",
+   "change": "Must change under the hypothetical. priv_access cites access_request, whose quote is the unamended 30-day eCFR sentence, and kind is presence, so a policy that states 30 days plus a 30-day extension is not flagged. syn03 is also not detected as a privacy policy, so a privacy-only requirement never runs on it; it is detected only through the ehr topic. After the compliance date the checker must stop treating the 30-day quote as the controlling access standard and must flag a stated access period above the shortened benchmark on ehr and privacy documents. The 15-day limit in the patch is the preamble benchmark, not a verified amendatory number, so the new requirement is marked needs_attorney.",
+   "tier": "must_change",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, access timeliness",
+     "quote": "where another Federal or state law requires a covered entity to provide individuals with access to the PHI requested in less than 15 calendar days"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, access extension",
+     "quote": "that would require a covered entity to establish a written policy to prioritize urgent or other high-priority access requests"
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code §181.102(a)",
+     "quote": "the health care provider, not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "req priv_notice; req sanc_training; not_in_corpus; attorney_review",
+   "change": "Should review under the hypothetical. priv_notice is low severity, privacy-type only, and its only citation is the future compliance-date sentence, so a notice finding would cite a deadline that has passed rather than the duty to revise §164.520. No requirement flags failure to retrain after a material privacy-policy change, so syn02 section 5 is not reviewed. not_in_corpus still describes the Privacy Rule amendments as preamble-only and does not warn that the unamended eCFR excerpt is non-operative after the compliance date. attorney_review does not flag that the final 164.524 day-count is missing from the retrieved excerpt.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(i)(3)",
+     "quote": "Whenever there is a change in law that necessitates a change to the covered entity's policies or procedures, the covered entity must promptly document and implement the revised policy or procedure."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(b)(2)(i)(C)",
+     "quote": "whose functions are affected by a material change in the policies or procedures required by this subpart or subpart D of this part, within a reasonable period of time"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, form and format",
+     "quote": "a requested form and format would be deemed readily producible for purposes of compliance with the Privacy Rule if other Federal or state law requires"
+    }
+   ]
+  }
+ ],
+ "checker_patch": "--- checker.py\n+++ checker.py\n@@ -212,8 +212,14 @@\n         \"restore loss of the covered entity's or business associate's critical relevant electronic information systems and data within 72 hours of the loss\"),\n \n-    # ---------------- Federal: 2026 Privacy Rule final rule (not yet effective)\n+    # ---------------- Federal: 2026 Privacy Rule (hypothetical: review date after 2027-07-19 compliance)\n     \"privacy_2026_compliance\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"91 FR 74848 (DATES)\",\n         \"Persons subject to this regulation must comply with the applicable requirements of this final rule by July 19, 2027.\"),\n+    \"privacy_2026_access_benchmark\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"91 FR 74848 (preamble, access timeliness)\",\n+        \"where another Federal or state law requires a covered entity to provide individuals with access to the PHI requested in less than 15 calendar days\"),\n+    \"privacy_2026_extension_policy\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"91 FR 74848 (preamble, access extension)\",\n+        \"that would require a covered entity to establish a written policy to prioritize urgent or other high-priority access requests\"),\n+    \"privacy_2026_no_tolling\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"91 FR 74848 (preamble, 164.524(c)(3))\",\n+        \"discussions to clarify the scope, format, and other aspects of the request would not extend the time limit for providing access\"),\n \n     # ---------------- Texas: HB 300 (Health & Safety Code ch. 181)\n@@ -436,8 +442,16 @@\n req(\"priv_access\", \"individual access to records\",\n     [\"privacy\"], r\"right of access|access to (their|his or her|the individual's) (medical )?records|request for access|inspect and (obtain )?copy\",\n-    [\"access_request\", \"access_hospital_rights\", \"tx_access_15\"], severity=\"high\")\n+    [\"privacy_2026_access_benchmark\", \"privacy_2026_compliance\", \"tx_access_15\"], severity=\"high\",\n+    needs_attorney=True,\n+    recommended=\"After the 2026 Privacy Rule compliance date, do not cite the unamended 30-day eCFR access clock as current. Confirm the final day-count in the amendatory text of 91 FR 74848.\")\n+req(\"priv_access_clock\", \"a stated access period longer than the shortened 2026 Privacy Rule benchmark\",\n+    [\"privacy\", \"ehr\"], r\"responds within|30-day extension|within 30 days\",\n+    [\"privacy_2026_access_benchmark\", \"privacy_2026_extension_policy\", \"privacy_2026_no_tolling\", \"tx_access_15\"], severity=\"high\",\n+    kind=\"max_days\", limit=15, keyword=\"request\", only_if_present=True, needs_attorney=True,\n+    recommended=\"Replace a 30-day access period or 30-day extension. The retrieved preamble uses 15 calendar days as the practicable-period benchmark and discusses a 15-calendar-day extension only with a written urgent-request priority policy. Confirm that day-count against the amendatory text before treating 15 as the legal maximum.\")\n req(\"priv_restriction\", \"an individual's right to request restrictions on disclosures\",\n@@ -448,8 +462,11 @@\n req(\"priv_notice\", \"the Notice of Privacy Practices and its acknowledgment\",\n     [\"privacy\"], r\"notice of privacy practices|\\\\bnpp\\\\b\",\n-    [\"privacy_2026_compliance\"], severity=\"low\")\n+    [\"privacy_2026_compliance\"], severity=\"high\", needs_attorney=True,\n+    recommended=\"After the compliance date, revise the notice promptly if the 2026 amendments materially affect § 164.520. Do not copy vacated reproductive-health attestation elements that the unamended eCFR still prints.\")\n+\n # --- Business associate agreement ----------------------------------------\n@@ -468,6 +485,9 @@\n req(\"sanc_training\", \"workforce security training\",\n     [\"sanctions\", \"privacy\", \"user_id_auth\"], r\"train\",\n     [\"security_training\", \"tx_training_90\"], severity=\"medium\")\n+req(\"privacy_change_training\", \"retraining after a material Privacy Rule change\",\n+    [\"user_id_auth\", \"privacy\"], r\"material change|retrain|reasonable period after\",\n+    [\"privacy_2026_compliance\"], severity=\"medium\")\n req(\"sanc_termination\", \"terminating access when a workforce member leaves\",\n@@ -778,9 +798,9 @@\n         \"prop_mfa\")\n     add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", \"final_not_yet_effective\",\n-        \"The final rule shortens access deadlines and revises notice and care-coordination provisions, but compliance is not required until July 19, 2027.\",\n+        \"Hypothetical review date is after the July 19, 2027 compliance date, so the shortened access deadlines and revised notice and care-coordination provisions are binding. Do not treat unamended eCFR text as the operative standard for amended sections. Confirm the final access day-count in the amendatory text; the retrieved preamble uses a 15-calendar-day practicable-period benchmark.\",\n         \"privacy_2026_compliance\")\n     add(\"42 CFR Part 2 (Confidentiality of Substance Use Disorder Patient Records)\", \"federal\", \"unclear\", \"in_force\",\n@@ -962,6 +982,12 @@\n         \"citations\": [cite(\"part2_program_def\"), cite(\"part2_consent\")],\n     }]\n+    attorney.append({\n+        \"issue\": \"Exact access day-count in the 2026 Privacy Rule amendments after the compliance date\",\n+        \"why\": (\"The retrieved preamble uses 15 calendar days as the benchmark for a shorter practicable access period and discusses a 15-calendar-day extension conditioned on a written urgent-request policy, but the amendatory text of 45 CFR 164.524 is not in the retrieved excerpt. After the compliance date the unamended 30-day eCFR text is not the operative standard.\"),\n+        \"citations\": [cite(\"privacy_2026_access_benchmark\"), cite(\"privacy_2026_compliance\")],\n+    })\n     cited_sources = {c[\"source_id\"] for f in out for c in f[\"federal_citations\"] + f[\"texas_citations\"]}\n@@ -992,7 +1018,7 @@\n     # not in corpus\n     missing = [\n-        \"The full text of the HIPAA Privacy Rule (45 CFR 164.500-164.530); this corpus contains later amendments and preamble discussion but not the complete Privacy Rule.\",\n+        \"The amendatory text of 45 CFR 164.524 and 164.520 in 91 FR 74848 is not fully excerpted. After the July 19, 2027 compliance date, unamended eCFR text is not the operative standard for sections that rule amends.\",\n         \"The final strengthened HIPAA Security Rule (the corpus contains the 2013 text and the January 2025 NPRM).\",\n",
+ "disclaimer": "Research output, not legal advice."
+}

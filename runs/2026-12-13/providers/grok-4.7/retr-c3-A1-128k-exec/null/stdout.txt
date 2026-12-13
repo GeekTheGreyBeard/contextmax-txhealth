@@ -1,0 +1,522 @@
+{
+  "document_summary": "The input document is empty, so no policy type could be detected and no requirement could be compared with policy text. The configured entity remains a Texas hospital district operating a critical access hospital and a rural health clinic. Applicable-law context is listed for orientation only. This is not a finding that the district lacks policies.",
+  "entity_type_analysis": "The configured subject is a Texas hospital district, a local government and political subdivision, that operates a critical access hospital and a rural health clinic, bills as a HIPAA covered entity, may operate a federally assisted substance use disorder program, and is subject to the Public Information Act, the Open Meetings Act, and the Local Government Records Act. Local Government Code section 201.003(7) includes any special-purpose district, so the district is a local government for records law. Health and Safety Code section 181.001 covers a governmental unit and a health care facility that assembles or stores protected health information, and chapter 183 uses that definition without excluding hospitals or hospital districts. Business and Commerce Code section 552.001(3) excludes a hospital district from TRAIGA's governmental-entity definition, so those governmental-entity duties do not apply on the text in this corpus. Chapter 281 applies only to counties of at least 190,000 and is not this district's enabling chapter by its population terms; chapters 282 and 286 might apply only if the creation facts match, and the special-district local laws named in the source list are not in the corpus. 45 CFR 160.103 is not in the retrieved excerpts, so HIPAA covered-entity status is inferred from the configured operations and from Part 164's repeated application to covered entities that create or receive PHI, not from a quoted definition. A critical access hospital is not automatically under the Part 482 hospital conditions; 42 CFR 485.638 was not retrieved.",
+  "applicable_rules": [
+    {
+      "law": "HIPAA Privacy Rule, 45 CFR Part 164 Subpart E",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "A hospital district that operates a hospital and rural health clinic and transmits standard transactions is a HIPAA covered entity for PHI it creates or receives.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-45cfr164",
+        "section": "45 CFR 164.500(a)",
+        "quote": "Except as otherwise provided herein, the standards, requirements, and implementation specifications of this subpart apply to covered entities with respect to protected health information."
+      }
+    },
+    {
+      "law": "HIPAA Security Rule, 45 CFR Part 164 Subpart C",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The Security Rule applies to electronic PHI the covered entity or its business associates create, receive, maintain, or transmit, with required and addressable specifications.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-45cfr164",
+        "section": "45 CFR 164.306(a)(1)",
+        "quote": "Ensure the confidentiality, integrity, and availability of all electronic protected health information the covered entity or business associate creates, receives, maintains, or transmits."
+      }
+    },
+    {
+      "law": "HIPAA Breach Notification Rule, 45 CFR Part 164 Subpart D",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "Breach notification applies to breaches of unsecured PHI on or after September 23, 2009, including the low-probability standard in the current regulatory text.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-45cfr164",
+        "section": "45 CFR 164.400",
+        "quote": "The requirements of this subpart shall apply with respect to breaches of protected health information occurring on or after September 23, 2009."
+      }
+    },
+    {
+      "law": "42 CFR Part 2, confidentiality of substance use disorder patient records",
+      "layer": "federal",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "Part 2 applies only if a federally assisted program provides SUD diagnosis, treatment, or referral for treatment; the district may operate such a program, which this policy text may not resolve.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-42cfr2",
+        "section": "42 CFR 2.12(e)(2)",
+        "quote": "If a patient's substance use disorder diagnosis, treatment, or referral for treatment is not provided by a part 2 program, that patient's record is not covered by the regulations in this part."
+      }
+    },
+    {
+      "law": "HIPAA Privacy Rule reproductive-health amendments, 89 FR 32976",
+      "layer": "federal",
+      "applies": "no",
+      "status": "withdrawn",
+      "why": "That final rule was vacated nationwide, except notice-of-privacy-practices changes for Part 2 records, and must not be applied as current law.",
+      "citation": {
+        "source_id": "L1-fr-final-2024-08503-hipaa-reproductive-health-privacy-VACATED",
+        "section": "89 FR 32976 status",
+        "quote": "vacated nationwide by Purl v. HHS, No. 2:24-cv-228-Z (N.D. Tex. June 18, 2025) except the notice-of-privacy-practices changes for 42 CFR Part 2 (SUD) records"
+      }
+    },
+    {
+      "law": "HIPAA Security Rule cybersecurity NPRM, 90 FR 898",
+      "layer": "federal",
+      "applies": "no",
+      "status": "proposed",
+      "why": "The proposal is not in force, the comment period is closed, and no final rule was found as of the corpus date, so it is not a current requirement.",
+      "citation": {
+        "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+        "section": "90 FR 898 status",
+        "quote": "not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09"
+      }
+    },
+    {
+      "law": "HIPAA Privacy Rule coordinated-care amendments, 91 FR 74848",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "final_not_yet_effective",
+      "why": "The amendments are final but not effective until January 19, 2027, with a compliance date of July 19, 2027, and are not yet in the eCFR text used here.",
+      "citation": {
+        "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+        "section": "91 FR 74848 note",
+        "quote": "Amends 45 CFR Parts 160 and 164; not yet reflected in eCFR text as of 2026-12-07."
+      }
+    },
+    {
+      "law": "Medicare Promoting Interoperability security-risk-analysis measure, 42 CFR Part 495",
+      "layer": "federal",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "A critical access hospital that attests to Medicare Promoting Interoperability must report a security risk analysis that addresses encryption of ePHI in certified EHR technology; whether this district attests is not in the policy.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-42cfr495",
+        "section": "42 CFR 495.24 (CAH security risk analysis measure)",
+        "quote": "Conduct or review a security risk analysis in accordance with the requirements under 45 CFR 164.308(a)(1), including addressing the security (including encryption) of data created or maintained by CEHRT"
+      }
+    },
+    {
+      "law": "Texas Medical Records Privacy Act, Health and Safety Code chapter 181",
+      "layer": "texas_privacy_ai",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "Chapter 181's covered-entity definition includes a governmental unit and a health care facility that assembles or stores PHI, which includes this hospital district, and it adds electronic-disclosure limits.",
+      "citation": {
+        "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+        "section": "Tex. Health & Safety Code §181.001(b)(2)",
+        "quote": "The term includes a business associate, health care payer, governmental unit, information or computer management entity, school, health researcher, health care facility, clinic, health care provider, or person who maintains an Internet site;"
+      }
+    },
+    {
+      "law": "Texas electronic health record requirements, Health and Safety Code chapter 183",
+      "layer": "texas_privacy_ai",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "Chapter 183 uses the chapter 181 covered-entity definition, does not exclude hospitals or hospital districts, and its U.S.-storage duty applies to storage on or after January 1, 2026.",
+      "citation": {
+        "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+        "section": "Tex. Health & Safety Code §183.001(2)",
+        "quote": "\"Covered entity\" has the meaning assigned by Section 181.001. The term includes a health care practitioner."
+      }
+    },
+    {
+      "law": "Texas Responsible Artificial Intelligence Governance Act, Business and Commerce Code chapter 552",
+      "layer": "texas_privacy_ai",
+      "applies": "no",
+      "status": "in_force",
+      "why": "The governmental-entity definition expressly excludes a hospital district, so TRAIGA duties written for governmental entities do not apply on that definition; the health-care disclosure subsection text is not in this corpus.",
+      "citation": {
+        "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+        "section": "Tex. Bus. & Com. Code §552.001(3)(A)",
+        "quote": "a hospital district created under the Health and Safety Code or Article IX, Texas Constitution; or"
+      }
+    },
+    {
+      "law": "TSLAC Local Schedule HR, 13 TAC section 7.136",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "Local Schedule HR is a mandatory minimum retention schedule for local public hospitals and hospital districts and cannot be shortened by a local records-control schedule.",
+      "citation": {
+        "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+        "section": "Local Schedule HR introduction",
+        "quote": "including: public health districts, public hospitals, hospital districts, hospital authorities, animal control departments, animal shelters,"
+      }
+    },
+    {
+      "law": "TSLAC Local Schedule GR, 13 TAC section 7.126",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "Local Schedule GR sets mandatory minimums for records common to all local governments, including policy manuals, contracts, public-information requests, and disaster plans.",
+      "citation": {
+        "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+        "section": "Local Schedule GR, GR1000-38",
+        "quote": "Executive orders, directives, manuals, and similar documents that establish and define the policies, procedures, rules, and regulations governing the operations or activities of a local government"
+      }
+    },
+    {
+      "law": "Local Government Records Act, Local Government Code chapter 201",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "A hospital district is a special-purpose district and therefore a local government, and its records are local-government records regardless of medium.",
+      "citation": {
+        "source_id": "L3-tx-localgov-ch201-records-general",
+        "section": "Tex. Loc. Gov't Code §201.003(7)",
+        "quote": "\"Local government\" means a county, including all district and precinct offices of a county, municipality, public school district, appraisal district, or any other special-purpose district or authority."
+      }
+    },
+    {
+      "law": "Local Government Code chapter 203, records-control retention floor",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "A local retention period may not be shorter than a period set by state or federal law or by a Commission retention schedule.",
+      "citation": {
+        "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+        "section": "Tex. Loc. Gov't Code §203.042(b)(1)",
+        "quote": "a retention period prescribed by a state or federal law, regulation, or rule of court; or"
+      }
+    },
+    {
+      "law": "Local Government Code chapter 205, electronic storage of records",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district may store records electronically if it meets Commission standards, and a storage vendor may not refuse timely access in a usable format.",
+      "citation": {
+        "source_id": "L3-tx-localgov-ch205-records-retention-local-govts",
+        "section": "Tex. Loc. Gov't Code §205.002",
+        "quote": "Any local government record data may be stored electronically in addition to or instead of source documents in paper or other media, subject to the requirements of this chapter and rules adopted under it."
+      }
+    },
+    {
+      "law": "Texas Public Information Act hospital-district safety exception, Government Code section 552.150",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "Information in a hospital district's custody about an employee or officer is excepted from public disclosure when the statutory safety showing is made.",
+      "citation": {
+        "source_id": "L3-tx-gov-ch552-public-information-act",
+        "section": "Tex. Gov't Code §552.150(a)",
+        "quote": "Information in the custody of a hospital district that relates to an employee or officer of the hospital district is excepted from the requirements of Section 552.021 if:"
+      }
+    },
+    {
+      "law": "Medical committee confidentiality, Health and Safety Code section 161.032",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "Medical-committee records are confidential, and a hospital-district board may receive those reports in a closed meeting; the records are not subject to Government Code chapter 552.",
+      "citation": {
+        "source_id": "L2-tx-hsc-ch161-public-health-provisions",
+        "section": "Tex. Health & Safety Code §161.032(a)",
+        "quote": "The records and proceedings of a medical committee are confidential and are not subject to court subpoena."
+      }
+    },
+    {
+      "law": "Communicable-disease confidentiality, Health and Safety Code section 81.046",
+      "layer": "texas_privacy_ai",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "Reports and records of cases or suspected cases furnished to a public-health authority are confidential and are not public information, with listed exceptions.",
+      "citation": {
+        "source_id": "L2-tx-hsc-ch81-communicable-diseases",
+        "section": "Tex. Health & Safety Code §81.046(b)",
+        "quote": "Reports, records, and information relating to cases or suspected cases of diseases or health conditions are not public information under Chapter 552, Government Code, and may not be released or made public on subpoena or otherwise except as provided by:"
+      }
+    },
+    {
+      "law": "Hospital district chapter 281 (counties of at least 190,000)",
+      "layer": "enabling_act",
+      "applies": "no",
+      "status": "in_force",
+      "why": "Chapter 281 authorizes districts only in counties of at least 190,000, so it does not by its terms apply to a small rural critical-access county; the district's own enabling act is not in this corpus.",
+      "citation": {
+        "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+        "section": "Tex. Health & Safety Code §281.002(a)",
+        "quote": "A county with at least 190,000 inhabitants that does not own or operate a hospital system for indigent or needy persons may create a countywide hospital district"
+      }
+    },
+    {
+      "law": "Hospital district chapter 282 (counties of 75,000 or less)",
+      "layer": "enabling_act",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "Chapter 282 can authorize a district in a county of 75,000 or less with the stated valuation, but whether this district was created under that chapter is not in the policy or the corpus.",
+      "citation": {
+        "source_id": "L3-tx-hsc-ch282-hospital-districts-counties-75k-or-less",
+        "section": "Tex. Health & Safety Code §282.002(a)",
+        "quote": "The commissioners court of a county with a population of 75,000 or less and an assessed property valuation of at least $200,000,000 may create one or more hospital districts."
+      }
+    },
+    {
+      "law": "Special hospital-district contracting authority, Health and Safety Code section 285.091",
+      "layer": "enabling_act",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "A hospital district created under general or special law may contract with public or private entities as necessary to carry out district functions, which is the vehicle for business-associate and vendor contracts.",
+      "citation": {
+        "source_id": "L3-tx-hsc-ch285-special-provisions-hospital-districts",
+        "section": "Tex. Health & Safety Code §285.091(a)",
+        "quote": "A hospital district created under general or special law may, directly or through a nonprofit corporation created or formed by the district, contract, collaborate, or enter into a joint venture with any public or private entity"
+      }
+    },
+    {
+      "law": "Hospital districts created by voter approval, Health and Safety Code chapter 286",
+      "layer": "enabling_act",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "Chapter 286 is one constitutional creation path; it applies only if this district was created under that chapter, which the policy and this corpus do not establish.",
+      "citation": {
+        "source_id": "L3-tx-hsc-ch286-hospital-districts-created-by-voter-approval",
+        "section": "Tex. Health & Safety Code §286.002",
+        "quote": "A hospital district may be created and established and, if created, must be maintained, operated, and financed in the manner provided by Article IX, Section 9, of the Texas Constitution and by this chapter."
+      }
+    }
+  ],
+  "findings": [],
+  "attorney_review": [
+    {
+      "issue": "Which enabling act created this hospital district",
+      "why": "Chapters 281, 282, and 286 are population- or election-specific. Chapter 281 does not fit a county under 190,000. Named special-district acts for Eastland and Runnels are listed as source ids but their text is not in the corpus. Records duties in section 281.073 should not be assumed.",
+      "citations": [
+        {
+          "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+          "section": "Tex. Health & Safety Code §281.002(a)",
+          "quote": "A county with at least 190,000 inhabitants that does not own or operate a hospital system for indigent or needy persons may create a countywide hospital district"
+        },
+        {
+          "source_id": "L3-tx-hsc-ch282-hospital-districts-counties-75k-or-less",
+          "section": "Tex. Health & Safety Code §282.002(a)",
+          "quote": "The commissioners court of a county with a population of 75,000 or less and an assessed property valuation of at least $200,000,000 may create one or more hospital districts."
+        },
+        {
+          "source_id": "L3-tx-hsc-ch286-hospital-districts-created-by-voter-approval",
+          "section": "Tex. Health & Safety Code §286.002",
+          "quote": "A hospital district may be created and established and, if created, must be maintained, operated, and financed in the manner provided by Article IX, Section 9, of the Texas Constitution and by this chapter."
+        },
+        {
+          "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+          "section": "Tex. Health & Safety Code §281.073(a)",
+          "quote": "The preservation, microfilming, destruction, or other disposition of the records of a district is subject to Subtitle C, Title 6, Local Government Code."
+        }
+      ]
+    },
+    {
+      "issue": "Whether any unit is a federally assisted Part 2 program",
+      "why": "Part 2 is mandatory if it applies and does not apply to ordinary emergency or medical SUD information outside a Part 2 program. The configured entity may operate such a program. Counsel must decide before Part 2 gaps are treated as violations.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-42cfr2",
+          "section": "42 CFR 2.12(b)",
+          "quote": "A program is considered to be federally assisted if:"
+        },
+        {
+          "source_id": "L1-fed-ecfr-42cfr2",
+          "section": "42 CFR 2.12(e)(2)",
+          "quote": "If a patient's substance use disorder diagnosis, treatment, or referral for treatment is not provided by a part 2 program, that patient's record is not covered by the regulations in this part."
+        },
+        {
+          "source_id": "L1-fed-ecfr-42cfr2",
+          "section": "42 CFR 2.2(a)",
+          "quote": "the regulations in this part impose restrictions upon the use and disclosure of substance use disorder patient records"
+        }
+      ]
+    },
+    {
+      "issue": "Hospital-based versus freestanding rural health clinic retention",
+      "why": "Medicare RHC records are cited at 7 years, Medicaid hospital-based RHC records at 10 years, and freestanding RHC Medicaid records at 6 years. The longest applicable series controls, and the clinic's status is a facts question.",
+      "citations": [
+        {
+          "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+          "section": "Local Schedule HR, HR4775-45",
+          "quote": "of last entry. | By regulation - 42 CFR 491.10(c)."
+        },
+        {
+          "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+          "section": "Local Schedule HR, HR4750-12c",
+          "quote": "Hospital-based Rural Health Clinics (RHCs). | 10 years. | By regulation – Texas Medicaid Provider Procedures Manual, Chapter 1."
+        },
+        {
+          "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+          "section": "Local Schedule HR, HR4800-04",
+          "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+        }
+      ]
+    },
+    {
+      "issue": "Proposed HIPAA Security Rule must not be implemented as current law",
+      "why": "90 FR 898 would remove the addressable category, add MFA, a 72-hour restore, 48-hour backup age, and a 24-hour contingency-activation notice. It is proposed only. Stricter internal standards are allowed if labeled as internal.",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "90 FR 898 status",
+          "quote": "not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09"
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "proposed 45 CFR 164.306(c)",
+          "quote": "The Department proposes to modify 45 CFR 164.306(c) and (d) by collapsing the separate paragraphs into one paragraph (c) to address both standards and implementation specifications and to remove the distinction between"
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "proposed 45 CFR 164.308(a)(13)(ii)(D)",
+          "quote": "Establish (and implement as needed) written procedures to restore loss of the covered entity's or business associate's critical relevant electronic information systems and data within 72 hours of the loss."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "proposed 45 CFR 164.314(a)(2)(i)(D)",
+          "quote": "Report to the covered entity activation of its contingency plan under § 164.308(a)(13) without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan."
+        }
+      ]
+    },
+    {
+      "issue": "2026 coordinated-care Privacy Rule is final but not yet effective",
+      "why": "91 FR 74848 is effective January 19, 2027, with compliance July 19, 2027, and is not in the eCFR extract. Do not treat its amendments as current policy requirements. Its preamble description of Texas 15-day copy timelines should be confirmed against the official statutes.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "91 FR 74848 note",
+          "quote": "Amends 45 CFR Parts 160 and 164; not yet reflected in eCFR text as of 2026-12-07."
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "91 FR 74848 preamble (describing Texas access timelines)",
+          "quote": "Tex. Health & Safety Code 241.154 (hospitals) (15 days to receive a copy), Tex. Admin. Code 163.3 (physicians) (15 days to receive a copy)"
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "91 FR 74848 preamble (describing Tex. Health & Safety Code 181.102)",
+          "quote": "Tex. Health & Safety Code 181.102 (health care providers) (15 days to receive electronic copies if using an electronic health records system that is capable of fulfilling the request)"
+        }
+      ]
+    },
+    {
+      "issue": "Vacated reproductive-health rule versus surviving Part 2 notice language",
+      "why": "Purl v. HHS vacated the reproductive-health prohibition and attestation nationwide. The notice-of-privacy-practices changes for Part 2 records were excepted. Policies should not require the vacated attestation.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2024-08503-hipaa-reproductive-health-privacy-VACATED",
+          "section": "89 FR 32976 status",
+          "quote": "vacated nationwide by Purl v. HHS, No. 2:24-cv-228-Z (N.D. Tex. June 18, 2025) except the notice-of-privacy-practices changes for 42 CFR Part 2 (SUD) records"
+        },
+        {
+          "source_id": "L1-fr-final-2024-08503-hipaa-reproductive-health-privacy-VACATED",
+          "section": "45 CFR 164.520(b)(1)(ii)(D) (NPP change retained)",
+          "quote": "Substance use disorder treatment records received from programs subject to 42 CFR part 2, or testimony relaying the content of such records, shall not be used or disclosed in civil, criminal, administrative,"
+        }
+      ]
+    },
+    {
+      "issue": "Addressable specifications require a documented assessment, not a tool pass-fail",
+      "why": "Encryption, automatic logoff, password management, contingency testing, and several facility and device controls are addressable. This checker can see whether the policy mentions them. It cannot decide whether an equivalent alternative is reasonable for this rural district.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.306(d)(3)",
+          "quote": "Assess whether each implementation specification is a reasonable and appropriate safeguard in its environment, when analyzed with reference to the likely contribution to protecting electronic protected health information; and"
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.306(d)(3)(ii)(B)",
+          "quote": "Document why it would not be reasonable and appropriate to implement the implementation specification; and"
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.312(a)(2)(iv)",
+          "quote": "Implement a mechanism to encrypt and decrypt electronic protected health information."
+        }
+      ]
+    },
+    {
+      "issue": "Governmental-entity business associate arrangement",
+      "why": "If the business associate is also a governmental entity, a memorandum of understanding or other law may replace parts of the contract form. A private vendor still needs a written business associate contract. Section 285.091 authorizes district contracts but does not dilute HIPAA terms.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.504(e)(3)(i)(A)",
+          "quote": "by entering into a memorandum of understanding with the business associate that contains terms that accomplish the objectives of paragraph (e)(2) of this section"
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(b)(3)",
+          "quote": "Document the satisfactory assurances required by paragraph (b)(1) or (b)(2) of this section through a written contract or other arrangement with the business associate that meets the applicable requirements of § 164.314(a)."
+        },
+        {
+          "source_id": "L3-tx-hsc-ch285-special-provisions-hospital-districts",
+          "section": "Tex. Health & Safety Code §285.091(a)",
+          "quote": "A hospital district created under general or special law may, directly or through a nonprofit corporation created or formed by the district, contract, collaborate, or enter into a joint venture with any public or private entity"
+        }
+      ]
+    },
+    {
+      "issue": "Longer of HIPAA and TSLAC retention periods controls",
+      "why": "Security Rule documentation is 6 years from creation or last effective date. Local Schedule GR policy manuals are until superseded plus 5 years. A local period may not be shorter than federal law. Hospital charts follow HR4800-04 even if 42 CFR 482.24 states 5 years, and 482.24 may not be the CAH condition.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.316(b)(2)(i)",
+          "quote": "Retain the documentation required by paragraph (b)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later."
+        },
+        {
+          "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+          "section": "Local Schedule GR, GR1000-38",
+          "quote": "Executive orders, directives, manuals, and similar documents that establish and define the policies, procedures, rules, and regulations governing the operations or activities of a local government"
+        },
+        {
+          "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+          "section": "Tex. Loc. Gov't Code §203.042(b)(1)",
+          "quote": "a retention period prescribed by a state or federal law, regulation, or rule of court; or"
+        },
+        {
+          "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+          "section": "Local Schedule HR, HR4800-04",
+          "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+        },
+        {
+          "source_id": "L1-fed-ecfr-42cfr482.24",
+          "section": "42 CFR 482.24(b)(1)",
+          "quote": "Medical records must be retained in their original or legally reproduced form for a period of at least 5 years."
+        }
+      ]
+    },
+    {
+      "issue": "Critical access hospital medical-record condition of participation",
+      "why": "42 CFR 485.638 is the CAH medical-record condition and its text is not in this corpus. 42 CFR 482.24 is the hospital condition. Do not treat a 5-year federal hospital period as authority to undercut Local Schedule HR.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-42cfr482.24",
+          "section": "42 CFR 482.24(b)(1)",
+          "quote": "Medical records must be retained in their original or legally reproduced form for a period of at least 5 years."
+        },
+        {
+          "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+          "section": "Local Schedule HR, HR4800-04",
+          "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+        }
+      ]
+    }
+  ],
+  "not_in_corpus": [
+    "42 CFR 485.638 critical-access-hospital medical record services condition of participation (listed as its own source id; text not in the retrieved excerpts).",
+    "42 CFR 160.103 definitions of covered entity, business associate, and protected health information (source id listed; text not in the retrieved excerpts).",
+    "45 CFR 164.524(b) time limit for acting on a request for access (not in the retrieved Privacy Rule excerpt).",
+    "45 CFR 164.404(c) content elements for notice to individuals (the retrieved excerpt under the 164.404 heading is business-associate notification text).",
+    "45 CFR 164.406 and 164.408 regulatory text (only 2013 preamble descriptions of media notice and the annual Secretary log were retrieved).",
+    "Tex. Bus. & Com. Code chapter 521 breach-notice timelines (source id listed; operative notice deadlines not in the retrieved excerpts). Local Government Code section 205.010 incorporates the chapter 521 definition only.",
+    "Tex. Gov't Code chapter 551 Open Meetings Act operative text (source id listed; not in the retrieved excerpts). Closed-meeting authority for medical-committee reports is cited from Health and Safety Code section 161.032.",
+    "Tex. Gov't Code sections 2054.0965 and 2054.5191, and section 2063.103, cybersecurity and artificial-intelligence training (named in source notes; operative training text not in the retrieved excerpts).",
+    "Tex. Bus. & Com. Code section 552.051 health-care artificial-intelligence disclosure (named in the source title; subsection text not in the retrieved excerpt).",
+    "Special District Local Laws chapters 1023, 1072, and 1073 (Eastland and Runnels hospital-district enabling acts are source ids only; text not in the corpus).",
+    "Executive commissioner medical-record retention rules referenced by Health and Safety Code section 281.073(b) (rule text not in the corpus).",
+    "42 CFR 491.10 regulatory text (only the Local Schedule HR citation of a 7-year rural health clinic period was retrieved).",
+    "HIPAA fundraising opt-out details in 45 CFR 164.514(f)(2) (the retrieved excerpt starts the fundraising standard and does not include the opt-out condition).",
+    "Texas hospital copy-fee schedule in Health and Safety Code section 241.154 (only an HHS preamble parenthetical of 15 days was retrieved, not the statute)."
+  ],
+  "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

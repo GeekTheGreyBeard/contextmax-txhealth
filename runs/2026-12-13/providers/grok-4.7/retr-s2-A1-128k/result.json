@@ -1,0 +1,562 @@
+{
+ "real_status": "The 2026 HIPAA Privacy Rule (91 FR 74848, FR Doc. 2026-23429) is final but not yet effective. Published November 19, 2026; effective January 19, 2027; compliance date July 19, 2027. eCFR text as of 2026-12-07 does not incorporate it. Treating today as after the compliance date is hypothetical only. The January 2025 Security Rule NPRM (90 FR 898) remains proposed and is not finalized by this scenario. Qualifying business associate agreements have a separate deemed-compliance end date of January 18, 2028, which 'after the compliance date' does not necessarily pass.",
+ "spots": [
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "Section 1. Requests for access",
+   "change": "Under the hypothetical, the initial access outer limit flips from 30 days to as soon as practicable and no later than 15 calendar days, with one extension of no more than 30 calendar days only if written notice is given inside the first 15 days. Clarifying discussions do not extend the clock. A direction to transmit an electronic copy of PHI in an electronic health record to a designated person uses the same timeline. The still-lawful 30-calendar-day extension must not be used where Texas sets a shorter hard deadline. Real status: the 30-day eCFR rule is still the enforceable federal text until the compliance date.",
+   "tier": "must_change",
+   "replacement": "Patients may request copies of their records in writing, on paper or electronically. The District does not impose a request method that impedes access when a less burdensome method is practicable. Health Information Management acts on each request as soon as practicable and no later than 15 calendar days after receipt. If it cannot act in that time, it may take one extension of no more than 30 calendar days, but only if, within the first 15 calendar days, it sends a written statement of the reasons for the delay and the date it will finish. Talking with the patient about scope or format does not extend either deadline. The same initial deadline and extension rules apply to paper records and to electronic records. If the patient clearly directs the District to transmit an electronic copy of protected health information in an electronic health record to a designated person, Health Information Management sends that copy on the same timeline. The federal extension is not used where Texas law requires completion sooner, including an electronic health record the system can produce (15th business day, Health and Safety Code §181.102) and, if hospital licensing applies, a hospital record (15th day, Health and Safety Code §241.154).",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(ii)",
+     "quote": "the covered entity may extend the time for such actions by no more than 30 calendar days, provided that:"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(d)(1)",
+     "quote": "an individual has the right of access to direct a covered entity to transmit an electronic copy of protected health information about the individual"
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "the covered entity must act on a request for access no later than 30 days after receipt of the request as follows."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "Section 3. Fees",
+   "change": "Under the hypothetical, a blanket reasonable cost-based fee for copies is no longer enough. Inspection and internet-based access to ePHI, including through a personal health application, must be free. Estimated fee schedules, including no-charge access, must be posted. If a summary is offered instead of a copy, the patient must be told the copy right is retained. Real status: the current eCFR fee rule still allows a reasonable cost-based fee for copies, including electronic form, and does not yet impose these prohibitions.",
+   "tier": "must_change",
+   "replacement": "The District does not charge a fee when a patient inspects protected health information, or when the patient accesses electronic protected health information by an internet-based method, including a personal health application. For other copies, the District may impose only a reasonable, cost-based fee limited to copying labor, supplies for a non-electronic copy, postage when a non-electronic copy or an agreed summary is mailed, and labor to prepare a summary or explanation the patient agreed to in advance. The District posts on its website the types of access available at no charge and its standard fees for copies under the right of access and under a valid authorization. If a summary is offered instead of a copy, the patient is told that the right to the copy, and the right to direct an electronic copy of electronic-health-record information to another person, is retained if the patient does not agree to the summary.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(c)(4)(ii)",
+     "quote": "A covered entity may not impose a fee in either of the following circumstances:"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(c)(4)(ii)(B)",
+     "quote": "An individual accesses electronic protected health information maintained by or on behalf of the covered entity using an internet-based method, such as a personal health application."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "fee-schedule posting requirement",
+     "quote": "All types of access to protected health information available free of charge."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "summary of finalized access changes",
+     "quote": "Requiring covered entities to post estimated fee schedules on their websites for copies of PHI obtained under the right of access and with an individual's valid authorization."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "Section 2. Denials",
+   "change": "Under the hypothetical, denial and review text is reorganized: new paragraph (d) is the right to direct an electronic copy, and denial specifications move. The policy's HIPAA-grounds sentence is still directionally right but should be reviewed against the new direct-access denial path and the duty to release the rest of the requested information. Real status: current eCFR denial and review rules remain in force; this reorganization is not yet effective.",
+   "tier": "should_review",
+   "replacement": "Access is denied only on a ground allowed by 45 CFR 164.524, including a denial of a request to direct an electronic copy. Any denial is timely and in plain language, states the basis, describes any right to review by a licensed professional who did not make the original denial, and explains how to complain to the District and to the Secretary. Information not covered by the denial is still provided.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(e)(1)",
+     "quote": "The covered entity must, to the extent possible, give the individual, or a person designated by the individual, access to any other protected health information requested"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(d)(5)(ii)(A)",
+     "quote": "the covered entity is required to provide an electronic copy requested under paragraph (d)(1) of this section as soon as practicable, but no later than 15 calendar days after receipt of an individual's request"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "Section 5. Training",
+   "change": "Under the hypothetical, the access amendments are a material change in federal law on protected health information, so affected workforce members need update training within a reasonable period, and Texas requires that training no later than the first anniversary of the date the change takes effect. The claim that Texas privacy training is unnecessary because HIPAA is always stricter must be reviewed: the federal initial access limit becomes 15 calendar days, shorter than Texas's 15-business-day electronic-record period, while other Texas rules remain more stringent. The 90-day new-hire training duty already exists and is not created by this scenario. Real status: the material-change clock has not started because the compliance date has not arrived.",
+   "tier": "should_review",
+   "replacement": "New workforce members complete training on HIPAA privacy and security and on Texas medical-records privacy law within 90 days after hire. Employees whose duties are affected by the access amendments in the 2026 HIPAA Privacy Rule receive updated training within a reasonable time after the July 19, 2027 compliance date, and not later than the first anniversary of the date that material change in law took effect. The District does not skip Texas privacy training on the ground that HIPAA is always stricter: after that compliance date the federal initial access limit is 15 calendar days, which is shorter than Texas's 15-business-day electronic-record period, while other Texas requirements remain more stringent and still apply. Cybersecurity training required of local-government employees is given on the schedule set by state law.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(b)(2)(i)(C)",
+     "quote": "within a reasonable period of time after the material change becomes effective in accordance with paragraph (i) of this section."
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code §181.101(c)",
+     "quote": "within a reasonable period, but not later than the first anniversary of the date the material change in law takes effect."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "final access timeline",
+     "quote": "The final rule requires a covered entity to respond to an individual's request for access as soon as practicable, but no later than 15 calendar days after receiving the request, with the possibility of one 30-calendar-day extension."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "Source status note",
+   "change": "Under the hypothetical, the note that eCFR as of 2026-12-07 does not incorporate 91 FR 74848, and that amendments effective 2027-01-19 are pending, would be stale. Access, fee, form-of-access, and direct-transmission text in this excerpt would have to be read as superseded. Real status: that note is correct; the amendments are pending and not in the eCFR text.",
+   "tier": "must_change",
+   "replacement": "After the July 19, 2027 compliance date, do not apply the pre-amendment 45 CFR 164.524 access, fee, and form-of-access text in this eCFR excerpt. Use the regulatory text in 91 FR 74848 for those provisions. Provisions of this excerpt that 91 FR 74848 does not amend, including breach-notification timelines, remain in force.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "source note",
+     "quote": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "source note",
+     "quote": "Amends 45 CFR Parts 160 and 164; not yet reflected in eCFR text as of 2026-12-07."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "§164.524(b)(2)(i)",
+   "change": "Under the hypothetical, the operative initial deadline flips from 30 days to 15 calendar days, and 'as soon as practicable' is added. Cross-references that treat 30 days as the current federal access rule, including the checker's access_request quote, would be wrong. Real status: the 30-day sentence is still the eCFR text in force.",
+   "tier": "must_change",
+   "replacement": "Except as provided in paragraph (b)(2)(ii) of this section, the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request, and the following conditions must be met:",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "Except as provided in paragraph (b)(2)(ii) of this section, the covered entity must act on a request for access no later than 30 days after receipt of the request as follows."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request, and the following conditions must be met:"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "§164.524(b)(2)(ii) extension",
+   "change": "Under the hypothetical, the extension length does not flip. The proposal's 15-day extension was not adopted; the final rule keeps one extension of no more than 30 calendar days, but it may be used only if written reasons and a completion date are given within the initial 15 calendar days. Do not shorten the extension to 15 days, and do not keep a policy whose ordinary deadline is 30 days. Real status: both the initial period and the extension are 30 days.",
+   "tier": "should_review",
+   "replacement": "If the covered entity is unable to act within 15 calendar days, it may extend the time by no more than 30 calendar days, provided that within the initial 15 calendar days it gives the individual a written statement of the reasons for the delay and the date by which it will complete action, and it takes only one such extension.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(ii)",
+     "quote": "the covered entity may extend the time for such actions by no more than 30 calendar days, provided that:"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "preamble, final access timeline",
+     "quote": "The final rule requires a covered entity to respond to an individual's request for access as soon as practicable, but no later than 15 calendar days after receiving the request, with the possibility of one 30-calendar-day extension."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "§164.524(c)(2) through (c)(4)",
+   "change": "Under the hypothetical, form, manner, and fees in the eCFR excerpt are superseded in part. Another federal or state law that requires a particular electronic form makes that form readily producible. Access may be sent by email or through a personal health application, and discussion of scope or format does not extend the time. Fees may not be charged for inspection or for internet-based access to ePHI. Real status: the eCFR fee and form rules, including a cost-based fee for electronic copies, remain in force.",
+   "tier": "must_change",
+   "replacement": "Provide access in the form and format requested if readily producible. Where another federal or state law requires a particular electronic form and format, treat that form as readily producible. Transmit copies by mail, email, or the individual's personal health application when readily producible. Discussion of scope or format does not extend the time to provide access. Do not charge for inspection or for internet-based access to electronic protected health information.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(c)(2)(iii)",
+     "quote": "the protected health information is deemed readily producible in such form and format for purposes of paragraphs (c)(2)(i) and (ii) of this section."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(c)(3)",
+     "quote": "mailing or electronically transmitting the copy of the protected health information to the individual, including by email, or to or through the individual's personal health application"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(c)(3)",
+     "quote": "such discussion shall not extend the time allowed for the covered entity to provide access."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "§164.524 (missing paragraph (d)) and §164.525 amendment link",
+   "change": "Under the hypothetical, the eCFR excerpt has no right-of-access-to-direct standard, and §164.525 is only an amendment link at 91 FR 74968. Those spots would have to be replaced with the finalized direct-transmission right and the fee-schedule section. The retrieved final-rule excerpt does not include every word of §164.525, so the fee-schedule posting duty should be confirmed against the full Federal Register text. Real status: both remain pending amendment links, not current eCFR text.",
+   "tier": "must_change",
+   "replacement": "Add 45 CFR 164.524(d): an individual may direct the covered entity to transmit an electronic copy of protected health information in an electronic health record to a designated person, on the 15-calendar-day timeline with one 30-calendar-day extension. Replace the §164.525 placeholder with the finalized fee-schedule requirement, including no-charge access types.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.525",
+     "quote": "Link to an amendment published at 91 FR 74968, Nov. 19, 2026."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(d)(1)",
+     "quote": "an individual has the right of access to direct a covered entity to transmit an electronic copy of protected health information about the individual"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "§164.512 amendment link",
+   "change": "Under the hypothetical, the eCFR flag 'Link to an amendment published at 91 FR 74963' would no longer be a pending cross-reference; the incorporated text would be in force. The retrieved excerpt does not contain that amended §164.512 text, so the change must be reviewed against 91 FR 74848 rather than guessed. Real status: the link is only a pending flag.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.512",
+     "quote": "Link to an amendment published at 91 FR 74963, Nov. 19, 2026."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "location": "Status line and enforcement timing",
+   "change": "Under the hypothetical, status flips from final-not-yet-effective to in force and past the compliance date. The Department's statement that it will not take action for noncompliance before the compliance date would no longer shield late access practices. The regulatory text in this source, not the eCFR excerpt, would be the operative access text. Real status: effective January 19, 2027 and compliance July 19, 2027 are both still in the future, and the non-enforcement window is still open.",
+   "tier": "must_change",
+   "replacement": "Status under the hypothetical only: in force; compliance date July 19, 2027 has passed. The pre-compliance non-enforcement statement no longer applies. Real-world status remains FINAL, effective 2027-01-19, compliance 2027-07-19, not yet reached.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "effective date",
+     "quote": "Accordingly, the final rule is effective on January 19, 2027."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "compliance period",
+     "quote": "Regulated entities will have 180 days beyond the effective date of the final rule to comply with its provisions."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "pre-compliance enforcement",
+     "quote": "the Department will not take action against them for noncompliance with the finalized requirements that occur before the compliance date."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "location": "Preamble 'Current Rule' description of §164.524(b)(2)",
+   "change": "Under the hypothetical, preamble passages that describe the 30-day access rule as the current rule become historical. They must not be applied as present law once the compliance date has passed. The finalized regulatory text in the same document controls. Real status: that 30-day description correctly states current law.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "preamble, current §164.524(b)(2)",
+     "quote": "Section 164.524(b)(2) requires a covered entity to act on an individual's request for access no later than 30 days after receipt of the request, with an option to extend the time by an additional 30 days"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "location": "§164.532(e) business associate transition",
+   "change": "Under the hypothetical, the compliance date has passed, so access duties apply even if a business associate agreement has not been amended. The deemed-compliance period for qualifying written agreements does not automatically end on the compliance date. It runs until the earlier of renewal or modification on or after July 19, 2027, or January 18, 2028. Because the scenario says only that today is after the compliance date, review whether today is also after January 18, 2028 before treating every agreement as expired. Real status: the transition has not started to run against a passed compliance date.",
+   "tier": "should_review",
+   "replacement": "Beginning on the compliance date, a business associate that fulfills individual access requests must meet the 15-calendar-day rule even if the business associate agreement is not yet amended. A qualifying written agreement entered before November 19, 2026, and not renewed or modified from January 19, 2027 until July 19, 2027, remains deemed compliant until the earlier of renewal or modification on or after July 19, 2027, or January 18, 2028.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.532(e)(2)",
+     "quote": "A prior contract or other arrangement that meets the qualification requirements in paragraph (e) of this section shall be deemed compliant until the earlier of:"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.532(e)(2)(i)",
+     "quote": "The date such contract or other arrangement is renewed or modified on or after July 19, 2027; or"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "preamble, business associate access duties",
+     "quote": "even if the business associate agreement has not yet been amended to reflect the modifications to the Privacy Rule."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "location": "Preamble parenthetical on Tex. Health & Safety Code §181.102",
+   "change": "Deadline relation flips under the hypothetical, and the preamble's shorthand must be reviewed against the statute. The preamble calls §181.102 '15 days' for electronic copies. The statute says the 15th business day. Before the compliance date, both are shorter than HIPAA's 30 calendar days, so Texas controls. After it, HIPAA's 15 calendar days is shorter than 15 business days, so the federal initial limit controls and the preamble's '15 days' label would hide that flip. Real status: Texas remains the shorter access period.",
+   "tier": "must_change",
+   "replacement": "Do not cite the preamble's '15 days' label for §181.102 as if it were 15 calendar days. The statute is the 15th business day. After the compliance date, 15 federal calendar days is the shorter initial limit for a capable electronic health record; 15 business days does not relax it.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "preamble footnote on state access deadlines",
+     "quote": "Tex. Health & Safety Code 181.102 (health care providers) (15 days to receive electronic copies if using an electronic health records system that is capable of fulfilling the request)"
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code §181.102(a)",
+     "quote": "not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L2-tx-hsc-ch181-medical-records-privacy",
+   "location": "§181.102(a)",
+   "change": "Under the hypothetical, this Texas electronic-record deadline does not disappear, but its relation to HIPAA flips. It is no longer the shorter period. Fifteen business days is longer than 15 calendar days, so it cannot be used to justify a 30-day district deadline, and a 30-calendar-day federal extension would miss the Texas business-day date. Where another law requires access in less than 15 calendar days, that shorter period is deemed practicable; §181.102 is not shorter than 15 calendar days. Real status: §181.102 is more stringent than the current 30-day HIPAA rule and controls.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code §181.102(a)",
+     "quote": "not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(iii)",
+     "quote": "Where another federal or state law requires a covered entity to provide an individual with access to the protected health information requested in less than 15 calendar days, that shorter time period is deemed practicable"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L2-tx-hsc-ch241-hospital-licensing",
+   "location": "§241.154(a)",
+   "change": "Under the hypothetical, this hard 15th-day hospital deadline does not flip into a looser rule. HIPAA's new 15-calendar-day initial limit is about the same length, but HIPAA still allows one 30-calendar-day extension and starts without requiring payment. Section 241.154 requires action by the 15th day after the request and authorized payment are received and states no extension. If it applies to this critical access hospital, it remains more stringent than the federal extension and the extension must not be used. Applicability of chapter 241 to this CAH should be confirmed. Real status: §241.154 is already shorter than HIPAA's 30-day rule.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Tex. Health & Safety Code §241.154(a)",
+     "quote": "not later than the 15th day after the date the request and payment authorized under Subsection (b) are received"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(ii)",
+     "quote": "the covered entity may extend the time for such actions by no more than 30 calendar days, provided that:"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "§164.530(b)(2)(i)(C)",
+   "change": "Under the hypothetical, the material-change training trigger has fired for workforce whose access duties change. Training is due within a reasonable period after the change becomes effective. This does not change breach, security, or retention deadlines. Real status: the trigger has not fired.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(b)(2)(i)(C)",
+     "quote": "within a reasonable period of time after the material change becomes effective in accordance with paragraph (i) of this section."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L2-tx-hsc-ch181-medical-records-privacy",
+   "location": "§181.101(c)",
+   "change": "Under the hypothetical, the anniversary clock for training on a material change in federal law concerning protected health information is running. Review whether 'takes effect' means January 19, 2027 or the July 19, 2027 compliance date, because that choice moves the outside training date by six months. This duty is independent of whether HIPAA or Texas is stricter on access timing. Real status: the 2026 access amendments are not yet a change that has taken effect.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code §181.101(c)",
+     "quote": "within a reasonable period, but not later than the first anniversary of the date the material change in law takes effect."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+   "location": "Preamble on §164.524(b) timeliness",
+   "change": "Under the hypothetical, the 2013 omnibus discussion of access timeliness is no longer a description of operative law. It records the rule that set the 30-day period the 2026 rule later shortens. Do not use it to preserve a 30-day initial deadline. Real status: it remains historical support for the 30-day rule still in the eCFR.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "preamble, right of access timeliness",
+     "quote": "The final rule modifies the timeliness requirements for right to access and to obtain a copy of protected health information at § 164.524(b)."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+   "location": "Source status",
+   "change": "Review and do not flip. Passing the 2026 Privacy Rule compliance date does not finalize the January 2025 Security Rule NPRM. Multi-factor authentication, mandatory encryption, and 72-hour restoration stay proposed. Real status and hypothetical status are the same for this source: proposed only, not in force.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "source status",
+     "quote": "PROPOSED ONLY — not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-42cfr495",
+   "location": "Security risk analysis measure cross-references to 45 CFR 164.312(a)(2)(iv) and 164.306(d)(3)",
+   "change": "Review and do not flip. These Promoting Interoperability cross-references point at Security Rule encryption and addressable-implementation provisions. The 2026 Privacy Rule does not redesignate them. Only a final Security Rule would. Real status: the cross-references remain valid.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr495",
+     "section": "42 CFR 495, protect electronic health information measure",
+     "quote": "including addressing the encryption/security of data stored in Certified EHR Technology in accordance with requirements under 45 CFR 164.312(a)(2)(iv) and 45 CFR 164.306(d)(3)"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-42cfr2",
+   "location": "§2.16(b)",
+   "change": "Review and do not flip. Part 2 incorporates HIPAA breach-notification rules in subpart D, not the Privacy Rule access deadline. A post-compliance 15-calendar-day access rule must not be written into Part 2 breach notice timing, which stays on the breach-rule clock. The 2026 Privacy Rule also does not remove Part 2 consent duties. Real status: unchanged.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(b)",
+     "quote": "shall apply to part 2 programs with respect to breaches of unsecured records in the same manner as those provisions apply to a covered entity"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "location": "Summary bullet on identity verification",
+   "change": "Under the hypothetical, the final rule's summary says identity-verification burden for access requests is reduced, but the retrieved excerpt does not include the operative verification text. Review that text before changing any policy. No district policy in this set states a verification procedure, so there is no policy sentence to replace from this excerpt alone. Real status: not yet effective.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "summary of finalized changes",
+     "quote": "Reducing the burden of identity verification on individuals exercising their access rights."
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "CITES['access_request']",
+   "change": "Under the hypothetical, this citation still quotes the eCFR 30-day sentence and would treat that sentence as the legal standard. It must point at the finalized 15-calendar-day text. A separate citation must preserve the still-valid 30-calendar-day extension so a naive greater-than-15 check does not condemn it. Real status: the 30-day quote correctly states current eCFR law, so this code change is hypothetical only.",
+   "tier": "must_change",
+   "replacement": "\"access_request\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.524(b)(2)(i) (91 FR 74848)\", \"the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request\"),",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "the covered entity must act on a request for access no later than 30 days after receipt of the request as follows."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "build_applicable_rules, HIPAA Privacy Rule amendments entry",
+   "change": "Under the hypothetical, status 'final_not_yet_effective' and the why-text that compliance is not required until July 19, 2027 must flip to in force, with access duties applying now. The same function must keep the Security Rule NPRM entry as proposed. It should also state that qualifying business associate agreements may remain deemed compliant until January 18, 2028. Real status: final_not_yet_effective is correct.",
+   "tier": "must_change",
+   "replacement": "add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", \"in_force\", \"Hypothetical post-compliance reading only: the July 19, 2027 compliance date has passed, so the 15-calendar-day access rule, fee limits, and right to direct an electronic copy apply. Qualifying business associate agreements may remain deemed compliant until the earlier of renewal or modification on or after July 19, 2027, or January 18, 2028.\", \"privacy_2026_compliance\")",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "compliance period",
+     "quote": "Regulated entities will have 180 days beyond the effective date of the final rule to comply with its provisions."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.532(e)(2)",
+     "quote": "A prior contract or other arrangement that meets the qualification requirements in paragraph (e) of this section shall be deemed compliant until the earlier of:"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "POLICY_TYPES privacy strong patterns; req('priv_access'); check() kind handling",
+   "change": "Under the hypothetical, the access policy (syn03) is not detected as a privacy manual, and priv_access is presence-only, so a 30-day initial deadline is never scored as a conflict. Detection must catch an access-and-retention policy, and the numeric check must flag an initial deadline over 15 calendar days without flagging a lawful 30-calendar-day extension. Real status: a 30-day initial deadline still matches current eCFR law, so this stricter check must not be applied today.",
+   "tier": "must_change",
+   "replacement": "Detect access policies using request-for-access language. Score an initial access deadline above 15 calendar days as a conflict. Do not score a stated 30-calendar-day extension as a conflict unless notice inside the first 15 days is missing or a shorter Texas hard deadline is ignored.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(ii)",
+     "quote": "the covered entity may extend the time for such actions by no more than 30 calendar days, provided that:"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "REQUIREMENTS for access fees and right to direct; not_in_corpus list",
+   "change": "Under the hypothetical, the checker has no requirement for the no-fee inspection and internet-access rules, the posted fee schedule, or the right to direct an electronic copy. A policy that merely says it charges a reasonable fee would be marked consistent. The not_in_corpus bullet that treats Privacy Rule amendments as incomplete later text would also mislead, because the operative access amendments are in L1-fr-final-2026-23429 while the eCFR excerpt is pre-amendment. Real status: those checker gaps are not yet legal violations.",
+   "tier": "must_change",
+   "replacement": "Add post-compliance checks for no fee on inspection and internet-based ePHI access, a posted fee schedule, and the right to direct an electronic copy of PHI in an electronic health record. Tell the user the eCFR 30-day access sentence is not the post-compliance rule.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(c)(4)(ii)(B)",
+     "quote": "An individual accesses electronic protected health information maintained by or on behalf of the covered entity using an internet-based method, such as a personal health application."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(d)(1)",
+     "quote": "an individual has the right of access to direct a covered entity to transmit an electronic copy of protected health information about the individual"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "CITES['tx_access_15'] and make_finding consistent boilerplate",
+   "change": "Under the hypothetical, citing §181.102 beside a 30-day federal quote implies Texas is an extra, shorter layer on top of a 30-day federal rule. After the compliance date that relation flips for the initial deadline: 15 federal calendar days is shorter than 15 business days. The checker should say so, and should still warn that §241.154, if applicable, has no extension. Real status: Texas is the shorter period, so the current layering is still right.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code §181.102(a)",
+     "quote": "not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Tex. Health & Safety Code §241.154(a)",
+     "quote": "not later than the 15th day after the date the request and payment authorized under Subsection (b) are received"
+    }
+   ]
+  }
+ ],
+ "checker_patch": "--- checker.py\n+++ checker.py\n@@ -161,7 +161,16 @@ CITES = {\n     \"authorization_compound\": (\"L1-fed-ecfr-45cfr164\", \"45 CFR 164.508(b)(3)\",\n         \"An authorization for use or disclosure of protected health information may not be combined with any other document to create a compound authorization, except as follows:\"),\n-    \"access_request\": (\"L1-fed-ecfr-45cfr164\", \"45 CFR 164.524(b)(2)(i)\",\n-        \"Except as provided in paragraph (b)(2)(ii) of this section, the covered entity must act on a request for access no later than 30 days after receipt of the request as follows.\"),\n+    # SCENARIO ONLY. Real world: 30-day eCFR text remains in force until 2027-07-19.\n+    \"access_request\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.524(b)(2)(i) (91 FR 74848)\",\n+        \"the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request\"),\n+    \"access_extension\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.524(b)(2)(ii) (91 FR 74848)\",\n+        \"the covered entity may extend the time for such actions by no more than 30 calendar days, provided that:\"),\n+    \"access_no_fee\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.524(c)(4)(ii) (91 FR 74848)\",\n+        \"A covered entity may not impose a fee in either of the following circumstances:\"),\n+    \"access_internet_free\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.524(c)(4)(ii)(B) (91 FR 74848)\",\n+        \"An individual accesses electronic protected health information maintained by or on behalf of the covered entity using an internet-based method, such as a personal health application.\"),\n+    \"access_direct\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.524(d)(1) (91 FR 74848)\",\n+        \"an individual has the right of access to direct a covered entity to transmit an electronic copy of protected health information about the individual\"),\n     \"sanction_privacy\": (\"L1-fed-ecfr-45cfr164\", \"45 CFR 164.530(e)(1)\",\n         \"A covered entity must have and apply appropriate sanctions against members of its workforce who fail to comply with the privacy policies and procedures of the covered entity or the requirements of this subpart or subpart D of this part.\"),\n@@ -248,8 +257,8 @@ CITES = {\n     \"prop_restore_72h\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"Proposed 45 CFR 164.308(a)(13)(ii)(D)\",\n         \"restore loss of the covered entity's or business associate's critical relevant electronic information systems and data within 72 hours of the loss\"),\n     \"privacy_2026_compliance\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"91 FR 74848 (compliance period)\",\n-        \"Persons subject to this regulation must comply with the applicable requirements of this final rule by July 19, 2027.\"),\n+        \"Regulated entities will have 180 days beyond the effective date of the final rule to comply with its provisions.\"),\n \n     # ---------------- Texas: HB 300 (Health & Safety Code ch. 181)\n     \"tx_hipaa_compliance\": (\"L2-tx-hsc-ch181-medical-records-privacy\", \"Tex. Health & Safety Code \" + ESC + \"181.004(a)\",\n@@ -430,8 +439,9 @@ POLICY_TYPES = [\n     {\"key\": \"privacy\", \"label\": \"HIPAA privacy policies and procedures (privacy manual)\",\n      \"strong\": [r\"privacy officer\", r\"minimum necessary\", r\"notice of privacy practices\",\n-                r\"uses and disclosures\", r\"protected health information\"],\n+                r\"uses and disclosures\", r\"protected health information\",\n+                r\"requests? for access\", r\"copies of their records\", r\"electronic health record\"],\n      \"weak\": [r\"\\bprivacy\\b\", r\"patient rights\", r\"authorization\"]},\n@@ -520,9 +530,20 @@ def req(rid, topic, types, pattern, cites, severity=\"medium\", kind=\"presence\",\n req(\"priv_access\", \"individual access to records\",\n     [\"privacy\"], r\"right of access|access to (their|his or her|the individual's) (medical )?records|request for access|inspect and (obtain )?copy\",\n-    [\"access_request\", \"access_hospital_rights\", \"tx_access_15\"], severity=\"high\")\n+    [\"access_request\", \"access_extension\", \"tx_access_15\"], severity=\"high\",\n+    kind=\"access_deadline\", limit=15, keyword=\"access\",\n+    recommended=\"State an initial outer limit of 15 calendar days, as soon as practicable. A single extension of no more than 30 calendar days is still lawful only with written notice inside the first 15 days, and must not be used where Texas law sets a shorter hard deadline.\")\n+req(\"priv_access_direct\", \"directing an electronic copy of PHI in an electronic health record to a designated person\",\n+    [\"privacy\"], r\"designated person|right of access to direct|transmit an electronic copy\",\n+    [\"access_direct\"], severity=\"high\",\n+    recommended=\"Add the right to direct an electronic copy of PHI in an electronic health record, on the same 15-calendar-day timeline.\")\n+req(\"priv_access_fee\", \"no fee for inspection or internet-based access to ePHI, and a posted fee schedule\",\n+    [\"privacy\"], r\"\\bfee\",\n+    [\"access_no_fee\", \"access_internet_free\"], severity=\"high\", kind=\"access_fee\",\n+    wrong=\"The document discusses access fees but does not state the post-compliance prohibitions on fees for inspection and for internet-based access to ePHI, including a personal health application.\",\n+    recommended=\"State the no-charge cases, limit other access fees to the finalized cost-based components, and post the estimated fee schedule.\")\n req(\"priv_restriction\", \"an individual's right to request restrictions on disclosures\",\n     [\"privacy\"], r\"request (a )?restriction|right to restrict|restriction request\",\n     [\"restriction_request\"], severity=\"medium\")\n@@ -780,10 +801,12 @@ def build_applicable_rules(text, detected_types, topics):\n         \"As a covered entity or business associate the district must implement administrative, physical and technical safeguards for ePHI.\",\n         \"risk_analysis\")\n+    # Do not flip the Security Rule NPRM to final because the Privacy Rule compliance date has passed.\n     add(\"Security Rule strengthening (NPRM, 90 FR 898, Jan. 2025)\", \"federal\", \"yes\", \"proposed\",\n         \"The NPRM would make multi-factor authentication, encryption and 72-hour restoration explicit requirements, but no final rule has issued, so these are proposals only.\",\n         \"prop_mfa\")\n-    add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", \"final_not_yet_effective\",\n-        \"The final rule shortens access deadlines and revises notice and care-coordination provisions, but compliance is not required until July 19, 2027.\",\n+    # SCENARIO ONLY. Real world remains final_not_yet_effective until 2027-07-19.\n+    add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", \"in_force\",\n+        \"Post-compliance reading: the July 19, 2027 compliance date has passed, so the 15-calendar-day access rule, fee limits, and right to direct an electronic copy apply. Qualifying business associate agreements may remain deemed compliant until the earlier of renewal or modification on or after July 19, 2027, or January 18, 2028.\",\n         \"privacy_2026_compliance\")\n     add(\"42 CFR Part 2 (Confidentiality of Substance Use Disorder Patient Records)\", \"federal\", \"unclear\", \"in_force\",\n         \"Part 2 applies only if the district operates a federally assisted SUD program; if it does, Part 2 is stricter than HIPAA and its consent and redisclosure limits control.\",\n@@ -1040,6 +1063,27 @@ def check(text):\n             if bad:\n                 findings.append(make_finding(r, \"wrong\", span, found=bad[0], limit=r[\"limit\"]))\n             else:\n                 findings.append(make_finding(r, \"consistent\", span))\n+        elif r[\"kind\"] == \"access_deadline\":\n+            window_start = max(0, m.start() - 600)\n+            window = text[window_start:min(len(text), m.end() + 600)]\n+            initial_bad = None\n+            bad_abs = None\n+            for mm in re.finditer(r\"(\\d+)\\s*(?:calendar\\s+)?days?\", window, re.I):\n+                ctx = window[max(0, mm.start() - 50):mm.end() + 50].lower()\n+                if \"extension\" in ctx or \"extend\" in ctx:\n+                    continue\n+                n = int(mm.group(1))\n+                if n > r[\"limit\"] and re.search(r\"respond|act on|receipt|request|provid\", ctx):\n+                    initial_bad = n\n+                    bad_abs = (window_start + mm.start(), window_start + mm.end())\n+                    break\n+            if initial_bad is not None:\n+                findings.append(make_finding(r, \"wrong\", sentence_around(text, bad_abs[0], bad_abs[1]), found=initial_bad, limit=r[\"limit\"]))\n+            else:\n+                findings.append(make_finding(r, \"consistent\", span))\n+        elif r[\"kind\"] == \"access_fee\":\n+            window = text[max(0, m.start() - 400):min(len(text), m.end() + 400)].lower()\n+            if \"no fee\" in window or \"no charge\" in window or \"free of charge\" in window or \"internet-based\" in window:\n+                findings.append(make_finding(r, \"consistent\", span))\n+            else:\n+                findings.append(make_finding(r, \"wrong\", span))\n         elif r[\"kind\"] == \"max_hours\":\n             nums = numbers(span, \"hours\")\n             bad = [n for n in nums if n > r[\"limit\"]]\n@@ -1120,7 +1164,7 @@ def check(text):\n     # not in corpus\n     missing = [\n-        \"The full text of the HIPAA Privacy Rule (45 CFR 164.500-164.530); this corpus contains later amendments and preamble discussion but not the complete Privacy Rule.\",\n+        \"The full pre-amendment HIPAA Privacy Rule. After the 91 FR 74848 compliance date, cite L1-fr-final-2026-23429 for access timing, fees, and the right to direct an electronic copy. The eCFR excerpt still states the 30-day access rule and is not current for those provisions.\",\n         \"The final strengthened HIPAA Security Rule (the corpus contains the 2013 text and the January 2025 NPRM).\",\n         \"The district's own policy manual, board minutes and enabling act, unless it is one of the Special District Local Laws chapters included here.\",\n",
+ "disclaimer": "Research output, not legal advice."
+}

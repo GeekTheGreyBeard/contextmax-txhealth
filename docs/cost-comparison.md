@@ -21,8 +21,15 @@ COMPUTED = list price × token counts. Anthropic numbers are COMPUTED estimates 
 - **At clinic scale none of this matters; at hospital scale it does.** 20 questions a month cost $1–8 on SubQ in any mode.
   500 questions a month cost $36–188 on SubQ full context (warm vs. cold), $38 on SubQ A1 512k, and $730–$6,350 on
   Grok 4.3, Sol or Astra at 512k.
-- **Measured live: a cheaper model with RAG can nearly match.** GPT-6 Luna on the same A1 512k prompts scored 84% vs.
-  Savant's 88% for $0.14 a question (MEASURED). Grok 4.3 at 512k scored 27–32% and is not a substitute. Details below.
+- **Measured live: cheaper models with RAG can match the quality, but only Luna does it for less money (MEASURED).**
+  - GPT-6 Luna with planned 512k retrieval scored 84% vs. Savant's 88% on the same cells, for $0.14 a question cold or
+    $0.025 cached. That is below SubQ full context at list price ($0.38 cold, ~$0.06 cached), but above SubQ's own
+    A1 512k ($0.075).
+  - GPT-6.2 Sol with planned 512k retrieval scored best of all: 97% (22/22, 8/8, 5/5, checker 17.0 of 19), above Savant
+    full context (85%). But it costs $2.94 a question, about 8x SubQ full context. Equal or better job: yes. Lower or
+    equal expense: no.
+  - Grok 4.7 at A1 128k scored 81% vs. Savant's 74% on those cells, for $0.78 a question.
+  - Grok 4.3 at 512k scored 27–32% and is not a substitute.
 - **SubQ pricing caveat.** Savant is a preview. subq.ai/pricing lists $0.10 input / $0.01 cached / $0.50 output per 1M with
   "Free until December 13", and docs.subq.ai still listed every rate as "Free" on Dec 13. The Dec 12 runs cost $0. Every SubQ
   dollar figure here is what those runs would cost at the posted list price.
@@ -61,6 +68,9 @@ Per-task, per-cell costs for every model are in `runs/2026-12-12/cost/cells.json
   than full context at the same Savant quality.
 - You need a provider other than SubQ: RAG is the only way in, and 512k is where quality holds up.
 - Cheapest of all is RAG on the low tier. In the live runs, GPT-6 Luna with planned 512k retrieval scored 84% (Savant: 88% on
+  the same cells) at $0.14 a question cold. It is the only tested option that comes near full-context quality for less than
+  SubQ full context at list price. It still costs about twice SubQ's own A1 512k. GPT-6.2 Sol at A1 512k beat full context on
+  quality (97%) but costs about 8x as much.
   the same cells) at $0.14 a question. That is near Savant's full-context quality for about a third of its list price.
 
 ## Scenario details (all COMPUTED unless labeled)
@@ -174,17 +184,38 @@ xAI Grok 4.7 (32k and 128k) and Grok 4.3 (512k, because Grok 4.7's 500k window c
 | gpt-6-luna | H 512k | 4 (c3, inv, s1, s2) | $0.146 | 64% | 84% |
 | gpt-6.2-sol | A1 128k | 4 (c3, inv, s1, s2) | $0.528 | 64% | 74% |
 | gpt-6.2-sol | A1 32k | 4 (c3, inv, s1, s2) | $0.265 | 52% | 54% |
+| gpt-6.2-sol | A1 512k | 4 (c3, inv, s1, s2) | $2.936 | 97% | 86% |
 | gpt-6.2-sol | H 128k | 4 (c3, inv, s1, s2) | $0.568 | 68% | 52% |
 | gpt-6.2-sol | H 32k | 4 (c3, inv, s1, s2) | $0.317 | 49% | 47% |
 | grok-4.3 | A1 512k | 4 (c3, inv, s1, s2) | $1.229 | 27% | 86% |
 | grok-4.3 | H 512k | 4 (c3, inv, s1, s2) | $0.922 | 32% | 84% |
+| grok-4.7 | A1 128k | 4 (c3, inv, s1, s2) | $0.775 | 81% | 74% |
 | grok-4.7 | A1 32k | 4 (c3, inv, s1, s2) | $0.611 | 58% | 54% |
+| grok-4.7 | H 128k | 4 (c3, inv, s1, s2) | $0.706 | 50% | 52% |
 | grok-4.7 | H 32k | 4 (c3, inv, s1, s2) | $0.532 | 40% | 47% |
 
-**Status at commit time (about 07:50 MT):** GPT-6.2 Sol's A1 512k cells and Grok 4.7's 128k cells were still running under
-the $24 cap; they are not in this table yet. Spend at commit: OpenAI $8.49 list (Luna $1.52 + Sol $6.97); xAI $13.40
-billed (Grok 4.3 $8.83 + Grok 4.7 $4.57). One Grok 4.3 call (inventory H 512k) streamed for 824 s and ended with no content
-and no usage block. It is counted as a 0 score; whether it was billed is unknown.
+Scores are the mean of score/key size over the tests in the row. For the checker, a `*` in [cost-live.md](cost-live.md) means
+the generated checker crashed on some inputs; no repair call was made for other providers.
+
+**Final spend (MEASURED, including the repeat calls used as cache probes):** OpenAI $20.79 at list price (GPT-6 Luna $1.52 +
+GPT-6.2 Sol $19.27). xAI $19.76 billed (Grok 4.3 $8.83 + Grok 4.7 $10.93). Both are under the $25 per-provider cap. The
+four one-line smoke tests are not in these totals (well under $0.01). The harness's four stopped in-flight calls from the
+first launch may also have been billed; that is not visible here.
+
+**Grok 4.3 inventory H 512k:** the answer arrived (293 KB) but was cut off mid-string, so the JSON does not parse. The API
+returned no usage block and no finish reason. It is counted as a 0, and whether xAI billed it is unknown. Even with a
+perfect inventory score this cell could only lift Grok 4.3 H 512k from 32% to about 57%, still far below Savant's 84%.
+
+**Per-cell scores for the groups that finished last:**
+
+| Model | Cell | Inventory (of 22) | S1 (of 8) | S2 (of 5) | Checker c3 (of 19) | Avg $ per question |
+|---|---|---|---|---|---|---|
+| GPT-6.2 Sol | A1 512k | 22 | 8 | 5 | 17.0 | $2.936 |
+| SubQ Savant | A1 512k | 21 | 7 | 4 | 15.5 | $0.075 (list) |
+| Grok 4.7 | H 128k | 5 | 7 | 2 | 11.5 | $0.706 |
+| SubQ Savant | H 128k | 6 | 7 | 2 | failed (stream dropped) | $0.034 (list) |
+| Grok 4.7 | A1 128k | 17 | 8 | 4 | 13.0 | $0.775 |
+| SubQ Savant | A1 128k | 17 | 7 | 4 | 10.0 | $0.040 (list) |
 
 **Caching, MEASURED.** The same request sent again a few minutes later:
 
@@ -192,21 +223,23 @@ and no usage block. It is counted as a 0 score; whether it was billed is unknown
 |---|---|---|---|---|
 | GPT-6 Luna | inventory A1 512k | 477,085 of 477,088 | $0.136 | $0.025 |
 | GPT-6.2 Sol | inventory A1 128k | 120,336 of 120,339 | $0.576 | $0.252 (output-dominated) |
+| GPT-6.2 Sol | inventory A1 512k | 477,085 of 477,088 | $2.827 | $0.562 |
 | Grok 4.3 | inventory A1 512k | 470,016 of 470,085 (~10 min after the first call) | $1.198 | $0.223 |
+| Grok 4.7 | inventory A1 128k | 115,840 of 122,979 (~9 min after the first call) | $0.563 | $0.434 |
 
 OpenAI reported `cache_write_tokens` equal to the prompt on every cold call, so the 1.25x write charge is real and automatic.
 Two Luna cells (S1 and S2 at 32k) show cache hits on their first logged call. An earlier, stopped launch of the harness had
-already sent the same prompts.
+already sent the same prompts. Grok's first calls show a small fixed cached prefix (128 or 1,152 tokens), probably xAI's
+own system prompt.
 
 **What the live runs say about "can a cheaper model do as well with RAG?"**
-- **GPT-6 Luna: yes, nearly.** With planned retrieval (A1) it scored within a few points of Savant at every budget. At A1
-  512k it hit 84% vs. Savant's 88% on the same cells, for $0.14 a question cold ($0.025 with a warm cache). Savant's full
-  context scored 85% at $0.38 list. Without planning (H) Luna fell further behind.
-- **GPT-6.2 Sol:** close to Savant at 32k and 128k, at 10–20x the price.
+- **GPT-6 Luna: nearly, and cheaper than SubQ full context but not cheaper than SubQ RAG.** With planned retrieval (A1) it
+  scored within a few points of Savant at every budget. Without planning (H) it fell further behind.
+- **GPT-6.2 Sol at A1 512k: better quality than Savant full context (97% vs. 85%), at about 8x the cost.** At 32k and 128k it
+  was close to Savant at 10–20x the price.
+- **Grok 4.7 at 32k and 128k:** at or somewhat above Savant's level on the same cells, at $0.53–$0.78 a question.
 - **Grok 4.3 at 512k: no.** It averaged 27–32%. It wrote very short answers (2–8k output tokens vs. Savant's 20–90k), and its
   generated checkers ran but flagged nothing (0 of 19).
-- **Grok 4.7 at 32k:** about Savant's level (58% vs. 54% for A1), at about $0.61 a question.
-
 
 ## Reproduce
 

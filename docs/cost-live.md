@@ -60,6 +60,18 @@ Same retrieved-excerpt prompts as SubQ Savant's Dec 12 retrieval cells, sent on 
 | grok-4.7 | c3 A1 32k | 10.5 | 7.5 | 35,348 | 1,152 | 155,117 | 983.9 | $1.000 | $1.000 |
 | gpt-6.2-sol | c3 H 128k | 12 | pending | 123,186 | 0 | 43,549 | 481.0 | $0.744 |  |
 | grok-4.7 | c3 H 32k | 11 | 8 | 35,126 | 33,920 | 153,675 | 1220.4 | $0.941 | $0.941 |
+| gpt-6.2-sol | s2 A1 512k | 5/5 | 4/5 | 498,653 | 0 | 20,915 | 237.3 | $2.807 |  |
+| gpt-6.2-sol | s1 A1 512k | 8/8 | 7/8 | 498,427 | 0 | 23,978 | 266.4 | $2.852 |  |
+| gpt-6.2-sol | inv A1 512k | 22/22 | 21/22 | 477,088 | 0 | 29,418 | 326.4 | $2.827 |  |
+| grok-4.7 | inv A1 128k | 17/22 | 17/22 | 122,979 | 1,152 | 53,176 | 383.3 | $0.563 | $0.563 |
+| grok-4.7 | s2 A1 128k | 4/5 | 4/5 | 146,029 | 1,152 | 54,455 | 390.8 | $0.617 | $0.617 |
+| grok-4.7 | inv H 128k | 5/22 | 6/22 | 123,407 | 1,152 | 56,431 | 412.4 | $0.584 | $0.584 |
+| grok-4.7 | s2 H 128k | 2/5 | 2/5 | 146,337 | 9,344 | 60,106 | 433.3 | $0.639 | $0.639 |
+| grok-4.7 | s1 H 128k | 7/8 | 7/8 | 146,217 | 1,152 | 69,871 | 504.0 | $0.710 | $0.710 |
+| grok-4.7 | s1 A1 128k | 8/8 | 7/8 | 146,115 | 1,152 | 85,406 | 608.1 | $0.803 | $0.803 |
+| gpt-6.2-sol | c3 A1 512k | 17 | 15.5 | 479,981 | 0 | 57,187 | 632.6 | $3.258 |  |
+| grok-4.7 | c3 H 128k | 11.5 | pending | 126,464 | 1,152 | 106,458 | 652.3 | $0.890 | $0.890 |
+| grok-4.7 | c3 A1 128k | 13 | 10 | 126,462 | 1,152 | 144,047 | 959.8 | $1.115 | $1.115 |
 
 ## Cache probes (MEASURED): the same request sent again right after the original
 
@@ -68,6 +80,8 @@ Same retrieved-excerpt prompts as SubQ Savant's Dec 12 retrieval cells, sent on 
 | gpt-6-luna | inv-A1-512k | 0 / 477,088 | 477,085 / 477,088 | 0 | $0.136 | $0.025 | 130.1 / 111.8 |
 | grok-4.3 | inv-A1-512k | 128 / 470,085 | 470,016 / 470,085 | 0 | $1.198 | $0.223 | 74.3 / 99.0 |
 | gpt-6.2-sol | inv-A1-128k | 0 / 120,339 | 120,336 / 120,339 | 0 | $0.576 | $0.252 | 304.1 / 265.9 |
+| gpt-6.2-sol | inv-A1-512k | 0 / 477,088 | 477,085 / 477,088 | 0 | $2.827 | $0.562 | 326.4 / 344.6 |
+| grok-4.7 | inv-A1-128k | 1,152 / 122,979 | 115,840 / 122,979 | 0 | $0.563 | $0.434 | 383.3 / 488.7 |
 
 ## Spend (MEASURED)
 
@@ -75,7 +89,10 @@ Same retrieved-excerpt prompts as SubQ Savant's Dec 12 retrieval cells, sent on 
 |---|---|---|---|
 | gpt-6-luna | 25 | $1.52 |  |
 | grok-4.3 | 9 | $8.83 | $8.83 |
-| gpt-6.2-sol | 17 | $6.97 |  |
-| grok-4.7 | 8 | $4.57 | $4.57 |
+| gpt-6.2-sol | 22 | $19.27 |  |
+| grok-4.7 | 17 | $10.93 | $10.93 |
 
 Failed calls: 0
+
+Note on grok-4.3 retr-inv-H-512k: the answer (293 KB) was cut off mid-string, so the JSON does not parse. The API returned no
+usage block or finish reason, so tokens and cost are unknown (shown as $0.00). It is counted as a 0 in the summary.

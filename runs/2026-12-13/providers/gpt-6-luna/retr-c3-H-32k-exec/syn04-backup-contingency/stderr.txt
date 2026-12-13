@@ -1,12 +1,12 @@
 Traceback (most recent call last):
-  File "/tmp/chk-cohg5to3/checker.py", line 1354, in <module>
+  File "/tmp/chk-egh2zvwn/checker.py", line 1354, in <module>
     raise SystemExit(main())
                      ~~~~^^
-  File "/tmp/chk-cohg5to3/checker.py", line 1348, in main
+  File "/tmp/chk-egh2zvwn/checker.py", line 1348, in main
     result = build_output(text)
-  File "/tmp/chk-cohg5to3/checker.py", line 1315, in build_output
+  File "/tmp/chk-egh2zvwn/checker.py", line 1315, in build_output
     applicable = build_applicable_rules(types, text)
-  File "/tmp/chk-cohg5to3/checker.py", line 957, in build_applicable_rules
+  File "/tmp/chk-egh2zvwn/checker.py", line 957, in build_applicable_rules
     add_applicable_rule(
     ~~~~~~~~~~~~~~~~~~~^
         rules,

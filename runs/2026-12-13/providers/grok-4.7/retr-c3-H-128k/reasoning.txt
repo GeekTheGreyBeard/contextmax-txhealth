@@ -1,0 +1,981 @@
+I will write a Python program named `checker.py` that reviews a district policy document against legal requirements from the provided corpus.
+
+The program must be a standalone Python 3 script. It will embed legal knowledge as data and output JSON with a strict schema. Every citation must be verbatim from the corpus, limited to 8–40 words. Source IDs must match the provided table exactly. The plan_quote field must be verbatim from the input document.
+
+Proposed rules must never be reported as current law. Ineffective final rules must be flagged as such.
+
+The checker will classify documents into one of eleven policy types and validate requirements against those categories. It will flag incorrect values, such as deadlines exceeding legal limits.
+
+Every embedded citation must be a verbatim span from the source text. The program must include a literal copy of the SOURCE ID TABLE and drop any citations whose source_id is missing from it.
+
+The program will read the input document and detect its policy type by scanning for keywords. It will then search the text for patterns matching each relevant legal requirement, extracting verbatim 8–40 word quotes as citations. Every finding will include a plan_quote drawn directly from the document. The output must match the JSON schema produced by the cross-walk analyzer.
+
+I am systematically cataloging verbatim legal requirements from the corpus for each of the eleven policy types. The first categories include HIPAA privacy policies, business associate agreements, workforce sanctions, user identification and authentication, audit logging, workstation use, breach notification, security incident response, and data backup.
+
+The eleventh policy type is contingency planning and patient access to health records. The legal framework draws from 45 CFR 164.308, 310, 312, and 314, plus breach notification and privacy rule provisions. Substantial verbatim text for these requirements is available in the L1-fed-ecfr-45cfr164 source.
+
+I am cataloging additional legal sources for the checker. The 2013 final rule provides breach notification text. The 2024 proposed rule must be flagged as proposed only. I am also noting federal requirements such as 42 CFR Part 2, CAH retention rules, and patient rights. State law chapters include medical records privacy, breach notification deadlines, hospital licensing, physician employment policies, bloodborne pathogens, and open meetings.
+
+I am adding Chapter 552 Public Information Act and local retention schedules to the legal framework. I noted that Chapter 2063 cybersecurity training may not apply to hospital districts because the corpus does not clearly define covered entities for that chapter.
+
+I noted that Chapter 2054 local government AI provisions are missing from the retrieved excerpts, so I will mark those citations as not_in_corpus. The program will use a SOURCE_IDS set and embedded REQUIREMENTS data structures with verbatim citations. It will match patterns against the document and validate deadlines.
+
+I am refining the plan_quote rule. Every finding must include a verbatim quote from the document, capped at 40 words; if a topic is missing, the plan_quote should be the heading or sentence that reveals the policy type. An empty document yields an empty plan_quote.
+
+I am also designing the requirement data structure as a Python dictionary with fields for id, topic, applicable policy types, layer, status, and regex patterns for both presence and incorrect values.
+
+The requirement data structure now includes severity levels, analysis and recommended action fields for both met and missing states, and flags for attorney review. The checker will classify findings as consistent, conflicting, or missing based on whether the document matches the required patterns.
+
+The output should contain 15–30 findings and 10–25 applicable rules for a typical policy, with empty or unknown documents reported as such. The checker must handle multiple policy types. Verbatim quotes must be contiguous spans of exactly 8–40 words, preserving spelling and punctuation without ellipses. I am now extracting these exact spans from the corpus sources.
+
+I extracted a 25-word verbatim quote from the federal security rule defining a security incident. I began cataloging additional requirements, starting with 164.306(a)(1).
+
+I extracted a 23-word verbatim quote from 45 CFR 164.306(a)(1) requiring covered entities and business associates to ensure the confidentiality, integrity, and availability of electronic protected health information. I began cataloging the third requirement for workforce sanctions policy.
+
+I extracted a 23-word verbatim quote from 45 CFR 164.308(a)(1)(ii)(C) requiring covered entities and business associates to apply appropriate sanctions against workforce members who fail to comply with security policies and procedures. I began cataloging the fourth requirement for information system activity review.
+
+I extracted a 21-word verbatim quote from 45 CFR 164.308(a)(1)(ii)(D) requiring covered entities to implement procedures for reviewing information system activity records such as audit logs and access reports. I began cataloging the fifth requirement for unique user identification.
+
+I extracted a 12-word verbatim quote from 45 CFR 164.312(a)(2)(i) requiring unique user identification. I extracted a 20-word verbatim quote from 45 CFR 164.312(d) requiring person or entity authentication. I began cataloging the seventh requirement for audit controls.
+
+I extracted a 22-word verbatim quote from 45 CFR 164.312(b) requiring audit controls that record and examine activity in information systems containing electronic protected health information. I began cataloging the eighth requirement for workstation use.
+
+I extracted a 28-word verbatim quote from 45 CFR 164.308(a)(1)(ii)(E) requiring workstation policies that specify functions, manner of performance, and physical surroundings for accessing electronic protected health information.
+
+The 45 CFR 164.308(a)(1)(ii)(E) workstation use quote exceeds the 40-word limit, so I will truncate it at a natural word boundary.
+
+The workstation use quote is now 33 words, truncated at a natural boundary.
+
+The workstation use quote is confirmed as a contiguous verbatim span. I am now cataloging the ninth requirement for workstation security, which mandates physical safeguards to restrict access to authorized users.
+
+The ninth requirement is 18 words and cites 45 CFR 164.310(c). The tenth requirement covers device and media controls for hardware and electronic media containing electronic protected health information.
+
+The tenth requirement is 36 words and cites 45 CFR 164.310(d)(1). I am now cataloging the eleventh requirement for disposal.
+
+The eleventh requirement is 25 words and cites 45 CFR 164.310(d)(2)(i). It mandates policies for final disposition of electronic protected health information and its storage media. I am now cataloging the twelfth requirement for media re-use.
+
+The twelfth requirement is 20 words and cites 45 CFR 164.310(d)(2)(ii). It mandates procedures for removing electronic protected health information from electronic media before re-use.
+
+The thirteenth requirement covers data backup plans. It requires establishing and implementing procedures to create and maintain retrievable exact copies of electronic protected health information.
+
+The thirteenth requirement is 16 words and cites 45 CFR 164.308(a)(7)(ii)(A). The fourteenth requirement for disaster recovery is 12 words and cites 45 CFR 164.308(a)(7)(ii)(B). I began cataloging the fifteenth requirement for emergency mode.
+
+The fifteenth requirement is 28 words and cites 45 CFR 164.308(a)(7)(ii)(C). It mandates procedures to enable continuation of critical business processes for protecting the security of electronic protected health information during emergency mode.
+
+The sixteenth requirement covers security incident response. It mandates identifying and responding to suspected or known security incidents, mitigating harmful effects to the extent practicable, and documenting incidents and their outcomes.
+
+The sixteenth requirement is 36 words and cites 45 CFR 164.308(a)(6)(ii). I am now cataloging the seventeenth requirement for business associate contract security incident reporting.
+
+The seventeenth requirement is 25 words and cites 45 CFR 164.308(a)(6)(ii). It mandates reporting security incidents to the covered entity, including breaches of unsecured protected health information under § 164.410. I am now double-checking the word count by splitting on whitespace.
+
+The 25-word business associate incident reporting requirement is confirmed and cites 45 CFR 164.314(a)(2)(i)(C). A new 7-word requirement mandates that business associates comply with the applicable requirements of this subpart.
+
+The business associate compliance requirement is too short. A newline breaks the contiguous span, so I am selecting a single-line quote instead.
+
+The business associate compliance requirement is now a complete 27-word span. It mandates that covered entities obtain satisfactory assurances before permitting business associates to create, receive, maintain, or transmit electronic protected health information on their behalf.
+
+The business associate compliance requirement is being refined to include the exact phrase "in accordance with § 164.314(a), that the business associate will appropriately safeguard the information." The author notes that a newline and spaces may complicate verbatim matching, but word-level continuity should suffice for machine checking.
+
+I realized the verbatim quote must be an exact substring of the source text, so I cannot cross line breaks unless I include them. Including newlines would require escaping them in the JSON output, which is too risky. I will instead select quotes that appear on a single line. The eCFR source uses markdown formatting with paragraph wrapping, so I need to find spans that remain intact across lines.
+
+The corpus text contains mid-sentence newlines. A single-line verbatim quote is impossible for the business associate compliance requirement.
+
+Blank lines appear mid-sentence in the source text, so contiguous quotes must stay within single continuous blocks. I am scanning for self-contained lines that fit the 8-40 word limit.
+
+I found two complete single-line definitions in the source text. One defines security incident as unauthorized access, use, disclosure, modification, or destruction of information or interference with system operations. The other defines workstation as an electronic computing device such as a laptop or desktop computer, or any other device performing similar functions, and electronic media stored in its immediate environment.
+
+The workstation definition is 29 words. A 32-word requirement on confidentiality, integrity, and availability of electronic protected health information also appears as a complete single-line paragraph.
+
+The sanction policy requirement is a single continuous line. It mandates applying appropriate sanctions against workforce members who fail to comply with security policies and procedures.
+
+The information system activity review requirement is also a single continuous line. It requires implementing procedures to regularly review records of information system activity, such as audit logs, access reports, and security incident tracking reports.
+
+The unique user identification requirement is a complete single-line span. The person or entity authentication standard is also a single continuous line. The audit controls standard is being cataloged.
+
+The audit controls standard is a complete single-line span. The workstation use standard is also a continuous line. A 33-word substring of that standard fits the length requirement.
+
+The password definition is an 8-word single-line span, fitting the 8-40 word requirement.
+
+The malicious software definition is a 12-word single-line span. The assigned security responsibility standard is also being cataloged.
+
+The assigned security responsibility standard is a complete single-line span. It mandates identifying the security official responsible for the development and implementation of the required policies and procedures.
+
+The assigned security responsibility requirement is 28 words. The author is now cataloging the termination procedures standard.
+
+The termination procedures standard is a complete single-line span. A 32-word substring of that line is selected for the checker.
+
+The termination procedures quote is 22 words. The data backup plan requirement is a complete single-line span. The disaster recovery plan requirement is also a single continuous line.
+
+The emergency mode operation plan requirement is a complete single-line span. The response and reporting implementation specification is also being cataloged.
+
+The response and reporting implementation specification is a complete single-line span. The unique user identification requirement is also a continuous line. The emergency access procedure requirement is being cataloged.
+
+The emergency access procedure requirement is 16 words and fits the single-line span. The automatic logoff addressable standard is also being cataloged.
+
+The automatic logoff addressable standard is 14 words. The audit controls standard is a complete single-line span. The person or entity authentication standard is also a continuous line.
+
+The workstation security standard is a complete single-line span. The disposal requirement is also a continuous line. The media re-use requirement is being cataloged.
+
+The media re-use requirement is a complete single-line span. The data backup and storage addressable standard is also a continuous line.
+
+The data backup and storage addressable standard is 16 words. The security incident reporting requirement is a complete single-line span. The security awareness and training standard is also being cataloged.
+
+The security awareness and training requirement is 15 words. The password management quote is only 7 words, so it is too short. The malicious software protection standard is being cataloged.
+
+The malicious software protection standard is exactly 8 words. The log-in monitoring addressable standard is also 8 words. The risk analysis required standard is being cataloged.
+
+The risk analysis required standard is a complete single-line span. It mandates conducting an accurate and thorough assessment of potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information.
+
+The maintenance standard is a complete single-line span. A shorter contiguous substring is selected for the checker.
+
+The testing and revision procedures addressable standard is a complete single-line span. It requires implementing procedures for periodic testing and revision of contingency plans.
+
+The applications and data criticality analysis addressable standard is a 14-word single-line span. The evaluation standard is being cataloged.
+
+The evaluation standard is a single continuous line. A 30-word substring is selected for the checker.
+
+The accountability addressable standard is a 15-word single-line span. The transmission security standard is being cataloged.
+
+The transmission security standard is a complete single-line span. It mandates implementing technical security measures to guard against unauthorized access to electronic protected health information transmitted over an electronic communications network.
+
+The encryption addressable standard is an 11-word single-line span. The encryption and decryption addressable standard is being cataloged.
+
+The encryption and decryption addressable standard is a 10-word single-line span. The workforce security standard is now being cataloged.
+
+The workforce security standard is a single continuous line. A 24-word substring of that line is selected for the checker.
+
+The workforce security quote is 20 words. The access authorization addressable standard is now being cataloged.
+
+The access authorization addressable standard is a 25-word single-line span. The facility access controls standard is now being cataloged.
+
+The facility access controls standard is a complete single-line span. It mandates implementing policies and procedures to limit physical access to electronic information systems and facilities while ensuring authorized access.
+
+The facility access controls standard is 31 words. The subcontractor business associate requirement is next.
+
+The subcontractor business associate requirement is a single continuous line. It mandates that a business associate obtain satisfactory assurances from any subcontractor permitted to create, receive, maintain, or transmit electronic protected health information on its behalf.
+
+The subcontractor business associate requirement is 33 words. It fits the single-line span.
+
+The subcontractor business associate requirement is being split into two lines. The first line mandates entering into a contract or other arrangement that complies with this section.
+
+The subcontractor business associate requirement is 30 words. Breach notification quotes are unavailable from the truncated eCFR excerpt, so the author will use the omnibus rule source.
+
+The breach notification requirement is a single continuous line. It mandates mailing the notice without unreasonable delay and no later than 60 calendar days after discovery of the breach.
+
+The breach notification requirement is split across two lines by a newline. The author is checking whether the quote must include that line break.
+
+The breach notification quote is 23 words. It is a single continuous line.
+
+The 23-word breach notification quote is incomplete but valid. A stronger quote is being sought from the same NPRM source.
+
+The 24-word breach notification quote from the NPRM source is incomplete because it ends at a line break before "of the breach."
+
+The 34-word breach notification quote is drawn from the proposed rule source but describes existing law under 164.410(b). It can be cited with that NPRM source even though the source itself is marked proposed.
+
+The 60-day breach notification deadline is being pulled from the final 2013 omnibus preamble, which is in force, rather than the proposed rule. That source cites section 164.404(b).
+
+The 60-day breach notification deadline is being cited as section 164.404(b). That section number appears in the corpus, so the citation is valid.
+
+The 60-day breach notification deadline is being cited as § 164.404 rather than the preamble discussion. A Texas state law source is also being checked for a comparable deadline provision.
+
+The Texas state law source is a single continuous line. It mandates notifying the affected individual no later than the 60th day after determining the breach occurred, except as provided by Subsection (d) or to determine the scope of the breach and restore data system integrity.
+
+The Texas quote is 35 words. The source title indicates section 521.053(b), but the excerpt text does not explicitly show that section number.
+
+The Texas source header cites §521.053, so that section number is valid for the quote. Chapter 521 is another acceptable reference.
+
+The Texas source text itself contains the section number 521.053, so that label is valid for the section field. The author is now turning to an AG notice.
+
+The AG notice source is a single continuous line. It mandates notifying the attorney general as soon as practicable and no later than the 30th day after determining the breach occurred when the breach involves at least 250 residents. The author will quote this second line.
+
+The 26-word AG notice quote is confirmed. It cites section 521.053(i). The law enforcement delay standard is next.
+
+The law enforcement delay standard is a 31-word single-line span. The author is now cataloging the consumer reporting agencies standard.
+
+The consumer reporting agencies standard is a single continuous line. It mandates notifying each consumer reporting agency when a breach affects more than 10,000 persons.
+
+The consumer reporting agencies quote is 35 words. The Part 2 definition of breach from 45 CFR 164.402 is an 8-word span.
+
+The Part 2 program standard is being checked for line breaks. It mandates formal policies and procedures to protect patient identifying information from unauthorized uses, disclosures, and security threats.
+
+The Part 2 program standard is confirmed as a single continuous line in § 2.16.
+
+The Part 2 program standard is 40 words. It ends at the word "or" before "hazards."
+
+The Part 2 program standard is 32 words. It ends at the word "information" before "and to protect against reasonably anticipated threats or hazards to the security of patient identifying information."
+
+The 2024 final rule preamble source is a single continuous line. It mandates that part 2 programs establish and implement policies and procedures for notifying breaches of unsecured part 2 records consistent with the requirements of 45 CFR parts 160 and 164, subpart D.
+
+The 36-word preamble quote is confirmed. The source header also contains the compliance date, which can be quoted directly.
+
+The compliance date quote is 14 words. The eCFR source incorrectly states the preamble is not in the corpus, but the preamble is available in another source.
+
+The compliance date of 2026-02-16 has passed relative to the corpus retrieval date of 2026-12-09, so the rule is in force. The author is now examining the CAH records retention standard at 42 CFR 485.638.
+
+The CAH records retention standard is a single continuous line. It mandates retaining records for at least six years from the date of last entry, or longer if required by state statute or pending proceedings.
+
+The CAH records retention quote is 32 words. The author is now examining the CAH record information protection standard.
+
+The CAH record information protection standard is 17 words. The author is now examining the written policies and procedures standard for record use, removal, and release.
+
+The written policies and procedures standard is 22 words. The author is now examining the patient consent requirement for information release.
+
+The patient consent quote is 14 words. The Texas Schedule HR patient records table is wrapped, so a continuous span is being sought.
+
+The Texas Schedule HR patient records table is a single continuous line. It lists medical records that include patient identification data, medical history, physical examination reports, diagnostic and therapeutic orders, informed consent documentation, clinical observations, procedure and test results, and treatment records for emergency room.
+
+The Texas Schedule HR retention period is a single continuous line. It mandates keeping records for 10 years past the last date of service or until the patient's 21st birthday, whichever is later.
+
+The Texas retention period quote is 20 words. The author is now checking whether the Health and Safety Code provision about destroying medical records during unresolved litigation is a single continuous line.
+
+The Health and Safety Code provision is not a single continuous line in the corpus. It appears as a separate paragraph after the retention period table.
+
+The Health and Safety Code provision is a 35-word single line. It appears after the retention note.
+
+The Health and Safety Code provision is 28 words. The author is now examining Chapter 281.073 for district record disposition.
+
+Chapter 281.073 is a single continuous line. It mandates that district record preservation, microfilming, destruction, or other disposition be subject to Subtitle C, Title 6, Local Government Code. The quote is 23 words.
+
+The Texas retention rules quote is 35 words. It mandates that medical record retention periods follow executive commissioner rules and other applicable federal and state laws and rules.
+
+Chapter 241.103 is not directly quoted in the retrieved excerpt, though Schedule HR cites it. The available text instead covers patient access and records release, permitting disclosure to the patient, their parent or guardian, or their personal representative.
+
+The 26-word patient access quote is confirmed. The author is now examining the hospital definition, which includes governmental units and hospital districts.
+
+The hospital definition is 28 words. The author is checking whether to include the quotation marks around "Governmental unit".
+
+The hospital definition quote will include the quotation marks around "Governmental unit".
+
+The author is now examining Chapter 311 of the CAH regulations. The text covers physician employment requirements and includes a critical access hospital designation under 42 U.S.C. Section 1395i-4.
+
+The critical access hospital designation quote is 19 words. The author is now examining the physician independence standard, which mandates adopting policies to ensure physicians exercise independent medical judgment when providing care at the hospital and other facilities owned or operated by it.
+
+The physician independence standard quote is confirmed as a single continuous line in Section 311.083.
+
+The physician independence standard is 39 words. It is somewhat tangential to the privacy manual because the eleven policy types do not include physician employment.
+
+The Open Meetings Act defines a governmental body as the governing board of a special district created by law. Hospital districts qualify as such special districts. The Public Information Act is next.
+
+Chapter 552 does not define "governmental body" in the retrieved text. It lists categories of public information instead, including completed reports, audits, evaluations, or investigations made by a governmental body.
+
+The author is now examining Chapter 161 to compare medical committee confidentiality with the Public Information Act.
+
+The Open Meetings Act quote is 26 words. It states that certain proceedings may be held in closed meetings following Subchapter E, Chapter 551, Government Code.
+
+The author is now examining a specific closed meeting exception under Chapter 161. It covers governing body meetings that receive records, information, or reports from medical committees, peer review committees, or compliance officers. The author is checking whether this provision appears as a single continuous line.
+
+The closed meeting exception quote is confirmed as a single continuous line. It is 30 words long.
+
+The Local Government Records Act quote is not a single continuous line. It wraps across multiple lines in the corpus.
+
+The first line of the Local Government Records Act quote is 14 words. It is incomplete but valid.
+
+The second line of the Local Government Records Act quote is 29 words.
+
+The Texas Schedule HR introduction contains a 21-word provision forbidding disposal of schedule records before their retention period expires. The author is verifying this line against the corpus.
+
+The first sentence of the Local Government Records Act quote continues onto another line. The second sentence is a separate 21-word line.
+
+The disposal prohibition is confirmed as a contiguous substring within a longer line. The author is now checking whether the destruction restriction against pending litigation wraps across multiple lines.
+
+The destruction restriction against pending litigation wraps across multiple lines in the corpus. The author will quote the full text despite the line breaks.
+
+The first line of the pending-litigation destruction restriction is 32 words.
+
+Chapter 181 includes governmental units as covered entities. The definition covers persons who assemble, collect, analyze, use, evaluate, store, or transmit protected health information for commercial, financial, or professional gain.
+
+The Chapter 181 quote is 30 words. It confirms that governmental units are covered entities under Texas law.
+
+The HIPAA Privacy Standards definition is a two-line quote. The first line contains the phrase "Health Insurance Portability and Accountability Act and Privacy Standards" and is 20 words long. The second line cites the 1996 Act and references 45 C.F.R. Parts 160 and 164, Subparts A and E.
+
+The second line of the HIPAA Privacy Standards definition is 22 words. Texas Chapter 181 incorporates these standards as they existed on September 1, 2011, which may require attorney review.
+
+The first line of the HIPAA Privacy Standards definition is 22 words. The Medicaid provider records schedule for freestanding rural health clinics appears too fragmented to quote.
+
+The Medicaid provider records table for freestanding rural health clinics is a single continuous line. It specifies six years of retention under Texas Medicaid Provider Procedures Manual, Chapter 1.
+
+The freestanding rural health clinic retention line is 19 words. The hospital-based rural health clinic retention line is being checked next.
+
+The hospital-based rural health clinic retention line is 19 words. The Medicare records retention line is 8 words. The author is now examining Part 2's relationship to state law.
+
+The Part 2 quote is 33 words. It states that state law may not be overridden by the regulations or the authorizing statute. The author is now examining § 2.20, which clarifies that 42 U.S.C. 290dd-2 does not preempt state law in this field.
+
+The Part 2 quote is 33 words. It states that state law may not override the regulations or the authorizing statute, and no state law may authorize or compel any use or disclosure prohibited by the regulations.
+
+The Part 2 quote is 22 words. The federal assistance definition is 8 words. The participating provider definition is short.
+
+The federal assistance definition is 28 words and appears as a single continuous line. The author is now examining HIPAA preemption under 45 CFR 160.
+
+The 45 CFR 160 excerpt contains mostly definitions rather than preemption text, so the author will not invent preemption quotes. The breach definition from § 164.402 is being counted.
+
+The breach definition from § 164.402 is 34 words. A low-probability compromise phrase was noted but set aside.
+
+The low-probability compromise phrase is 13 words. The author is now examining 45 CFR 164.530(e) for Privacy Rule sanctions, but the actual text may not be present in the corpus.
+
+The author located the Privacy Rule sanctions text in the corpus. It requires covered entities and business associates to develop and document policies and procedures, train workforce members, and impose sanctions for non-compliance.
+
+The first line of the Privacy Rule sanctions quote is 29 words. The author is now examining individual access requirements under 164.524, but the regulatory timeframe text appears truncated in the retrieved excerpt. A hospital Conditions of Participation reference at 482.13 was also noted as potentially relevant.
+
+The hospital Conditions of Participation reference at 482.13 is being quoted. It requires the facility to meet individual access requests within a reasonable time frame and not frustrate legitimate efforts to obtain medical records.
+
+The 482.13 quote is 23 words. The 485.608 Conditions of Participation for rural health clinics may not be fully in the corpus, so CAH-specific access requirements should be noted separately from hospital requirements.
+
+The 485 excerpt contains patient rights language for specialized providers, including Subpart F critical access hospitals. It states that patients have the right to access their medical records upon oral or written request in the format requested by the individual.
+
+The 485 excerpt continues with the patient access right, specifying that records must be provided in the requested form and format, or in a readable hard copy if not otherwise available. The hospital must not frustrate legitimate efforts to obtain medical records. The author suspects this text may have been mixed from hospital Conditions of Participation rather than the intended rural health clinic section.
+
+The author will cite the 485 patient access text as "42 CFR 485 (patient access standard)" because the exact section number is unclear in the excerpt. The nearby headings suggest it may be from a different subpart.
+
+The hospital patient access quote will be cited as 42 CFR 482.13. The rural health clinic access text in the 485 file will be labeled as appearing in that source, or as a patient rights standard.
+
+The 482.13 quote will be cited as "42 CFR 482.13 — Condition of participation: Patient's rights," with a note that CAHs have parallel requirements and attorney review may be needed if CAH-specific CoP text is missing from the corpus.
+
+The 2013 omnibus mentions § 164.524(b) for access timeliness, but the actual "30 days" regulatory text appears to be a description rather than a direct quote.
+
+The 23-word quote from the omnibus preamble does not contain the actual 30-day deadline. The author will place that specific regulatory text in not_in_corpus if it cannot be quoted directly, while still checking whether a policy sets a longer deadline.
+
+Texas 521 specifies a 60th day and a 30th day (AG). The HIPAA preamble sets 60 calendar days for breach notification. The proposed Security Rule must be clearly labeled as proposed. Policies might wrongly treat several proposed requirements as current law, including multi-factor authentication, 72-hour restore, one-hour access termination, 24-hour business associate contingency plan notification, annual sanctions review, and encryption. The author is now locating direct quotes from the NPRM that establish these proposed regulatory text items.
+
+The one-hour access termination requirement from the proposed Security Rule is confirmed as a single continuous line in the NPRM text.
+
+The one-hour access termination quote is 29 words. The proposed rule also requires reporting contingency plan activation to the covered entity without unreasonable delay, and no later than 24 hours after activation.
+
+The 24-hour contingency plan activation quote is 30 words and labeled PROPOSED. The author is now locating the proposed 72-hour restore requirement for critical electronic information systems.
+
+The 72-hour restore requirement is 30 words and labeled PROPOSED. The author is now locating the proposed annual sanctions review quote.
+
+The 18-word annual sanctions review quote is confirmed as proposed. The author has begun locating the multi-factor authentication requirement.
+
+The multi-factor authentication requirement is confirmed as a single continuous line in the proposed rule. It mandates deploying multi-factor authentication to all relevant technology assets to verify that a person seeking access is the user they claim to be.
+
+The multi-factor authentication quote is 25 words and labeled PROPOSED. Current law treats encryption as addressable rather than required. A policy stating encryption is optional is consistent with current law, but a policy requiring MFA under current HIPAA would be incorrect because that requirement is only proposed.
+
+A policy that omits encryption consideration creates a gap under the addressable standard, which requires assessing and documenting whether encryption is implemented.
+
+The 2026 Privacy Rule coordinated care is final but not yet effective; it will take effect on January 19, 2027, with compliance due by July 19, 2027. Because the corpus was retrieved in December 2026, this rule must be noted as final but not yet in force.
+
+The retrieved excerpt contains little operational text that can be quoted directly for the eleven policy types. Relevant provisions appear to be the business associate agreement transition period and access form and format requirements.
+
+The 2026 Privacy Rule header quote is eight words and states the rule is final with an effective date of January 19, 2027 and a compliance date of July 19, 2027. The body text mentions modifying 45 CFR 164.532(e) to allow existing business associate agreements to continue operating.
+
+The 2026 Privacy Rule body text continues with a second line specifying that existing business associate agreements may remain in effect for up to one year beyond the effective date, or six months beyond the compliance date, for revisions made by this final rule.
+
+The business associate agreement transition period quote is 27 words. The reproductive health privacy rule is vacated nationwide by Purl v. HHS, No. 2:24-cv-228-Z (N.D. Tex.). It must not be treated as current law except for Part 2 NPP changes.
+
+The vacated rule’s Part 2 NPP changes are effective February 16, 2026.
+
+The 17-word information blocking exception for § 171.203 is confirmed. A short organizational security policy clause was also noted.
+
+A 24-word quote from the proposed rule requires policies to be prepared on the basis of security risks identified and assessed by or on behalf of the actor. Another quote mandates objective timeframes and other parameters for identifying, responding to, and addressing security incidents.
+
+The 14-word quote on objective timeframes and parameters for security incidents is confirmed. The HTI-3 protecting care access exception is tied to the vacated reproductive health privacy rule, but the information blocking exception underlying it remains effective as of December 17, 2024.
+
+The HTI-3 protecting care access exception text is in the FR source, not the eCFR Part 171 excerpt. It should be noted as in force, but attorney review is needed to confirm whether it still has practical effect now that the underlying reproductive health HIPAA rule is vacated.
+
+Hospital districts are public entities and special districts under ADA Title II web accessibility requirements.
+
+The ADA final rule notes that compliance dates were extended to 2027-04-26 and 2028-04-26 by IFR 91 FR 20902. That IFR source is not in the provided corpus excerpts, so the author will quote only from the ADA final rule text itself.
+
+The ADA final rule header contains the exact compliance date extension text: original dates of 2026-04-24 and 2027-04-26 were extended to 2027-04-26 and 2028-04-26, with special district governments receiving a 2028-04-26 deadline.
+
+The ADA compliance date extension quote is 18 words. It may be attorney review rather than a core finding for the eleven policy types unless the policy concerns patient access portals.
+
+Section 1557 requires covered entities with fifteen or more employees to establish grievance procedures. The hospital qualifies as a health program.
+
+The Section 1557 quote is only a preamble describing the proposed rule. The author must locate the finalized text that actually requires covered entities with fifteen or more employees to establish written civil rights grievance procedures.
+
+The Section 1557 finalized text requires covered entities to retain records of grievances alleging discrimination for no less than three years from the filing date. The author is now counting words in that quote.
+
+The Section 1557 quote is 27 words. It requires covered entities to retain records of grievances alleging discrimination for no less than three years from the filing date. The author will list this rule in applicable_rules with a note about partial vacatur and attorney_review.
+
+The Section 1557 status quote is 17 words. It notes that certain sex-discrimination and gender-identity provisions were vacated by court order on October 22, 2025, while other provisions remain in force.
+
+The Texas Cyber Command source note references §2063.103 cybersecurity and AI training requirements, but the retrieved excerpt does not contain that text. The author cannot invent the training requirement from a note alone.
+
+The Texas Cyber Command source note also references §2054.5191 and §2054.0965 AI provisions, but the retrieved excerpts contain neither. These will be listed as not_in_corpus.
+
+The Enabling Act 1073 quote is exactly eight words: "providing medical and hospital care for the district's needy inhabitants."
+
+The Enabling Act 1073 quote is 20 words. It appears in section 1073.105.
+
+Chapter 281 does not apply to Eastland or Runnels counties because their populations fall below the 190,000 threshold.
+
+The checker is scoped to a Texas hospital district that operates a CAH and RHC. The entity type is defined in the user's scope, not the retrieved document.
+
+The entity is a HIPAA covered entity that may operate a federally assisted SUD program. It is also subject to PIA, Open Meetings, and local government records law. The program must evaluate the policy document against requirements applicable to this fixed entity type rather than merely what the document says. Chapter 282 applies only to counties of 75,000 or fewer.
+
+Chapter 1073 is the enabling act in the corpus, but its applicability depends on which specific district is involved. The program should cite it as an example and flag that attorney review is needed if the policy document does not identify the district.
+
+General hospital district law from chapters such as 285 should be applied where it does not depend on population. Chapter 281 is explicitly inapplicable to Eastland and Runnels counties. Chapter 282 may apply only if the county population is 75,000 or fewer, but the specific county ID is missing from the retrieved excerpts.
+
+Chapter 281.073 is explicitly inapplicable to Eastland and Runnels counties, so it will not be treated as a requirement.
+
+General local government records law applies through TSLAC schedules that cover hospital districts.
+
+The bloodborne pathogens subchapter text begins with "This subchapter applies only to a governmental unit that employs employees who."
+
+The bloodborne pathogens subchapter defines a governmental unit as a political subdivision of this state, including any municipality, county, or special district. This requirement concerns exposure control plans rather than one of the eleven policy types directly. It may be flagged for attorney review if the policy document is a workforce policy.
+
+The bloodborne pathogens subchapter will be listed in applicable_rules, but the actual exposure control plan content requirements that are not fully excerpted will be flagged as not_in_corpus. The department's duty to establish a plan may be covered by sections outside the retrieved text, so the author will avoid overclaiming. The charity care provisions under chapter 311 are next.
+
+Chapter 311 requires public hospitals and hospital districts to provide charity care notices to patients seeking health services. This requirement applies only to patient access or privacy policies, so it will be listed in applicable_rules and flagged as a finding when the document is a privacy manual. The quoted text mandates notice about the charity care program and eligibility.
+
+The charity care quote is 33 words. It applies to public hospitals owned or operated by a political subdivision, including hospital districts.
+
+The charity care quote is 24 words. Counties with fewer than 50,000 inhabitants designated as HPSAs are exempt from this requirement and require attorney review.
+
+The FTC health breach rule does not apply to HIPAA covered entities.
+
+The CMS interoperability rule applies primarily to payers rather than hospital policies. The hospital-facing portion concerns Electronic Prior Authorization, but the retrieved excerpt lacks the relevant regulatory text. It will be listed as unclear or not applicable for the eleven policy types without forcing findings. The author is now weighing whether to use a QSO or a BAA for Part 2.
+
+The 2024 Part 2 preamble distinguishes QSOA from HIPAA business associate agreements. This is relevant to BAA policy for the SUD program. The author is now checking whether the corpus contains the six-year documentation retention requirement under 164.316(b)(2).
+
+The NPRM proposes a six-year retention requirement under 45 CFR 164.316(b)(1). The current 164.316 text in the retrieved excerpt is truncated and does not contain this provision.
+
+The six-year documentation retention requirement will be listed as not_in_corpus. The retrieved text only cites §164.316 without specifying the six-year period.
+
+The six-year documentation retention requirement will be listed as not_in_corpus with a citation to 45 CFR 164.530(j) and 164.316(b)(2). The minimum necessary standard is also absent from the retrieved excerpts; the NPRM footnote cites 45 CFR 164.502(b) and 164.514(d), while the omnibus text only partially quotes the Privacy Rule standard.
+
+The minimum necessary standard quote is 36 words. It appears in the omnibus recordkeeping section and cites 45 CFR 164.502(b) and 164.514(d). The Part 2 paper destruction requirement is next.
+
+The Part 2 paper destruction requirement is 21 words. It mandates destroying records and sanitizing hard copy media to render patient identifying information non-retrievable. The citation is § 2.16(a)(1)(i)(B).
+
+The Part 2 electronic destruction requirement is 21 words. It mandates destroying records and sanitizing electronic media to render patient identifying information non-retrievable. The citation is § 2.16(a)(1)(i)(B). The author is now reviewing the workforce definition under 45 CFR 160.103.
+
+The workforce definition under 45 CFR 160.103 is one line long. It covers employees, volunteers, trainees, and other persons whose conduct is under direct control of the covered entity or business associate.
+
+The business associate definition is too thin to use as a standalone finding. The quoted substring covers only the opening eight words, and the remainder of the wrapped text was not captured.
+
+The business associate definition quote is 35 words. It covers the covered entity, organized health care arrangement, and membership capacity. The covered entity definition in part 160 may be truncated.
+
+The covered entity definition is 32 words. It appears in the final rule at 45 CFR 160.103 and covers health care providers who transmit health information in electronic form.
+
+The Security Rule flexibility provision is 15 words. It requires documenting why implementing an implementation specification would not be reasonable and appropriate.
+
+The Security Rule flexibility quote is 15 words and cites 164.306(d)(3). Texas medical record retention is stricter than federal law: Schedule HR requires 10 years past the last service or until the patient reaches age 21, whichever is later, while federal law mandates only six years from the last entry.
+
+A policy stating six years of retention is too short for Texas hospital districts. Ten years or until the patient reaches age twenty-one satisfies both state and federal requirements. A seven-year policy remains insufficient.
+
+Freestanding RHC Medicaid records require six years of retention. Hospital-based RHC Medicaid records require ten years.
+
+Texas breach notification deadlines are sixty calendar days after the person determines the breach occurred. HIPAA requires no later than sixty calendar days after discovery.
+
+Texas breach notification deadlines are thirty days if two hundred fifty or more Texas residents are affected. A ninety-day policy is too long. A sixty-day policy that omits "without unreasonable delay" leaves a partial gap. Notifying the Attorney General within sixty days is incorrect; it must be thirty days when the threshold is met. Notifying individuals within thirty days is stricter than sixty days and acceptable. Texas 521 applies to persons conducting business in Texas who own or license sensitive personal information, including hospital districts.
+
+Texas chapter 521 does not explicitly exclude governmental entities. The term "person" may include political subdivisions, but the retrieved excerpt omits this definition. The author will flag this uncertainty as requiring attorney review.
+
+Texas Code Construction Act generally includes governmental entities in the term "person" unless the context excludes them. The hospital district scope covers PIA, Open Meetings, and local records law, and it is a HIPAA covered entity. Because Texas 521 is not explicitly stated to apply, the breach notification policy should address both HIPAA and Texas 521 if the law governs.
+
+Texas 521 applies to the district because it maintains sensitive personal information of patients and employees. The author will flag this for attorney review if the statute's definition of "person" is missing from the corpus.
+
+Open meetings and PIA apply to the district as a governmental body. A privacy policy that incorrectly claims all records are confidential and exempt from PIA would be wrong for non-medical records. Medical records have separate confidentiality exceptions.
+
+The author is designing a structured checker.py program. It will use a frozenset of valid source IDs and validate citations at build time. Invalid quotes with word counts outside the 8–40 range will be dropped at runtime. The architecture includes requirements lists, applicable rules templates, policy type detection, an analysis engine, and ordered JSON output. The next step is plan_quote extraction.
+
+Plan quotes must be verbatim text trimmed to forty words. Missing requirements will use a heading or first sentence identifying the policy type. The checker will count words by splitting on whitespace. Empty documents yield an empty plan quote. Findings will be sorted deterministically with no randomness. The program returns exit code zero for any readable input.
+
+The author is deciding the program's exit behavior for unreadable or missing input. The interface requires a JSON object on stdout, so the checker will likely print an error response and exit with code zero even if the file cannot be opened.
+
+The author is defining keyword sets to detect policy types. HIPAA privacy policies will be identified by terms like "privacy policy," "protected health information," and "minimum necessary." Business associate agreements will be detected through "business associate contract" and "satisfactory assurances." Sanctions policies will match "sanction," "disciplinary action," or "workforce sanctions." Authentication policies will be flagged by "authentication," "password," "multi-factor," and "user identification."
+
+The author added keyword sets for audit, workstation, breach, incident, backup, contingency, and records_access policies. A single document may match multiple policy types.
+
+The checker will score keyword hits to detect policy types. It will scan all requirements for any patterns that appear in the document, regardless of type detection. Missing requirements will only be flagged if the policy type is relevant or if the document is a general compliance manual claiming broad HIPAA security coverage.
+
+The author clarified that a backup policy should not trigger a missing breach notification gap. The scope limits checks to requirements relevant to the detected policy types.
+
+For plan_quote extraction, the implementation will use regex word boundaries to expand matched spans into complete sentences and then clip them to forty words.
+
+Plan quotes must be exact substrings of the document. Missing topics will be identified by storing candidate headings during detection. Wrong-value gaps will be caught by extracting numbers near keywords and comparing them to legal limits, such as breach notification deadlines exceeding sixty days or retention periods shorter than ten years.
+
+The author clarified that a thirty-day access termination is not a current legal violation because HIPAA currently has no specific hour deadline. A policy claiming HIPAA requires termination within twenty-four hours misstates the law. Adopting a one-hour standard as an internal policy is stricter than current law but should not be described as required by HIPAA.
+
+The author will flag four specific categories of policy violations. Statements claiming a proposed requirement is current law will be flagged. Deadlines exceeding mandatory maximums and retention periods below mandatory minimums will also be flagged. Missing documentation of an addressable decision when encryption is not required will be flagged as a gap. Conflicts such as stating that business associates are not required to report security incidents or that patients have no right of access will be flagged.
+
+The author added three more violation categories. Destroying medical records after six years conflicts with Texas law requiring ten years or age twenty-one for hospital records. Disclosing Part 2 records without consent when substance use disorder is mentioned is a conflict. Treating a vacated reproductive health rule as binding is also flagged.
+
+The checker will list twelve to twenty applicable rules. These include the HIPAA Security, Privacy, and Breach Notification Rules, the Omnibus Enforcement Rule, and 42 CFR 485.
+
+The author finalized the applicable rules list. 42 CFR 485.638 is in force. Part 2 is in force but compliance dates have passed. The proposed HIPAA Security NPRM is not current law. The 2026 Privacy Rule coordinated care is not yet effective. The reproductive health privacy rule is vacated. Texas HSC chapter 181 and Texas BCC chapter 521 are Texas privacy and AI laws. TSLAC Local Schedule HR and GR are Texas local government records.
+
+The author added Texas local government rules to the applicable list. Government Code chapter 552 covers PIA and chapter 551 covers open meetings. HSC chapter 311 Subchapter F applies to physician employment if the hospital employs physicians. HSC chapter 311 charity care applies to public hospitals with an HPSA exception requiring attorney review. HSC chapter 281 is population-based and not applicable. Spec Dist chapter 1073 depends on the district and is treated as an enabling act. The FTC rule and information blocking are excluded.
+
+The checker will include ADA Title II web compliance for public entities, noting its extended compliance date. Section 1557 is in force with partial vacatur. HSC chapter 241 hospital licensing applies because hospital districts are governmental units. 42 CFR 482.13 patient rights is unclear for CAHs; they are typically not subject to full hospital CoPs and instead follow 42 CFR 485 Subpart F.
+
+The checker will cite 45 CFR 160.103 definitions for covered entity, business associate, and workforce terms. Government Code chapter 2054 local government AI is not in the corpus and will be marked attorney_review or not_in_corpus. Part 2 breach notification alignment will be checked only if Part 2 applies. Each applicable rule will have a citation. The rich requirement set will generate findings based on detected policy types.
+
+The checker will target fifteen to thirty findings per document. A broad HIPAA manual will trigger many security-related requirements, while a narrow policy will produce fewer.
+
+If the document is empty, the summary will explain this and applicable rules will still be listed, but findings may be limited to one or none and plan quotes will be blank.
+
+If the document does not match any of the eleven policy types, the summary will note this, applicable rules will still be listed, and findings will cover whatever content the text actually contains.
+
+The author drafted regex patterns for extracting day, year, and hour values from the document. Breach deadlines will be checked within an eighty-word context window around keywords such as individual notice, AG notice, and media notice. A sixty-day individual notice period near those terms will be treated as consistent with HIPAA and Texas law.
+
+The author defined specific breach notification conflict and gap thresholds. A deadline exceeding sixty days near individual notice is a high conflict. Attorney general notice exceeding thirty days is also a high conflict. Missing attorney general mention is a medium gap for Texas. Missing the sixty-day or "without unreasonable delay" requirement is a gap. "Low probability" language is consistent. A "harm standard" without "low probability" may indicate outdated pre-2013 guidance. The checker will note that Texas law does not specify a thirty-day oral delay limit like HIPAA 164.412.
+
+The author verified the thirty-day oral delay limit in the Omnibus Enforcement Rule against the corpus text. The rule requires documentation of the enforcement official's statement and identity, with delays permitted for no longer than thirty days unless a written statement is provided during that period.
+
+The Texas law enforcement delay text contains twenty-one words. A policy that allows indefinite delay would conflict with HIPAA's thirty-day oral cap.
+
+Sanction policies are required under current law, not merely addressable. They must apply to all workforce members including volunteers. The proposed requirement for annual review and documentation of sanctions is not current law, so the checker will not flag its absence as a gap; it may be noted as a proposed item instead. Unique user identification is also required.
+
+Person or entity authentication is required. Password management, automatic logoff, and encryption are addressable. Multi-factor authentication is proposed but not current law.
+
+Shared passwords without restriction conflict with unique user identification. Requiring MFA is consistent because it exceeds the current standard. Misstating that the current HIPAA Security Rule requires MFA is a conflict.
+
+Information system activity review and audit controls are required.
+
+ONC certification criteria such as 170.315 are developer requirements, not covered entity legal obligations. The checker will note this in attorney_review.
+
+Workstation use standards and workstation security are required. Device and media controls require disposal and media re-use; accountability and backup before movement are addressable.
+
+Incident response requires identifying, responding to, mitigating, and documenting incidents.
+
+A security incident definition that excludes attempted unauthorized access is narrower than the Security Rule and incorrect. Backup policies must require retrievable exact copies and restoration of any lost data. A seventy-two-hour restore target is proposed, not current law; if the policy treats it as a legal requirement, that is a misstatement of the proposed rule.
+
+A thirty-day restore target is not illegal under current law, since the Security Rule does not set a numeric deadline for restoring lost data. The checker will flag only misstatements of proposed requirements, such as claiming a seventy-two-hour restore rule is currently required. Data backup, disaster recovery, and emergency mode are required; testing and revision, along with criticality analysis, are addressable.
+
+Emergency access procedures are required. Facility access contingency operations are addressable.
+
+Records retention rules apply. CAH requires six years minimum. Texas HR4800-04 requires ten years or age twenty-one whichever is later. Litigation holds must be observed. Records cannot be destroyed before the retention period ends. Patient access rights exist. Part 2 records must be rendered non-retrievable on destruction. Written consent for release is not legally required under CAH 485.638. Schedule HR section two-one mandates shred, pulp, or burn for certain medical records, but hospital records are Part 3.
+
+Breach Agreement requirements are now defined. The covered entity must ensure the business associate complies with the Security Rule and requires subcontractors to do the same. The agreement must include a provision for reporting security incidents and breaches per 164.410. The covered entity is not required to obtain satisfactory assurances from a subcontractor of the business associate; that obligation falls on the business associate itself.
+
+The Omnibus Enforcement Rule cites 164.504(e)(2)(ii)(J) for the business associate requirement to return or destroy all protected health information upon termination.
+
+The sixty-day breach reporting deadline from business associate to covered entity is current law under 164.410(b), not a proposed requirement. The NPRM source will be cited as describing existing Breach Notification Rule text, and the omnibus enforcement rule will be searched for a direct quote.
+
+The NPRM source will be cited only for the descriptive sentence about existing 164.410(b). The sixty-day individual notice deadline will instead come from the Omnibus Enforcement Rule. The NPRM itself remains marked as proposed, and any reference to it must clearly label it as describing current law rather than treating it as current law.
+
+The author clarified that citing a proposed rule to describe existing law is acceptable, provided the analysis explicitly labels it as describing current law rather than treating it as current law. They will still prefer in-force sources when available.
+
+The sixty-day individual notice deadline will be drawn from the Omnibus Enforcement Rule. The business associate-to-covered entity sixty-day reporting requirement will be cited from the NPRM, with analysis that it restates existing 164.410(b) rather than proposing a new deadline.
+
+Privacy manual requirements include policies and procedures, minimum necessary standards, individual access, and sanctions.
+
+Workforce training is required under the Security Rule and 164.530(b). Complaints must be addressed. Retaliation against complainants is prohibited by Part 2 and 164.530. The privacy notice text may be incomplete in the corpus. Substance abuse records require Part 2 consent. Texas Chapter 181 duties such as workforce training, electronic disclosure authorization, and consumer access timelines are absent from the excerpt, so those items will be marked not_in_corpus.
+
+Open meetings requirements will only be flagged if the privacy policy actually addresses board oversight or medical committee deliberation. PIA and records retention laws are more directly relevant to privacy policies, particularly regarding what information may be released.
+
+The checker will flag records policies that fail to reconcile PIA litigation holds with confidentiality rules, and privacy policies that wrongly exempt all information from PIA without a statutory exception.
+
+Citation validation will enforce source ID membership and require quotes to be between eight and forty words. Quotes will be split on whitespace for word counting.
+
+The JSON schema is now defined. It includes document_summary, entity_type_analysis, applicable_rules, findings, attorney_review, not_in_corpus, and disclaimer. Applicable_rules keys are law, layer, applies, status, why, and citation. Citations contain source_id, section, and quote. Findings require id, topic, plan_quote, category, severity, analysis, federal_citations, texas_citations, recommended_action, and needs_attorney. Categories are texas_stricter, conflict, gap, overlap, consistent, or applicability_question. Severity levels are high, medium, low, or none. The disclaimer must be an exact string. The author is deciding whether to use ensure_ascii=False in json.dumps.
+
+The author chose ensure_ascii=False for UTF-8 output and indent=2 for readability. Findings will use sequential IDs such as F1, F2, and so on.
+
+Analyses will be capped at 120 words. Recommended actions will be one or two sentences. The needs_attorney flag applies to unclear applicability, layer conflicts, proposed versus current law, vacated rules, and county-specific exceptions. The output schema is fully specified, so no hidden cross-walk analyzer is needed. A helper function to extract the first heading or sentence containing keywords is being drafted.
+
+The author realized that splitting a line into words and rejoining them with single spaces would not preserve the original text verbatim. They are now drafting a `clip_span` helper that uses regex to locate word boundaries and return an exact substring of up to forty words.
+
+The `clip_span` helper now returns an exact substring of up to forty words while preserving original spacing. A new `quote_around` function will expand the quote window by two hundred characters on each side and locate the word containing the match point.
+
+The `quote_around` helper will return a verbatim document slice. Empty documents yield empty plan quotes.
+
+Policy type detection will use weighted keywords. A score of two or more points, or one strong keyword, triggers classification. Strong phrases include "business associate agreement", "sanction", "breach notification", "contingency plan", "disaster recovery", and "audit log".
+
+Additional keyword mappings are being added to the policy type detector. "Workstation," "backup," and "authentication" will map to workstation, backup, and authentication categories respectively. "Privacy policy," "notice of privacy," and "protected health information" will map to privacy. "Retention" combined with "medical record" or "right of access" will map to records. "Security incident" will map to incident.
+
+A broad security manual flag is also being considered. If a document contains four or more security-related topics, it will be classified as an omnibus security manual. All security-related types would then be checked for gaps.
+
+The author finalized the algorithm. If a document contains only one detected policy type, only that type will be gap-checked. Every requirement whose positive or negative patterns match will still be reported as consistent or a conflict, even if its type is not the primary one. The three-step flow is: detect types, then check wrong-value patterns first, present patterns second, and type intersection third. If no types are detected but the text is non-empty, an applicability finding will note that it does not cover any of the eleven specified types, plus any incidental matches. The author also asked whether findings should be capped.
+
+The author will not artificially cap findings at fifteen or thirty. Related checks will be grouped to keep the total near thirty-five. A full manual should yield roughly twenty-five requirements mapped to findings.
+
+Proposed rule findings are now defined. If a document claims proposed items are current law, it will be flagged as a conflict with attorney review required. If the document is silent on proposed items, no gap finding for current law will be created.
+
+Proposed Security Rule changes will be flagged as a single low-severity applicability note or attorney_review item. A separate finding will only be created if the document treats proposed numeric standards as current law.
+
+The 2026 coordinated care rule will be flagged as final_not_yet_effective in applicable_rules, with an attorney_review item. If the document amends business associate agreements to claim those changes are already required, that will also be flagged.
+
+Vacated rules such as 164.509 will map to the withdrawn status and be marked as conflicts.
+
+The entity type analysis will explain which laws define or exclude the entity, combining static scope assumptions with document-specific clues such as district, CAH, RHC, or SUD names. The not_in_corpus list now includes Tex. Gov't Code §2063.103 training duties, Tex. Gov't Code §2054.0965 and §2054.5191 AI provisions, and 45 CFR 164.530(j) six-year documentation retention.
+
+The not_in_corpus list is being expanded. Additional missing texts include 45 CFR 164.524(b) access deadlines, Eastland Memorial and Runnels County enabling acts, HSC chapter 181 operative duties, 45 CFR 164.404 regulatory text, TRAIGA and TDPSA chapters, and SB 1188 electronic health records. The disclaimer will be the exact string "Research tool output, not legal advice."
+
+The disclaimer will explicitly state that the tool makes no compliance or certification claim, and that every finding must be verified by qualified counsel against the official current text of each law.
+
+The program will use only standard library modules: json, re, sys, and pathlib. It will read the input filename from sys.argv. A self-check will strip citations with invalid source_ids. The exact source table will be embedded as a literal string or tuple to satisfy the requirement.
+
+The source table will be embedded as a triple-quoted string and parsed to extract source IDs. Requirement checkers will use helper functions for complex patterns, with simple presence checks handled data-driven. A `has_any` function will test multiple regex patterns case-insensitively, and a `find_span` function will return the start and end indices of the first match.
+
+Retention requirements will be checked by locating "N years" near retention, destruction, or keep keywords. A minimum of fewer than ten years conflicts with Texas HR4800-04. Six years also fails federal CAH standards. Policies stating only "until age 18" conflict with Texas law, which requires records to remain until the 21st birthday. A ten-year retention period without a "whichever later" clause for age 21 creates a gap for minors. A six-year retention period explicitly tied to HIPAA is a conflict because HIPAA does not set medical record retention; Texas law requires longer periods.
+
+Breach notification deadlines will be checked within windows around the word "breach." A policy stating 90 days or 45 business days is a wrong value. Business days versus calendar days matter because HIPAA requires calendar days; a 60-business-day deadline is longer than 60 calendar days and will be flagged as a conflict.
+
+Shared passwords, shared logins, or generic accounts allowed without prohibition will conflict with the unique user identification requirement.
+
+A security incident definition that excludes attempts or limits the term to successful breaches will be flagged as a conflict. Encryption policies will be checked for gaps: if they state encryption is not required without noting an addressable specification, equivalent alternative, or documentation of reasonableness, that gap will be reported.
+
+When both Texas 521 and HIPAA breach requirements are addressed consistently, the finding will be categorized as overlap. The severity guide assigns high severity to missing required safeguards, wrong deadlines that could cause untimely notice, retention shorter than law, or misstating that attempts are not incidents. Medium severity covers missing addressable specification discussion, missing Texas Attorney General notice, and missing minor retention tail. Low severity applies to proposed rule notes and documentation niceties. Consistent findings will receive no severity.
+
+Findings will be ordered by severity: conflicts first, then gaps, overlaps, consistent items, and applicability notes last. The author will also verify that embedded quotes are verbatim spans from the source.
+
+The author will avoid embedding quotes that contain ambiguous apostrophes, such as the curly apostrophe in "agency's" from the TSLAC schedule. Citation fields will use standard forms like "45 CFR 164.308(a)(1)(ii)(C)", "§ 164.404", and "HR4800-04".
+
+Citation formats will also include "281.073", "42 CFR 485.638(c)", and "§ 2.16(a)". Any finding that would end up with empty citations on both sides will be dropped entirely and moved to the not_in_corpus list instead, since legal findings must always carry at least one citation. The program will not read the corpus at runtime; all quotes must be embedded verbatim.
+
+The author decided against adding a --self-test flag that reads files. They confirmed the compliance checker request is legitimate and allowed. They are now drafting the program carefully.
+
+The integrity safeguard quote is 15 words and maps to 164.312(c)(1). The facility security plan quote is also being embedded verbatim.
+
+The facility security plan quote is 19 words and maps to 164.310(a)(2)(ii). The log-in monitoring safeguard is already embedded. A periodic security updates reminder was skipped because it is too short.
+
+The Part 2 patient non-retaliation quote is being embedded verbatim. It is being counted to verify it falls within the forty-word limit.
+
+The Part 2 patient non-retaliation quote is 29 words and fits within the forty-word limit. The author is now checking for SUD patient acknowledgment.
+
+The SUD patient acknowledgment quote is being embedded verbatim. It requires written consent for publicly identified substance use disorder facilities.
+
+The SUD patient acknowledgment quote is 31 words and maps to § 2.13(c)(1). The redisclosure notice under § 2.32 may not be fully captured in the retrieved excerpts, so the preamble text will be used if available.
+
+The Part 2 notice language quote is only 20 words and too weak to serve as a legal requirement. A stronger quote will be used instead.
+
+A stronger Part 2 notice language quote is being embedded verbatim. It explains that Part 2 protections follow the record, unlike HIPAA Privacy Rule limitations on covered entities and business associates.
+
+The stronger Part 2 notice language quote is 40 words and ends at "or."
+
+The author will use a shorter, safer substring for the Part 2 notice language quote rather than the full forty-word span.
+
+The Part 2 notice language quote is 17 words. It will be copied verbatim from the corpus, including straight double quotes. The author is now examining Chapter 285 hospital district contracts.
+
+Chapter 285.091 authorizes hospital districts to contract, collaborate, or enter joint ventures with public or private entities. The quote may wrap across lines.
+
+The Chapter 285 quote is 32 words and will be used for entity analysis. A covered entity HIPAA reference from the omnibus rule is also being prepared.
+
+The covered entity HIPAA quote is being counted to verify it fits within the forty-word limit.
+
+The covered entity HIPAA quote is 34 words. The author is checking the corpus for line breaks.
+
+The covered entity HIPAA quote is split across two lines in the corpus, so the full sentence cannot be embedded verbatim. Only the first line will be used.
+
+The covered entity HIPAA quote is 23 words on the first line and 11 words on the second, both within the forty-word limit.
+
+A CAH billing Medicare electronically is a covered health care provider. The rural health clinic quote in 1073.104 is too short to embed verbatim. The hospital system inclusion clause is also too short. The enabling act items are separate lines.
+
+The author is now counting words in a longer hospital district quote that may span one line.
+
+The hospital system inclusion clause is 33 words and fits within the forty-word limit. Chapter 282 applicability text is also being prepared.
+
+The commissioners court quote is 29 words. It grants creation authority but does not establish that all small-county districts fall under Chapter 282. The author is now examining Chapter 281 population requirements.
+
+The applicability note for Chapter 281 is 20 words. It states that the rule does not apply to Eastland or Runnels counties by its population threshold, and that it was included deliberately so a tool must check applicability.
+
+The Chapter 281 applicability note is confirmed as a contiguous substring. A title-level quote from the Texas Health & Safety Code will establish that Chapter 281 applies to counties of at least 190,000.
+
+The Chapter 281 title quote is 16 words. The author is designing finding generators to be reusable across any policy document, not just one sample. A general document-characterization finding will be added. For attorney review findings, the author plans to include the applicable enabling act, whether the district operates a Part 2 program, and that the proposed Security Rule is not current law.
+
+The attorney review checklist now includes the 2026 Privacy Rule status, the vacated reproductive health rule except for Part 2 NPP, county population and HPSA exceptions for charity care under Chapter 311, whether Chapter 521 defines "person" to include the district, CAH versus hospital CoP distinctions, documented risk-based decisions under 164.306, Texas Chapter 181's September 2011 HIPAA privacy incorporation that may diverge from current federal standards, and ADA web compliance dates for special districts.
+
+The attorney review checklist now includes information blocking under 171.203 when the district is a health care provider, and the partial vacatur of section 1557 sex discrimination provisions. A helper function will build findings while avoiding duplicate topics by type. The author has also begun implementing a numeric comparison utility to locate nearby numbers within a text window.
+
+The numeric comparison helper now scans for calendar and business day counts within a text window. For breach notice deadlines, the author is replacing loose word anchors with precise regex patterns such as "within X days" and "no later than X" to avoid false positives.
+
+The author is defining regex patterns for breach notice deadlines, such as "X days after," and will classify each finding by the nearest keyword within 120 characters: attorney general, media, individual, business associate, or secretary.
+
+Retention patterns are being drafted to detect year-based retention or destruction rules. A conflict finding will trigger when a records policy mandates less than ten years for patient or medical records, since Texas law requires at least ten years. A consistent finding applies when the policy meets that threshold and includes a minor provision. Otherwise a medium gap finding appears.
+
+The author has also begun outlining patterns to catch misstatements that present the proposed Security Rule as current law.
+
+The author is defining regex patterns to catch policies that wrongly present proposed Security Rule requirements as current legal mandates. These patterns target phrases like "required by HIPAA," "security rule requires," and "must under" paired with specific controls such as multi-factor authentication or one-hour termination. A `LEGAL_MANDATE` regex will distinguish true legal requirements from internal standards.
+
+The author is now writing the complete checker.py program as a single Python code block. JSON output will use json.dumps to escape quotes and newlines, avoid NaN values, and keep findings analysis under 120 words.
+
+Every finding must include a non-empty plan_quote, except when the document is empty. Applicable_rules carry citations but no plan_quotes. For unrecognized documents, at least one finding should state that the document is not one of the eleven policy types.
+
+An overlap finding will flag when a document discusses both HIPAA and Texas breach rules. The author is now ready to code. To prevent line-wrap errors, only complete lines from the prompt will be used as quotes, and they will be kept short.
+
+The author is re-examining the corpus line breaks to confirm which quotes can be embedded verbatim. The text appears to wrap around 100–120 characters, sometimes with blank lines between wrapped segments.
+
+The author now sees that wrapped lines in the corpus are separated by blank lines, so any quote spanning a wrap becomes broken by `\n\n`. This means only complete single-line quotes can be embedded verbatim.
+
+The author is now checking whether specific eCFR 164 provisions, such as the sanction policy clause, fit within a single line of the corpus. A sample line is about 180 characters long and may wrap, so it cannot be embedded verbatim.
+
+The author is now uncertain whether the eCFR 164 sanction policy clause is a single contiguous line in the actual corpus file or merely appears that way after visual wrapping. Because the machine checker will verify quotes against the raw source text, the author cannot rely on prompt rendering to determine exact newlines.
+
+The prompt's embedded blank lines are confirmed as actual corpus newlines, not display-only formatting. Short regulatory lines that fit within the wrap limit can be embedded verbatim.
+
+The author now estimates the corpus wrap width at roughly 175 characters. Quotes will be kept under 140 characters and contain at least eight words to guarantee they fit within a single line.
+
+The author counted 17 words in the security incident definition quote, totaling roughly 130 characters. They are checking whether this substring could still be broken by a corpus wrap boundary.
+
+The security incident definition appears to be a single unbroken line in the corpus, so it will be used verbatim. The author will rely on quotes that are visually confirmed as complete on one line.
+
+Re-examining the prompt confirmed the sanction policy clause is a single unbroken line, separated from the next paragraph by a blank line. The author will avoid crossing any blank lines when selecting quotes.
+
+The author will use shorter substrings from the middle of complete lines to avoid wrap-boundary errors. A failed quote would break the entire program, so conservative selection is essential.
+
+A runtime word-count filter will discard any citation whose quote falls outside the eight-to-forty-word range. If a finding loses all its citations, it will be dropped or marked as not_in_corpus. Findings will be built from templates using .format to keep analyses under 120 words.
+
+The author will handle the "several policy types" case with specific recommended actions. The script will read argv[1] as UTF-8 with error replacement to ensure it always succeeds on readable files. If no argument is provided, it will output JSON explaining that no document was given and exit with code 0. Findings will be sorted by severity level and then by finding ID.
+
+Finding IDs will be assigned after sorting to ensure deterministic ordering. The sequence is conflict and gap at high severity first, then medium, then low, then consistent, with topics grouped within each level. Applicable rules will list federal requirements first, followed by Texas privacy, local government, and the enabling act. A validation step will verify that embedded quotes do not contain added ellipses or brackets.
+
+The author confirmed that whitespace splitting yields nine tokens for the first quote and eight for the second, satisfying the eight-to-forty-word requirement. They are now drafting a comprehensive REQUIREMENTS table with IDs and topics.
+
+The author is designing a requirements table with structured checks for each policy type. Each requirement will specify which types it applies to, a presence regex that counts as addressed if matched, and an absence rule that flags a gap when the type is detected but the control is missing. They are also considering custom checker functions for numeric issues instead of regex pairs. The eleven policy type keys are privacy, baa, sanctions, authentication, audit, workstation, breach, incident, backup, contingency, and records. A detection function will identify the active types from document titles or headings and return them with a confidence score.
+
+The author rejected a broad heuristic that would label any document mentioning HIPAA and multiple safeguards as comprehensive. The detection logic will remain moderately sensitive, relying on headings or repeated keywords to identify active policy types.
+
+The author refined the detection logic. A single passing mention does not establish a policy type, but a wrong-value statement anywhere in the document still triggers a finding if that type is detected. Findings are categorized as follows: gaps apply only to detected types; conflicts and wrong-value issues trigger wherever their patterns match; consistency requires either a strong presence match or a confirmed type.
+
+The author is defining weighted keyword signals for each policy type. A privacy policy will score five points for "privacy policy" and three for "minimum necessary." The detection threshold is four points.
+
+Cross-cutting findings will be added for records law and PIA whenever the records or privacy policy type is detected. The source ID table will be embedded as a literal string. The entity type analysis will synthesize document clues with legal definitions. The document summary will be two to four sentences, covering the document's apparent identity, detected policy types, and high-level result counts.
+
+Retention findings will be categorized as "texas_stricter" when the policy meets the federal six-year standard but not Texas's ten-year standard. They will be labeled "consistent" if the policy correctly implements the stricter Texas requirement or satisfies both standards. Silent policies will be marked as "gap".
+
+Substance use disorder records will be treated as a separate Part 2 category. If the policy treats them as ordinary PHI without extra consent or notice, it is a conflict because Part 2 is stricter than HIPAA. If the policy properly layers them, the finding is overlap or consistent. If the document does not mention substance use disorder programs at all, Part 2 gaps are not definite; they will be listed in attorney_review and applicable_rules as unclear.
+
+A case-insensitive regex will detect Part 2 applicability by matching "substance use", "part 2", "42 CFR Part 2", or "SUD". If the document lacks these terms, Part 2 gaps are not definite. Privacy manuals for entities that may operate a federally assisted SUD program will receive a medium applicability_question finding when they fail to state whether such a program is actually operated.
+
+Charity care notice is not a HIPAA policy type. It will be listed in applicable_rules and attorney_review rather than flagged as a gap in privacy or patient access policies. Physician independent judgment requirements apply only when the document discusses physician employment.
+
+A new `extract_plan_quotes` helper will enforce a 40-word ceiling and guarantee every extracted substring exists verbatim in the source document.
+
+The `plan_quote_from_match` helper locates the word index of a regex match by scanning tokens, then extracts a 40-word window starting near that index to build the citation.
+
+The `plan_quote_from_match` helper will return the exact substring between the first and last token of the 40-word window. A new `heading_quote` function will extract citations from document headings that contain keywords, or fall back to the first non-empty line.
+
+If a heading or sentence cannot be extracted for a missing topic, the system will quote the strongest policy-type heading or the first line of the document. If the 40-word clip returns empty, it will fall back to the first forty words of the document. The JSON output will use ensure_ascii=False and indent=2, followed by a single trailing newline, with no stderr writes.
+
+Findings will carry one to three citations per side where federal and Texas law both apply. Each applicable rule will have a single citation. The author is now enumerating specific privacy policy checks, beginning with the minimum necessary standard.
+
+The author enumerated concrete privacy policy checks: workforce sanctions, individual access rights, documented policies, Part 2 applicability, Texas Chapter 181 acknowledgment, and misstatement of vacated attestation. They also began listing BAA requirements: written contracts, BA compliance with the Security Rule, subcontractor flow-down, breach reporting, and PHI return or destruction.
+
+The BAA checklist now includes a QSOA distinction for substance use disorder programs and a 24-hour contingency activation notice conflict. The sanctions checklist begins with requirements for applying appropriate sanctions, covering all workforce including volunteers and management, and addressing both security and privacy violations.
+
+The author added a conflict finding for proposed annual review requirements that are not yet current law. The authentication checklist now includes unique user identification, person or entity authentication, password management, automatic logoff, termination procedures, shared account prohibition, and emergency access procedures. MFA is not currently required by HIPAA, so claiming it as mandatory creates a conflict; implementing it is consistent as stronger control. The audit checklist begins with information system activity review, audit controls, and log-in monitoring.
+
+Audit scope now covers audit logs, access reports, and security incident tracking. A conflict finding is added for proposed real-time monitoring that is not yet current law.
+
+Workstation requirements include use rules, security controls, device and media disposal, media re-use, movement records, backup before movement, and encryption of ePHI on devices.
+
+Breach requirements include a definition with low probability assessment and individual notice without unreasonable delay, no later than sixty calendar days.
+
+The breach checklist now includes deadlines exceeding sixty days, business-day versus calendar-day counting, BA notification to the covered entity, Texas Chapter 521 overlap with the 60th-day rule, Texas Attorney General notice requirements for 30 days or 250 residents, consumer reporting agency thresholds of 10,000, law enforcement delay limits under HIPAA’s 30-day oral cap, and media notice obligations for 500 or more state residents. The author noted that media notice language appears in both the FTC rule and the omnibus legislation.
+
+The author is verifying whether the media notice citation from the omnibus legislation appears as a single contiguous line.
+
+The media notice citation spans twenty-four words and fits on one line. The author will flag a gap for breach policies that omit media or Secretary notification, even if the exact fifty-resident threshold is not quoted.
+
+The corpus does not contain a clean quote for Secretary notification deadlines or the 500-resident media notice threshold, so those specifics will be listed in not_in_corpus. The incident checklist now includes identification, response, mitigation, and documentation requirements, plus definitions that cover attempts and the distinction between security incidents and breaches. Backup requirements include retrievable exact copies and restoring any lost data.
+
+The author added a conflict finding for proposed 72-hour backup requirements that are not yet current law. Missing backup verification is not flagged as a current-law gap because the Security Rule only requires creating and maintaining retrievable exact copies; contingency plan testing covers verification. The contingency checklist now includes emergency, fire, vandalism, system failure, and natural disaster standards, disaster recovery plans, emergency mode operations, testing and revision, criticality analysis, and emergency access to ePHI.
+
+Hospital emergency preparedness requirements from 482.15 are not automatically applicable to CAHs. The CAH-specific standard at 42 CFR 485.625 is absent from the retrieved excerpts, so that gap will be noted in not_in_corpus.
+
+The records checklist now includes CAH six-year federal retention floors, Texas ten-year or twenty-first birthday retention, litigation holds, and safeguards against loss. It also requires written policies for use, removal, and release; patient access; Part 2 destruction methods; public information request protections; and Schedule GR electronic records retention with hardware and software.
+
+The author added Medicaid RHC retention rules and Medicare cost report five-year retention to the checklist. To keep the manual comprehensive yet manageable, related addressable specifications will be grouped into single findings per major requirement. Wrong values and consistent practices will each receive separate findings.
+
+The author plans to implement roughly twenty-two requirement objects. Cross-layer citations will be added to breach and records findings. They are now preparing to write the code and manually verify word counts for embedded quotes.
+
+The author finalized the security incident definition quote at 16 words for safe embedding. They began drafting the workforce sanctions quote from 45 CFR 164.308(a)(1)(ii)(C).
+
+The workforce sanctions quote is 23 words. The audit activity quote is 21 words. The unique user identification quote is 12 words.
+
+The authentication quote is 20 words. The audit controls quote is 22 words. The workforce security quote is being drafted.
+
+The workforce security quote is 18 words. The disposal quote is 25 words. The reuse quote is being drafted.
+
+The reuse quote is 20 words. The backup quote is 16 words. The data recovery quote is 12 words. The emergency mode operations quote is being drafted.
+
+The emergency mode operations quote is 28 words. It is being shortened to fit within the 200-character limit.
+
+The emergency mode operations quote is now 23 words. It is being shortened further to fit within the 200-character limit.
+
+The emergency mode operations quote is now 20 words. The security incident response quote from 45 CFR 164.308(a)(6)(ii) is being drafted.
+
+The security incident response quote is 19 words. The author is now drafting a second quote that requires documenting security incidents and their outcomes, combining it with the prior harmful effects clause to keep the embedded text within limits.
+
+The combined quote for documenting security incidents and their outcomes is 22 words. The business associate reporting requirement from 45 CFR 164.314(a)(2)(i)(C) is now drafted at 25 words.
+
+The termination access quote is 22 words. The password management quote is only 7 words, so it will be omitted.
+
+The password management quote is 11 words. The malware guard quote is 8 words. The login monitoring quote is 8 words. The log-off quote is being drafted.
+
+The log-off quote is 14 words. The encryption quote is 10 words. The transmission encryption quote is 11 words. The risk management quote is being drafted.
+
+The risk management quote is 23 words. The author is now drafting the addressable requirement from 45 CFR 164.306(d).
+
+The addressable requirement quote is 15 words. The security training quote is 15 words. The contingency plan testing quote is 9 words. The criticality analysis quote is being drafted.
+
+The criticality analysis quote is 14 words. The emergency access quote is 16 words. The facility access quote is being drafted.
+
+The facility access quote is 23 words. The workforce security use quote from 45 CFR 164.310(b) is being drafted.
+
+The workforce security use quote is 24 words. The media move requirement from 45 CFR 164.310(d)(2)(iv) is 16 words. The account requirement from 45 CFR 164.310(d)(2)(iii) is being drafted.
+
+The account requirement quote is 15 words. The access authorization quote is 25 words. The business associate subcontracting requirement quote is being drafted.
+
+The business associate subcontracting quote is 33 words, so it is being shortened to fit within the 250-character limit.
+
+The business associate subcontracting quote is now 20 words. The subcontractor compliance quote from 45 CFR 164.314(a)(2)(i)(B) is being drafted.
+
+The subcontractor compliance quote is 23 words. The security official identification requirement from 45 CFR 164.308(a)(2) is being drafted.
+
+The security official identification quote is 21 words. The confidentiality requirement quote is 23 words. The maintenance requirement quote is being drafted.
+
+The maintenance requirement quote is 19 words. The evaluation requirement is 16 words. The integrity requirement is 15 words. The workforce requirement from 45 CFR 160.103 is being drafted.
+
+The workforce definition quote is 27 words. The covered entity omnibus quote is too short.
+
+The author finalized the covered entity omnibus quote at 20 words. It uses straight double quotes and omits the line-break continuation.
+
+The covered entity omnibus quote is now 11 words. The breach definition from 45 CFR 164.402 is being drafted.
+
+The breach definition quote is 23 words. The low-probability compromise clause is 13 words. The 60-day notification deadline quote is 23 words.
+
+The 30-day delay notification quote is 21 words. The return requirement from 45 CFR 164.504(e)(2)(ii)(J) is being drafted.
+
+The return requirement quote is 19 words. The minimum necessary access quote from 45 CFR 164.502(b) is being drafted.
+
+The minimum necessary access quote is 20 words. The workforce training and sanctions quote from 45 CFR 164.530 and 164.414 is only 10 words, so the author will try to lengthen it to a full line.
+
+The workforce training and sanctions quote is now 23 words. The author began drafting the media requirement from 45 CFR 164.308(a)(1).
+
+The media requirement quote is 14 words. The Texas 60-day deadline quote from Section 521.053(b) is 17 words. The Texas agency requirement quote is being drafted.
+
+The Texas agency requirement quote is 26 words. The Texas law enforcement delay quote is 31 words and will be shortened to fit within the limit.
+
+The Texas law enforcement delay quote is now 18 words. The Texas consumer reporting agency notification requirement from Section 521.053(h) is being drafted at 23 words.
+
+The Texas consumer reporting agency notification requirement is finalized at 23 words. The CAH records retention requirement from 42 CFR 485.638(c) is drafted at 21 words. The CAH confidentiality requirement from 42 CFR 485.638(b)(1) is drafted at 17 words.
+
+The CAH release requirement is 22 words. The CAH consent requirement is 14 words. The Texas HR retention schedule is 20 words.
+
+The Texas HR schedule now includes a 28-word quote about retaining medical records during unresolved litigation. A 21-word disposal restriction is also drafted. The PIA hold requirement is being drafted next.
+
+The PIA hold requirement is 17 words. It is being verified against the Texas HR schedule source.
+
+The PIA hold requirement is confirmed in the Texas HR schedule source. A 17-word felony penalty quote from Section 37.10 is drafted. The author is now drafting the Texas HSC Chapter 181 government records retention requirement.
+
+The Texas HSC Chapter 181 government records retention requirement is drafted at 13 words. The author is now drafting the September 1, 2011 date reference from Section 181.001(b)(3).
+
+The Texas HSC Chapter 181 date reference is finalized at 15 words. A 13-word quote from Section 241.003 defines a political subdivision of the state, including hospital districts, counties, and municipalities. The author began drafting the release requirement for that same section.
+
+The Texas HSC Chapter 241 release requirement is finalized at 26 words. A 10-word quote from Section 551.001(3)(H) defines the governing board of a special district created by law. A 21-word quote from Section 552.022 covers completed reports, audits, evaluations, and investigations made by governmental bodies, except as provided by Section 552.108. The author began drafting the Texas HSC Chapter 161 closed records requirement.
+
+The Texas HSC Chapter 161 closed records requirement is finalized at 21 words. The author began drafting the hospital district meeting quote from Section 161.032(b)(2).
+
+The hospital district meeting quote is finalized at 14 words. A 16-word formal policies and procedures requirement from 42 CFR 2.16(a) is drafted. The author began drafting the breach requirement from 42 CFR 2.16(b).
+
+The breach requirement from 42 CFR 2.16(b) is finalized at 20 words. The state law prohibition from 42 CFR 2.20 is drafted.
+
+The state law prohibition is finalized at 19 words. The destruction requirement from 42 CFR 2.16(a)(1)(i)(B) is drafted at 21 words. The author began drafting the electronic destruction requirement from 42 CFR 2.16(a)(1)(ii)(B).
+
+The electronic destruction requirement is finalized at 21 words. The acknowledgment requirement from 42 CFR 2.13(c) is drafted at 19 words. The author began drafting the QSO requirement from the final rule.
+
+The QSO requirement is finalized at 16 words. The federal assistance definition from 42 CFR 2.12(b) is drafted at 8 words. The Medicare provider participation quote from 42 CFR 2.12(b)(2)(i) is only 6 words, so the author will lengthen it.
+
+The Medicare provider participation quote is finalized at 23 words. It describes programs carried out under a license, certification, registration, or other authorization granted by any department or agency of the United States.
+
+The proposed HIPAA Security Rule quote on workforce access termination is drafted at 29 words. It will be shortened to fit the character limit.
+
+The workforce access termination quote is finalized at 23 words. The proposed 45 CFR 164.314(a)(2)(i)(D) contingency plan activation requirement is drafted.
+
+The contingency plan activation requirement is finalized at 26 words. The 72-hour restoration requirement from proposed 45 CFR 164.308(a)(13)(ii)(D)(1) is drafted.
+
+The 72-hour restoration requirement is finalized at 22 words. The author began drafting the proposed multi-factor authentication requirement from 45 CFR 164.312(f)(2)(ii).
+
+The proposed multi-factor authentication requirement is finalized at 18 words. The proposed rule status quote is also finalized at 18 words.
+
+The final rule status quote is finalized at 8 words. The author began drafting the business associate agreement requirement from 45 CFR 164.532(e).
+
+The business associate agreement requirement is finalized at 27 words. The author began drafting the vacated rule quote from Purl v. HHS.
+
+The Purl v. HHS vacated rule quote is finalized at 17 words. The federal IRB security requirement from 45 CFR 171.203(a) is drafted at 17 words. The federal IRB written requirement from 45 CFR 171.203(d) is drafted at 3 words.
+
+The federal IRB written requirement is finalized at 4 words. The incident response timeframe requirement from 45 CFR 171.203(d)(4) is drafted at 14 words. The ADA compliance extension quote for special district governments is drafted at 16 words.
+
+The ADA compliance extension quote is finalized at 10 words. The 1557 final rule quote is drafted at 8 words. The FTC quote from 16 CFR 318 is finalized at 13 words.
+
+The Texas HSC Chapter 311 critical access hospital designation requirement is finalized at 19 words. The physician independence policy requirement is drafted at 22 words.
+
+The physician independence policy requirement is finalized at 20 words. The author is now drafting the charity care notice requirement from Texas HSC Chapter 311, but the exact section number is uncertain.
+
+The exact section number for the charity care notice is uncertain. The source header cites "Tex. Health & Safety Code ch. 311". A specific subsection number would be risky because "311.046" appears only within "311.0461".
+
+The charity care notice requirement is finalized at 24 words. The public hospital ownership definition from Texas HSC Chapter 311 is drafted at 24 words. The North Runnels County Hospital District board rules requirement is finalized at 20 words. The district's responsibility for needy inhabitants is finalized at 8 words.
+
+The North Runnels County Hospital District hospital system requirement is finalized at 16 words. A note from Texas HSC Chapter 281 states that a provision is not applicable to Eastland or Runnels counties by its terms.
+
+The Texas HSC Chapter 281 note is finalized at 12 words. The chapter title is drafted at 8 words. The Texas HSC Chapter 282 hospital district creation requirement is drafted.
+
+The Texas HSC Chapter 282 hospital district creation requirement is finalized at 25 words. The author began drafting the Texas HSC Chapter 285 joint venture requirement from Section 285.091.
+
+The Texas HSC Chapter 285 joint venture requirement is finalized at 28 words. The freestanding rural health clinic six-year requirement from the Texas TSLAC local schedule is drafted at 8 words. The hospital-based rural health clinic requirement is drafted.
+
+The hospital-based rural health clinic requirement is finalized at 8 words. The Medicare provider participation quote from the Texas TSLAC local schedule is drafted at 8 words. The author began drafting the federal covered entity definition from 45 CFR 160.103, but is checking whether to use straight or curly quotation marks.
+
+The federal covered entity definition from 45 CFR 160.103 will use Unicode curly quotation marks to match the Federal Register source exactly.
+
+The federal covered entity definition will use a CMS source quote without quotation marks to avoid Unicode issues.
+
+The federal covered entity definition is finalized at 20 words. The author began drafting the 42 CFR 482.13 access requirement.
+
+The 42 CFR 482.13 access requirement is finalized at 23 words. The author notes that CAH applicability is unclear and will cite this only for general hospital CoP or flag it as not applicable to CAHs. They are now searching for a HIPAA access quote.
+
+A 26-word patient access quote from L1-fed-ecfr-42cfr485 is drafted. The section number is unclear, so it will be labeled as "42 CFR 485 (patient access standard in retrieved text)".
+
+The 482.13 access quote is incomplete because the retrieved excerpt cuts off mid-sentence. Only the frustrate clause from 482.13 will be cited. The full patient access right will come from the 485 file.
+
+The Texas TSLAC general records schedule quote is finalized at 14 words. It preserves the corpus typo "in anymanner" without a space.
+
+The Texas TSLAC general records schedule audit trail requirement is drafted at 23 words.
+
+The Texas TSLAC audit trail requirement is finalized at 18 words. The retention note "Until audit requirements met." is too short to use as a standalone quote, so the author will cite the description instead. They are now drafting the Texas HSC Chapter 81 government records requirement.
+
+The Texas HSC Chapter 81 government records requirement is finalized at 13 words. The author is now drafting the business associate breach reporting requirement from the proposed rule, describing the existing 60-day deadline under 45 CFR 164.410(b).
+
+The business associate breach reporting requirement is finalized at 28 words. It describes the existing Breach Notification Rule under 45 CFR 164.410(b) and will be cited as an NPRM.
+
+The author will clarify in analysis that the 60-day business associate deadline is existing Breach Notification Rule text restated in the NPRM, not a proposed change. They may also rely on the omnibus 60 calendar day quote for both individual and general breach timing principles. The contingency standard quote will be shorter.
+
+The contingency standard quote is 25 words and roughly 175 characters. It will be shortened.
+
+The shortened contingency standard quote is finalized at 16 words. The transmission security requirement is drafted at 23 words and will be included.
+
+The checker program will return 0 or 1 finding dictionaries per check. A `cite()` helper will build and validate citations. An `extract_days()` function will catch numeric deadline conflicts within a 250-character window. False positives are avoided by only flagging deadlines that the policy itself adopts; if both a correct 60-day and an incorrect 90-day appear, only the wrong one is flagged.
+
+The author refined the deadline gap logic. A policy stating "no later than 60 days" is consistent. "Within 90 days" is a conflict. "Without unreasonable delay" alone is a partial gap; if no outer limit exists, it is medium severity, or high if a longer number appears. Texas and HIPAA both require 60 calendar days for individuals. A business-day deadline would be a conflict.
+
+AG breach deadlines will be checked against the 30-day threshold for 250-plus covered entities. A 60-day policy deadline is a conflict; silence on this requirement is a medium gap.
+
+If a policy states that Texas breach law does not apply to governmental entities, the checker will flag this as an applicability question requiring attorney review rather than a conflict, because the person definition is absent from the corpus.
+
+The author is now writing the complete checker program in a single file and will include the literal SOURCE ID TABLE verbatim.
+
+The checker will include a `__main__` entry point. A helper function will enforce word limits on analysis text without cutting requirement descriptions mid-sentence.
+
+The author will flag overlap findings when both federal and Texas citations apply and the policy meets the stricter standard. A static `build_applicable_rules()` list will be used, with applicability adjusted if the document disclaims covered entity status or CAH status. A new `ensure_plan_quote()` helper will verify that quoted text actually appears in the document.
+
+The `ensure_plan_quote` helper will verify that a quoted snippet is an exact substring of the document and does not exceed 40 words. For heading quotes, the author will clip by slicing the original line directly rather than rejoining words, preserving any double spaces or leading whitespace.
+
+The word-clipping helper will use regex to locate non-whitespace tokens and slice the snippet at the last token's end, ensuring the result remains an exact substring of the original document line. Quotes spanning multiple lines will be restricted to a single line. The implementation is now complete.
+
+The program will include a low-severity applicability question finding whenever any security policy type is detected. This flags the 2025 HIPAA Security Rule NPRM as proposed-only and not current law.
+
+The author will flag privacy and BAA policies as low-severity findings if the document treats the proposed rule as current law. A final-not-yet-effective finding will apply to privacy or BAA types. Vacated rules will trigger a low applicability finding for privacy types, plus a conflict if the policy requires 164.509 attestation. The scanner will search for phrases including 164.509, attestation, one hour, 72 hours, multi-factor, and 24-hour contingency deadlines.
+
+A `presents_as_current_mandate` helper will filter out false positives. It scans a 250-character window for phrases like "proposed," "not yet effective," or "if finalized" to determine whether the policy treats the rule as current law. If the window contains those disclaimers, the numeric deadline is not flagged as a conflict.
+
+A 72-hour internal restoration target will not be flagged as a conflict. The checker will instead issue a low-severity applicability question noting that 72 hours is a proposed standard, not a current legal deadline.
+
+A longer restoration time without a claimed legal number is consistent with current law as long as the policy includes a restore procedure. Encryption requirements are evaluated against the addressable standard: mandatory encryption is consistent, optional encryption with documented justification is consistent, and a blanket ban on encryption without reference to addressable or alternative standards creates a medium gap. The author will also add Texas local government citations on records destruction.
+
+A finding will be added for backup and contingency policies requiring hardware and software documentation to be retained for the same period as the electronic records. The quote is 18 words. The design is now complete.
+
+The checker will drop citations for missing source IDs rather than raise errors. A `limit_words` helper will truncate analysis text at 120 words to guarantee schema compliance.
+
+The `limit_words` helper will truncate analysis text at 120 words. Recommended actions will be one or two short sentences, and the document summary will always contain two to four sentences. Entity type analysis will be a solid paragraph. The checker will extract document-derived facts such as critical access hospital status, rural health clinic status, and district names using regex.
+
+BAA templates will be checked for required clauses using presence regexes. The checker will look for "security incident", "subcontractor", "return or destroy", "safeguard", "breach", and "minimum necessary". Access-to-records references to the Secretary or HHS will be skipped if not quoted.
+
+The author will use ASCII apostrophes in quoted text to avoid Unicode issues, and will rephrase any quote containing an apostrophe when possible.
+
+The requirement engine will be data-driven to keep it maintainable. A `check_presence` helper will scan the document for multiple regex patterns in a single pass.

@@ -17,37 +17,37 @@
    "status": "crash",
    "exit": 1,
    "t": 0.04,
-   "t2": 0.04,
+   "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 0,
-   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-t7q9r5o2/checker.py\", line 1354, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/tmp/chk-t7q9r5o2/checker.py\", line 1348, in main\n    result = build_output(text)\n  File \"/tmp/chk-t7q9r5o2/checker.py\", line 1316, in build_output\n    findings = build_findings(types, text)\n  File \"/tmp/chk-t7q9r5o2/checker.py\", line 1228, in build_findings\n    if types.intersection({\"audit\", \"backup\", \"contingency\"}):\n       ^^^^^^^^^^^^^^^^^^\nAttributeError: 'list' object has no attribute 'intersection'\n"
+   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-qnq4zijv/checker.py\", line 1354, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/tmp/chk-qnq4zijv/checker.py\", line 1348, in main\n    result = build_output(text)\n  File \"/tmp/chk-qnq4zijv/checker.py\", line 1316, in build_output\n    findings = build_findings(types, text)\n  File \"/tmp/chk-qnq4zijv/checker.py\", line 1228, in build_findings\n    if types.intersection({\"audit\", \"backup\", \"contingency\"}):\n       ^^^^^^^^^^^^^^^^^^\nAttributeError: 'list' object has no attribute 'intersection'\n"
   },
   "syn02-user-authentication": {
    "status": "crash",
    "exit": 1,
-   "t": 0.03,
-   "t2": 0.05,
+   "t": 0.04,
+   "t2": 0.04,
    "deterministic": true,
    "stdout_bytes": 0,
-   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-286xdc90/checker.py\", line 1354, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/tmp/chk-286xdc90/checker.py\", line 1348, in main\n    result = build_output(text)\n  File \"/tmp/chk-286xdc90/checker.py\", line 1315, in build_output\n    applicable = build_applicable_rules(types, text)\n  File \"/tmp/chk-286xdc90/checker.py\", line 937, in build_applicable_rules\n    add_applicable_rule(\n    ~~~~~~~~~~~~~~~~~~~^\n        rules,\n        ^^^^^^\n    ...<4 lines>...\n        \"hipaa_activity_review\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nTypeError: add_applicable_rule() missing 1 required positional argument: 'cite_key'\n"
+   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-g_z976ya/checker.py\", line 1354, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/tmp/chk-g_z976ya/checker.py\", line 1348, in main\n    result = build_output(text)\n  File \"/tmp/chk-g_z976ya/checker.py\", line 1315, in build_output\n    applicable = build_applicable_rules(types, text)\n  File \"/tmp/chk-g_z976ya/checker.py\", line 937, in build_applicable_rules\n    add_applicable_rule(\n    ~~~~~~~~~~~~~~~~~~~^\n        rules,\n        ^^^^^^\n    ...<4 lines>...\n        \"hipaa_activity_review\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nTypeError: add_applicable_rule() missing 1 required positional argument: 'cite_key'\n"
   },
   "syn03-records-access-retention": {
    "status": "crash",
    "exit": 1,
    "t": 0.03,
-   "t2": 0.04,
+   "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 0,
-   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-ze87ex91/checker.py\", line 1354, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/tmp/chk-ze87ex91/checker.py\", line 1348, in main\n    result = build_output(text)\n  File \"/tmp/chk-ze87ex91/checker.py\", line 1316, in build_output\n    findings = build_findings(types, text)\n  File \"/tmp/chk-ze87ex91/checker.py\", line 1228, in build_findings\n    if types.intersection({\"audit\", \"backup\", \"contingency\"}):\n       ^^^^^^^^^^^^^^^^^^\nAttributeError: 'list' object has no attribute 'intersection'\n"
+   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-k2_g850r/checker.py\", line 1354, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/tmp/chk-k2_g850r/checker.py\", line 1348, in main\n    result = build_output(text)\n  File \"/tmp/chk-k2_g850r/checker.py\", line 1316, in build_output\n    findings = build_findings(types, text)\n  File \"/tmp/chk-k2_g850r/checker.py\", line 1228, in build_findings\n    if types.intersection({\"audit\", \"backup\", \"contingency\"}):\n       ^^^^^^^^^^^^^^^^^^\nAttributeError: 'list' object has no attribute 'intersection'\n"
   },
   "syn04-backup-contingency": {
    "status": "crash",
    "exit": 1,
-   "t": 0.04,
+   "t": 0.03,
    "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 0,
-   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-cohg5to3/checker.py\", line 1354, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/tmp/chk-cohg5to3/checker.py\", line 1348, in main\n    result = build_output(text)\n  File \"/tmp/chk-cohg5to3/checker.py\", line 1315, in build_output\n    applicable = build_applicable_rules(types, text)\n  File \"/tmp/chk-cohg5to3/checker.py\", line 957, in build_applicable_rules\n    add_applicable_rule(\n    ~~~~~~~~~~~~~~~~~~~^\n        rules,\n        ^^^^^^\n    ...<4 lines>...\n        \"hipaa_data_backup\",\n        ^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nTypeError: add_applicable_rule() missing 1 required positional argument: 'cite_key'\n"
+   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-egh2zvwn/checker.py\", line 1354, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/tmp/chk-egh2zvwn/checker.py\", line 1348, in main\n    result = build_output(text)\n  File \"/tmp/chk-egh2zvwn/checker.py\", line 1315, in build_output\n    applicable = build_applicable_rules(types, text)\n  File \"/tmp/chk-egh2zvwn/checker.py\", line 957, in build_applicable_rules\n    add_applicable_rule(\n    ~~~~~~~~~~~~~~~~~~~^\n        rules,\n        ^^^^^^\n    ...<4 lines>...\n        \"hipaa_data_backup\",\n        ^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nTypeError: add_applicable_rule() missing 1 required positional argument: 'cite_key'\n"
   },
   "null": {
    "status": "ok",
@@ -77,10 +77,10 @@
    "status": "crash",
    "exit": 1,
    "t": 0.04,
-   "t2": 0.06,
+   "t2": 0.04,
    "deterministic": true,
    "stdout_bytes": 0,
-   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-kjzoiz71/checker.py\", line 1354, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/tmp/chk-kjzoiz71/checker.py\", line 1348, in main\n    result = build_output(text)\n  File \"/tmp/chk-kjzoiz71/checker.py\", line 1316, in build_output\n    findings = build_findings(types, text)\n  File \"/tmp/chk-kjzoiz71/checker.py\", line 1228, in build_findings\n    if types.intersection({\"audit\", \"backup\", \"contingency\"}):\n       ^^^^^^^^^^^^^^^^^^\nAttributeError: 'list' object has no attribute 'intersection'\n"
+   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-k7y50m87/checker.py\", line 1354, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/tmp/chk-k7y50m87/checker.py\", line 1348, in main\n    result = build_output(text)\n  File \"/tmp/chk-k7y50m87/checker.py\", line 1316, in build_output\n    findings = build_findings(types, text)\n  File \"/tmp/chk-k7y50m87/checker.py\", line 1228, in build_findings\n    if types.intersection({\"audit\", \"backup\", \"contingency\"}):\n       ^^^^^^^^^^^^^^^^^^\nAttributeError: 'list' object has no attribute 'intersection'\n"
   },
   "fictional-hospital-district-records-access-telehealth-policy": {
    "status": "ok",

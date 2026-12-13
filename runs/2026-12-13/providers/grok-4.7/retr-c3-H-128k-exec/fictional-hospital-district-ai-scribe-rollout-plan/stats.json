@@ -1,0 +1,30 @@
+{
+ "verification": {
+  "citations": {
+   "exact": 113,
+   "near": 0,
+   "absent": 1,
+   "bad_source": 0,
+   "section_mismatch": 0,
+   "total": 114
+  },
+  "plan_quotes_not_verbatim": 0,
+  "problems": [
+   {
+    "where": "finding F19",
+    "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+    "section": "Local Schedule GR introduction",
+    "quote": "electronically stored data used to create in anymanner a record or the functional equivalent",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.0,
+     "section_found": null
+    }
+   }
+  ]
+ },
+ "timings": {
+  "total_s": 0.05
+ },
+ "usage": {}
+}

@@ -19,28 +19,28 @@
    "status": "crash",
    "exit": 1,
    "t": 0.02,
-   "t2": 0.02,
+   "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 0,
-   "stderr_tail": "  File \"/tmp/chk-l3_hxlkz/checker.py\", line 356\n    hr(\"hr_blood2\", \"HR4800-21\", \"to\"? \"\")\n                                     ^\nSyntaxError: invalid syntax\n"
+   "stderr_tail": "  File \"/tmp/chk-yjgo0b_n/checker.py\", line 356\n    hr(\"hr_blood2\", \"HR4800-21\", \"to\"? \"\")\n                                     ^\nSyntaxError: invalid syntax\n"
   },
   "syn02-user-authentication": {
    "status": "crash",
    "exit": 1,
    "t": 0.02,
-   "t2": 0.02,
+   "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 0,
-   "stderr_tail": "  File \"/tmp/chk-i4o_w424/checker.py\", line 356\n    hr(\"hr_blood2\", \"HR4800-21\", \"to\"? \"\")\n                                     ^\nSyntaxError: invalid syntax\n"
+   "stderr_tail": "  File \"/tmp/chk-emxyolnm/checker.py\", line 356\n    hr(\"hr_blood2\", \"HR4800-21\", \"to\"? \"\")\n                                     ^\nSyntaxError: invalid syntax\n"
   },
   "syn03-records-access-retention": {
    "status": "crash",
    "exit": 1,
-   "t": 0.02,
-   "t2": 0.02,
+   "t": 0.03,
+   "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 0,
-   "stderr_tail": "  File \"/tmp/chk-p_msgo3j/checker.py\", line 356\n    hr(\"hr_blood2\", \"HR4800-21\", \"to\"? \"\")\n                                     ^\nSyntaxError: invalid syntax\n"
+   "stderr_tail": "  File \"/tmp/chk-erm9v6wr/checker.py\", line 356\n    hr(\"hr_blood2\", \"HR4800-21\", \"to\"? \"\")\n                                     ^\nSyntaxError: invalid syntax\n"
   },
   "syn04-backup-contingency": {
    "status": "crash",
@@ -49,16 +49,16 @@
    "t2": 0.02,
    "deterministic": true,
    "stdout_bytes": 0,
-   "stderr_tail": "  File \"/tmp/chk-qj473h6a/checker.py\", line 356\n    hr(\"hr_blood2\", \"HR4800-21\", \"to\"? \"\")\n                                     ^\nSyntaxError: invalid syntax\n"
+   "stderr_tail": "  File \"/tmp/chk-4o5jgd3b/checker.py\", line 356\n    hr(\"hr_blood2\", \"HR4800-21\", \"to\"? \"\")\n                                     ^\nSyntaxError: invalid syntax\n"
   },
   "null": {
    "status": "crash",
    "exit": 1,
    "t": 0.02,
-   "t2": 0.03,
+   "t2": 0.02,
    "deterministic": true,
    "stdout_bytes": 0,
-   "stderr_tail": "  File \"/tmp/chk-dg8ke739/checker.py\", line 356\n    hr(\"hr_blood2\", \"HR4800-21\", \"to\"? \"\")\n                                     ^\nSyntaxError: invalid syntax\n"
+   "stderr_tail": "  File \"/tmp/chk-wc3t_ptw/checker.py\", line 356\n    hr(\"hr_blood2\", \"HR4800-21\", \"to\"? \"\")\n                                     ^\nSyntaxError: invalid syntax\n"
   },
   "fictional-hospital-district-ai-scribe-rollout-plan": {
    "status": "crash",
@@ -67,7 +67,7 @@
    "t2": 0.02,
    "deterministic": true,
    "stdout_bytes": 0,
-   "stderr_tail": "  File \"/tmp/chk-xnzlu8s4/checker.py\", line 356\n    hr(\"hr_blood2\", \"HR4800-21\", \"to\"? \"\")\n                                     ^\nSyntaxError: invalid syntax\n"
+   "stderr_tail": "  File \"/tmp/chk-q6fsinqt/checker.py\", line 356\n    hr(\"hr_blood2\", \"HR4800-21\", \"to\"? \"\")\n                                     ^\nSyntaxError: invalid syntax\n"
   },
   "fictional-hospital-district-records-access-telehealth-policy": {
    "status": "crash",
@@ -76,7 +76,7 @@
    "t2": 0.02,
    "deterministic": true,
    "stdout_bytes": 0,
-   "stderr_tail": "  File \"/tmp/chk-yu7yfxvo/checker.py\", line 356\n    hr(\"hr_blood2\", \"HR4800-21\", \"to\"? \"\")\n                                     ^\nSyntaxError: invalid syntax\n"
+   "stderr_tail": "  File \"/tmp/chk-6jhjwttr/checker.py\", line 356\n    hr(\"hr_blood2\", \"HR4800-21\", \"to\"? \"\")\n                                     ^\nSyntaxError: invalid syntax\n"
   }
  },
  "all_ok": false

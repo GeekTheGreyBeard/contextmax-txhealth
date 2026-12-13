@@ -1,0 +1,45 @@
+{
+ "name": "retr-c3-H-128k",
+ "provider": "xai",
+ "model": "grok-4.7",
+ "started": "2026-12-13T07:43:09-0700",
+ "max_tokens": 128000,
+ "reasoning_effort": "high",
+ "retrieval": "H",
+ "budget": 128000,
+ "test": "c3",
+ "prompt_version": "c3",
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 126464,
+  "completion_tokens": 41449,
+  "total_tokens": 232922,
+  "prompt_tokens_details": {
+   "text_tokens": 126464,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 1152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 65009,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 8899480000
+ },
+ "timings": {
+  "total_s": 652.3,
+  "ttft_s": 426.1
+ },
+ "id": "c72c8c80-4d78-9a39-ae06-901c2cf3cca7",
+ "cached_tokens": 1152,
+ "cache_write_tokens": 0,
+ "billed_output_tokens": 106458,
+ "repeat": false,
+ "cost_usd": 0.8899,
+ "cost_source": "list-price computation from API usage",
+ "cost_usd_billed": 0.8899
+}

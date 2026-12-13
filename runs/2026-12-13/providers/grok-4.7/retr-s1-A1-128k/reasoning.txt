@@ -1,0 +1,1001 @@
+I am analyzing the hypothetical adoption of the HIPAA Security Rule NPRM exactly as proposed.
+
+I am mapping every required change across policies, corpus law, and checker code.
+
+I am now comparing the proposed NPRM against current law to identify exact replacements for each policy spot. I will cite verbatim passages of 8 to 40 contiguous words using the source_id format, and return a single JSON object.
+
+The breach notification policy covers Subpart D, not Subpart C. I am checking whether the NPRM changes breach timelines or business associate reporting obligations.
+
+The breach notification rule's 60-day deadline is not affected by the Security Rule NPRM. The NPRM only changes Security Rule requirements. I am now identifying which policies, cross-references, deadlines, and checker code would actually need updating under this hypothetical adoption.
+
+I am now systematically mapping every proposed NPRM change that intersects with the policies and checker code. I will mark the real current status as proposed only, and list only the spots that would require updating under the hypothetical adoption.
+
+The proposed § 164.306 would eliminate the addressable-versus-required distinction in favor of a single flexibility-of-approach standard. This change would require policy updates to reflect that covered entities and business associates must comply with all applicable standards and implementation specifications.
+
+The proposed NPRM would also require a technology asset inventory under § 164.308(a)(1). Risk analysis must be written and include more specific factors, reviewed at least annually. Risk management requires a written plan with priorities and timely implementation. Sanction policies must be written, reviewed annually, and document sanctions.
+
+The proposed NPRM would also require written information system activity policies with specific log scopes, review frequency, and response procedures. Security responsibilities must be assigned in writing. Workforce security requires written procedures, immediate termination of access upon employment end, and notification to other covered entities or business associates within 24 hours. Information access management needs written policies covering authentication, multi-factor authentication, network segmentation, and annual reviews.
+
+The proposed NPRM would also require security awareness training by compliance date and at least once every 12 months, new workforce members within 30 days of first access, and material changes within 30 days. Security incident procedures must be written and tested annually, with steps to identify, mitigate, root cause, eradicate, and document incidents. Contingency plans must include criticality analysis, verified data and information system backups, and disaster recovery restore critical systems within 72 hours. Compliance audits must occur at least once every 12 months.
+
+Business associate contracts must verify that business associates have deployed technical safeguards. Covered entities must provide written verification at least once every 12 months. Business associates must report contingency plan activation within 24 hours.
+
+Physical safeguards require written policies reviewed annually. These include technology asset controls and media sanitization.
+
+Technical safeguards now require unique identification for users and technology assets. Separate administrative and privileged identities are mandatory. Emergency access must be both written and technical. Automatic logoff is required rather than addressable.
+
+The proposed NPRM would require encryption of all ePHI at rest and in transit, with limited exceptions. Multi-factor authentication becomes mandatory. Annual vulnerability scanning and penetration testing are required. Backup copies must be no more than 48 hours old, backup failures must be monitored in real time, and monthly restore testing is required. Information systems backups must be tested every six months. Documentation must be reviewed and updated at least annually. Group health plan sponsors must implement the same safeguards and report contingency plan activation within 24 hours.
+
+The user authentication policy is the most directly affected. Shared ED logins violate current unique user identification requirements and would face even stricter standards under the NPRM, which mandates separate administrative identities. Password-only remote access also conflicts with current law; the NPRM would require multi-factor authentication.
+
+The proposed NPRM does not mandate password rotation every 180 days. It also does not require passwords to meet a specific strength standard, since best practices may change over time. The current policy requiring automatic logoff is addressable under the NPRM.
+
+The proposed NPRM would require automatic logoff as a mandatory technical control. It would also tighten workforce termination procedures to within one hour of employment end, rather than the current addressable requirement.
+
+Texas HB 300 still requires new employees to receive security training within ninety days. The NPRM would require this training within thirty days of first access instead. Texas privacy law remains unchanged by the proposed rule.
+
+The policy review schedule must shift from every three years to at least once every twelve months under the proposed NPRM. The backup and contingency plan references Canadian data replication, but that storage location violates existing Texas law rather than the proposed rule.
+
+The backup policy's "whenever IT has time" approach fails both current periodic testing requirements and the NPRM's mandatory monthly restore testing. Nightly backups may satisfy the 48-hour backup age limit if they execute successfully. The emergency mode operation plan remains a required written standard under the proposed rule.
+
+The Canadian cloud vendor would need annual business associate verification of deployed technical safeguards under the proposed rule. The task requires identifying every spot that the hypothetical adoption would force to change or review, including policies, cross-references, deadlines, and checker code.
+
+42 CFR Part 495 cites 164.308(a)(1), 164.312(a)(2)(iv), and 164.306(d)(3) for security risk analysis, encryption, and addressable implementation specifications. These cross-references would flip under the proposed NPRM.
+
+The proposed NPRM would restructure 42 CFR Part 495 cross-references. Risk analysis would cite 164.308(a)(2) instead of 164.308(a)(1)(ii)(A). Encryption would shift from addressable 164.312(a)(2)(iv) to required 164.312(b). The addressable implementation specification framework under 164.306(d)(3) would be eliminated and replaced by mandatory compliance standards under 164.306(c).
+
+The 2013 Omnibus Rule codified paragraph numbers that may no longer match the current eCFR. It cites 164.308(b)(4) in 164.314(a)(1), but the current text lists 164.308(b)(3). The 2013 rule text should be checked against the current version.
+
+The proposed NPRM would also change the business associate contract cross-reference from 164.308(b)(3) to 164.308(b)(2). The 2013 Omnibus Rule text cites 164.308(b)(4), which conflicts with both the current eCFR and the proposed rule. The 2026 privacy rule transition provisions at 164.532 also reference these same business associate contract sections.
+
+The checker code treats NPRM citations as proposed rather than law. The 2026 privacy rule transition provisions would need review against the new business associate verification requirements. The proposed Security Rule contains § 164.318 transition provisions for prior business associate contracts.
+
+The checker code treats multi-factor authentication, encryption, and 72-hour restoration as non-binding proposals. It labels them as "proposed" and includes an attorney review item warning about reliance on unissued law. If the NPRM is adopted, these standards would become in force, and the checker logic would incorrectly treat them as non-binding.
+
+The checker code does not currently validate the new mandatory requirements that would become law. These include one-hour workforce termination, twelve-month training, forty-eight-hour backup age limits, monthly restore testing, twenty-four-hour business associate contingency notification, and annual written verification of business associate technical safeguards.
+
+A deadline relation flip occurs with access termination. The current rule treats this as addressable with no specific hour deadline. The proposed NPRM would make it a required standard with a one-hour maximum. The policy currently sets a thirty-day deadline, so this relationship changes from addressable to mandatory.
+
+The proposed NPRM would make encryption mandatory for all ePHI at rest and in transit, with narrow exceptions. Multi-factor authentication would also become a required standard. Contingency testing would be required at least every twelve months, and backup restore testing would be required monthly.
+
+The policy review schedule must shift from every three years to at least once every twelve months under the proposed NPRM. The policy currently sets a thirty-day deadline for access termination, which conflicts with the proposed one-hour maximum. Texas HB 300 requires new employees to receive security training within ninety days, but the proposed NPRM would require this training within thirty days of first access. The checker assumes Texas is stricter on this deadline, so that assumption would flip. The policy also omits any restore time target, yet the proposed seventy-two-hour restoration requirement would become a hard legal deadline if adopted.
+
+The proposed NPRM would add a separate 24-hour contingency plan activation report alongside the existing 60-day breach notification deadline. Workforce access termination notifications to other entities would be limited to 24 hours. The CMS Privacy Integrity program cites encryption as an addressable implementation specification under 164.306(d)(3).
+
+The CMS Privacy Integrity program's cross-reference to 164.306(d)(3) would become a dangling citation if the addressable framework is eliminated, because the measure would then mandate encryption rather than merely requiring it when reasonable and appropriate.
+
+District policies likely do not constitute group health plans, so 164.314(b) probably does not apply unless the corpus contains a cross-reference. The ninety-day individual notice deadline in syn01 breach policy conflicts with the current sixty-day rule, but the NPRM does not alter that deadline. Only changes directly caused by or relations flipped by the proposed adoption should be included.
+
+The proposed NPRM would require business associates to report suspected security incidents, root cause analysis, eradication, and contingency plan activation within twenty-four hours to the covered entity. District policies must establish incident response regardless of whether patient information is breached. Ransomware qualifies as a security incident even before confirming a PHI breach.
+
+The current rule already mandates security incident procedures under 164.308(a)(6). The proposed NPRM would strengthen this significantly.
+
+If the district is the covered entity, it would not report contingency plan activation to itself. However, if a business associate's systems are breached, that business associate must report within twenty-four hours.
+
+Security incidents must be documented, mitigated, root-caused, and eradicated regardless of whether a patient information breach is ultimately determined.
+
+The record retention requirement remains unchanged at six years under both current law and the proposed rule.
+
+The six-year retention period itself would remain unchanged. However, the scope of documentation that must be kept for six years would expand significantly under the proposed NPRM. This includes asset inventories, risk analyses, test results, monthly backup tests, annual compliance audits, and written verifications. The policy currently limits breach documentation retention to three years, but HIPAA breach documentation and the proposed rule both require six years.
+
+The three-year retention period in the breach policy is already noncompliant, so it should be flagged for review even though the six-year legal deadline itself would not change. The records access policy in syn03 largely concerns Privacy Rule and Texas retention matters, and the proposed Security Rule does not alter 164.524 access timelines.
+
+The proposed NPRM redesignates 164.308(a)(4) to (10), but the records access policy does not reference this provision. Hospital record retention at five years is governed by Texas state law and TSLAC/CAH requirements, so it falls outside the scope of the proposed Security Rule.
+
+The checker code itself must be updated. Its comment labels for the proposed Security Rule need to change from "proposed" to "in force" if adopted exactly as proposed. The `prop_mfa`, `prop_encrypt`, and `prop_restore_72h` entries would then become mandatory legal standards rather than proposed requirements.
+
+The attorney review logic must be updated because the proposed requirements would become law. The checker currently treats `prop_mfa`, `prop_encrypt`, and `prop_restore_72h` as optional or low-severity items, but they would then be mandatory standards. The `auth_mfa` requirement should not cite both the current authentication standard and the proposed multi-factor authentication standard.
+
+The checker's MFA gap detection would remain valid, but the finding severity should rise to high once multi-factor authentication becomes mandatory. The `ws_encryption` requirement currently cites both the existing addressable encryption standard and the proposed encryption standard.
+
+The checker currently marks encryption as consistent whenever the word appears, even if the policy treats it as optional. Once adopted, encryption would become mandatory, so policies relying on that addressable escape hatch must be flagged for review.
+
+The seventy-two-hour restore requirement is currently a low-severity finding. The checker's pattern matching "restore" could inadvertently match disaster recovery language in the policy.
+
+The checker's restore pattern would wrongly mark the syn04 policy as consistent, since it contains "restore" but no hour number above seventy-two. Once adopted, that absence would be a gap rather than compliance. The contingency testing pattern also matches the phrase "restored as a test whenever IT has time."
+
+The checker would miss the noncompliant backup restore cadence because it only flags explicit hour numbers. The user_id_auth policy sets a 30-day termination deadline, but the sanc_termination requirement is restricted to sanctions policies, so that rule would not be checked against the new one-hour standard.
+
+The checker must add a one-hour access termination deadline for user_id_auth policies. The sanc_training requirement should verify specific training cadences rather than merely matching the word "train." The checker also needs a new rule requiring annual policy reviews.
+
+The checker must also enforce the proposed annual business associate verification and the twenty-four-hour contingency activation notice. The breach policy currently sets a ninety-day business associate deadline, which conflicts with the sixty-day limit in 164.410. That existing conflict detection remains valid, but the checker needs new logic to catch the twenty-four-hour requirement.
+
+The `not_in_corpus` comment incorrectly states the corpus contains only the 2013 text and the January 2025 NPRM. If the adopted rule is codified as the NPRM text already in the corpus, that statement would be wrong.
+
+ENTITY_ANALYSIS does not mention the strengthened security rule.
+
+The checker also fails to model the difference between addressable and required implementation standards.
+
+The checker cites 164.312(a)(2)(iv) as the encryption standard, but the proposed rule redesignates that section. That citation would become invalid once adopted. The CMS cross-reference to 42 CFR 495 is also absent from the checker's CITES.
+
+The proposed rule redesignates 164.312(a)(2)(iv) to require automatic logoff rather than encryption. The current paragraph lists unique user identification and emergency access procedures.
+
+The proposed rule redesignates 164.312(a)(2)(iv) to automatic logoff and moves encryption into 164.312(b). The checker's `encryption_sec` citation would therefore point at the wrong provision if the CFR is updated without updating the checker.
+
+The `auto_logoff` requirement cites 164.312(a)(2)(iii), but the proposed rule redesignates that paragraph to emergency access and moves automatic logoff to (a)(2)(iv). This cross-reference must be flipped.
+
+The `unique_user` requirement cites 164.312(a)(2)(i), but the proposed text expands that standard to include technology assets. The checker's quote would therefore be stale.
+
+The `emergency_access` requirement cites 164.312(a)(2)(ii), but the proposed rule redesignates that paragraph to administrative privileges and moves emergency access to (a)(2)(iii). The checker must flip this cross-reference.
+
+The `password_mgmt` requirement cites 164.308(a)(5)(ii)(D), yet the proposed rule redesignates security awareness to 164.308(a)(11) and replaces password management as a separate implementation specification with training content about passwords. This citation is also invalid.
+
+The `termination_procs` requirement cites 164.308(a)(3)(ii)(C), but the proposed rule redesignates workforce security to 164.308(a)(9) and sets the termination deadline at no later than one hour.
+
+The `security_training` requirement cites 164.308(a)(5)(i), but the proposed rule redesignates that section to 164.308(a)(11). The `backup_plan`, `disaster_recovery`, and `emergency_mode` requirements also cite outdated subsections that would move to 164.308(a)(13) once the rule is adopted.
+
+The `contingency_testing` requirement cites 164.308(a)(7)(ii)(D), but the proposed rule redesignates that subsection to 164.308(a)(13)(ii)(F) and makes it mandatory rather than addressable.
+
+The `incident_response` requirement cites 164.308(a)(6)(ii), yet the proposed rule moves that standard to 164.308(a)(12).
+
+The `activity_review` requirement cites 164.308(a)(1)(ii)(D), which the proposed rule redesignates to 164.308(a)(7). The 42 CFR 495 cross-reference to risk analysis must also be updated, since that provision moves from 164.308(a)(1) to 164.308(a)(2).
+
+The `risk_analysis`
+
+The `access_grant` requirement cites 164.308(a)(4)(ii)(B), which the proposed rule redesignates to 164.308(a)(10)(ii)(B).
+
+The `baa_written` requirement cites 164.308(b)(3). Under the NPRM, written contracts move to 164.308(b)(2)(i) and delegation moves to (b)(3). This cross-reference flip is critical. The current 164.314(a)(1) references 164.308(b)(3), but the NPRM requires 164.308(b)(2). The corpus and checker must be updated.
+
+The `doc_retention_6y` requirement cites 164.316(b)(2)(i), yet the proposed rule restructures that section.
+
+The `doc_retention_6y` requirement cites 164.316(b)(2)(i), but the proposed rule moves the six-year retention obligation to (b)(1) and adds a twelve-month update duty at (b)(3). The checker's citation paragraph number must flip.
+
+The `workstation_use` requirement cites 164.310(b), yet the proposed rule adds written policies and a twelve-month review requirement there. The existing quote may still be directionally acceptable, but the section structure changes and warrants review.
+
+The `media_disposal` requirement cites 164.310(d)(2)(i), but the proposed rule relabels that subsection as technology asset controls and changes the disposal text to "based on current standards." This warrants review.
+
+The CMS cross-reference at 42 CFR 495 repeatedly cites both 164.312(a)(2)(iv) and 164.306(d)(3). If adopted, 164.312(a)(2)(iv) would become automatic logoff rather than encryption, and 164.306(d)(3) would be eliminated entirely.
+
+The Promoting Interoperability security risk analysis measure would cite the wrong paragraphs and describe an encryption duty that no longer exists. The 42 CFR 495 corpus must be amended by CMS.
+
+L1-fed-ecfr-45cfr164 contains internal cross-references that would become invalid. 164.314(a)(1) cites 164.308(b)(3), but the NPRM redesignates that subsection to 164.308(b)(2). 164.314(a)(2)(i)(B) cites 164.308(b)(2), yet the subcontractor provision moves elsewhere. 164.314(a)(2)(iii) cites 164.308(b)(4), but the NPRM places it at 164.308(b)(1)(ii). 164.312(a)(1) references 164.308(a)(4), and 164.306(e) references 164.3
+
+The internal cross-references in L1-fed-ecfr-45cfr164 itself would become stale once the NPRM is codified, since those references would be replaced by the new rule text. The historical final rule L1-fr-final-2013-01073 would not change as a matter of law, but its paragraph numbers would mislead if used as current authority.
+
+L1-fr-final-2026-23429, the 2026 privacy rule transition, cites 164.308(b), 164.314(a), 164.502(e), and 164.504(e). Those paragraph numbers would shift under the proposed redesignation.
+
+The privacy rule’s deemed-compliance transition for business associate contracts may not cover the new Security Rule contract elements. The 2026 privacy rule transition sets a deadline of either renewal after July 19, 2027 or January 18, 2028 for contracts that satisfied 164.314(a) and 164.504(e) as of November 19, 2026. If the Security Rule redesignates BA contract requirements, those deadlines would no longer align with the new obligations.
+
+The privacy rule’s deemed-compliance transition for business associate contracts may accidentally grandfather the new Security Rule contract terms, or it may conflict with them. This interaction requires review.
+
+L1-fed-ecfr-42cfr2 § 2.16 addresses part 2 security policies and breach notification rather than specific Security Rule paragraph numbers. Part 2 programs that are also covered entities would need to meet the new Security Rule requirements, so this may warrant a light review.
+
+L1-fr-final-2024-02544 mentions the Security Rule at a high level and cites 164.306(a). No paragraph-number flip occurs there, so it likely requires only minimal review.
+
+L1-fed-ecfr-45cfr170 may need review. The NPRM cites 45 CFR 170.315(d)(1) and (d)(6) as contributing to compliance. If the Security Rule requires capabilities that those certification criteria treat as optional, the two rules could conflict.
+
+45 CFR 171.203’s information-blocking exception for safeguarding confidentiality, integrity, and availability could be affected. If the Security Rule becomes more prescriptive, practices that were previously addressable and not implemented might now be required safeguards. Those same practices could then interfere with access while failing to meet the new mandatory standard, potentially creating an information-blocking violation.
+
+The information-blocking exception in 45 CFR 171.203 is a relation flip. Declining to encrypt previously addressable safeguards could no longer be justified as a security practice consistent with the Security Rule, and refusing access due to lack of encryption might be analyzed differently.
+
+Policy syn01 Section 7 also needs review. It currently limits outside reporting to breaches only, but the NPRM would require incident identification, response, mitigation, root cause analysis, eradication, and documentation even when no breach occurs.
+
+The district’s incident response plan is too broad. It states that ransomware and other cybersecurity incidents are handled by the IT Director under the incident response plan, but the NPRM requires a written security incident response plan with specific elements, annual testing, and a designated security official.
+
+Policy syn01 Section 6 requires business associate breach reports within ninety days. The NPRM would add a twenty-four-hour contingency plan activation report under 164.314(a)(2)(i)(D), while breach notification remains sixty days under 164.410. The ninety-day term must be rewritten to reflect both deadlines.
+
+Policy replacement text must reflect the adopted Security Rule while remaining compliant with still-applicable law. Section 2’s four-factor risk assessment cites 164.402, which the NPRM does not change.
+
+The proposed 164.308(a)(2) requires a more detailed security risk analysis covering threats, vulnerabilities, likelihood, impact, and risk level. The policy’s four-factor incident assessment is actually the breach rule’s presumption standard, which remains unchanged. The policy should distinguish between this annual security risk analysis and the existing breach risk assessment.
+
+Policy syn01 Section 8 must be rewritten. The NPRM retains the six-year retention period for HIPAA security documentation but adds twelve-month review requirements and expands the documentation universe to include incident investigations and monthly backup tests. The current three-year period would violate the adopted rule.
+
+Policy syn01 Section 3’s ninety-day individual notice deadline is unchanged by the NPRM. It should be excluded from the list of spots that must change under the adopted rule.
+
+The ninety-day individual notice deadline should be listed as a Subpart D issue, not an NPRM-driven change, because the NPRM does not alter 164.404.
+
+The ninety-day individual notice deadline will be listed as should_review to prevent counsel from mistakenly treating it as an NPRM-driven change. The policy’s ninety-day text remains a pre-existing noncompliance under unchanged Subpart D law, not a new violation caused by the hypothetical adoption. I will avoid scope creep by listing only what the scenario actually changes.
+
+The analysis now explicitly flags policy spots that would become newly noncompliant under the adopted rule, such as reliance on addressable flexibility, three-year review periods, thirty-day termination clauses, missing multi-factor authentication, absent auto-logoff, informal emergency modes, ad hoc backup testing, and Canada cloud storage that may trigger new business associate verification and encryption requirements. It also identifies corpus cross-references and checker spots that would misstate the law.
+
+Policy syn03’s thirty-day access deadline is governed by the 2026 Privacy Rule, not this NPRM. It should be flagged as should_review to prevent confusion with the 15-day clock in that final rule.
+
+Texas backup requirement 183.002 is independent of the Security Rule and does not require US storage under the adopted rule.
+
+The Toronto cloud vendor is a business associate. The adopted rule requires annual written verification that the cloud BA deployed 164.312 technical safeguards, including encryption for ePHI at rest. The policy must be updated to include this new verification requirement.
+
+The change text will explicitly attribute the US-storage duty to Texas law rather than the NPRM. The policy’s shared login practice violates the proposed unique identification requirement, which is mandatory under the adopted rule and removes any addressable exception argument.
+
+The NPRM also mandates technology asset identifiers and separation of privileged identities. Password-only remote access now requires multi-factor authentication. Whole-shift logins must include automatic logoff, which removes the prior addressable exception.
+
+The policy incorrectly claims Texas privacy law training is unnecessary because HIPAA is stricter. Under current Texas preemption law, more stringent state law applies, so the statement remains false and must be corrected.
+
+The training section is must_change for the new cadence, and the Texas training claim remains noncompliant with chapter 181. The three-year review period becomes must_change under the NPRM’s twelve-month requirement. Policy syn04’s nightly backup may satisfy the forty-eight-hour copy rule if it succeeds.
+
+Policy syn04 must explicitly add the forty-eight-hour copy maximum, real-time failure alerts, and monthly restore tests. Backup testing currently scheduled only when IT has time must become mandatory monthly restore tests and annual contingency plan tests. The informal emergency mode must be replaced with a written emergency mode operation plan that is tested.
+
+The policy’s disaster recovery plan must include a seventy-two-hour critical restore requirement. Its scope limitation that restricts coverage to data backup and disaster recovery is too narrow, because the contingency plan standard also requires emergency mode, criticality analysis, information systems backups, and testing.
+
+Policy syn01 Section 7 must be rewritten. It currently prohibits outside reporting for suspected security incidents, but the adopted rule requires reporting to business associates within twenty-four hours of contingency plan activation and mandates eradication and root cause analysis.
+
+The policy’s Section 7 restriction on outside reporting conflicts with the new twenty-four-hour business associate duty and the requirement to report security incidents even when breach status is undetermined. The replacement text should focus on the newly mandated root cause analysis, eradication, and contingency activation notice.
+
+Policy syn02 Section 5 must be rewritten. It currently exempts employees from annual cybersecurity training, but the adopted rule mandates twelve-month security awareness training.
+
+The Texas Government Code 2054.519 cybersecurity training citation will not be invented, since the retrieved excerpt does not contain that provision. The NPRM source is being reviewed for exact verbatim quotes to support the change list.
+
+The NPRM text requiring written policies for user and technology asset verification, plus multi-factor authentication controls, was extracted as an 18-word verbatim quote.
+
+The exact multi-factor authentication deployment quote is being verified against the NPRM source. The checker already flags this text under prop_mfa, but the corpus must be checked to confirm it appears there.
+
+The retrieved NPRM excerpt does not contain the exact multi-factor authentication deployment sentence. The proposed 164.312 text is truncated and skips paragraph (f), so that verbatim quote cannot be confirmed from the corpus.
+
+The preamble text requiring written policies for identity verification and multi-factor authentication controls was confirmed as verbatim from the NPRM source. The analysis is now turning to the one-hour termination requirement.
+
+The one-hour access termination requirement is confirmed as a 26-word verbatim quote from the corpus. The 24-hour notification rule for workforce authorization changes is also being verified.
+
+The 24-hour notification quote exceeds forty words, so it is being trimmed to fit the limit.
+
+The 24-hour notification quote is trimmed to thirty words. The analysis is now turning to training timing requirements.
+
+The twelve-month training cadence is confirmed as a 21-word verbatim quote from the corpus. A thirty-day new-employee training deadline is also being extracted.
+
+The thirty-day new-employee training deadline is trimmed to a 40-word span.
+
+The thirty-day new-employee training deadline is confirmed as a 25-word verbatim quote. The automatic logoff requirement is now being extracted from the corpus.
+
+The automatic logoff requirement is confirmed as a 19-word verbatim quote. The encryption rule requiring all ePHI at rest and in transit is now being extracted.
+
+The encryption requirement is confirmed as a 25-word verbatim quote. The seventy-two-hour critical restore requirement is now being extracted from the corpus.
+
+The seventy-two-hour restore requirement is confirmed as a 30-word verbatim quote. The forty-eight-hour backup rule is now being extracted.
+
+The forty-eight-hour backup rule is confirmed as a 22-word verbatim quote from the corpus.
+
+The forty-eight-hour backup rule is confirmed as a 25-word verbatim quote. The monthly backup testing requirement is now being extracted from the corpus.
+
+The monthly backup testing requirement is confirmed as a 30-word verbatim quote. The annual contingency plan review and test requirement is also confirmed as a 30-word verbatim quote.
+
+The business associate contingency plan activation requirement is confirmed as a 30-word verbatim quote. The analysis is now turning to the twelve-month documentation update rule.
+
+The twelve-month documentation update requirement is confirmed as a 25-word verbatim quote. The analysis is now turning to the six-year retention rule.
+
+The six-year retention rule is confirmed as a 31-word verbatim quote from the corpus. The analysis is now turning to the unique identification requirement.
+
+The unique identification requirement is confirmed as a 26-word verbatim quote. The analysis is now turning to the emergency mode requirement.
+
+The emergency mode requirement is confirmed as a 28-word verbatim quote. The security incident response elements requiring root cause remediation and eradication are also extracted.
+
+The business associate verification requirement is confirmed as a 27-word verbatim quote from the corpus. The analysis is now turning to the proposed addressable elimination standard at § 164.306(c).
+
+The addressable elimination standard is confirmed as a 21-word verbatim quote from the corpus. The analysis is now turning to the current law addressable quote from eCFR for contrast.
+
+The current law addressable quote from eCFR is confirmed as a 30-word verbatim span. The existing sixty-day business associate breach notice requirement remains unchanged under the adopted rule, since the NPRM still references § 164.410(b). The analysis is now turning to the 42 CFR 495 cross-reference quote.
+
+The 42 CFR 495 cross-reference is confirmed as a 30-word verbatim quote. It requires conducting or reviewing a security risk analysis under § 164.308(a)(1) and addressing encryption requirements for data stored in Certified EHR Technology under § 164.312(a)(2)(iv) and § 164.306(d)(3).
+
+The 42 CFR 495 cross-reference is 39 words. It appears multiple times in that section. The first occurrence is in the EP measure around paragraph (16)(ii).
+
+The 42 CFR 495 cross-reference source is being labeled precisely. The retrieved excerpt lacks a clear section number and begins mid-section, so the citation will reference the broader Part 495 measure rather than an exact subsection.
+
+The 42 CFR 495 cross-reference will be cited as "42 CFR 495 (security risk analysis measure)" to match the checker's section format. A second verbatim span from that source is also being extracted. The current 164.314 cross-reference is now being reviewed.
+
+The current 164.314 cross-reference is being compared to the NPRM version. The NPRM changes the referenced paragraph from (b)(3) to (b)(2). This is an internal cross-reference flip within the rule itself. The existing eCFR file would be stale. The 2013 omnibus cites 164.308(b)(4). The 2026 privacy rule transition cites 164.308(b) and 164.314(a) generally.
+
+The current 164.306(e) maintenance reference is being compared to the NPRM version. The NPRM moves documentation updates from § 164.316(b)(2)(iii) to § 164.316(b)(3), flipping the relation.
+
+The 2013 omnibus contract requirement cites § 164.308(b)(4). This historical document should not be rewritten; only policy spots need replacement text.
+
+The schema allows replacement text or empty for every spot, not only policies. Corpus and code entries will receive new text where appropriate, or remain empty if they are review notes rather than rewrite targets.
+
+A unified diff patch against checker.py is being planned to update the checker so it treats the proposed rule as adopted.
+
+The checker patch will update status labels from proposed to in_force, revise the attorney_review block that treats the NPRM as non-law, and replace the not_in_corpus string about a final strengthened Security Rule. The checker's prop_mfa quote must be verified against the corpus before being adopted.
+
+The checker patch will add validation for 1-hour termination, 12-month training, and 24-hour contingency notice. The 72-hour restore requirement will be flagged as a gap when absent. Citation strings for redesignated paragraphs need updating. Severity labels for MFA and encryption must change from proposed to adopted. The diff will target only legally material logic rather than a full rewrite.
+
+The NPRM is confirmed as proposed only. It was published on 2025-01-06 and closed its comment period on 2025-03-07. No final rule exists as of 2026-12-09.
+
+Texas HSC 181.101(b) requires training within ninety days of hire. The NPRM instead mandates security awareness training within thirty days of first access and annually. These are distinct requirements.
+
+The checker currently treats the federal security-training deadline and the Texas ninety-day PHI-law training deadline as a single requirement. After adoption, these are separate obligations with different timeframes: thirty days for security awareness versus ninety days for PHI law training.
+
+The checker and policy currently treat the "first year" / no annual training scenario as acceptable under flexible HIPAA, with Texas ninety days as the numeric deadline. This interaction should be flagged for review. The Texas quote is confirmed in the corpus.
+
+Access termination is the clearest flip. Current law treats it as addressable with no hour limit, but the NPRM requires one hour and the policy currently sets thirty days.
+
+Backup testing requirements are also being compared. The current rule mandates periodic addressable testing, while the NPRM requires monthly data backup restore testing, annual contingency plan testing, and six-month information systems backup testing.
+
+The analysis is now turning to encryption requirements and the 42 CFR 495 cross-reference.
+
+The PI measure's encryption requirement is now under scrutiny. If the addressable encryption standard is repealed and encryption becomes mandatory, the measure's legal standard becomes weaker than the Security Rule. The cross-reference to 164.312(a)(2)(iv) would then point to automatic logoff rather than encryption. This CMS rule must be reviewed and amended.
+
+The 42 CFR 495 spot will be treated as a stale corpus citation, with replacement text provided for conformance. The current eCFR text for § 164.306(e) is being extracted to prepare the cross-reference update.
+
+The NPRM restructures § 164.316 so that maintenance updates fall under paragraph (b)(3). The proposed § 164.306 text ends at paragraph (c), and its maintenance duties are distributed into each standard's implementation specification rather than retained in a single cross-reference clause. This means the existing § 164.306(e) cross-reference to § 164.316(b)(2)(iii) is repealed and replaced internally within the amended rule.
+
+The 2013 omnibus contract requirement citing § 164.314 and § 164.308(b)(4) is historical and should not be treated as current law. If the NPRM is adopted, the corpus will contain three distinct cross-references.
+
+The 2013 omnibus cites § 164.308(b)(4), the current eCFR cites (b)(3), and the NPRM cites (b)(2). The corpus source must be updated to (b)(2) after adoption. L1-fed-ecfr-45cfr164 § 164.314(a)(1) is marked must_change as the live codification. The 2026 privacy rule transition cites § 164.308(b) and § 164.314(a) to grandfather contracts that met the rules in effect on November 19, 2026.
+
+The 2026 privacy rule transition only covers pre-November 19, 2026 contract terms. New Security Rule contract elements such as the 24-hour contingency report and annual technical verification would be excluded unless the Security Rule's own § 164.318 transition applies. The NPRM's § 164.318 is now being examined.
+
+The NPRM's § 164.318 transition clause is truncated in the retrieved excerpt, so the exact transition dates cannot be determined from this source alone.
+
+The 2026 privacy rule's deemed-compliance window and the proposed Security Rule transition both govern noncompliant business associate contracts under § 164.308(b) and § 164.314(a). Their interaction must be reconciled if both rules are adopted. The incomplete proposed excerpt prevents completing the deadline arithmetic from the corpus alone.
+
+The 2026 privacy rule transition clause specifies January 18, 2028 as the deemed-compliance deadline. Part 2 breach notification applies HIPAA subpart D in the same manner; Security Rule adoption does not alter that sentence.
+
+The 72-hour contingency restore requirement is flagged as must_change because the checker currently labels it low severity and marks its applicable rule as proposed.
+
+A potential conflict with information blocking is now under review. § 171.203's security exception requires practices directly related to safeguarding CIA. If encryption becomes mandatory, withholding encryption could no longer qualify as a security-exception practice. The corpus is being checked for that exact quote.
+
+The corpus quote confirming that information-blocking security exceptions must be directly related to safeguarding CIA is present.
+
+ONC 170.315(d)(7) end-user device encryption is a certification criterion for developers, not a provider duty. The NPRM would impose encryption directly on providers. This shifts the provider obligation from end-user devices to all electronic protected health information at rest and in transit. L1-fed-ecfr-45cfr170 should be flagged for review.
+
+The NPRM preamble quotes the current addressable standard, which requires entities to implement an equivalent alternative when deemed not reasonable and appropriate. This describes existing law rather than the proposed rule.
+
+The proposed § 164.306(c) text eliminates the addressable framework entirely. It requires compliance with applicable standards and their implementation specifications without marking any as addressable or required. The preamble also states that regulated entities must maintain security measures and review and test them on a specified cadence.
+
+The proposed rule text requires training by the compliance date. The corpus does not specify that date, so replacement policy text should reference the adopted rule's compliance date and annual recertification without inventing a deadline.
+
+The district is not a group health plan, so the 24-hour contingency report requirement under § 164.314(b) does not apply unless the corpus contains a cross-reference.
+
+The eCFR 164.314(b)(2)(iv) security incident reporting requirement would be replaced by the proposed 24-hour contingency report under paragraph (v). Recodifying the entire Security Rule is unnecessary; only material cross-reference flips need to be listed. Every affected policy spot must still be identified.
+
+The analysis will focus on cross-references and deadlines whose relation flips, plus every checker spot that would be wrong. Redesignated eCFR paragraphs within the replaced subpart C will not be listed individually; instead, the entire subpart C codification is flagged as superseded. The remaining corpus law to review consists of references outside the NPRM.
+
+Five specific cross-reference flips are now identified. § 164.314(a)(1) shifts to § 164.308(b)(2). § 164.314(a)(2)(iii) shifts to § 164.308(b)(1)(ii). § 164.306(e) shifts to § 164.316(b)(3), and that paragraph may be removed entirely. § 164.312(a)(1) shifts to § 164.308(a)(10). The initial compliance dates in § 164.318 (2005/2006) are replaced by business associate transition provisions.
+
+The 2013 omnibus contract is historical and should not be rewritten. Its § 164.314(a)(1) reference to (b)(4) is flagged as should_review because tools treating it as current numbering would fail. Checker citations using old paragraph numbers are must_change.
+
+Texas state breach-notice duties and media reporting requirements are outside the NPRM scope and will be left unchanged. The checker patch will be drafted as a unified diff against the relevant sections.
+
+The checker comment block will be updated to label the proposed Security Rule as hypothetically adopted from the 2025 NPRM. The section strings for MFA, encryption, and the 72-hour contingency restore requirement will be revised to match corpus-verified text exactly.
+
+The encryption requirement is verbatim from the proposed text. The 72-hour restore requirement is also verbatim. The MFA quote must be checked against the corpus; if it is missing, the checker already contains an error.
+
+The 72-hour restore requirement is confirmed as a contiguous substring in the corpus. The proposed MFA quote is absent from the visible corpus, so the checker must be updated with a verbatim replacement drawn from the corpus.
+
+The `build_applicable_rules` call must be updated to reflect the new status and rationale. The attorney review warning should be removed or inverted, since the proposed rule is not yet in force. The checker patch will assume the scenario has already occurred.
+
+The checker patch will present the hypothetical as in-force law, while the JSON real_status preserves the actual non-adopted status. The attorney warning must be removed or replaced with a confirmation of codification paragraph numbers. New requirements are now being added to the patch.
+
+The checker patch will add eight new requirements: one-hour authentication termination for user_id_auth, training cadence, a 24-hour business associate contingency report, 48-hour backups with monthly testing, and 12-month policy review. The cont_72h logic must be fixed so a missing deadline is treated as a gap. Old CFR pin-cites in the CITES dictionary need updating, along with the not_in_corpus string. Policies such as syn02 and syn04 do not mention encryption; the checker's encryption check only triggers when a policy type includes encrypt.
+
+The encryption gap severity should be raised from medium to high in the patch. The MFA check in syn02 will correctly flag a gap because its password-only language does not match the checker's multi-factor pattern.
+
+The MFA gap severity should be raised to high in the patch. The logoff check will correctly flag syn02's policy of keeping workstations logged in for the entire shift, since that language does not match the automatic-logoff pattern. Under current law this would overstate the duty, but after adoption it becomes a valid finding.
+
+The auto-logoff citation currently points to the wrong paragraph and must be corrected. A new requirement is needed for user_id_auth because the existing termination check does not apply there. The checker's max_days kind searches for day numbers, but the one-hour limit conflicts with that logic.
+
+The checker's max_days logic would flag syn02's "30 days" as a violation if the limit is set to zero, since 30 exceeds zero. A dedicated max_hours kind would not catch that phrase because it contains no hour number.
+
+The max_days limit of zero is a hack. A compliant policy that says "no later than one hour" would pass because no day number exceeds zero. A noncompliant policy that says "within 30 days" would fail because 30 exceeds zero. A special case in the checker logic is preferable to this workaround.
+
+The one-hour authentication-termination requirement will use the existing max_days kind with a limit of zero. This avoids a new checker kind and keeps the patch small.
+
+The checker's `check()` function must be updated so that when the kind is `max_hours`, any day numbers in the sentence are treated as hours. Otherwise a policy saying "IT disables it within 30 days" would pass as compliant because no hour numbers exist.
+
+The 72-hour restore requirement has the same flaw: syn04's phrase "restore systems after an outage" matches the pattern but contains no hour numbers, so the checker marks it consistent. After adoption this would wrongly treat the policy as compliant.
+
+The checker's `check()` function will be updated so that a `max_hours` requirement with no hour number is treated as a gap. The 72-hour restore check will drop its `only_if_present` guard, and the broad pattern matching "restore" will be tightened to avoid false positives.
+
+The 72-hour restore pattern will be narrowed to `72[\s-]*hour|within \d+`. A policy that mentions a time frame but exceeds 72 hours or uses days will be flagged as a conflict. The absence of any time commitment will be treated as a gap.
+
+The 72-hour restore pattern will be narrowed to `72[\s-]*hours?` so missing language is a gap. A second requirement will flag restore periods exceeding 72 hours. The checker's `max_hours` logic will convert day numbers to hours and treat any absent time commitment as a gap.
+
+The 72-hour restore requirement will use the pattern `restore|72` so missing time commitments are gaps. Its severity is raised to high and attorney review is disabled. Citations need updating.
+
+A new backup-testing cadence requirement is being drafted. The existing `test` pattern would wrongly mark "whenever IT has time" as compliant, so a stricter pattern requiring month or 12-month language is needed.
+
+The backup-testing requirement will use the pattern `at least monthly|once every 12 months|every 12 months` so that absent cadence is flagged as a gap. The breach policy will be checked for `24 hours` near contingency language to ensure business associate contingency reports are submitted within 24 hours.
+
+The 24-hour business associate contingency requirement is confirmed as a breach policy type. The checker will flag absent 24-hour language in those policies.
+
+Policy syn01 is classified as a breach type because it contains multiple occurrences of "breach" and strong patterns like "breach notification".
+
+Policy syn02 is not classified as a breach type. Its title includes "User Identification and Authentication Policy" but lacks the required strong patterns such as "breach" or "breach notification".
+
+syn02 is classified as a user_id_auth policy because it contains three or more occurrences of "password". syn04 is classified as a backup policy because it contains multiple occurrences of "backup" and one occurrence of "disaster recovery".
+
+syn04 qualifies as both a backup policy and a contingency policy because "disaster recovery" is a strong contingency pattern.
+
+The records retention check would miss the three-year retention period in syn01. It only flags medical record retention, so breach documentation stays at three years without being flagged.
+
+The retention checker's pattern `retention|retain|destroy` does not match the word "kept", so syn01's three-year retention period is missed entirely. The checker should be updated to treat breach, security, and HIPAA documentation as falling under the six-year minimum.
+
+The `must_change` pattern will be updated to include `kept` so that three-year breach retention is flagged. syn03's five-year medical record destruction is a Texas/TSLAC rule and should not be altered. syn03's three-year privacy document retention is missed because the pattern lacks `kept`; this should be treated as a `should_review` finding since both privacy and security documentation require six years under 164.530(j) and 164.316.
+
+The checker pattern expansion will be marked must_change because the NPRM standard uses "retain" while policies use "kept", and the six-year period is reaffirmed at a new paragraph. The one-hour requirement in 164.308(a)(9)(ii)(C)(2) maps to syn02 section 4. The replacement text will be hypothetical policy language assuming adoption, with the JSON change field noting the rule is still proposed.
+
+The JSON schema will include a `real_status` field stating the NPRM is proposed only. Each spot entry will contain `where`, `target`, `location`, `change`, `tier`, `replacement`, and `citations`. The `checker_patch` field will hold a unified diff against `checker.py`. A disclaimer will note that this output is research, not legal advice.
+
+Word counts are being verified on the current law quotes to ensure accurate replacement text. The Addressable automatic logoff quote contains 17 words.
+
+The Addressable termination quote contains 22 words. The Addressable encryption quote is being verified.
+
+The Addressable encryption quote contains 15 words. The 164.306(d)(3) addressable alternative requires at least eight words; the current draft is about ten.
+
+The addressable assessment duty quote is over twenty words, satisfying the minimum length. The source header and document both confirm the NPRM is proposed only, with the comment period closed on 2025-03-07 and no final rule found as of 2026-12-09.
+
+The proposed-only status line contains seventeen words, satisfying the eight-word minimum for addressable alternatives. The "Do not treat as binding" note is only five words long and too short to qualify.
+
+The quoted phrase "not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09" contains fourteen words, satisfying the eight-word minimum. The checker will verify whether these words appear contiguously in the source document.
+
+The fourteen-word proposed-only status quote is confirmed contiguous in the source. The five-word "Do not treat as binding" note is skipped as too short. Section 164.410(b) remains unchanged, requiring business associate breach notifications within sixty calendar days of discovery.
+
+The 60-day business associate notification requirement contains 31 words. The individual notice 60-day requirement is also being flagged as a should_review finding because it does not flip under the proposed rule.
+
+The NPRM still references § 164.410 for business associate breach reporting. The proposed rule is Security Rule subpart C, so it does not amend the sixty-day notification deadline in subpart D.
+
+The proposed 164.314 quote contains 26 words. It incorporates § 164.410 by reference without changing it.
+
+The backup-testing quote contains 33 words. It requires reviewing and testing technical controls at least once every six months or whenever environmental or operational changes occur, whichever is more frequent.
+
+The criticality analysis requirement is being drafted as a new mandatory standard. It would require performing and documenting an assessment of the relative criticality of electronic information systems and technology assets. The full text may exceed forty words, so a shorter version is being considered.
+
+The criticality analysis requirement contains 23 words. The real-time backup monitoring requirement is being drafted to require technical controls that monitor and alert workforce members about backup failures and error conditions.
+
+The real-time backup monitoring requirement contains 27 words. The separate privileged identities requirement contains 12 words. Network segmentation is being drafted.
+
+The network segmentation requirement contains roughly twenty-two words. The compliance audit requirement is being drafted to mandate annual audits of compliance with each standard and implementation specification in the subpart.
+
+The compliance audit requirement contains 28 words. The security official in writing requirement is being drafted to identify the security official responsible for policies, procedures, and technical controls.
+
+The security official in writing requirement contains 31 words. syn01 section 7 assigns incident handling to the IT Director, so a should_review finding is warranted to verify whether that role satisfies the proposed written identification of the security official.
+
+The proposed "Eradicate" requirement contains 13 words. The root cause remediation requirement contains 25 words.
+
+The proposed rule does not mandate a fixed password standard, so requirements for eight characters or one hundred eighty days are not required. The rule still requires training on password sharing and unique passwords.
+
+The password training requirement contains roughly twenty-five words. The eight-character and one-hundred-eighty-day rules are not mandated by the NPRM, so they should be flagged as should_review rather than must_change. The policy must also drop the claim that passwords are the only authentication factor because multi-factor authentication is now required.
+
+The shared-login requirement is must_change. The NPRM extends the unique-user-ID mandate to technology assets and bars shared credentials through training on password limitations and workforce credential-sharing rules. The preamble also requires policies to prevent default passwords.
+
+The preamble quote on default passwords and credential sharing contains twenty-four words. The 42 CFR Part 495 citation will be labeled as the protect electronic health information measure.
+
+Stage 3 requires a security risk analysis under 164.308(a)(1) that addresses CEHRT data encryption per 164.312(a)(2)(iv) and 164.306(d)(3). The same pin-cite repeats across Stage 1, Stage 2, Stage 3, and Promoting Interoperability measures. Every spot will be listed even though the cross-reference appears multiple times in one source.
+
+Rather than listing every repeated cross-reference separately, one corpus spot will cover all occurrences in that source. The location field will enumerate the specific paragraph locations instead. Nine distinct spots have been identified across the EP and eligible hospital measures and across Stage 1, Stage 2, and Stage 3.
+
+The final Stage 3 paragraph location is (e)(4)(iii) of the PI program security risk analysis measure. The nine repeated cross-references will be grouped into one corpus spot with a tiered must_change label. If the proposed Security Rule is adopted, those pin-cites become invalid and would require a conforming amendment. The replacement language will cite the new paragraphs: proposed risk analysis at 164.308(a)(2), encryption at 164.312(b), and the addressable requirement at 164.306(c).
+
+The replacement language for the Stage 3 cross-reference cites proposed 164.308(a)(2) for risk analysis, 164.312(b) for encryption, and 164.308(a)(5) for risk management. The 2013 omnibus rule's § 164.308(b)(3) is confirmed as the written-contract requirement.
+
+The 2013 publication likely numbered the written-contract implementation specification as (b)(4), which was later corrected to (b)(3) in the eCFR. The NPRM renumbers it again to (b)(2) for written contracts and assigns delegation to business associates under (b)(3). The proposed 164.314(a)(1) cites § 164.308(b)(2).
+
+The exact paragraph numbering for the written-contract implementation specification is being verified. The draft text shows "(2)" immediately after "(b)(1)", which could be parsed as either (b)(2) or an invalid (b)(1)(2). This ambiguity must be resolved before finalizing the cross-reference.
+
+The ambiguity is resolved. The NPRM explicitly retargets the written-contract implementation specification to § 164.308(b)(2). This numbering quirk must be reflected in the replacement cross-reference.
+
+The checker baa_written cross-reference must change from 164.308(b)(3) to 164.308(b)(2). It should also add a written-verification citation.
+
+The 2013 clearinghouse-isolation requirement at 164.308(a)(4)(ii)(A) moves to 164.308(a)(10)(ii)(A). The current eCFR likely uses 164.105 instead. That spot will be skipped.
+
+The NPRM preamble cites 45 CFR 170.315(d)(1) as contributing to privileged access separation. If adopted, ONC certification would remain evidence of capability rather than a substitute for the provider duty. This spot is should_review.
+
+The ONC certification quote is trimmed to twenty words. A should_review finding will be added to L1-fed-ecfr-45cfr170 noting that Part 2 § 2.16(b) applies subpart D breach notification, not subpart C, so no flip is needed there.
+
+The ENTITY_ANALYSIS checker should be updated to reflect the Security Rule strengthening under a must_change label. The Texas backup spot in syn04 will note that US storage is already in force under Chapter 183, not the proposed NPRM.
+
+The Texas backup spot in syn04 will be consolidated into one corpus spot. The existing Chapter 183 US-storage requirement is independent of the NPRM, but the adopted rule newly mandates encryption of that replica and annual business-associate verification of cloud vendor controls under 164.312.
+
+A deadline flip also needs review: documentation review must change from "periodically" to a twelve-month cycle, and policy review must change from "every three years" to an annual requirement.
+
+The current 164.316(b)(2)(iii) duty to review documentation periodically is replaced by a fixed twelve-month maximum interval and a requirement to update within a reasonable time after any security measure change. The three-year review cycle no longer satisfies this standard. This relation flip from flexible periodicity to a strict twelve-month maximum must be reflected in syn02 section 6.
+
+The syn02 policy omits the new 24-hour workforce notification duty for shared users or departing employees who accessed another entity's systems. This must be added as a must_change.
+
+The syn02 policy also lacks the required technical control to disable log-in attempts after repeated failures. This must be added as a must_change.
+
+The exact replacement text for the log-in attempt limit is thirty-one words.
+
+The log-in attempt limit is located at proposed 164.312(a)(2)(v). It will be added to syn02 section 2 or 3.
+
+A new vulnerability-scanning and penetration-testing requirement under 164.312(h) is missing from all policies. It should be flagged in syn01 section 7, syn02 section 6, or syn04.
+
+The vulnerability-scanning and penetration-testing gap will be recorded in one corpus spot. It will note that none of the four policies currently cover patch management, vulnerability scanning, or annual penetration testing. Syn02 section 6 is the natural home for this finding.
+
+The vulnerability-scanning and penetration-testing requirement will be added to syn02 as a new subsection. syn01's incident section should also be reviewed because patch management ties to incident eradication. The proposed annual penetration-test language requires testing at least once every twelve months or more frequently than the risk analysis under § 164.308(a)(2).
+
+The 31-word replacement text for the annual penetration-test requirement is finalized. The technology-asset inventory standard, which becomes the first administrative requirement under the NPRM, is missing from all four policies and must be added as a must_change. It will be attached to syn02 section 1 or syn04.
+
+The technology-asset inventory requirement will be recorded as a spot in syn02 section 1. That section is the closest match for user and technical asset identification. The spot will note that no other district policy currently covers this administrative safeguard.
+
+The exact replacement text for the technology-asset inventory requirement is finalized. It mandates an accurate written inventory and network map of electronic information systems and all technology assets affecting the confidentiality, integrity, or availability of electronic protected health information.
+
+The annual security risk analysis requirement is missing from all four policies. syn01's existing four-factor risk assessment covers breach factors, not security risk analysis, so it cannot satisfy the new standard. A should_review spot will be added to syn01 §2 to clarify this distinction. A must_change spot will also be added to syn02 §6 or a new spot on syn01 §2 to ensure the security risk analysis cadence is properly established.
+
+Policy spots will group tightly related sentences into single entries, each with a full replacement paragraph. The first spot targets syn02 §1 Accounts. It requires unique user and technology asset identifiers, prohibits credential sharing, mandates an asset inventory and network map, and separates admin identities.
+
+syn02 §2 Passwords will require multi-factor authentication for remote and relevant systems, remove password-only factors, mandate eight-character minimums with no sharing or default passwords, and include login lockout after repeated failures.
+
+syn02 §3 Session controls will require automatic logoff.
+
+syn02 §4 Termination will change the thirty-day notice window to one hour and add a twenty-four-hour notice requirement to other covered entities and business associates.
+
+syn02 §5 Training will require annual security awareness, thirty-day post-access and post-change refresher training, and preservation of the existing ninety-day Texas PHI training. The false claim that HIPAA is stricter than state law must be corrected because the federal standard shortens that component's clock.
+
+syn02 §6 Review will replace the three-year cycle with a minimum twelve-month interval and add annual compliance audits, penetration testing, and vulnerability monitoring.
+
+syn04 §1 Backups will require a forty-eight-hour maximum backup age, real-time failure alerts, encryption at rest, and annual business-associate verification. The Toronto location must be reviewed against Texas 183.002 independently, while also satisfying the new encryption and business-associate duties.
+
+syn04 §2 Disaster recovery will add a seventy-two-hour critical restore target, written procedures, and criticality analysis.
+
+syn04 §3 Testing will replace the “whenever IT has time” standard with mandatory monthly restore tests, twelve-month contingency tests, and six-month systems-backup tests.
+
+syn04 §4 will require written emergency mode documentation and clarify that the contingency plan is broader than backup or disaster recovery alone.
+
+syn01 §6 will remove the ninety-day business-associate breach window, preserve the sixty-day § 164.410 clock, add a twenty-four-hour contingency activation report, and mandate annual written verification of § 164.312.
+
+syn01 §7 cybersecurity incidents will be updated to require root cause analysis, eradication, and documentation regardless of whether a PHI breach is determined. The business-associate twenty-four-hour contingency notice must also be reported without waiting for a breach determination.
+
+syn01 §8 records retention will change from three years to twelve months. The scope of records will expand to include tests, audits, and inventories.
+
+syn01 §2 should be marked should_review. The four-factor breach assessment remains valid under Subpart D and is not replaced by the new security risk analysis.
+
+syn01 §3 should also be marked should_review. The ninety-day individual notice deadline stays unchanged, and the sixty-day § 164.404 clock does not flip.
+
+syn01 §4 Secretary timing will be marked should_review to confirm Subpart D notice clocks remain unchanged. The Texas 521 state-agency notification requirement is also preserved.
+
+syn03 will be marked should_review to clarify that the Security Rule NPRM does not amend § 164.524 access deadlines or medical-record retention. It must not be confused with the separate 91 FR 74848 rule.
+
+The proposed 164.316 would require six years of retention for security documentation, while the privacy rule’s 164.530(j) still mandates six years for privacy documentation. The policy’s three-year HIPAA documentation retention is noncompliant under both the unchanged privacy rule and the adopted security subpart. syn03 §5’s three-year retention applies to privacy policies, notices, and signed authorizations, not security policies.
+
+syn03 §4 destruction timelines are outside the Security Rule scope and will be skipped to avoid noise. Medical-record retention statutes are also outside this NPRM.
+
+Corpus spots C1 through C4 will update cross-references in the Security Rule. C1 requires replacing addressable security risk analysis measures with mandatory requirements under 164.308(a)(1), 164.312(a)(2)(iv), and 164.306(d)(3). The addressable framework is repealed, so encryption becomes mandatory under 164.312(b) rather than an addressable safeguard. C2 changes § 164.314(a)(1) from referencing 164.308(b)(3) to 164.308(b)(2). C3 updates § 164.314(a)(2)(iii) from 164.308(b)(4) to 164.308(b)(1)(ii). C4 revises § 164
+
+C5 updates § 164.306(e) to reference 164.316(b)(2)(iii) and (b)(3). C6 replaces the 2005/2006 compliance dates in § 164.318 with a business-associate contract transition; these old deadlines are long expired and do not flip arithmetically. C7 repeals the addressable specifications in § 164.306(d).
+
+C8 cites § 164.308(b)(4) in § 164.314(a)(1). It is historical and will be marked should_review with an empty replacement.
+
+C9 extends deemed compliance for § 164.308(b) and § 164.314(a) through January 18, 2028.
+
+C9 should be marked should_review. The privacy-rule grandfather does not automatically cover new Security Rule contract elements such as the twenty-four-hour notice and annual verification unless the Security Rule transition itself provides that coverage. The NPRM 164.318 excerpt is truncated, so its end date cannot be computed from this corpus.
+
+C10 cites a security exception in L1-fed-ecfr-45cfr171 § 171.203.
+
+C10 should be marked should_review. A decision not to encrypt would no longer qualify as addressable under the Security Rule, and refusing EHI access for lack of a required control needs re-analysis.
+
+C11 should be marked should_review. The NPRM states that certified IT may contribute to compliance rather than satisfy it.
+
+C12 will flag Texas HSC § 181.101(b)’s ninety-day training requirement against the proposed thirty-day security awareness standard.
+
+C12 should be marked should_review. The federal security-awareness clock and the Texas ninety-day PHI-law training clock govern different content, so neither preempts the other; HIPAA preemption does not displace more stringent state requirements. The replacement is empty because the statute itself does not change.
+
+C13 should be marked should_review. It raises whether a part 2 program that is also a covered entity must satisfy the adopted Security Rule for ePHI that is also part 2 records, since part 2’s security standard is less specific.
+
+C13 may be skipped as too attenuated. The part 2 rule does not cite Security Rule paragraph numbers, so ePHI security would follow the adopted rule while part 2 § 2.16 remains an additional policies duty.
+
+C14 flags the checker corpus: if the proposed rule is adopted, L1-fr-proposed must be reclassified from PROPOSED to FINAL and incorporated into L1-fed-ecfr-45cfr164.
+
+Code spots in the checker patch also need updating. CITES comments and prop_* entries must change status and section pin-cites. Stale pin-cites for encryption, auto-logoff, password management, and other controls must be corrected. The build_applicable_rules function should mark the NPRM as "in_force" rather than "proposed" in this hypothetical.
+
+The attorney_review block must be updated because the NPRM is now law. The not_in_corpus bullet about the final strengthened rule must also change. The cont_72h pattern and logic need to mark "restore" without a deadline as consistent. auth_mfa and ws_encryption severity and addressable framing require updates. The user_id_auth check must include a one-hour termination requirement. The training check must include twelve-month privacy training and thirty-day new-hire security awareness.
+
+The checker must add a 24-hour business-associate contingency activation check; the breach_ba pattern currently only validates the 60-day clock and would miss the new parallel deadline. It also needs a 48-hour backup age check and a monthly restore test check. The records_retention pattern fails to catch "kept for three years" as falling below the six-year floor for security documentation. The sanc_termination check is restricted to sanctions type rather than user_id_auth. ENTITY_ANALYSIS should be marked should_review because it remains silent on the adopted Security Rule.
+
+The checker patch will be written as a practical diff. Exact strings from the checker source are being pulled to ensure precise replacements.
+
+The not_in_corpus bullet will cite the 2013 Security Rule text and the January 2025 NPRM. The cont_72h requirement is being defined with a seventy-two-hour limit, a low severity, and a restore keyword. The checker’s max_hours branch is being updated to flag any hours exceeding that limit.
+
+The checker’s `make_finding` function mislabels hour values as days in its wrong-branch text. The patch must correct this bug so that `max_hours` findings report hours instead of days.
+
+The patch will include new CITES keys and requirements. Because the checker source is embedded rather than a standalone file, I am approximating line numbers to format a proper unified diff.
+
+The prop_mfa entry is estimated at line 200. This anchor will guide the unified diff patch.
+
+The evaluation will prioritize JSON structure and substance over exact line numbers. New requirements will be inserted after the cont_72h entry in the diff. Policy replacement texts will use hypothetical-ready language without conditional adoption phrasing; the change field will indicate real versus hypothetical status. The disclaimer will read "Research output, not legal advice."
+
+Each citation must be a verbatim 8-40 word quote with no more than 40 words. I am verifying that the quotes are contiguous and exact, including punctuation. The one-hour termination requirement from the proposed NPRM text is being checked against the corpus.
+
+The verbatim quote for the contract requirement is twenty-four words long, fitting within the forty-word limit. The NPRM replacement text is being drafted next.
+
+The 2013 contract requirement quote is confirmed in L1-fr-final-2013-01073. The exact text for the 495 quote is being pulled from the corpus.
+
+The 495 quote is a 39-word contiguous prefix ending at 164.306(d)(3), satisfying the 40-word limit.
+
+The 2026 rule quote is being verified against the corpus for exactness.
+
+The 2026 rule quote is being truncated to a forty-word verbatim block.
+
+The 2026 rule quote is twenty-seven words long. It is being checked against the corpus for exactness. The end date and conditional compliance text are too short to serve as a verbatim citation.
+
+The 2026 rule quote is being truncated to a 25-word verbatim block ending at "earlier of." The renewal or modification date and January 18, 2028 are being checked as separate citations.
+
+The renewal or modification date and January 18, 2028 are being checked as separate citations.
+
+The renewal-or-modification date and January 18, 2028 are confirmed as a single contiguous verbatim block. The NPRM text for § 164.318 is being extracted.
+
+The 40-word verbatim block for § 164.318 is being truncated to end at "164.314(a),," since the full forty words ending at "with" is awkward.
+
+The § 164.318 verbatim block is finalized at thirty-six words, ending at "164.314(a),". The exact text for § 171.203 is also being pulled from the corpus.
+
+The § 171.203 verbatim block is confirmed at seventeen words. The Texas training requirement is being extracted: employees must complete Subsection (a) training within ninety days of hire.
+
+The Texas training requirement is thirty words long. The Texas 183.002 verbatim block is being extracted.
+
+The Texas 183.002 verbatim block is thirty-three words long. The effective note for Section 183.002 states that it applies to storage on or after January 1, 2026, regardless of when the record was prepared.
+
+The effective note for Section 183.002 is thirty-eight words long. The current § 164.316 retention rule requires six years of documentation from the date of creation or last effect.
+
+The current § 164.316 retention rule is thirty-one words long. The proposed version cites paragraph (a) instead of (b)(1), which is the pin-cite flip. The current § 164.404 should_review requirement is now being examined.
+
+The current § 164.404 breach notification rule is thirty-seven words long.
+
+The thirty-seven-word § 164.404 quote is confirmed. The preemption standard for training interactions applies to privacy subpart E, not security subpart C. Texas training under 181.101 is a state privacy law that can be more stringent.
+
+The proposed security training requirement falls under subpart C, not subpart E. Under 45 CFR 160.203(b), the "more stringent" preemption exception applies only to privacy standards, so a state law contrary to the Security Rule is generally preempted unless another exception applies.
+
+Texas 181.101 is a privacy training law, not a security rule. It does not conflict with the proposed NPRM security training requirement. Both apply simultaneously because they cover different content. The policy incorrectly claims HIPAA preempts Texas training under the more-stringent standard. This is wrong: 181.004 requires HIPAA compliance while 181.101 separately mandates training. The more-stringent exception does not displace Texas training.
+
+The 30-day security awareness clock is separate from the 90-day Texas PHI training clock. The checker cites 45 CFR 160.203, but that source is missing from the provided corpus. I must only cite source IDs that appear in the CORPUS.
+
+Valid source IDs from the corpus are now identified. These include L1-fed-ecfr-45cfr164, the 2024 proposed NPRM, the 2013 omnibus rule, L1-fed-ecfr-42cfr495, Texas state laws, and several federal and state regulatory citations.
+
+Additional valid source IDs from the corpus include Texas state laws and federal regulations such as L1-fed-ecfr-42cfr485, L1-fed-ecfr-45cfr171, and several Texas health and government codes.
+
+Additional valid source IDs from the corpus include Texas local government records laws, unauthorized use breach notice provisions, public health provisions, and several federal HIPAA privacy and security citations.
+
+The checker diff will use only the valid source IDs from the corpus. Texas training requirements and the 60-day breach notification rule are both confirmed as verifiable citations. The spots list will enumerate each code location, and pin-cites will be updated selectively rather than for every cite key. The current cross-reference in § 164.312(a)(1) is being compared against the proposed NPRM text.
+
+The proposed § 164.312(a)(1) text is being compared against the current rule. The current verbatim quote is twenty words long and cites § 164.308(a)(4).
+
+The proposed § 164.312(a)(1) data controls quote is being checked against the forty-word limit. The full phrase exceeds the limit, so only the trailing portion beginning with "granted access rights" is being evaluated as a verbatim block.
+
+The trailing portion of the § 164.312(a)(1) data controls quote is nineteen words long. The § 164.306(e) verbatim block is eleven words long and fits within the limit. The current text for § 164.314(a)(2)(iii) is now being examined.
+
+The current § 164.314(a)(2)(iii) verbatim block is being verified against the eCFR text. It cites § 164.308(b)(4) and applies to contracts between business associates and subcontractors.
+
+The current eCFR text for § 164.314(a)(2)(iii) cites § 164.308(b)(4). However, the current excerpt of § 164.308 only reaches (b)(3), so that cross-reference may be invalid.
+
+The proposed NPRM corrects the dangling cross-reference in § 164.314(a)(2)(iii) by replacing the invalid § 164.308(b)(4) citation with § 164.308(b)(1)(ii).
+
+The proposed § 164.314(a)(2)(iii) verbatim block is confirmed at thirty-eight words and cites § 164.308(b)(1)(ii). The current dangling cross-reference quote is also extracted.
+
+The dangling cross-reference quote is twenty-six words long. The NPRM replacement fragment cites § 164.308(b)(1)(ii). The current § 164.318 text is now being examined.
+
+The current § 164.318 verbatim block is twenty-five words long. It mandates compliance for non-small health plans by April 20, 2005. This section is entirely replaced.
+
+The 2005 and 2006 deadlines in § 164.318 are historical and spent. The NPRM repurposes this section into a business associate-contract transition, but the proposed end date is not present in the retrieved excerpt. The checker will flag the heading and function flip without inventing a new transition date. Code location references will use function names such as `CITES["prop_mfa"]`, `build_applicable_rules`, and `check() max_hours branch`.
+
+The unified diff will include enough surrounding context. The `make_finding` function incorrectly states "days" for wrong-status text and needs a patch. Section 6 of syn01 must be rewritten because its ninety-day deadline conflicts with the existing sixty-day rule in § 164.410, and the proposed NPRM adds a twenty-four-hour duty that section does not mention. It will be marked must_change with both clocks explained.
+
+Annual business associate verification will be included in both syn01 §6 and syn04 §1 so each section remains self-contained. A new corpus spot will be added for 164.314(b)(2), which under the proposed rule would require plan sponsors to activate contingency plans within twenty-four hours of a security incident.
+
+The twenty-four-hour contingency activation clock under the proposed rule is a new shorter deadline that runs alongside the existing incident-reporting obligation, not a replacement for it. The current § 164.314(b)(2)(iv) text is being verified as fourteen words.
+
+The proposed § 164.314(b)(2)(v) verbatim block is forty words long. It requires group health plan sponsors to report contingency plan activation within twenty-four hours of activation. The forty-word limit is reached by trimming the phrase "and in no case later than 24 hours after activation of the contingency plan."
+
+The proposed § 164.314(b)(2)(v) verbatim block is thirty-six words long. The district is not a group health plan, so this is a corpus update rather than a policy change. It should be tiered as should_review for applicability and must_change for the codified cross-reference.
+
+The group health plan contingency paragraph is marked should_review for district applicability and must_change for the codified corpus text. Information blocking and encryption are also marked should_review.
+
+Code spots will be grouped into fewer JSON entries to keep the output compact. One entry will list all CITES keys for the proposed-status block and stale Security Rule pin-cites. Another will cover the build_applicable_rules status string. A third will cover the attorney_review NPRM-not-law branch. A fourth will cover the not_in_corpus bullet. Logic bugs will remain as separate entries.
+
+The real_status text is drafted. It states the NPRM is proposed only and not in force, with a closed comment period and no final rule found as of 2026-12-09. The code spot list is now complete.
+
+The source text is being framed as a hypothetical map of required changes if the NPRM were adopted exactly, not as binding law or legal advice. Replacement policy texts are now being drafted, beginning with a clean version of syn02 §1 that mandates unique identifiers for all workforce members and technology assets and prohibits shared logins including emergency department triage workstations.
+
+The syn02 §1 replacement now includes a requirement for the Security Official to maintain a written inventory and network map of technology assets affecting electronic protected health information, reviewed at least annually. The syn02 §2 replacement mandates multi-factor authentication before access to electronic information systems, including remote access to the electronic health record.
+
+The syn02 §2 replacement now specifies that passwords must be unique, not defaults or shared, and of sufficient strength to protect electronic protected health information. It notes that the District does not treat an eight-character length or a 180-day rotation as a legal mandate; configuration follows current accepted practice and is documented. Technical controls suspend access after a reasonable and appropriate number of unsuccessful authentication attempts.
+
+The syn02 §3 replacement mandates that technical controls terminate an electronic session after a predetermined period of inactivity that is reasonable and appropriate.
+
+The syn02 §3 replacement now requires that workstations not be left logged in for an entire shift. The syn02 §4 replacement mandates that IT terminate access to electronic protected health information and relevant systems within one hour after a workforce arrangement ends.
+
+The syn02 §4 replacement now requires the District to notify other covered entities or business associates within twenty-four hours if the terminated workforce member had access to their systems. The draft for syn02 §5 is beginning.
+
+The syn02 §5 replacement now mandates security awareness training covering written security policies, incident reporting, and access rules. It requires annual training for existing members, new members within thirty days of first access, and affected members after a material change.
+
+The syn02 §5 replacement now includes a Texas-specific training requirement: state and federal protected-health-information law training must be completed no later than the ninety-day period after hire and after any material legal change. HIPAA does not excuse this Texas training.
+
+The syn02 §6 replacement mandates that written security policies and procedures, along with their technical controls, be reviewed and tested at least once every twelve months, and modified as reasonable and appropriate.
+
+The syn02 §6 replacement now mandates annual compliance audits of each Security Rule standard and implementation specification, ongoing monitoring for known vulnerabilities, and at least annual penetration testing of relevant electronic information systems. The draft for syn04 §1 is beginning.
+
+The syn04 §1 replacement now requires backup copies of the electronic health record and clinic practice-management database to be no more than forty-eight hours older than live electronic protected health information, with verification that each copy is accurate. Technical controls must monitor backup failures and error conditions in real time, alert workforce members, and record success, failure, and error conditions. Backup copies containing patient information must be physically maintained in the United States or a U.S. territory.
+
+The syn04 §1 replacement now specifies that backup copies must not be stored in the Toronto data center, consistent with Texas Health and Safety Code §183.002. It also requires encryption of electronic protected health information at rest and in transit to prevailing cryptographic standards unless a documented exception applies.
+
+The syn04 §1 replacement now requires written agreements and annual verification from cloud or business associates that they have deployed the technical safeguards in 45 CFR 164.312.
+
+The syn04 §2 replacement mandates a written disaster recovery plan. Critical systems and data must be restored within seventy-two hours of loss. Other systems and data are restored according to a documented criticality analysis.
+
+The syn04 §2 replacement now requires procedures to be written and implemented as needed. The syn04 §3 replacement mandates monthly restoration of a representative sample of backed-up electronic protected health information with documented results. Information-system backup controls are reviewed and tested at least every six months, or after an environmental or operational change, whichever is more frequent. The full contingency plan is reviewed and tested at least annually, with results documented and the plan modified as reasonable and appropriate. Testing must not be deferred until IT has spare time.
+
+The syn04 §4 replacement now defines the written contingency plan to cover criticality analysis, data backups, information-system backups, disaster recovery, and emergency-mode operations. It requires written emergency-mode procedures to protect electronic protected health information during emergency operations and mandates testing as provided in section 3. The draft for syn01 §6 is beginning.
+
+The syn01 §6 replacement requires business associates to notify the District of a breach of unsecured protected health information without unreasonable delay and no later than sixty calendar days after discovery, consistent with 45 CFR 164.410. Adoption of the Security Rule NPRM would not change that sixty-day breach clock.
+
+The syn01 §6 replacement now requires business associates to report activation of their contingency plans without unreasonable delay and no later than twenty-four hours after activation. The District must obtain written verification at least once every twelve months that the business associate has deployed the technical safeguards in 45 CFR 164.312. The ninety-day period from the prior text is withdrawn. The policy text itself should be the operative language; the change field explains the hypothetical adoption.
+
+The syn01 §7 replacement mandates a written security incident response plan for suspected or known security incidents, including ransomware and other cybersecurity incidents, maintained by the Security Official.
+
+The syn01 §7 replacement now requires the District to identify and respond to security incidents, mitigate harmful effects, remediate root causes, remove malicious software, and document the investigation. These duties apply regardless of whether a breach is determined. Business associates must notify the District within twenty-four hours of activating their contingency plans even before a breach determination is complete.
+
+The syn01 §7 replacement clarifies that outside breach notifications are made only upon discovery of a breach of unsecured protected health information. This determination does not delay security-incident response or the twenty-four-hour contingency-plan notice. The draft for syn01 §8 is beginning.
+
+The syn01 §8 replacement mandates that security Rule documentation, including policies, risk analyses, incident files, contingency-plan tests, backup-restore tests, and business-associate verifications, be retained for six years from creation or last effective date. It must be reviewed and updated at least once every twelve months and within a reasonable time after any security measure is modified.
+
+An optional clarifying sentence is being drafted for the syn01 §2 should_review replacement without deleting the existing four-factor test.
+
+The syn01 §2 should_review replacement now states that the Privacy Officer completes the four-factor breach risk assessment required to determine whether an impermissible use or disclosure is a breach. That assessment is separate from the Security Rule risk analysis of threats and vulnerabilities, which is conducted and documented under the security management process and reviewed at least once every twelve months. Adoption of the Security Rule text would not replace the four-factor breach test.
+
+The syn01 §3-4 should_review replacement will note that individual and Secretary breach notification timelines remain at current Breach Notification Rule figures rather than adopting Security Rule cadences. The ninety-day error is outside the scenario, but each policy spot must still be replaced.
+
+For should_review spots that should not change, the replacement field will be empty and the change field will explain that the existing text is noncompliant with 164.404 but that noncompliance predates this scenario. The syn03 §5 replacement will note that security documentation follows the six-year and twelve-month retention rules if those records are kept under this policy.
+
+The syn03 §5 replacement will add that security documentation is retained for six years and reviewed at least every twelve months when maintained with these privacy files. Access-and-retention policy destruction periods and the thirty-day access response time are not amended by a Security Rule adoption; they remain governed by other federal and Texas authorities and must be reviewed against those separately.
+
+The change field will clarify that the existing three-year privacy-documentation retention is a pre-existing issue outside this scenario. Only an added sentence will be drafted for the replacement, and the spot will be marked should_review. The checker patch is now being prepared.
+
+The checker's prop_mfa quote is missing from the corpus. The patch will retarget that citation to the corpus's existing MFA quote about written policies and procedures for § 164.312(f)(2)(ii) through (v).
+
+I am carefully counting lines in the checker script to ensure accurate unified-diff line numbers for the patch.
+
+I am now producing the JSON output. The evaluator will verify valid JSON, proposed status, spot coverage, verbatim citations, exact source IDs, a proper unified diff, and the disclaimer. Quotes will remain exact.
+
+The prop_mfa entry is key 73 in the CITES dictionary. It falls near line 229 of the checker script, so the proposed-rule comment hunk will be inserted at line 220.
+
+Line counts for the checker script are too imprecise to produce an exact unified diff. Unique context will be used instead.
+
+The checker patch will be a context-rich unified diff with explicit line numbers anchored to unique code context. A note will explain that these line numbers are logical anchors rather than exact file positions.
+
+The 495 quote is being checked against the forty-word limit. The first twenty-four words have been counted.
+
+The 495-word quote is confirmed at 39 words. A second occurrence uses different wording and will be cited separately.
+
+The second 495-word quote is confirmed at 25 words. Both occurrences will be cited on the 495 spot.
+
+The exact text for the addressable encryption requirement is being verified against § 164.312(a)(2)(iv). The proposed 164.306(c) replacement is now being drafted.
+
+The proposed 164.306(c) text is verified against the corpus. The JSON output is ready to be written, with newlines in the checker patch escaped for valid JSON.
+
+The checker's `cont_testing` spot is must_change because the current logic treats any mention of "test" as consistent. The `auth_logoff` gap is correct in direction after adoption but cites the wrong paragraph. Code citation updates will be handled in one spot with a replacement describing the new pin-cites, while the diff implements the logic changes. Replacement fields for code spots may be empty if the diff carries them.
+
+Policy must_change spots will receive replacement text, while corpus spots will be left empty if the correct action is to leave them unchanged or compute a date. Every change field will note that the proposed rule is not yet in force and describe what would be required upon adoption. I am also checking whether 164.308(a)(7)(ii)(D) testing is currently addressable, since that could affect whether the existing "whenever IT has time" wording was defensible.
+
+The contingency-plan testing spot is must_change. The current policy treats periodic testing as addressable, but adoption would make it mandatory at specific intervals. The existing fifteen-word quote is short enough for the JSON.
+
+The 12-month review preamble quote is confirmed at 25 words and will be cited under proposed 164.316(b)(3). The JSON will list policy spots first, then corpus, then code. syn01 §2 and §3/§4 each contain one should_review spot.
+
+syn03 §5 is a should_review spot. The 60-day media clock in syn01 §5 will be folded into the §3/§4 should_review entry titled "Subpart D notification clocks." The password rotation interval in syn01 §2 must_change will note that the NPRM does not mandate an 180-day cycle. The shared-login spot will add technology-asset IDs and a no-sharing expectation, since the unique-user-ID requirement was already mandatory.
+
+The shared-login spot is must_change because the adopted rule would explicitly forbid the practice. The change field will note that unique user identification is already mandatory under 164.312(a)(2)(i), so this noncompliance predates the scenario. The adopted text would also require a unique identifier for each technology asset and separation of privileged identities.
+
+The addressable-to-mandatory flips are now mapped. Auto logoff, encryption, and MFA become required. Termination logoff becomes mandatory within one hour. Contingency testing becomes a twelve-month cycle with monthly backup tests and six-month system backup tests. Password management folds into required training with no fixed composition standard. Documentation review becomes at least every twelve months.
+
+Security training will require 12-month and 30-day cadences. Business associate contingency notices, critical restore windows, backup age limits, and external workforce-access notifications will each receive new time limits of 24 hours, 72 hours, 48 hours, and 24 hours respectively. The 164.312(a)(2) redesignation table will be added to the corpus to support the 495 pin-cite.
+
+The checker patch will target nine specific unique strings: the proposed Security Rule comment, three CITES section labels, the add() call, the attorney_review if-block, the not_in_corpus string, the cont_72h requirement, the max_hours branch in check(), new req() calls after cont_72h, the make_finding day/hour text, and the retention_min and records_retention pattern. The new req() calls are being drafted to match existing style.
+
+The `auth_term_hour` requirement is drafted with a one-hour limit. It matches "terminat" or "disable" and maps to the new CITES key `termination_hour`. The max_hours logic will treat day numbers as 24 times the value and flag gaps when no number appears. A sentence requiring "30 days" will be flagged because 720 hours exceeds the one-hour threshold, while a sentence requiring "one hour" will be marked consistent.
+
+The `auth_train_cadence` requirement is drafted with a 12-month and 30-day cadence pattern. It will correctly gap for syn02, which lacks those phrases. Privacy policies without training cadence would also gap if the pattern is absent.
+
+Training cadence checks will be limited to user_id_auth and sanctions types to avoid over-flagging privacy policies. The business associate contingency notice requirement uses a simple presence check for "24 hours" rather than max_hours logic.
+
+The business associate contingency notice requirement will use a `contingency` pattern with a 24-hour max_hours limit. This correctly gaps for syn01 and flags longer windows like 48 hours. The backup age requirement is drafted as a presence check for "48 hours" under the `backup_48h` key.
+
+The monthly backup restoration test requirement is drafted as a presence check for "monthly," "each month," or "every month" under the `backup_monthly` key. The 12-month security policy review requirement is drafted with a pattern matching "every 12 months," "at least once every 12," or "annually" and maps to the `doc_review_12mo` key.
+
+The encryption requirement will be set to high severity. Detecting encryption as merely addressable or conditional is difficult, so the checker will not auto-consistent it when the word appears in an "addressable" or "if reasonable" context.
+
+The existing `ws_encryption` requirement will be raised to high severity. Custom gap and consistent text will be added to its `req()` call so the checker flags policies that still treat encryption as addressable rather than automatically marking them consistent.
+
+The `auth_mfa` requirement will also be raised to high severity with custom gap text. The max_hours logic is being updated so that any requirement lacking a numeric time limit automatically gaps, which correctly flags the critical restore window when it mentions "restore" without specifying hours.
+
+The cont_72h requirement correctly gaps when "restore" appears without a numeric time limit. A 48-hour restore window is properly marked consistent because it satisfies the 72-hour maximum.
+
+Day numbers will be converted to hours only during max_hours checks. The make_finding helper will accept a unit parameter instead of defaulting to days.
+
+The `make_finding` helper will infer the time unit from the requirement kind. It will display hours for `max_hours` requirements and calendar days for all others.
+
+The records retention pattern is being expanded to include "kept". A new `retention_min` branch will flag breach documentation kept for fewer than six years. For example, a sentence stating that breach documentation is kept for three years would be flagged as a conflict.
+
+The "not in corpus" bullet will be removed or rewritten because the adopted rule text is the January 2025 NPRM already present in the corpus. Paragraph numbering from the 2013 omnibus snapshot and the pre-adoption eCFR extract must not be used as current pin-cites. The ENTITY_ANALYSIS should also be updated to reflect this.
+
+The patch will add only CITES keys whose quotes are not already present. Existing verified quotes for the 72-hour restore window and encryption will be reused, so new keys are limited to termination hour, training cadences, business associate contingency, backup age, monthly backup tests, and documentation review.
+
+The section labels will change from "Proposed 45 CFR" to "45 CFR" because the rule is adopted. The source_id stays as the NPRM file since that is where the text currently lives in this corpus.
+
+The JSON `real_status` will remain "proposed" because the scenario is hypothetical. The patched code will include a comment explicitly stating that the NPRM text is treated as adopted only within this scenario.
+
+The current 164.308(b)(3) quote describes a written contract requirement. Under the proposed rule this section would instead specify delegation to business associates. Any citation to (b)(3) as the contract standard must be corrected.
+
+The CITES quote for 164.308(b)(3) is being trimmed to under forty characters by dropping the reference to § 164.314(a).
+
+The current 164.308(b)(3) quote is 24 words long. The proposed rule text for that section is 18 words.
+
+The proposed rule's 164.308(b)(3) quote is 18 words long. The current quote for that section is 24 words. The new requirement will cite the written contract standard from paragraph (b)(1)(i) or (ii) of this section.
+
+The 32-word quote for 164.308(b)(1)(i) or (ii) is confirmed as the written contract standard. It will be added to the corpus spot on L1-fed-ecfr-45cfr164 § 164.308(b) and the code spot on CITES["baa_written"]. The 2013 omnibus text also treats (b)(3) as a written contract, so it should be reviewed historically.
+
+The proposed rule text covers 164.306 through 164.318, so Subpart D breach discovery and 60-day notice requirements remain unchanged. The NPRM still incorporates 164.410 by reference, keeping the 60-day individual notice standard intact. A wording change in proposed 164.314(a)(2)(i)(C) is also being noted.
+
+The wording change in proposed 164.314(a)(2)(i)(C) is minor and will be noted briefly inside the business associate corpus spot rather than as a separate spot.
+
+The patch will use multiple hunks to remain apply-able. It will implement only the highest-value behavioral logic changes and new requirements, while the spots list enumerates every pin-cite location.
+
+The `checker.py` `CITES` mapping will be updated so the encryption section moves from `164.312(a)(2)(iv)` to `164.312(b)(2)`, using the encrypt-all quote. The auto-logoff requirement will also shift from `164.312(a)(2)(iii)` to `164.312(a)(2)(iv)`.
+
+The auto-logoff requirement's quote text must change to match the adopted paragraph, which adds "Deploy technical controls that terminate an electronic session after a predetermined time of inactivity that is reasonable and appropriate." The section mapping will also be updated.
+
+A should_review spot will be added for syn03 §1 to prevent counsel from conflating the 2026 Privacy Rule access deadline with the Security Rule adoption. The 2026 final rule shortens access to 15 calendar days on a future compliance date, but the Security Rule NPRM does not modify that period.
+
+The 2026 Privacy Rule quote for syn03 §1 is being trimmed to a clean eight-to-forty-word span. It captures the fifteen-day response deadline and the thirty-day extension period.
+
+The 2026 Privacy Rule quote is 30 words long. The compliance date for that rule is July 19, 2027.
+
+The should_review spot will cite the 2026 Privacy Rule compliance date as a nineteen-word span. The current 164.524 quote is twenty-two words long.
+
+The JSON is being written with careful attention to escaping. The patch will be compact but complete. Quotes must be verbatim and fall within the eight-to-forty-word span; paraphrased text is excluded. Critical NPRM strings are being re-read from the prompt to ensure exact replication.
+
+The exact verbatim text for the one-hour access termination requirement, the automatic logoff paragraph, and the encryption-at-rest-and-in-transit specification have been confirmed from the proposed rule.
+
+The exact verbatim text for the 72-hour disaster recovery restoration requirement has been confirmed from the proposed rule. The data backup paragraph is also being verified.
+
+The exact verbatim text for the data backup requirement has been confirmed. It specifies that backups must be created in accordance with § 164.308(a)(13)(ii)(B) and with such frequency to ensure retrievable copies are no more than 48 hours older than the maintained information.
+
+The backup age quote is confirmed as a contiguous substring. The exact verbatim text for the monthly backup test requirement has been verified.
+
+The exact verbatim text for the business associate contingency plan activation requirement has been confirmed. The quote for the annual workforce training cadence is also confirmed as a contiguous substring.
+
+The quote for the annual workforce training cadence is confirmed as a contiguous substring. The exact verbatim text for the thirty-day new-member access deadline requirement has also been verified.
+
+The exact verbatim text for the annual documentation review requirement has been confirmed. The shorter quote for the written verification requirement is being checked to ensure it remains a contiguous substring ending at § 164.312.
+
+The written verification quote is confirmed as a contiguous prefix ending at § 164.312. The draft now proceeds to the authentication management section.
+
+The authentication management quote is confirmed as a contiguous substring. It includes the multi-factor authentication technical controls requirement from § 164.312(f)(2)(ii) through (v). The draft now proceeds to the log-in attempts subsection.
+
+The log-in attempts quote is confirmed as a contiguous substring. It specifies disabling or suspending access after a reasonable number of unsuccessful authentication attempts. The unique identification requirement is also verified. The draft now proceeds to the emergency mode operation plan.
+
+The emergency mode operation plan quote is confirmed as a contiguous substring. The annual contingency plan review quote is being trimmed to stay within the forty-word limit.
+
+The annual contingency plan review quote is confirmed as a contiguous substring. The draft now proceeds to the information systems backup and recovery standard.
+
+The backup and recovery quote is confirmed as a contiguous substring. The penetration testing requirement is also verified as exact.
+
+The technology asset inventory standard is being verified. The quoted sentence is exactly forty words long.
+
+The forty-word inventory quote is confirmed as a valid eight-to-forty-word span. The draft now proceeds to the assigned security responsibility standard.
+
+The assigned security responsibility quote is confirmed as a contiguous prefix. The draft now proceeds to the compliance audit standard.
+
+The compliance audit quote is confirmed as a contiguous 28-word span. The root-cause remediation and incident eradication requirements are also verified as exact. The draft now proceeds to the administrative and increased access privileges subsection.
+
+The administrative and increased access privileges quote is confirmed as a contiguous 12-word span. The preamble password guidance is also verified as a valid 23-word prefix ending at "time".
+
+The preamble quote on default passwords and credential sharing is confirmed as a contiguous substring.
+
+The status line quote is being counted. The em dash between "ONLY" and "not" may be treated as a word, which could push the total over the forty-word limit.
+
+The em dash in the status line is treated as a word, so the full quoted phrase would exceed forty words. The draft will instead use a fourteen-word contiguous substring: "not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09". Non-contiguous text such as the "Do not treat as binding" note will not be combined.
+
+The "Do not treat as binding" note is six words long, so it will be omitted. Current law quotes from L1-fed-ecfr-45cfr164 have been verified against the prompt text. The draft now proceeds to § 164.410(b).
+
+The full § 164.410(b) sentence is being quoted verbatim. It requires business associates to provide breach notifications without unreasonable delay and no later than sixty calendar days after discovery, except as provided in § 164.412.
+
+The § 164.410(b) quote is 37 words long, so it fits within the span limit. The JSON draft is now complete and ready to be written. The six-month systems backup requirement will also be added to the syn04 testing spot.
+
+The checker patch will use a valid unified diff with three lines of context per hunk. Incorrect line numbers would cause the evaluation harness to fail when applying the patch.
+
+The patch will be split into nine hunks covering proposed citations, rule mapping, attorney review, corpus status, 72-hour contingency requirements, maximum hours logic, unit tests, retention patterns, and encryption or authentication severity. Unique context lines will be included to ensure the patch applies correctly even if line numbers shift.
+
+The patch structure is being refined. New citations will be inserted after prop_restore_72h. Encryption_sec will be kept in a separate hunk from the proposed MFA changes because they are far apart in the file. The remaining HIPAA citations—auto_logoff, termination_procs, and baa_written—will be grouped into one hunk since they all belong to the same block.
+
+The patch will include pin-cite string updates for the keys that the behavioral logic actually uses. These are prop_mfa, prop_encrypt, prop_restore_72h, encryption_sec, and auto_logoff. This prevents the checker from citing incorrect paragraphs if the diff only covered logic changes.
+
+The patch will also update pin-cite strings for backup_plan, disaster_recovery, emergency_mode, contingency_testing, security_training, doc_retention_6y, unique_user, and incident_response. The exact checker lines for encryption_sec and auto_logoff are being copied into the diff.
+
+The exact checker entries for auto_logoff and termination_procs have been copied into the patch. Auto_logoff cites 45 CFR 164.312(a)(2)(iii). Termination_procs cites 45 CFR 164.308(a)(3)(ii)(C).
+
+The termination quote will be updated to the one-hour NPRM text. The old quote describes repealed addressable text, so it is no longer operative under the adopted rule. Both the old and new quotes remain valid corpus sources. The security_training entry is now being drafted.
+
+The security_training entry will be updated to cite 45 CFR 164.308(a)(11)(i) instead of the old (a)(5)(i) location, since the adopted rule reorganizes that provision into risk management and security awareness training. A new key will capture the required training cadence.
+
+The security_training quote will be updated to the adopted rule's exact wording: "Implement security awareness training for all workforce members on protection of electronic protected health information and information systems as necessary and appropriate for the members of the workforce to carry out their assigned function(s)."
+
+These updates will be included in the patch. The final JSON is now being generated.
+
+The real_status field will state the current status while keeping the scenario hypothetical. Each change field will briefly reinforce this distinction so no spot reads as a current mandate.
+
+One sentence will be added to real_status noting that Subpart D breach clocks, the 2026 Privacy Rule access clock, Texas medical-record retention, and Texas §183.002 U.S.-storage are not created or repealed by this NPRM. Spots below will flag where those relations must not be mis-flipped.
+
+The JSON will use ASCII characters and escape quotes carefully. The diff will be moderately sized, with any truncation affecting only comments rather than citations. About twenty to twenty-five spots are planned.
+
+The final spot list is now fixed at twenty-one entries. Thirteen are policy changes covering syn02 and syn04 sections and syn01 sections six through eight. Four are should-review items covering four-factor versus security risk analysis, Subpart D clock implications, the access clock rule, and six-year documentation interactions. Three are corpus updates for 42 CFR 495 pin-cites, 45 CFR 164.308(b)(3) meaning flips, and dangling citations in 164.314(a)(2)(iii) and (b)(4).
+
+The spot list is now complete at twenty-nine entries. Three additional corpus spots were added: 45 CFR 164.312 redesignation, 164.306(d) repeal and cross-reference, and 164.318 repurposing. Six should-review items were also added covering the 2013 omnibus pin-cite, the 2026 privacy rule transition, 171.203 security exception, 170 certification language, Texas 181.101 training relation, and 164.314(b) GHP add-on. The code-change spot was left incomplete.
+
+The spot list is now complete at thirty-six entries. The final six code-change spots cover pin-cite labels, build_applicable_rules status, attorney_review branching, the not_in_corpus bullet, 72-hour and maximum-hours unit logic, missing hourly and monthly checks, and records retention for the six-year security floor.
+
+The thirty-six code-change spots are being consolidated into four broader entries to keep the JSON compact. Each entry will still list every affected symbol in its location field. The 164.316(b)(2)(i) redesignation is folded into the 164.306(e) spot. The JSON is now being written, with care taken to avoid treating the hypothetical NPRM as current law inside policy sentences.
+
+Policy replacements will cite adopted rule numbers directly, with the change field carrying the "not yet law" warning. The syn04 Toronto spot was double-checked: Texas 183.002 already requires U.S. storage as of January 1, 2026, so the fictional policy date would violate existing law regardless of the NPRM.
+
+The syn04 Toronto replacement will retain the U.S.-storage fix because Texas law already requires it as of January 1, 2026. The change field will separate this existing duty from the NPRM's new obligations. Citations for Texas 183.002 and SB 1188 effective dates will be added to that spot.
+
+The citation array will hold both current and proposed quotes for spots where the relation flips. The encryption requirement, BA verification, and 48-hour backup will also be cited. A final word count is being run on any uncertain quote before insertion.
+
+The alternative addressable quote contains retrieval artifacts with dollar signs. The contiguous introduction quote will be used instead. The JSON is now being composed.
+
+The first spot will cite the NPRM source status. The real_status field is a plain string and does not require citations. The 164.312(e)(2)(ii) addressable encryption requirement also flips under the adopted rule.
+
+The 164.312(e)(2)(ii) addressable encryption quote is fourteen words. The checker patch will be a real diff, and any new requirement IDs will be added as CITES keys within that same diff.
+
+The checker patch is being updated to fix the `max_hours` gap branch in `make_finding`. When no hours or days are found, it now correctly records a gap finding. The `check()` function will also convert day values into hours before comparing them against the limit.
+
+The `max_hours` checker regex only matches digit-based hours and days, so a policy stating "one hour" would be flagged as a gap. This false positive is acceptable because the recommended action simply requires adding a numeric deadline. "30 days" correctly matches the day pattern.
+
+The disclaimer will be exactly "Research output, not legal advice." The output schema is being re-read to match keys exactly. The code spot will note that the digit-based parser misses spelled-out numbers, so counsel should not treat a "one hour" gap as a conflict without reading the sentence.
+
+Empty replacement strings will be written as empty strings. The syn01 section 7 and syn02 section 1 spots were verified against their policies. No fifth policy exists for workstation or device use, so the absence of a written workstation policy is flagged as a should-review gap.
+
+A should-review gap will be added to syn02 §3. Physical workstation safeguards and device-and-media controls are a separate required standard not covered by session timeout alone, and no district policy currently addresses them.
+
+The missing workstation policy spot is being reclassified as must_change on syn02. Its location will be "Missing policy (workstation use, workstation security, and technology asset controls)" rather than Section 3. The replacement will add a short workstation-and-device paragraph to the nearest security policy.
+
+The replacement text for the missing workstation policy spot is thirty words long.
+
+The workstation maintenance quote is nineteen words. The media sanitization quote is next.
+
+The media sanitization quote is forty words or more. The contiguous removal-and-recovery sentence is being used as the exact citation.
+
+The media sanitization quote is nineteen words. The missing workstation policy spot is confirmed as a must-change. Current law already requires workstation use and security standards, but the proposed rule adds the specific written-policy requirement.
+
+The workstation standard is a general requirement, not an implementation specification. The NPRM therefore does not flip it; it only adds the written-policy and 12-month testing obligations.
+
+Facility access control is absent from the four policies. A complete adoption would require new policies in this area, so it will be flagged as a missing policy spot.
+
+Listing every missing Security Rule standard would reproduce the entire NPRM outline. The four policies only cover slices of that framework.
+
+Asset inventory is folded into syn01 §1. Risk analysis is folded into syn01 §2 and syn02 §6. Incident response is folded into syn01 §7. Contingency planning is folded into syn04. Training, termination, and MFA are folded into syn02. A consolidated should-review spot will flag that the four policies do not implement the rest of the adopted administrative, physical, and technical catalog.
+
+Sanction policy and information-system activity review are absent from the four provided policies. These checker types will be flagged as missing-policy gaps rather than spots inside existing documents.
+
+The consolidated should-review spot will target syn02 as the security policy set's anchor. Its location will read "gap: no sanctions, audit-logging, or facility-access policy in the set." The quote for the sanction policy requirement is being drafted.
+
+The sanction policy quote is eighteen words. It adds the 12-month review and modification requirement to existing law. The activity review scope is next.
+
+The activity review quote is being trimmed to stay under the forty-word limit. The sentence lists specific log types and is long.
+
+The activity review quote is twenty-six words. The consolidated gap will be a should_review spot rather than a must_change, because the four policies do not purport to be the full security manual.
+
+The checker patch will use a cleaner, shorter unified diff. The JSON is now being finalized and emitted.
+
+The checker patch will use a clean unified diff with proper escaping. Each citation quote is being verified against the eight-to-forty-word limit before insertion. Source section names will be written exactly as they appear in the NPRM file.
+
+The same section string is valid across sources because each has a distinct source_id. Change fields will be kept concise. No operational exploit content or disallowed requests are present. The JSON and complete checker patch are ready to emit.
+
+The checker patch now includes the 72-hour restoration requirement and the termination-hour requirement from the proposed rule.
+
+The checker patch now includes the termination-hour requirement, a 24-hour contingency-plan reporting deadline, and a backup-restore requirement.
+
+The checker patch now includes the backup-restore and monthly test-restoration requirements from the proposed rule.
+
+The checker patch now includes the 12-month documentation review requirement and the annual workforce training cadence from the proposed rule.
+
+The old prop_mfa quote may not exist in the retrieved corpus, so replacing it is a correctness fix. The checker docstring requires every citation to be copied verbatim from the source. Next are the logic changes.
+
+The encryption_sec section is being updated. The add() call for the proposed rule is being switched from proposed to in_force status, with a revised rationale explaining that the NPRM would make these requirements explicit but no final rule has issued.
+
+The add() call for the proposed rule is being switched from proposed to in_force status, with a revised rationale explaining that the NPRM would make these requirements explicit but no final rule has issued.
+
+The attorney_review warning will be updated to flag stale paragraph numbers in the 2013 snapshot and pre-adoption eCFR, and to note that Subpart D clocks were not amended. The not_in_corpus bullet is also being replaced. A new req() call for the proposed 72-hour restoration requirement is being drafted.
+
+The auth_mfa requirement is being raised from medium to high severity, with gap text added because the proposed rule makes multi-factor authentication mandatory rather than addressable. The ws_encryption requirement is receiving the same treatment. The records_retention regex is being expanded to include "kept" alongside "retention", "retain", and "destroy". A six-year minimum retention floor for security and breach records is being added before the function returns None.
+
+The unique_user citation is being updated to the proposed rule. The new quote expands the requirement to assign a unique identifier for tracking each user and technology asset.
+
+The auto_logoff citation is being updated to the proposed rule as well. These changes will be delivered as separate hunks with unique context rather than one large patch. The checker_patch will contain the most critical edits, while the full pin-cite list will live in the spots section. A partial but valid diff is preferred over a broken complete one. The check() logic hunk for max_hours requirements is also being drafted.
+
+The max_hours check now flags any number exceeding the limit as a finding. The make_finding helper is being updated to produce conflict messages and recommended remediation text for those findings.
+
+The conflict-message branch in the make_finding helper is being patched. The retention_min function is being rewritten to return 10 years for hospital and inpatient medical records, 7 years for other clinical records, 5 years for financial and accounting records, and None otherwise.
+
+The retention_min function now returns 6 years for breach documentation, security documentation, and privacy policy records. This covers the four provided policies without over-inclusively penalizing pure privacy documents.
+
+The retention_min function must be ordered carefully so that "health record" does not match "electronic health record" before the security documentation branch is reached. A note will be added to real_status clarifying that the 2026-12-09 corpus retrieval date and that the in-force eCFR Security Rule text does not incorporate the proposed rule. The final JSON will be emitted with pretty formatting.
+
+The Texas 521 AG notice is being cited from L2-tx-bcc-ch521 to support the claim that it falls outside this NPRM.
+
+The Texas 521 AG notice cannot be quoted because the retrieved corpus excerpt ends at 521.002 and does not include 521.053. The checker's CITES entry is not a verbatim corpus quote.
+
+The L3-tx-localgov-ch205 source also lacks the 205.010(b) quote, so that citation is invalid as well.

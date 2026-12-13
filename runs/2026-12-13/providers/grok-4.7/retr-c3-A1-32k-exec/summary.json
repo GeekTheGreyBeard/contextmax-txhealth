@@ -40,7 +40,7 @@
   "syn02-user-authentication": {
    "status": "ok",
    "exit": 0,
-   "t": 0.06,
+   "t": 0.05,
    "t2": 0.05,
    "deterministic": true,
    "stdout_bytes": 74620,
@@ -64,7 +64,7 @@
   "syn03-records-access-retention": {
    "status": "ok",
    "exit": 0,
-   "t": 0.05,
+   "t": 0.06,
    "t2": 0.06,
    "deterministic": true,
    "stdout_bytes": 53878,
@@ -113,7 +113,7 @@
    "status": "ok",
    "exit": 0,
    "t": 0.04,
-   "t2": 0.03,
+   "t2": 0.04,
    "deterministic": true,
    "stdout_bytes": 31369,
    "stderr_tail": "",
@@ -160,7 +160,7 @@
   "fictional-hospital-district-records-access-telehealth-policy": {
    "status": "ok",
    "exit": 0,
-   "t": 0.09,
+   "t": 0.1,
    "t2": 0.09,
    "deterministic": true,
    "stdout_bytes": 52778,

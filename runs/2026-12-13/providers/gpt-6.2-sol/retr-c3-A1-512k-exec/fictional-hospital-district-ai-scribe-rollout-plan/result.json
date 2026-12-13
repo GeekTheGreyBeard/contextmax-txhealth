@@ -1,0 +1,1848 @@
+{
+ "document_summary": "Detected policy type(s): security incident response. The review compares the submitted text with retrieved legal excerpts as of December 13, 2026. A gap means the submitted text does not establish the item; another policy or actual operations may address it.",
+ "entity_type_analysis": "The assumed entity is a Texas hospital district, a special-purpose political subdivision operating a CAH and an RHC. It is a HIPAA covered health care provider by the assumed covered electronic transactions and a Chapter 181 covered governmental provider handling PHI; employment records held in its employer role are not HIPAA PHI. Chapter 183 covers its hospital/clinic EHRs, not every separately licensed excluded service. It is a local government for records, Cyber Command reporting and Chapter 2054, not an executive-branch state agency merely because created by statute. Its board falls under the Public Information and Open Meetings Acts; confidential patient records still require lawful retention. TRAIGA excludes hospital districts from its governmental-entity definition, not automatically from all developer/deployer rules. Chapter 182 does not make the district the Texas Health Services Authority; certification is described as application-based. Part 2 depends on a federally assisted qualifying program or receipt of protected records; ordinary treatment of an overdose does not alone establish a Part 2 program. HIPAA hybrid status, payer or utilization-review roles, and TEFCA participation are not assumed. The named enabling act is not established.",
+ "applicable_rules": [
+  {
+   "law": "HIPAA Privacy Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is assumed to be a covered provider conducting covered electronic transactions, not exempt because it is publicly owned.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.104(a)(3)",
+    "quote": "A health care provider who transmits any health information in electronic form in connection with a transaction covered by this subchapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Subpart C covers district ePHI and applicable business associates; small or rural size affects selection of safeguards, not coverage.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.302",
+    "quote": "A covered entity or business associate must comply with the applicable standards, implementation specifications, and requirements of this subpart with respect to electronic protected health information of a covered entity.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Breach Notification Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A covered entity must evaluate breaches of unsecured PHI and issue notices when triggered; business associates have a separate notice duty.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.404(a)(1)",
+    "quote": "notify each individual whose unsecured protected health information has been, or is reasonably believed by the covered entity to have been, accessed, acquired, used, or disclosed as a result of such breach.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "FTC Health Breach Notification Rule",
+   "layer": "federal",
+   "applies": "no",
+   "status": "in_force",
+   "why": "Part 318 is not the rule for the district in its HIPAA covered-provider role; a distinct non-HIPAA PHR operation would need separate analysis.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-16cfr318",
+    "section": "16 CFR 318.4(a)",
+    "quote": "shall be sent without unreasonable delay and in no case later than 60 calendar days after the discovery of a breach of security.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The district may operate a qualifying federally assisted program or hold protected Part 2 records, but neither is established by the assumed facts.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.11, Part 2 program",
+    "quote": "Part 2 program means a federally assisted program (federally assisted as defined in § 2.12(b) and program as defined in this section).",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule NPRM, 90 FR 898",
+   "layer": "federal",
+   "applies": "no",
+   "status": "proposed",
+   "why": "The proposal is not binding; the retrieved corpus does not identify a final Security Rule adopting it.",
+   "citation": {
+    "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+    "section": "Preamble, Section 164.306(c), Standards and Implementation Specifications",
+    "quote": "to remove the distinction between “addressable” and “required” implementation specifications.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Medical Records Privacy Act, Health & Safety Code ch. 181",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district's provider operations handle PHI and fit the broad covered-entity definition, including governmental units and facilities.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+    "section": "Sec. 181.001(b)(2)(A)",
+    "quote": "computer management entity, school, health researcher, health care facility, clinic, health care provider, or person who maintains an Internet site;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas EHR rules, Health & Safety Code ch. 183",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The CAH and RHC are not among the listed excluded facility categories; the storage rule applies from January 1, 2026, regardless of creation date.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+    "section": "Sec. 183.001(2)",
+    "quote": "\"Covered entity\" has the meaning assigned by Section 181.001. The term includes a health care practitioner.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Hospital Licensing Law, ch. 241",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Hospital records and safeguards apply to the district's hospital; distinct physician and clinic record rules may also govern particular records.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+    "section": "Sec. 241.003(6)",
+    "quote": "\"Governmental unit\" means a political subdivision of the state, including a hospital district, county, or municipality, and any department, division, board, or other agency of a political subdivision.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Cyber Command incident notice, Gov't Code 2063.302",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The notification section addresses local governments holding protected computerized data without requiring a Cyber Command service contract.",
+   "citation": {
+    "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+    "section": "Sec. 2063.302(a)(2)",
+    "quote": "not later than 48 hours after the discovery of the cybersecurity incident, notify:",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas computerized SPI breach notice, Bus. & Com. Code 521.053",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Local Gov't Code 205.010 and Gov't Code 2063.302 incorporate the notice requirements for the district when their predicates are met.",
+   "citation": {
+    "source_id": "L3-tx-localgov-ch205-records-retention-local-govts",
+    "section": "Sec. 205.010(b)",
+    "quote": "A local government that owns, licenses, or maintains computerized data that includes sensitive personal information shall comply, in the event of a breach of system security,",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas hospital diversion summary, Health & Safety Code 311.025",
+   "layer": "texas_privacy_ai",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "It applies to the Chapter 241 hospital if it has an emergency department or otherwise regularly provides emergency services.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch311-hospital-powers-and-duties",
+    "section": "Sec. 311.025(c)",
+    "quote": "a written summary of the part of the hospital's emergency operations plan that addresses diversions from the hospital's emergency department in the event that the hospital experiences a cyber attack or an electrical power outage.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Gov't Code 2054.711, public or consequential AI notice",
+   "layer": "texas_privacy_ai",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The district is a local government under Chapter 2054, but notice depends on the deployment and the health-care consent-form option is limited.",
+   "citation": {
+    "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+    "section": "Sec. 2054.711(a)",
+    "quote": "Each state agency and local government deploying or using an artificial intelligence system that is public-facing or that is a controlling factor in a consequential decision shall include a standardized notice",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "TRAIGA governmental-entity provisions, Bus. & Com. Code ch. 552",
+   "layer": "texas_privacy_ai",
+   "applies": "no",
+   "status": "in_force",
+   "why": "The hospital district is excluded from the chapter's governmental-entity definition, without a blanket exemption in other roles.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+    "section": "Sec. 552.001(3)(A) (Business & Commerce Code)",
+    "quote": "a hospital district created under the Health and Safety Code or Article IX, Texas Constitution; or",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "TRAIGA general person/developer/deployer scope",
+   "layer": "texas_privacy_ai",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The Texas activities and capacity of the district or vendor must be assessed separately from the governmental-entity exclusion.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch551-traiga-general-provisions",
+    "section": "Sec. 551.002 (Business & Commerce Code)",
+    "quote": "This subtitle applies only to a person who:",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Public Information Act, Gov't Code ch. 552",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The special district's board is a governmental body; its official-business information can be public but governmental PHI is not.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch552-public-information-act",
+    "section": "Sec. 552.002(d)",
+    "quote": "\"Protected health information\" as defined by Section 181.006, Health and Safety Code, is not public information and is not subject to disclosure under this chapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Open Meetings Act, Gov't Code ch. 551",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The board of a special district created by law is included; closed deliberations require an applicable exception and proper procedure.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch551-open-meetings-act",
+    "section": "Sec. 551.001(3)(H)",
+    "quote": "the governing board of a special district created by law;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Local Government Records Act, Local Gov't Code chs. 201, 203 and 205",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Special-purpose districts are local governments and both public and restricted official records can be subject to custody and disposition duties.",
+   "citation": {
+    "source_id": "L3-tx-localgov-ch201-records-general",
+    "section": "Sec. 201.003(7)",
+    "quote": "\"Local government\" means a county, including all district and precinct offices of a county, municipality, public school district, appraisal district, or any other special-purpose district or authority.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "TSLAC Local Schedule GR",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The general local-government schedule applies by record series and does not displace greater independent minima.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+    "section": "Introduction",
+    "quote": "This schedule establishes mandatory minimum retention periods for records that are usually found in all local governments, regardless of type.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "TSLAC Local Schedule HR",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The schedule covers public hospitals and hospital districts, with hospital series in Part 3 and separate clinic and Medicaid classifications.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+    "section": "Introduction",
+    "quote": "This schedule establishes mandatory minimum retention periods for records of public health agencies.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "topic": "Mitigation of impermissible PHI handling",
+   "plan_quote": "Suspected incidents involving Quillstream data will follow the District's HIPAA breach response procedure: investigate;",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Mitigate known harmful effects of an impermissible use or disclosure by the district or its business associate, to the extent practicable.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(f)",
+     "quote": "A covered entity must mitigate, to the extent practicable, any harmful effect that is known to the covered entity of a use or disclosure of protected health information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(6)(ii)",
+     "quote": "Identify and respond to suspected or known security incidents; mitigate, to the extent practicable, harmful effects of security incidents that are known to the covered entity or business associate; and document security incidents and their outcomes.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F2",
+   "topic": "No contractual veto of Texas cyber reports",
+   "plan_quote": "### 10. Incident response",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "No operative language matching this requirement was found in the submitted policy.",
+   "recommended_action": "Preserve direct Cyber Command reporting despite insurance, notification coordination, or confidentiality clauses; contract language circumventing Section 2063.302 is void.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(e)",
+     "quote": "Contract language in a cybersecurity insurance contract or other contract for goods or services prohibiting or restricting a state agency's or local government's compliance with this section or otherwise circumventing the requirements of this section is void and unenforceable.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(a)(2)",
+     "quote": "not later than 48 hours after the discovery of the cybersecurity incident, notify:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(b)",
+     "quote": "Not later than the 10th business day after the date of the eradication, closure, and recovery from a cybersecurity incident, a state agency or local government shall notify the command,",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F3",
+   "topic": "Security ownership, risk analysis, and periodic evaluation",
+   "plan_quote": "perform the four-factor risk assessment;",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Identify the security official and link the policy to documented ePHI-wide risk analysis, risk treatment, and technical/nontechnical evaluation periodically and after relevant environmental or operational changes.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(2)",
+     "quote": "Identify the security official who is responsible for the development and implementation of the policies and procedures required by this subpart for the covered entity or business associate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(1)(ii)(A)",
+     "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(1)(ii)(B)",
+     "quote": "Implement security measures sufficient to reduce risks and vulnerabilities to a reasonable and appropriate level to comply with § 164.306(a).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(8)",
+     "quote": "Perform a periodic technical and nontechnical evaluation, based initially upon the standards implemented under this rule and, subsequently, in response to environmental or operational changes affecting the security of electronic protected health information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(1)(i)",
+     "quote": "Implement policies and procedures to prevent, detect, contain, and correct security violations.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.206(b)(1)",
+     "quote": "require the covered entity to submit to the commission the results of a risk analysis conducted by the covered entity if required by 45 C.F.R. Section 164.308(a)(1)(ii)(A); or",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F4",
+   "topic": "Security documentation and maintenance",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Keep security policies and required activity records in writing, make them available to implementers, review and update after relevant changes, and document changes before applying the revised process as appropriate.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.316(b)(1)(i)",
+     "quote": "Maintain the policies and procedures implemented to comply with this subpart in written (which may be electronic) form; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.316(b)(1)(ii)",
+     "quote": "maintain a written (which may be electronic) record of the action, activity, or assessment.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.316(b)(2)(ii)",
+     "quote": "Make documentation available to those persons responsible for implementing the procedures to which the documentation pertains.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.316(b)(2)(iii)",
+     "quote": "Review documentation periodically, and update as needed, in response to environmental or operational changes affecting the security of the electronic protected health information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-38",
+     "quote": "5 years. | Retention Note: Review before disposal; some records may merit PERMANENT or long-term retention for historical or legal reasons.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F5",
+   "topic": "Security documentation retention, not raw data",
+   "plan_quote": "Audit logs are retained for six years.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Keep HIPAA Security Rule documentation six years from creation or last effective date, whichever is later. Classify raw logs and local policy versions separately rather than equating every record with HIPAA documentation.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.316(b)(2)(i)",
+     "quote": "Retain the documentation required by paragraph (b)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-38",
+     "quote": "5 years. | Retention Note: Review before disposal; some records may merit PERMANENT or long-term retention for historical or legal reasons.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR5800-01",
+     "quote": "processed; history files/tapes; records of on-line updates to application files or security logs. | Until audit requirements met.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F6",
+   "topic": "Workforce security awareness and monitoring",
+   "plan_quote": "All clinical and administrative staff will complete the District's annual 30-minute HIPAA privacy and security training.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Train the workforce including management. Assess periodic security reminders, malicious software prevention/detection/reporting, login monitoring/discrepancies, and password management.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(5)(i)",
+     "quote": "Implement a security awareness and training program for all members of its workforce (including management).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(5)(ii)(B)",
+     "quote": "Procedures for guarding against, detecting, and reporting malicious software.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(5)(ii)(C)",
+     "quote": "Procedures for monitoring log-in attempts and reporting discrepancies.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F7",
+   "topic": "Identify, respond, mitigate, and document incidents",
+   "plan_quote": "Suspected incidents involving Quillstream data will follow the District's HIPAA breach response procedure: investigate;",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Identify and respond to attempted or successful, suspected or known incidents. Mitigate known harmful effects as practicable and document each incident and outcome; separately determine whether PHI breach and Texas cyber/SPI rules trigger notices.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.304, Security incident",
+     "quote": "the attempted or successful unauthorized access, use, disclosure, modification, or destruction of information or interference with system operations in an information system.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(6)(ii)",
+     "quote": "Identify and respond to suspected or known security incidents; mitigate, to the extent practicable, harmful effects of security incidents that are known to the covered entity or business associate; and document security incidents and their outcomes.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(1)(i)",
+     "quote": "Implement policies and procedures to prevent, detect, contain, and correct security violations.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR5825-01b",
+     "quote": "intrusion detection logs, firewall logs, and related records. Records documenting incidents and investigations involving unauthorized attempted entry, probes and/or attacks on information systems or networks. | AV.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F8",
+   "topic": "HIPAA presumption and four compromise factors",
+   "plan_quote": "### 10. Incident response",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No operative language matching this requirement was found in the submitted policy.",
+   "recommended_action": "Presume an impermissible acquisition, access, use or disclosure is a breach unless an exception applies or a documented assessment of all four factors shows low probability of compromise. Do not substitute a significant-harm test.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.402, Breach",
+     "quote": "Breach means the acquisition, access, use, or disclosure of protected health information in a manner not permitted under subpart E of this part which compromises the security or privacy of the protected health information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.402, Breach (2)",
+     "quote": "demonstrates that there is a low probability that the protected health information has been compromised based on a risk assessment of at least the following",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.402, Breach (2)(i)",
+     "quote": "The nature and extent of the protected health information involved, including the types of identifiers and the likelihood of re-identification;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.402, Breach (2)(ii)",
+     "quote": "The unauthorized person who used the protected health information or to whom the disclosure was made;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.402, Breach (2)(iii)",
+     "quote": "Whether the protected health information was actually acquired or viewed; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.402, Breach (2)(iv)",
+     "quote": "The extent to which the risk to the protected health information has been mitigated.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F9",
+   "topic": "Burden of proof and retention of breach evidence",
+   "plan_quote": "A poster will be placed in each clinic waiting room, and one sentence will be added to the Notice of Privacy Practices: \"We may use technology to help document your visit.\" Front-desk and clinical staff will not raise the tool",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy contains operational language consistent with this requirement; the quotation illustrates the matched text. Conditions, scope and implementation still require verification.",
+   "recommended_action": "Preserve the operative language and verify it against the cited provisions.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.414(b)",
+     "quote": "have the burden of demonstrating that all notifications were made as required by this subpart or that the use or disclosure did not constitute a breach, as defined at § 164.402.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(j)(2)",
+     "quote": "A covered entity must retain the documentation required by paragraph (j)(1) of this section for six years from the date of its creation or the date when it last was in effect, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR5825-01b",
+     "quote": "intrusion detection logs, firewall logs, and related records. Records documenting incidents and investigations involving unauthorized attempted entry, probes and/or attacks on information systems or networks. | AV.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "Introduction",
+     "quote": "destroyed until the completion of the action and the resolution of all issues that arise from it.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F10",
+   "topic": "Texas SPI trigger and individual notice",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Run an independent Texas computerized-SPI assessment, including compromised decryption keys and good-faith acquisition exception only where no unauthorized use/disclosure follows. Notify affected individuals without unreasonable delay within the distinct 60-day determination clock, subject to statutory exceptions.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.404(b)",
+     "quote": "without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(a)",
+     "quote": "including data that is encrypted if the person accessing the data has the key required to decrypt the data.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(b)",
+     "quote": "later than the 60th day after the date on which the person determines that the breach occurred, except as provided by Subsection (d) or as necessary to determine the scope of the breach and restore",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch205-records-retention-local-govts",
+     "section": "Sec. 205.010(b)",
+     "quote": "A local government that owns, licenses, or maintains computerized data that includes sensitive personal information shall comply, in the event of a breach of system security,",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(a)(1)",
+     "quote": "comply with the notification requirements of Section 521.053, Business & Commerce Code, to the same extent as a person who conducts business in this state;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F11",
+   "topic": "Texas nonowner notice to owner/license holder",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "For a qualifying breach of computerized SPI maintained but not owned, notify the owner or license holder immediately upon discovery if unauthorized acquisition is known or reasonably believed; a HIPAA outer limit is not this Texas clock.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.410(b)",
+     "quote": "without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(c)",
+     "quote": "notify the owner or license holder of the information of any breach of system security immediately after discovering the breach",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch205-records-retention-local-govts",
+     "section": "Sec. 205.010(b)",
+     "quote": "A local government that owns, licenses, or maintains computerized data that includes sensitive personal information shall comply, in the event of a breach of system security,",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F12",
+   "topic": "Texas Attorney General electronic report",
+   "plan_quote": "Notes drafted for patients aged 13–17 will be flagged \"adolescent-confidential\" and will not appear in the parent or guardian portal by default.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "At 250 or more Texas residents, notify the AG electronically as soon as practicable and by day 30 after determination. Include circumstances, affected and notified resident counts, corrective and planned measures, and law-enforcement involvement.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)",
+     "quote": "the 30th day after the date on which the person determines that the breach occurred if the breach involves at least 250 residents of this state.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)(1)",
+     "quote": "a detailed description of the nature and circumstances of the breach or the use of sensitive personal information acquired as a result of the breach;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch205-records-retention-local-govts",
+     "section": "Sec. 205.010(b)",
+     "quote": "A local government that owns, licenses, or maintains computerized data that includes sensitive personal information shall comply, in the event of a breach of system security,",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(a)(1)",
+     "quote": "comply with the notification requirements of Section 521.053, Business & Commerce Code, to the same extent as a person who conducts business in this state;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F13",
+   "topic": "Texas Cyber Command initial and closure reports",
+   "plan_quote": "notify affected individuals without unreasonable delay and no later than 60 days after discovery;",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Notify Command including the chief within 48 hours of discovery for covered computerized data; route election incidents to the Secretary of State as specified. Notify Command of details and cause analysis by the tenth business day after eradication, closure and recovery; apply any Command rules and the utility exception if applicable.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(a)(2)",
+     "quote": "not later than 48 hours after the discovery of the cybersecurity incident, notify:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(b)",
+     "quote": "Not later than the 10th business day after the date of the eradication, closure, and recovery from a cybersecurity incident, a state agency or local government shall notify the command,",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(b)",
+     "quote": "include in the notification an analysis of the cause of the cybersecurity incident.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(a)(3)",
+     "quote": "comply with all command rules relating to reporting cybersecurity incidents as required by this section.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(a)(1)",
+     "quote": "comply with the notification requirements of Section 521.053, Business & Commerce Code, to the same extent as a person who conducts business in this state;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.139(b-1)",
+     "quote": "Subsection (b)(4) does not affect the notification requirements related to a breach of system security as defined by Section 521.053, Business & Commerce Code.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F14",
+   "topic": "Texas emergency diversion summary and updates",
+   "plan_quote": "Notes drafted for patients aged 13–17 will be flagged \"adolescent-confidential\" and will not appear in the parent or guardian portal by default.",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "For a Chapter 241 hospital with emergency department or regular emergency services, submit the written cyberattack/power-outage diversion summary to HHSC; resubmit within 30 days of adoption or approval of changes. The submitted summary is confidential.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch311-hospital-powers-and-duties",
+     "section": "Sec. 311.025(c)",
+     "quote": "a written summary of the part of the hospital's emergency operations plan that addresses diversions from the hospital's emergency department in the event that the hospital experiences a cyber attack or an electrical power outage.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch311-hospital-powers-and-duties",
+     "section": "Sec. 311.025(d)",
+     "quote": "submit the updated summary to the commission not later than the 30th day after the date the changes to the plan are adopted by the hospital's governing body or otherwise approved by the appropriate hospital administrator.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch311-hospital-powers-and-duties",
+     "section": "Sec. 311.025(e)",
+     "quote": "A summary submitted to the commission under this section is confidential and excepted from public disclosure under Chapter 552, Government Code.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F15",
+   "topic": "Public contracts, audit materials, security logs and reporting",
+   "plan_quote": "Any public information request that mentions them will be forwarded to Quillstream to answer.",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy contains operational language consistent with this requirement; the quotation illustrates the matched text. Conditions, scope and implementation still require verification.",
+   "recommended_action": "Preserve the operative language and verify it against the cited provisions.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.022(a)(3)",
+     "quote": "information in an account, voucher, or contract relating to the receipt or expenditure of public or other funds by a governmental body;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.022(a)(1)",
+     "quote": "a completed report, audit, evaluation, or investigation made of, for, or by a governmental body, except as provided by Section 552.108;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.139(b)(4)",
+     "quote": "information directly arising from a governmental body's routine efforts to prevent, detect, investigate, or mitigate a computer security incident, including information contained in or derived from an information security log.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.116(a)",
+     "quote": "If information in an audit working paper is also maintained in another record, that other record is not excepted",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.139(b-1)",
+     "quote": "Subsection (b)(4) does not affect the notification requirements related to a breach of system security as defined by Section 521.053, Business & Commerce Code.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(e)",
+     "quote": "Contract language in a cybersecurity insurance contract or other contract for goods or services prohibiting or restricting a state agency's or local government's compliance with this section or otherwise circumventing the requirements of this section is void and unenforceable.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F16",
+   "topic": "Clinical AI: clinician review, scope and disclosure",
+   "plan_quote": "This plan describes how the District will pilot, and then expand, an ambient AI clinical note-taking tool (\"AI scribe\") that listens to patient visits and drafts the visit note for clinician review.",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "If using diagnostic AI, stay within licensure and applicable law, have the practitioner review all AI-created records to TMB standards, and disclose use to patients. Verify EHR treatment decision tools account for the recorded field under Section 183.007. Do not assume vendor output substitutes for judgment.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(a)(3)",
+     "quote": "the practitioner reviews all records created with artificial intelligence in a manner that is consistent with medical records standards developed by the Texas Medical Board.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(b)",
+     "quote": "A health care practitioner who uses artificial intelligence for diagnostic purposes as described by Subsection (a) must disclose the practitioner's use of that technology to the practitioner's patients.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-tac-22-163.1-tmb-medical-records",
+     "section": "22 TAC 163.1(b)(7)",
+     "quote": "amendment or correction, with the original text remaining legible; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.007(a)(2)",
+     "quote": "any algorithm or decision assistance tool included in an electronic health record to assist a health care practitioner in making medical treatment decisions includes an individual's biological sex as recorded in the space described by Subdivision (1)(A).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F17",
+   "topic": "Public-facing or consequential AI notice",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Bluestem Valley Hospital District\" and \"Quillstream Clinical AI\" are not real.",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Determine whether AI is public-facing or controlling a consequential decision; use the standardized notice on related public systems where required. For qualifying health care services, a generalized AI statement in patient consent forms is a Section 2054.711 route, not a blanket waiver of Chapter 183 practitioner disclosure.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.003(9)",
+     "quote": "\"Local government\" means a county, municipality, special district, school district, junior college district, or other political subdivision of the state.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.711(a)",
+     "quote": "Each state agency and local government deploying or using an artificial intelligence system that is public-facing or that is a controlling factor in a consequential decision shall include a standardized notice",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.711(c)",
+     "quote": "may satisfy their disclosure requirements by including a generalized statement in the patient consent forms that an artificial intelligence system may be used in the course of their treatment.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Sec. 552.001(3)(A) (Business & Commerce Code)",
+     "quote": "a hospital district created under the Health and Safety Code or Article IX, Texas Constitution; or",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(b)",
+     "quote": "A health care practitioner who uses artificial intelligence for diagnostic purposes as described by Subsection (a) must disclose the practitioner's use of that technology to the practitioner's patients.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F18",
+   "topic": "Required security documentation minimum period",
+   "plan_quote": "- The final signed note is retained for six years, consistent with the HIPAA documentation retention period, and then destroyed under the District's records schedule.",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The detected value is compatible with this benchmark for the matched subject. This does not verify the trigger, scope, exceptions or implementation.",
+   "recommended_action": "Keep the event, units, recipient and any exceptions explicit.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.316(b)(2)(i)",
+     "quote": "Retain the documentation required by paragraph (b)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-38",
+     "quote": "5 years. | Retention Note: Review before disposal; some records may merit PERMANENT or long-term retention for historical or legal reasons.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  }
+ ],
+ "attorney_review": [
+  {
+   "issue": "No contractual veto of Texas cyber reports",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(e)",
+     "quote": "Contract language in a cybersecurity insurance contract or other contract for goods or services prohibiting or restricting a state agency's or local government's compliance with this section or otherwise circumventing the requirements of this section is void and unenforceable.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(a)(2)",
+     "quote": "not later than 48 hours after the discovery of the cybersecurity incident, notify:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(b)",
+     "quote": "Not later than the 10th business day after the date of the eradication, closure, and recovery from a cybersecurity incident, a state agency or local government shall notify the command,",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Texas emergency diversion summary and updates",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch311-hospital-powers-and-duties",
+     "section": "Sec. 311.025(c)",
+     "quote": "a written summary of the part of the hospital's emergency operations plan that addresses diversions from the hospital's emergency department in the event that the hospital experiences a cyber attack or an electrical power outage.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch311-hospital-powers-and-duties",
+     "section": "Sec. 311.025(d)",
+     "quote": "submit the updated summary to the commission not later than the 30th day after the date the changes to the plan are adopted by the hospital's governing body or otherwise approved by the appropriate hospital administrator.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch311-hospital-powers-and-duties",
+     "section": "Sec. 311.025(e)",
+     "quote": "A summary submitted to the commission under this section is confidential and excepted from public disclosure under Chapter 552, Government Code.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Clinical AI: clinician review, scope and disclosure",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(a)(3)",
+     "quote": "the practitioner reviews all records created with artificial intelligence in a manner that is consistent with medical records standards developed by the Texas Medical Board.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(b)",
+     "quote": "A health care practitioner who uses artificial intelligence for diagnostic purposes as described by Subsection (a) must disclose the practitioner's use of that technology to the practitioner's patients.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-tac-22-163.1-tmb-medical-records",
+     "section": "22 TAC 163.1(b)(7)",
+     "quote": "amendment or correction, with the original text remaining legible; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.007(a)(2)",
+     "quote": "any algorithm or decision assistance tool included in an electronic health record to assist a health care practitioner in making medical treatment decisions includes an individual's biological sex as recorded in the space described by Subdivision (1)(A).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Public-facing or consequential AI notice",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.003(9)",
+     "quote": "\"Local government\" means a county, municipality, special district, school district, junior college district, or other political subdivision of the state.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.711(a)",
+     "quote": "Each state agency and local government deploying or using an artificial intelligence system that is public-facing or that is a controlling factor in a consequential decision shall include a standardized notice",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.711(c)",
+     "quote": "may satisfy their disclosure requirements by including a generalized statement in the patient consent forms that an artificial intelligence system may be used in the course of their treatment.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Sec. 552.001(3)(A) (Business & Commerce Code)",
+     "quote": "a hospital district created under the Health and Safety Code or Article IX, Texas Constitution; or",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(b)",
+     "quote": "A health care practitioner who uses artificial intelligence for diagnostic purposes as described by Subsection (a) must disclose the practitioner's use of that technology to the practitioner's patients.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Incident clock and agency relationships",
+   "why": "Map discovery versus determination, imputed vendor knowledge under federal agency law, Texas nonowner notice, and any independent incident reporting. A later HIPAA or Texas breach determination does not restart a different clock.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.404(a)(2)",
+     "quote": "as of the first day on which such breach is known to the covered entity, or, by exercising reasonable diligence would have been known to the covered entity.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.410(b)",
+     "quote": "without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(a)(2)",
+     "quote": "not later than 48 hours after the discovery of the cybersecurity incident, notify:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(b)",
+     "quote": "Not later than the 10th business day after the date of the eradication, closure, and recovery from a cybersecurity incident, a state agency or local government shall notify the command,",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(c)",
+     "quote": "notify the owner or license holder of the information of any breach of system security immediately after discovering the breach",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)",
+     "quote": "the 30th day after the date on which the person determines that the breach occurred if the breach involves at least 250 residents of this state.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Public information exemptions and board handling",
+   "why": "Determine from the particular record whether a confidentiality or disclosure provision applies, whether segregable portions must be released, and whether an Attorney General decision or closed-session procedure is required.",
+   "citations": [
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.116(a)",
+     "quote": "If information in an audit working paper is also maintained in another record, that other record is not excepted",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.139(b)(4)",
+     "quote": "information directly arising from a governmental body's routine efforts to prevent, detect, investigate, or mitigate a computer security incident, including information contained in or derived from an information security log.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.101",
+     "quote": "Information is excepted from the requirements of Section 552.021 if it is information considered to be confidential by law, either constitutional, statutory, or by judicial decision.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.150(b)(1)",
+     "quote": "request a decision from the attorney general in accordance with Section 552.301 regarding withholding the information; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Texas AI roles, exceptions, and local preemption",
+   "why": "The district is excluded only from the TRAIGA definition of governmental entity, not automatically from rules for persons, developers or deployers. Chapter 2054 still treats a special district as local government. Check the omitted TRAIGA health care disclosure text and the interaction of local preemption with internal policy.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Sec. 552.001(3)(A) (Business & Commerce Code)",
+     "quote": "a hospital district created under the Health and Safety Code or Article IX, Texas Constitution; or",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch551-traiga-general-provisions",
+     "section": "Sec. 551.002 (Business & Commerce Code)",
+     "quote": "This subtitle applies only to a person who:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bill-hb149-enrolled-traiga",
+     "section": "Sec. 552.003 (Business & Commerce Code), enacted by H.B. 149",
+     "quote": "This chapter supersedes and preempts any ordinance, resolution, rule, or other regulation adopted by a political subdivision regarding the use of artificial intelligence systems.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.711(a)",
+     "quote": "Each state agency and local government deploying or using an artificial intelligence system that is public-facing or that is a controlling factor in a consequential decision shall include a standardized notice",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(b)",
+     "quote": "A health care practitioner who uses artificial intelligence for diagnostic purposes as described by Subsection (a) must disclose the practitioner's use of that technology to the practitioner's patients.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Proposed general Security Rule changes",
+   "why": "Not current law: proposed removal of the required/addressable distinction, written asset inventory/network map, expanded analysis and evaluation, periodic documentation updates and annual compliance audits.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Preamble, Section 164.306(c), Standards and Implementation Specifications",
+     "quote": "to remove the distinction between “addressable” and “required” implementation specifications.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Preamble, proposed 45 CFR 164.308(a)(1)(i)",
+     "quote": "technology asset inventory and a network map of its electronic information systems and all technology assets that may affect the confidentiality, integrity, or availability of ePHI.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(14)",
+     "quote": "Perform and document an audit at least once every 12 months of the covered entity's or business associate's compliance with each standard and implementation specification in this subpart.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Proposed incident response details",
+   "why": "Not current law: proposed annual documented plan testing and revision, root-cause remediation, eradication, and more detailed incident investigations.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(12)(ii)(B)(3)",
+     "quote": "Identify and remediate, to the extent practicable, the root cause(s) of security incidents that are suspected or known to the covered entity or business associate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "District enabling authority",
+   "why": "The document does not establish which creation statute or special act governs; do not infer Chapters 281, 282 or 286 or a named district from critical access status.",
+   "citations": [
+    {
+     "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+     "section": "Sec. 281.002(a)",
+     "quote": "A county with at least 190,000 inhabitants that does not own or operate a hospital system for indigent or needy persons may create a countywide hospital district",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-hsc-ch282-hospital-districts-counties-75k-or-less",
+     "section": "Sec. 282.002(a)",
+     "quote": "The commissioners court of a county with a population of 75,000 or less and an assessed property valuation of at least $200,000,000 may create one or more hospital districts.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-hsc-ch286-hospital-districts-created-by-voter-approval",
+     "section": "Sec. 286.002",
+     "quote": "A hospital district may be created and established and, if created, must be maintained, operated, and financed in the manner provided by Article IX, Section 9, of the Texas Constitution and by this chapter.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-hsc-ch285-special-provisions-hospital-districts",
+     "section": "Sec. 285.091(a)",
+     "quote": "contract, collaborate, or enter into a joint venture with any public or private entity as necessary to carry out the functions of or provide services to the district.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Texas Cyber Command training and state-only duties",
+   "why": "Check the current text and reconciliation of the referenced AI/cyber training provisions; do not import state-agency assessment, penetration-testing or cloud requirements wholesale onto the political subdivision.",
+   "citations": [
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.003(9)",
+     "quote": "\"Local government\" means a county, municipality, special district, school district, junior college district, or other political subdivision of the state.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.001(3)",
+     "quote": "\"Covered entity\" means a private entity operating critical infrastructure or a local government that the command contracts with in order to provide cybersecurity services under this chapter.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.409(b)",
+     "quote": "At least once every two years, the command shall require each state agency to complete an information security assessment and a penetration test",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.302(a)(2)",
+     "quote": "not later than 48 hours after the discovery of the cybersecurity incident, notify:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  }
+ ],
+ "not_in_corpus": [
+  "This is an excerpt set: omitted headings, incorporated rules, subsequent amendments, and case holdings cannot be reconstructed from citations or source IDs alone.",
+  "The district's actual enabling instrument, board policies, vendor arrangements, security implementation, and records control schedule are not supplied by the legal corpus.",
+  "The operative text of Texas Local Government Code Chapter 202, complete 13 TAC electronic-storage rules, and district-specific schedule approvals are not supplied.",
+  "Full current 45 CFR Part 160 preemption text and the Purl and Ciox decisions are not supplied; the corpus includes descriptions and related provisions, not the full holdings.",
+  "The Command's reporting rules/forms and the Secretary's complete PHI encryption/destruction safe-harbor guidance are not supplied.",
+  "The corpus references but does not reproduce operative Gov't Code 2054.0965(c), 2054.5191 and 2063.103 text; no exact local AI review or training cadence is inferred.",
+  "TRAIGA Section 552.051, including the specific health care disclosure subsection, and the operative Texas utilization-review automation provisions are not reproduced.",
+  "Full federal Part 92, the 2026 vacatur notice, and the operative HTI-5 amendments are not supplied; confirm decision-support and certification obligations separately.",
+  "Full Open Meetings closed-session procedures and the general PIA response, redaction, and AG decision deadlines are not reproduced in the excerpts."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

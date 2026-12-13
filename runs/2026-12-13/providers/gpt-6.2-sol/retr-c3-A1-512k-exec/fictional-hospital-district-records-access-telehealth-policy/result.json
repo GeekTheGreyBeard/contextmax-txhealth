@@ -1,0 +1,3680 @@
+{
+ "document_summary": "Detected policy type(s): patient access and medical records retention/destruction. The review compares the submitted text with retrieved legal excerpts as of December 13, 2026. A gap means the submitted text does not establish the item; another policy or actual operations may address it.",
+ "entity_type_analysis": "The assumed entity is a Texas hospital district, a special-purpose political subdivision operating a CAH and an RHC. It is a HIPAA covered health care provider by the assumed covered electronic transactions and a Chapter 181 covered governmental provider handling PHI; employment records held in its employer role are not HIPAA PHI. Chapter 183 covers its hospital/clinic EHRs, not every separately licensed excluded service. It is a local government for records, Cyber Command reporting and Chapter 2054, not an executive-branch state agency merely because created by statute. Its board falls under the Public Information and Open Meetings Acts; confidential patient records still require lawful retention. TRAIGA excludes hospital districts from its governmental-entity definition, not automatically from all developer/deployer rules. Chapter 182 does not make the district the Texas Health Services Authority; certification is described as application-based. Part 2 depends on a federally assisted qualifying program or receipt of protected records; ordinary treatment of an overdose does not alone establish a Part 2 program. HIPAA hybrid status, payer or utilization-review roles, and TEFCA participation are not assumed. The named enabling act is not established.",
+ "applicable_rules": [
+  {
+   "law": "HIPAA Privacy Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is assumed to be a covered provider conducting covered electronic transactions, not exempt because it is publicly owned.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.104(a)(3)",
+    "quote": "A health care provider who transmits any health information in electronic form in connection with a transaction covered by this subchapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The district may operate a qualifying federally assisted program or hold protected Part 2 records, but neither is established by the assumed facts.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.11, Part 2 program",
+    "quote": "Part 2 program means a federally assisted program (federally assisted as defined in § 2.12(b) and program as defined in this section).",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Surviving 2024 HIPAA Part 2 notice amendments",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The Part 2-related notice changes survived the vacatur, with compliance due February 16, 2026, and depend on the district's handling of protected records.",
+   "citation": {
+    "source_id": "L1-fr-final-2024-08503-hipaa-reproductive-health-privacy-VACATED",
+    "section": "45 CFR 164.520(b)(1)(ii)(C)",
+    "quote": "the description of such use or disclosure must reflect the more stringent law as defined in § 160.202 of this subchapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA coordinated-care final rule, 91 FR 74848",
+   "layer": "federal",
+   "applies": "no",
+   "status": "final_not_yet_effective",
+   "why": "The final rule is not yet effective as of the corpus snapshot; it is effective January 19, 2027, with compliance July 19, 2027.",
+   "citation": {
+    "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+    "section": "Preamble, IV.A, Individual Right of Access",
+    "quote": "“as soon as practicable,” but no later than 15 calendar days after receipt of a request.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "CAH clinical records and applicable emergency preparedness conditions",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Use the CAH-specific conditions for the designated CAH, rather than substituting the general hospital or Rural Emergency Hospital baseline.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr485.638",
+    "section": "42 CFR 485.638(c)",
+    "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "General hospital conditions, 42 CFR Part 482",
+   "layer": "federal",
+   "applies": "no",
+   "status": "in_force",
+   "why": "The assumed critical access designation calls for the CAH conditions rather than substituting the general hospital conditions; verify separately certified operations.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr482.24",
+    "section": "42 CFR 482.24(b)(1)",
+    "quote": "Medical records must be retained in their original or legally reproduced form for a period of at least 5 years.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Information blocking, 45 CFR Part 171",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Provider access and exchange practices may implicate information blocking independently of whether HIPAA deadlines are met.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr171",
+    "section": "Preventing Harm exception excerpt, paragraph (b)",
+    "quote": "The practice must be no broader than necessary to substantially reduce the risk of harm that the practice is implemented to reduce.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Texas Medical Records Privacy Act, Health & Safety Code ch. 181",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district's provider operations handle PHI and fit the broad covered-entity definition, including governmental units and facilities.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+    "section": "Sec. 181.001(b)(2)(A)",
+    "quote": "computer management entity, school, health researcher, health care facility, clinic, health care provider, or person who maintains an Internet site;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas EHR rules, Health & Safety Code ch. 183",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The CAH and RHC are not among the listed excluded facility categories; the storage rule applies from January 1, 2026, regardless of creation date.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+    "section": "Sec. 183.001(2)",
+    "quote": "\"Covered entity\" has the meaning assigned by Section 181.001. The term includes a health care practitioner.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Hospital Licensing Law, ch. 241",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Hospital records and safeguards apply to the district's hospital; distinct physician and clinic record rules may also govern particular records.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+    "section": "Sec. 241.003(6)",
+    "quote": "\"Governmental unit\" means a political subdivision of the state, including a hospital district, county, or municipality, and any department, division, board, or other agency of a political subdivision.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas physician and mental-health confidentiality",
+   "layer": "texas_privacy_ai",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The statutes attach to covered physician or mental-health records and professionals, not every record held anywhere in the district.",
+   "citation": {
+    "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+    "section": "Sec. 159.002(b)",
+    "quote": "A record of the identity, diagnosis, evaluation, or treatment of a patient by a physician that is created or maintained by a physician is confidential and privileged and may not be disclosed except as provided by this chapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Public Information Act, Gov't Code ch. 552",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The special district's board is a governmental body; its official-business information can be public but governmental PHI is not.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch552-public-information-act",
+    "section": "Sec. 552.002(d)",
+    "quote": "\"Protected health information\" as defined by Section 181.006, Health and Safety Code, is not public information and is not subject to disclosure under this chapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Open Meetings Act, Gov't Code ch. 551",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The board of a special district created by law is included; closed deliberations require an applicable exception and proper procedure.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch551-open-meetings-act",
+    "section": "Sec. 551.001(3)(H)",
+    "quote": "the governing board of a special district created by law;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Local Government Records Act, Local Gov't Code chs. 201, 203 and 205",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Special-purpose districts are local governments and both public and restricted official records can be subject to custody and disposition duties.",
+   "citation": {
+    "source_id": "L3-tx-localgov-ch201-records-general",
+    "section": "Sec. 201.003(7)",
+    "quote": "\"Local government\" means a county, including all district and precinct offices of a county, municipality, public school district, appraisal district, or any other special-purpose district or authority.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "TSLAC Local Schedule GR",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The general local-government schedule applies by record series and does not displace greater independent minima.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+    "section": "Introduction",
+    "quote": "This schedule establishes mandatory minimum retention periods for records that are usually found in all local governments, regardless of type.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "TSLAC Local Schedule HR",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The schedule covers public hospitals and hospital districts, with hospital series in Part 3 and separate clinic and Medicaid classifications.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+    "section": "Introduction",
+    "quote": "This schedule establishes mandatory minimum retention periods for records of public health agencies.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "topic": "HIPAA privacy documentation retention",
+   "plan_quote": "Owner: Health Information Management (HIM) Director, with the Privacy Officer",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No operative language matching this requirement was found in the submitted policy.",
+   "recommended_action": "Retain required HIPAA privacy documentation for six years from creation or last effective date, whichever is later; this is not a medical-chart retention schedule.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(j)(2)",
+     "quote": "A covered entity must retain the documentation required by paragraph (j)(1) of this section for six years from the date of its creation or the date when it last was in effect, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-38",
+     "quote": "5 years. | Retention Note: Review before disposal; some records may merit PERMANENT or long-term retention for historical or legal reasons.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F2",
+   "topic": "Notice of privacy practices: contents",
+   "plan_quote": "Owner: Health Information Management (HIM) Director, with the Privacy Officer",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "No operative language matching this requirement was found in the submitted policy.",
+   "recommended_action": "Use the prescribed prominent header and plain language. Describe uses with TPO examples, other permitted/required uses, authorization and revocation, individual rights and how to exercise them, privacy and breach duties, complaint routes and nonretaliation, contact and effective date; honor the operative notice.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.520(b)(1)(iv)",
+     "quote": "The notice must contain a statement of the individual's rights with respect to protected health information and a brief description of how the individual may exercise these rights",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.520(b)(1)(i)",
+     "quote": "“THIS NOTICE DESCRIBES HOW MEDICAL INFORMATION ABOUT YOU MAY BE USED AND DISCLOSED AND HOW YOU CAN GET ACCESS TO THIS INFORMATION. PLEASE REVIEW IT CAREFULLY.”",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.520(b)(1)(ii)(A)",
+     "quote": "for each of the following purposes: treatment, payment, and health care operations.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.520(b)(1)(v)(A)",
+     "quote": "to maintain the privacy of protected health information, to provide individuals with notice of its legal duties and privacy practices, and to notify affected individuals following a breach of unsecured protected health information;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F3",
+   "topic": "Texas consumer instructions on website and in facilities",
+   "plan_quote": "4.4 **AskMDH portal assistant.** Beginning next quarter the portal will include \"AskMDH,\" a chat assistant powered by a large language model licensed from Sendero Health Connect.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Prominently post detailed records-request, licensing or disciplinary contact, and consumer complaint instructions both on the website and at each facility; a vendor-services exemption does not exempt a direct provider.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.520(b)(1)(iv)",
+     "quote": "The notice must contain a statement of the individual's rights with respect to protected health information and a brief description of how the individual may exercise these rights",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.105(a)",
+     "quote": "a covered entity shall prominently post on the entity's Internet website and at any entity facility detailed instructions for a consumer to:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.105(a)(2)",
+     "quote": "contact the disciplinary or licensing authority for the covered entity; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F4",
+   "topic": "Texas electronic disclosure and consent routing",
+   "plan_quote": "Because this is permitted by HIPAA, no separate notice to patients is required.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Give electronic-disclosure notice and require separate authorization for each nonexempt disclosure. A documented oral authorization under Chapter 181 does not by itself satisfy an independently applicable written requirement; map covered-to-covered TPO/insurance and other statutory exceptions and the hospital's separate written form, default 180-day duration and revocation.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.154(a)",
+     "quote": "A covered entity shall provide notice to an individual for whom the covered entity creates or receives protected health information if the individual's protected health information is subject to electronic disclosure.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.154(b)",
+     "quote": "a covered entity may not electronically disclose an individual's protected health information to any person without a separate authorization from the individual or the individual's legally authorized representative for each disclosure.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.154(b)",
+     "quote": "An authorization for disclosure under this subsection may be made in written or electronic form or in oral form if it is documented in writing by the covered entity.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.154(c)",
+     "quote": "The authorization for electronic disclosure of protected health information described by Subsection (b) is not required if the disclosure is made:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.152(a)",
+     "quote": "without the written authorization of the patient or the patient's legally authorized representative.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.152(b)(5)",
+     "quote": "is not contained in the same document that contains the consent to medical treatment obtained from the patient.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.153(2)",
+     "quote": "to a health care provider who is rendering health care to the patient when the request for the disclosure is made;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F5",
+   "topic": "Representative authority and confidential communications",
+   "plan_quote": "2.1 A patient or the patient's personal representative may request a copy of the patient's medical record in writing, on the District's Authorization/Request form, by mail, in person, or through the patient portal.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Verify identity and relevant authority, account for minors and endangerment, and accommodate reasonable alternative communications without requiring a reason from the patient.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.502(g)(2)",
+     "quote": "a covered entity must treat such person as a personal representative under this subchapter, with respect to protected health information relevant to such personal representation.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.502(g)(5)(i)(B)",
+     "quote": "the covered entity, in the exercise of professional judgment, decides that it is not in the best interest of the individual to treat the person as the individual's personal representative.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.514(h)(1)(i)",
+     "quote": "verify the identity of a person requesting protected health information and the authority of any such person to have access to protected health information under this subpart",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.522(b)(1)(i)",
+     "quote": "must accommodate reasonable requests by individuals to receive communications of protected health information from the covered health care provider by alternative means or at alternative locations.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.522(b)(2)(iii)",
+     "quote": "A covered health care provider may not require an explanation from the individual as to the basis for the request as a condition of providing communications on a confidential basis.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F6",
+   "topic": "Deceased patients' PHI and representatives",
+   "plan_quote": "3.4 **Deceased patients.** Records of a deceased patient may be released to the surviving spouse or any adult child on request, with a copy of the death certificate.",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Protect HIPAA PHI for 50 years after death, verify representative scope, and do not treat the federal privacy period as a destruction date or automatic public release rule.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.502(f)",
+     "quote": "A covered entity must comply with the requirements of this subpart with respect to the protected health information of a deceased individual for a period of 50 years following the death of the individual.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.502(g)(2)",
+     "quote": "a covered entity must treat such person as a personal representative under this subchapter, with respect to protected health information relevant to such personal representation.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.002(b)",
+     "quote": "A record of the identity, diagnosis, evaluation, or treatment of a patient by a physician that is created or maintained by a physician is confidential and privileged and may not be disclosed except as provided by this chapter.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F7",
+   "topic": "Self-pay and other restrictions",
+   "plan_quote": "Owner: Health Information Management (HIM) Director, with the Privacy Officer",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No operative language matching this requirement was found in the submitted policy.",
+   "recommended_action": "Allow restriction requests; honor the mandatory health-plan restriction for qualifying fully paid services for payment/operations when not required by law, and document restrictions and applicable emergency and termination rules.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.522(a)(1)(vi)",
+     "quote": "A covered entity must agree to the request of an individual to restrict disclosure of protected health information about the individual to a health plan if:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.522(a)(1)(vi)(B)",
+     "quote": "The protected health information pertains solely to a health care item or service for which the individual, or person other than the health plan on behalf of the individual, has paid the covered entity in full.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.26(a)(6)",
+     "quote": "A part 2 program must agree to the request of a patient to restrict disclosure of records about the patient to a health plan if:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F8",
+   "topic": "Subpoenas, required disclosures, and safety exceptions",
+   "plan_quote": "3.1 **Attorneys and insurers.** Release requires a HIPAA-compliant authorization signed by the patient. A subpoena signed by an attorney is enough by itself to release records to that attorney.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Distinguish legal compulsion from permission. Verify requester and authority, scope to the lawful demand, apply HIPAA judicial and law-enforcement conditions, and escalate any state privilege or Part 2 issue.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.512(a)(1)",
+     "quote": "the use or disclosure complies with and is limited to the relevant requirements of such law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.512(e)(1)(ii)(B)",
+     "quote": "secure a qualified protective order that meets the requirements of paragraph (e)(1)(v) of this section.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.512(e)(1)(i)",
+     "quote": "discloses only the protected health information expressly authorized by such order; or",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.512(f)(1)(ii)(C)(2)",
+     "quote": "The request is specific and limited in scope to the extent reasonably practicable in light of the purpose for which the information is sought; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.512(j)(1)(i)(A)",
+     "quote": "Is necessary to prevent or lessen a serious and imminent threat to the health or safety of a person or the public; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.61(b)(1)",
+     "quote": "The person may not use or disclose the records in response to the subpoena unless a court of competent jurisdiction enters an authorizing order under the regulations in this part.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.152(a)",
+     "quote": "without the written authorization of the patient or the patient's legally authorized representative.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F9",
+   "topic": "Timely, usable export of local government records",
+   "plan_quote": "2.2 HIM will provide the copy within **30 calendar days** of receiving the request.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Require timely, accessible and usable delivery of electronic local records by service providers, including transition and continuity access, without a vendor veto.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.504(e)(2)(ii)(E)",
+     "quote": "Make available protected health information in accordance with § 164.524;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-localgov-ch205-records-retention-local-govts",
+     "section": "Sec. 205.009",
+     "quote": "refuse to provide local government record data to the local government in a timely manner in \n\na format accessible and useable by the local government.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR5800-02",
+     "quote": "Automated indexes, lists, registers, and other finding aids used to provide access to the hard copy and electronic records. | Until the related hard copy or electronic records have been destroyed.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F10",
+   "topic": "Disposal and safe reuse of devices and media",
+   "plan_quote": "Fees must be paid before release.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Sanitize ePHI before reuse and document lawful final disposition; distinguish sanitizing a device from authorization to destroy its official records. Apply the Texas SPI destruction rule when independently applicable.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.310(d)(2)(i)",
+     "quote": "Implement policies and procedures to address the final disposition of electronic protected health information, and/or the hardware or electronic media on which it is stored.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.310(d)(2)(ii)",
+     "quote": "Implement procedures for removal of electronic protected health information from electronic media before the media are made available for re-use.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.052(b)(3)",
+     "quote": "otherwise modifying the sensitive personal information in the records to make the information unreadable or indecipherable through any means.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-40b",
+     "quote": "for authorization to destroy unscheduled records or the originals of permanent records that have been microfilmed. | PERMANENT. |",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.042(b)(1)-(2)",
+     "quote": "a retention period for the record established on a records retention schedule issued by the commission.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F11",
+   "topic": "Personal devices and preservation of official communications",
+   "plan_quote": "2.1 A patient or the patient's personal representative may request a copy of the patient's medical record in writing, on the District's Authorization/Request form, by mail, in person, or through the patient portal.",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Preserve official business communications on personal devices under the statutory transfer or original-form preservation route, even when departing or remotely wiping devices. Do not equate confidential with disposable.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.004(b)(1)",
+     "quote": "forward or transfer the public information to the governmental body or a governmental body server to be preserved as provided by Subsection (a); or",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.004(b)(2)",
+     "quote": "preserve the public information in its original form in a backup or archive and on the privately owned device for the time described under Subsection (a).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch201-records-general",
+     "section": "Sec. 201.003(7)",
+     "quote": "\"Local government\" means a county, including all district and precinct offices of a county, municipality, public school district, appraisal district, or any other special-purpose district or authority.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch201-records-general",
+     "section": "Sec. 201.006(a)",
+     "quote": "deliver to the custodian's successor, if there is one, all local government records in custody.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F12",
+   "topic": "Protection and readability of essential electronic records",
+   "plan_quote": "Owner: Health Information Management (HIM) Director, with the Privacy Officer",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No operative language matching this requirement was found in the submitted policy.",
+   "recommended_action": "Identify essential and permanent records; keep them accessible, with hardware/software, indexes and documentation, through migration and retention. For long-retention records plan disposition and regular recopying/reformatting as applicable; protect snapshots supporting official records.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-localgov-ch201-records-general",
+     "section": "Sec. 201.003(5)",
+     "quote": "any local government record necessary to the resumption or continuation of government operations in an emergency or disaster, to the re-creation of the legal and financial status of the government",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.023(5)",
+     "quote": "in cooperation with custodians, identify and take adequate steps to protect essential local government records;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch205-records-retention-local-govts",
+     "section": "Sec. 205.008(b)",
+     "quote": "and the hardware and software necessary to provide access to it must be retained by the local government or be available to the local government until the expiration of the retention period for all source documents,",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "Part 5, Retention Note (c)",
+     "quote": "conversion activities to ensure the retention and stability of electronic records until the expiration of their retention periods.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR5800-04, Retention Note (b)",
+     "quote": "Records managers should ensure that snapshots which support records on this or other commission schedules are retained for the full retention period",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F13",
+   "topic": "Patient access: record-set scope and verification",
+   "plan_quote": "Recordings are not part of the designated record set and will not be released to patients.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Provide inspection and copies of PHI maintained in designated record sets, including billing and decisions records held by or for the district; verify requester identity and authority. Apply defined exclusions, not blanket exclusion of all billing, archived, BA-held, or behavioral-health records.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.501, Designated record set",
+     "quote": "The medical records and billing records about individuals maintained by or for a covered health care provider;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(1)",
+     "quote": "including inspection or obtaining a copy, or both, of the protected health information about them in designated record sets.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.514(h)(1)(i)",
+     "quote": "verify the identity of a person requesting protected health information and the authority of any such person to have access to protected health information under this subpart",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.102(b)",
+     "quote": "A health care provider is not required to provide access to a person's protected health information that is excepted from access, or to which access may be denied, under 45 C.F.R. Section 164.524.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F14",
+   "topic": "Access request form, delivery, and summaries",
+   "plan_quote": "2.1 A patient or the patient's personal representative may request a copy of the patient's medical record in writing, on the District's Authorization/Request form, by mail, in person, or through the patient portal.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Provide the requested form and format if readily producible; for electronically maintained PHI requested electronically, agree on a readable electronic alternative if needed. Arrange convenient access or mail where requested; substitute a summary only with advance agreement to the summary and fees.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(2)(i)",
+     "quote": "in the form and format requested by the individual, if it is readily producible in such form and format; or, if not, in a readable hard copy form",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(2)(ii)",
+     "quote": "in a readable electronic form and format as agreed to by the covered entity and the individual.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(2)(iii)(A)-(B)",
+     "quote": "The individual agrees in advance to the fees imposed, if any, by the covered entity for such summary or explanation.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(1)",
+     "quote": "including inspection or obtaining a copy, or both, of the protected health information about them in designated record sets.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr482.13",
+     "section": "42 CFR 482.13(d)(2)",
+     "quote": "The patient has the right to access their medical records, including current medical records, upon an oral or written request,",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F15",
+   "topic": "Access denial, review, and partial access",
+   "plan_quote": "2.5 HIM may deny access to psychotherapy notes and to information compiled for litigation. A denial must be in writing and explain the patient's review rights.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Use defined reviewable/unreviewable grounds, plain-language written reasons with review and complaint routes, independent licensed review where required, partial access and referral to a known holder. Document designated record sets and responsible titles.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(d)(2)",
+     "quote": "The covered entity must provide a timely, written denial to the individual, in accordance with paragraph (b)(2) of this section.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(a)(3)(i)",
+     "quote": "the access requested is reasonably likely to endanger the life or physical safety of the individual or another person;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(d)(4)",
+     "quote": "directly involved in the denial to review the decision to deny access. The covered entity must promptly refer a request for review to such designated reviewing official.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(d)(1)",
+     "quote": "give the individual access to any other protected health information requested, after excluding the protected health information as to which the covered entity has a ground to deny access.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(d)(3)",
+     "quote": "the covered entity must inform the individual where to direct the request for access.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(e)(2)",
+     "quote": "The titles of the persons or offices responsible for receiving and processing requests for access by individuals.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch611-mental-health-records",
+     "section": "Sec. 611.0045(c)",
+     "quote": "The statement must specify the portion of the record to which access is denied, the reason for",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F16",
+   "topic": "Third-party patient direction and present-law Ciox issue",
+   "plan_quote": "3.1 **Attorneys and insurers.** Release requires a HIPAA-compliant authorization signed by the patient. A subpoena signed by an attorney is enough by itself to release records to that attorney.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Distinguish a patient's own request, signed patient direction to a designee, and a third party acting on its own authorization. Have counsel reconcile Ciox with the legacy eCFR words and the 2027 amendments; do not treat third-party fees as identical in every case.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(3)(ii)",
+     "quote": "The individual's request must be in writing, signed by the individual, and clearly identify the designated person and where to send the copy of protected health information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(d)(1), as amended",
+     "quote": "in an electronic health record to a person designated by the individual.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.502(a)(4)(ii), as amended",
+     "quote": "when specified in the written contract or other written arrangement with a business associate required by § 164.502(e)(2), to the individual or the individual's designee",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F17",
+   "topic": "Copy fees and separate Texas limits",
+   "plan_quote": "2.1 A patient or the patient's personal representative may request a copy of the patient's medical record in writing, on the District's Authorization/Request form, by mail, in person, or through the patient portal.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "For HIPAA individual access, charge at most reasonable costs for allowed copying labor, supplies, requested postage and agreed summary; no search/retrieval fee or inspection fee. Texas hospital caps are not permission to exceed HIPAA or applicable no-fee rules.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(4)",
+     "quote": "the covered entity may impose a reasonable, cost-based fee, provided that the fee includes only the cost of:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(4)(i)",
+     "quote": "Labor for copying the protected health information requested by the individual, whether in paper or electronic form;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.154(b)(1)",
+     "quote": "a basic retrieval or processing fee, which must include the fee for providing the first 10 pages of the copies and which may not exceed $30; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.154(b)(3)(A)",
+     "quote": "a retrieval or processing fee, which may not exceed $75; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch161-public-health-provisions",
+     "section": "Sec. 161.202(a)",
+     "quote": "A health care provider or health care facility may not charge a fee for a medical or mental health record requested by a patient or former patient, or by an attorney",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F18",
+   "topic": "Disability benefits records without charge",
+   "plan_quote": "Owner: Health Information Management (HIM) Director, with the Privacy Officer",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No operative language matching this requirement was found in the submitted policy.",
+   "recommended_action": "Provide qualifying disability/benefits records free to the patient, former patient, or authorized requester with agency confirmation, within 30 days; distinguish agency requests and the specified veterans' repeat-copy exception.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(4)",
+     "quote": "the covered entity may impose a reasonable, cost-based fee, provided that the fee includes only the cost of:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch161-public-health-provisions",
+     "section": "Sec. 161.202(a)",
+     "quote": "A health care provider or health care facility may not charge a fee for a medical or mental health record requested by a patient or former patient, or by an attorney",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch161-public-health-provisions",
+     "section": "Sec. 161.202(c)",
+     "quote": "shall include with the request a statement or document from the department or agency that administers the issuance of the assistance or benefits that confirms the application or appeal.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch161-public-health-provisions",
+     "section": "Sec. 161.203",
+     "quote": "not later than the 30th day after the date on which the provider or facility receives the request.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F19",
+   "topic": "Immediate access for authorized parents, conservators and guardians",
+   "plan_quote": "4.2 Patients age 12 to 17 may have their own portal account. A parent or guardian may have a proxy account.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Configure each covered EHR system to provide immediate eligible parent, managing-conservator or guardian access unless restricted by law or court order. Check minor consent, representative limits, Part 2 and endangerment instead of using a blanket proxy release.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.502(g)(2)",
+     "quote": "a covered entity must treat such person as a personal representative under this subchapter, with respect to protected health information relevant to such personal representation.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.14(a)",
+     "quote": "written consent for use or disclosure authorized under subpart C of this part may be given only by the minor patient.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.14(b)(1)",
+     "quote": "must be given by both the minor and their parent, guardian, or other person authorized under state law to act on",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.006(b)",
+     "quote": "complete and unrestricted access to the minor's electronic health record immediately, unless access to all or part of the record is restricted under state or federal law or by a court order.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F20",
+   "topic": "Mental-health confidentiality, access and denial safeguards",
+   "plan_quote": "3.1 **Attorneys and insurers.** Release requires a HIPAA-compliant authorization signed by the patient. A subpoena signed by an attorney is enough by itself to release records to that attorney.",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Apply Chapter 611 confidentiality, 15-day written-request handling, signed/dated partial denial with reason and duration, reevaluation and treating-professional route; reconcile denial grounds with HIPAA and permit accessible portions. Apply Chapter 576 only to qualifying facilities.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(a)(3)(i)",
+     "quote": "the access requested is reasonably likely to endanger the life or physical safety of the individual or another person;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(d)(4)",
+     "quote": "directly involved in the denial to review the decision to deny access. The covered entity must promptly refer a request for review to such designated reviewing official.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch611-mental-health-records",
+     "section": "Sec. 611.002(a)",
+     "quote": "Communications between a patient and a professional, and records of the identity, diagnosis, evaluation, or treatment of a patient that are created or maintained by a professional, are confidential.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch611-mental-health-records",
+     "section": "Sec. 611.0045(a)",
+     "quote": "Except as otherwise provided by this section, a patient is entitled to have access to the content of a confidential record made about the patient.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch611-mental-health-records",
+     "section": "Sec. 611.0045(c)",
+     "quote": "The statement must specify the portion of the record to which access is denied, the reason for",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch611-mental-health-records",
+     "section": "Sec. 611.0045(d)",
+     "quote": "shall redetermine the necessity for the denial at each time a request for the denied portion is made.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch611-mental-health-records",
+     "section": "Sec. 611.008(a)",
+     "quote": "as promptly as required under the circumstances but not later than the 15th day after the date of receiving the request, shall:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch576-mental-health-patient-rights",
+     "section": "Sec. 576.005",
+     "quote": "Records of a mental health facility that directly or indirectly identify a present, former, or proposed patient are confidential unless disclosure is permitted by other state law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F21",
+   "topic": "Physician records, consent and release",
+   "plan_quote": "2.1 A patient or the patient's personal representative may request a copy of the patient's medical record in writing, on the District's Authorization/Request form, by mail, in person, or through the patient portal.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Apply Chapter 159 privilege and signed written consent specifying records, purpose and recipient, withdrawal controls and qualifying release exceptions. Route physician requests in 15 business days, with signed dated reasons and chart copy if denied.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "the covered entity must act on a request for access no later than 30 days after receipt of the request as follows.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.002(b)",
+     "quote": "A record of the identity, diagnosis, evaluation, or treatment of a patient by a physician that is created or maintained by a physician is confidential and privileged and may not be disclosed except as provided by this chapter.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.005(a)",
+     "quote": "Consent for the release of confidential information must be in writing and signed by:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.006(d)(1)",
+     "quote": "not later than the 15th business day after the date of receipt of the written consent for release under Subsection (a) or the written request under Subsection (c); and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F22",
+   "topic": "Sensitive pathology, radiology and genetic results",
+   "plan_quote": "Owner: Health Information Management (HIM) Director, with the Privacy Officer",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "No operative language matching this requirement was found in the submitted policy.",
+   "recommended_action": "Scope the electronic delay to the defined sensitive results and consented channels, not all lab results. Route conflicts with information blocking, HIPAA or Texas access clocks to counsel; statutory nonliability language is not blanket immunity.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr171",
+     "section": "Preventing Harm exception excerpt, paragraph (b)",
+     "quote": "The practice must be no broader than necessary to substantially reduce the risk of harm that the practice is implemented to reduce.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.0062(b)",
+     "quote": "Sensitive test results may not be disclosed to a patient or patient representative by electronic means before the third day after the date the sensitive test results are finalized.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.0062(c)-(d)",
+     "quote": "A person who administers or controls the electronic health record of a patient is responsible for implementing Subsection (b).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.0062(d)",
+     "quote": "A person is not subject to civil, criminal, or administrative liability or professional disciplinary action for failure to comply with Section 159.006(d)(2) or this section.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.102(a)",
+     "quote": "not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record, shall",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F23",
+   "topic": "Amendment decisions, linkage and disagreement",
+   "plan_quote": "2.5 HIM may deny access to psychotherapy notes and to information compiled for litigation. A denial must be in writing and explain the patient's review rights.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Allow requests, act within 60 days or one documented qualifying extension up to 30 days, link accepted amendments and notify relevant persons. Provide plain-language denials, disagreement and rebuttal, and link materials for future disclosures.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.526(b)(2)(i)",
+     "quote": "The covered entity must act on the individual's request for an amendment no later than 60 days after receipt of such a request, as follows.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.526(c)(1)",
+     "quote": "identifying the records in the designated record set that are affected by the amendment and appending or otherwise providing a link to the location of the amendment.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.526(d)(2)",
+     "quote": "The covered entity must permit the individual to submit to the covered entity a written statement disagreeing with the denial of all or part of a requested amendment and the basis of such disagreement.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-tac-22-163.1-tmb-medical-records",
+     "section": "22 TAC 163.1(b)(7)",
+     "quote": "amendment or correction, with the original text remaining legible; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F24",
+   "topic": "Accounting of disclosures",
+   "plan_quote": "Owner: Health Information Management (HIM) Director, with the Privacy Officer",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No operative language matching this requirement was found in the submitted policy.",
+   "recommended_action": "Give required written accounting for the prior six years or requested shorter period, including BA disclosures and required fields, subject to exceptions and limited official delay. Act within 60 days with one qualifying 30-day extension, first accounting free per 12 months, and retain supporting documentation.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.528(a)(1)",
+     "quote": "An individual has a right to receive an accounting of disclosures of protected health information made by a covered entity in the six years prior to the date on which the accounting is requested,",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.528(c)(1)",
+     "quote": "The covered entity must act on the individual's request for an accounting, no later than 60 days after receipt of such a request, as follows.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.528(b)(1)",
+     "quote": "prior to the date of the request for an accounting, including disclosures to or by business associates of the covered entity.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.528(c)(2)",
+     "quote": "The covered entity must provide the first accounting to an individual in any 12 month period without charge.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F25",
+   "topic": "CAH clinical records system and security",
+   "plan_quote": "Fees must be paid before release.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Assign professional responsibility and maintain organized, accurate, accessible records with required content and dated signatures. Protect against loss, destruction and unauthorized use; document use, removal, release and consent requirements.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(a)(2)",
+     "quote": "The records are legible, complete, accurately documented, readily accessible, and systematically organized.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(a)(3)",
+     "quote": "A designated member of the professional staff is responsible for maintaining the records and for ensuring that they are completely and accurately documented, readily accessible, and systematically organized.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(a)(4)(ii)",
+     "quote": "Reports of physical examinations, diagnostic and laboratory test results, including clinical laboratory services, and consultative findings;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(b)(1)",
+     "quote": "The CAH maintains the confidentiality of record information and provides safeguards against loss, destruction, or unauthorized use.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(b)(2)-(3)",
+     "quote": "Written policies and procedures govern the use and removal of records from the CAH and the conditions for the release of information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(b)(3)",
+     "quote": "The patient's written consent is required for release of information not required by law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.155",
+     "quote": "A hospital shall adopt and implement reasonable safeguards for the security of all health care information it maintains.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F26",
+   "topic": "Hospital retention: adult and minor clocks",
+   "plan_quote": "Owner: Health Information Management (HIM) Director, with the Privacy Officer",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No operative language matching this requirement was found in the submitted policy.",
+   "recommended_action": "Apply all clocks: Texas hospital statute ten years from last treatment and, for minors, age 20 if later; Local Schedule HR requires age 21 if later than ten years from last service. CAH also measures six years from last entry and preserves records needed in pending proceedings.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(c)",
+     "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.103(a)",
+     "quote": "A hospital may authorize the disposal of any medical record on or after the 10th anniversary of the date on which the patient who is the subject of the record was last treated in the hospital.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.103(b)",
+     "quote": "on or after the date of the patient's 20th birthday or on or after the 10th anniversary of the date on which the patient was last treated, whichever date is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F27",
+   "topic": "Rural health clinic retention and payer overlays",
+   "plan_quote": "Owner: Health Information Management (HIM) Director, with the Privacy Officer",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No operative language matching this requirement was found in the submitted policy.",
+   "recommended_action": "Verify record series and clinic certification: Schedule HR lists certified RHC records at seven years from last entry, and Medicaid RHC provider records at six years freestanding or ten years hospital-based. Apply physician and other longer applicable minima; do not assume a clinic model from ownership.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4775-45",
+     "quote": "and signatures of the physician or other health care professionals. | 7 years from date \n\nof last entry. | By regulation - 42 CFR 491.10(c).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4750-12b",
+     "quote": "Freestanding Rural Health Clinics (RHCs). | 6 years. | By regulation",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4750-12c",
+     "quote": "Hospital-based Rural Health Clinics (RHCs). | 10 years. | By regulation",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+     "section": "22 TAC 163.2(c)(1)",
+     "quote": "years from the date of last treatment by the physician or longer if required by other federal or state law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+     "section": "22 TAC 163.2(c)(2)",
+     "quote": "reaches age 21 years old or seven years from the date of last treatment, whichever is longer.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.042(b)(1)-(2)",
+     "quote": "a retention period for the record established on a records retention schedule issued by the commission.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F28",
+   "topic": "Forensic examinations and disposal notice",
+   "plan_quote": "Owner: Health Information Management (HIM) Director, with the Privacy Officer",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No operative language matching this requirement was found in the submitted policy.",
+   "recommended_action": "Retain qualifying forensic exam records for at least 20 years from creation and longer if another rule or hold controls. Give patients or representatives written hospital disposal notice by treatment or as soon as reasonably practicable after emergency treatment.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.1031(a)",
+     "quote": "until the 20th anniversary of the date the record was created.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.103(d)",
+     "quote": "In an emergency treatment situation, the notice shall",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.103(a)",
+     "quote": "A hospital may authorize the disposal of any medical record on or after the 10th anniversary of the date on which the patient who is the subject of the record was last treated in the hospital.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.103(c)",
+     "quote": "The hospital may not destroy medical records that relate to any matter that is involved in litigation if the hospital knows the litigation has not been finally resolved.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F29",
+   "topic": "Permanent patient index and hospital subsidiary record series",
+   "plan_quote": "Owner: Health Information Management (HIM) Director, with the Privacy Officer",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No operative language matching this requirement was found in the submitted policy.",
+   "recommended_action": "Keep the patient index permanently. Separate hospital chart components from standalone lab, imaging, therapy, transfer, and registry series; apply their specific periods rather than adopting a single chart period. Verify blood bank, EEG/EKG and CLIA subseries with records staff.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4800-02",
+     "quote": "HR4800-02 | INDEX TO PATIENT MEDICAL RECORDS | | PERMANENT.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Part 3, Section 3-2, Retention Note",
+     "quote": "become a part of the patient records, they must be retained for the period listed under Patient Records (see item number HR4800-04).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4800-21",
+     "quote": "after the records of processing have been completed or 6 months after the latest expiration date for the individual product, whichever later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4800-24",
+     "quote": "HR4800-24 | PATHOLOGY REPORTS AND SLIDES | | 10 years.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4800-25",
+     "quote": "Copies of reports and printouts; films; scans, and other image records, as appropriate. | 5 years.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4800-28",
+     "quote": "Test results that do not become part of the patient records excluding those specified elsewhere in this section. | 3 months.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4800-05",
+     "quote": "in a manner that will facilitate its inspection by the Texas Department of State Health Services or other regulatory agencies. | 5 years.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4800-03b",
+     "quote": "Includes logs (e.g., delivery room, emergency room, surgery) and registries (e.g., trauma registers). | 5 years.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4800-03a",
+     "quote": "Tumor registry files. | 50 years or until patient’s death, if known, whichever sooner.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F30",
+   "topic": "Records management authority, schedule, and holds",
+   "plan_quote": "Owner: Health Information Management (HIM) Director, with the Privacy Officer",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No operative language matching this requirement was found in the submitted policy.",
+   "recommended_action": "Use the board-established records program, designation in minutes, required filings and schedule certification. Apply all minima and suspend destruction through final resolution of litigation, claims, negotiations, audits, PIA requests and other applicable actions, and until retention also expires.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.021(1)",
+     "quote": "establish, promote, and support an active and continuing program for the efficient and economical management of all local government records;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.025(b)",
+     "quote": "The name, office, or position of the records management officer shall be entered on the minutes of the governing body.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.025(c)",
+     "quote": "filed by the records management officer with the director and librarian within 30 days after the date of the designation.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.026(c)",
+     "quote": "A copy of the ordinance or order must be filed by the records management officer with the director and librarian within 30 days after the date of its adoption.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.041(a)(2)",
+     "quote": "file with the director and librarian a written certification of compliance that the local government or the elective county office has adopted records control schedules that comply with the minimum requirements",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.042(b)(1)-(2)",
+     "quote": "a retention period for the record established on a records retention schedule issued by the commission.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "Introduction",
+     "quote": "destroyed until the completion of the action and the resolution of all issues that arise from it.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Introduction",
+     "quote": "the action and the resolution of all issues that arise from it or until the expiration of the retention period of the record, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.103(c)",
+     "quote": "The hospital may not destroy medical records that relate to any matter that is involved in litigation if the hospital knows the litigation has not been finally resolved.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F31",
+   "topic": "Lawful disposition and permanent disposition records",
+   "plan_quote": "2.1 A patient or the patient's personal representative may request a copy of the patient's medical record in writing, on the District's Authorization/Request form, by mail, in person, or through the patient portal.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Authorize disposition under the records program and schedules, preserve required electronic access or an authorized surrogate, apply the longest minimum to inseparable records, check holds, and keep disposition records permanently where GR1000-40b applies.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-40b",
+     "quote": "for authorization to destroy unscheduled records or the originals of permanent records that have been microfilmed. | PERMANENT. |",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Introduction",
+     "quote": "the action and the resolution of all issues that arise from it or until the expiration of the retention period of the record, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Introduction",
+     "quote": "the combined record must be retained for the length of time of the component with the longest retention period.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch205-records-retention-local-govts",
+     "section": "Sec. 205.008(b)",
+     "quote": "and the hardware and software necessary to provide access to it must be retained by the local government or be available to the local government until the expiration of the retention period for all source documents,",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.351(a)",
+     "quote": "A person commits an offense if the person wilfully destroys, mutilates, removes without permission as provided by this chapter, or alters public information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F32",
+   "topic": "Public information vs patient access",
+   "plan_quote": "Staff may redact it without asking the Attorney General.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Exclude governmental PHI including information showing receipt of care from public release. Route individual/representative access separately, and review segregable public material instead of treating all district records as PHI.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(1)",
+     "quote": "including inspection or obtaining a copy, or both, of the protected health information about them in designated record sets.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.006(1)",
+     "quote": "includes any information that reflects that an individual received health care from the covered entity; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.002(d)",
+     "quote": "\"Protected health information\" as defined by Section 181.006, Health and Safety Code, is not public information and is not subject to disclosure under this chapter.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.023(a)",
+     "quote": "A person or a person's authorized representative has a special right of access, beyond the right of the general public, to information held by a governmental body that relates to the person",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.101",
+     "quote": "Information is excepted from the requirements of Section 552.021 if it is information considered to be confidential by law, either constitutional, statutory, or by judicial decision.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.352(a)",
+     "quote": "A person commits an offense if the person distributes information considered confidential under the terms of this chapter.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F33",
+   "topic": "Request files, release files, and board records",
+   "plan_quote": "Owner: Health Information Management (HIM) Director, with the Privacy Officer",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "No operative language matching this requirement was found in the submitted policy.",
+   "recommended_action": "Retain nonexempt/withdrawn PIA request files one year after fulfillment/withdrawal and exempted files two years after notification; classify other release records and board minutes/closed certified agendas separately, with holds and longer applicable minima.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-34a",
+     "quote": "Non-exempted records and withdrawn requests. | Date request for records fulfilled or withdrawn + 1 year.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-34b",
+     "quote": "Date of notification that records requested are exempt from disclosure + 2 years.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-53",
+     "quote": "Date records produced + 1 year. | Retention Notes: a) For records",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-03a",
+     "quote": "GR1000-03a | MINUTES | Written minutes. | PERMANENT.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-01b",
+     "quote": "Certified agendas of closed meetings. | 2 years.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F34",
+   "topic": "Telehealth confidentiality and consent records",
+   "plan_quote": "> **FICTIONAL EXAMPLE.** Every name, organization, product and fact in this document is invented for demonstration. \"Mesquite Draw Hospital District,\" \"Sendero Health Connect\" and \"AskMDH\" are not real.",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The submission addresses part of this topic, but does not establish all parts of the cited benchmark.",
+   "recommended_action": "Maintain clinical confidentiality across telehealth services and verify applicable consent documentation, formats and retention rules. Do not infer a concrete agency consent format from the statutory delegation.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-occ-ch111-telemedicine-telehealth",
+     "section": "Sec. 111.003",
+     "quote": "shall ensure that the confidentiality of the patient's clinical information is maintained as required by Chapter 159, by Subchapter C, Chapter 258, or by other applicable law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.002(b)",
+     "quote": "A record of the identity, diagnosis, evaluation, or treatment of a patient by a physician that is created or maintained by a physician is confidential and privileged and may not be disclosed except as provided by this chapter.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.154(a)",
+     "quote": "A covered entity shall provide notice to an individual for whom the covered entity creates or receives protected health information if the individual's protected health information is subject to electronic disclosure.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F35",
+   "topic": "Single HIPAA access extension length",
+   "plan_quote": "If HIM needs more time, HIM may take one 30-day extension by telling the patient in writing why and when the copy will be ready.",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The detected value is compatible with this benchmark for the matched subject. This does not verify the trigger, scope, exceptions or implementation.",
+   "recommended_action": "Keep the event, units, recipient and any exceptions explicit.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(b)(2)(ii)",
+     "quote": "the covered entity may extend the time for such actions by no more than 30 days, provided that:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(b)(2)(ii)(B)",
+     "quote": "The covered entity may have only one such extension of time for action on a request for access.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  }
+ ],
+ "attorney_review": [
+  {
+   "issue": "Notice of privacy practices: contents",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.520(b)(1)(iv)",
+     "quote": "The notice must contain a statement of the individual's rights with respect to protected health information and a brief description of how the individual may exercise these rights",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.520(b)(1)(i)",
+     "quote": "“THIS NOTICE DESCRIBES HOW MEDICAL INFORMATION ABOUT YOU MAY BE USED AND DISCLOSED AND HOW YOU CAN GET ACCESS TO THIS INFORMATION. PLEASE REVIEW IT CAREFULLY.”",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.520(b)(1)(ii)(A)",
+     "quote": "for each of the following purposes: treatment, payment, and health care operations.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.520(b)(1)(v)(A)",
+     "quote": "to maintain the privacy of protected health information, to provide individuals with notice of its legal duties and privacy practices, and to notify affected individuals following a breach of unsecured protected health information;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Texas electronic disclosure and consent routing",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.154(a)",
+     "quote": "A covered entity shall provide notice to an individual for whom the covered entity creates or receives protected health information if the individual's protected health information is subject to electronic disclosure.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.154(b)",
+     "quote": "a covered entity may not electronically disclose an individual's protected health information to any person without a separate authorization from the individual or the individual's legally authorized representative for each disclosure.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.154(b)",
+     "quote": "An authorization for disclosure under this subsection may be made in written or electronic form or in oral form if it is documented in writing by the covered entity.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.154(c)",
+     "quote": "The authorization for electronic disclosure of protected health information described by Subsection (b) is not required if the disclosure is made:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.152(a)",
+     "quote": "without the written authorization of the patient or the patient's legally authorized representative.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.152(b)(5)",
+     "quote": "is not contained in the same document that contains the consent to medical treatment obtained from the patient.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.153(2)",
+     "quote": "to a health care provider who is rendering health care to the patient when the request for the disclosure is made;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Deceased patients' PHI and representatives",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.502(f)",
+     "quote": "A covered entity must comply with the requirements of this subpart with respect to the protected health information of a deceased individual for a period of 50 years following the death of the individual.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.502(g)(2)",
+     "quote": "a covered entity must treat such person as a personal representative under this subchapter, with respect to protected health information relevant to such personal representation.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.002(b)",
+     "quote": "A record of the identity, diagnosis, evaluation, or treatment of a patient by a physician that is created or maintained by a physician is confidential and privileged and may not be disclosed except as provided by this chapter.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Subpoenas, required disclosures, and safety exceptions",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.512(a)(1)",
+     "quote": "the use or disclosure complies with and is limited to the relevant requirements of such law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.512(e)(1)(ii)(B)",
+     "quote": "secure a qualified protective order that meets the requirements of paragraph (e)(1)(v) of this section.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.512(e)(1)(i)",
+     "quote": "discloses only the protected health information expressly authorized by such order; or",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.512(f)(1)(ii)(C)(2)",
+     "quote": "The request is specific and limited in scope to the extent reasonably practicable in light of the purpose for which the information is sought; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.512(j)(1)(i)(A)",
+     "quote": "Is necessary to prevent or lessen a serious and imminent threat to the health or safety of a person or the public; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.152(a)",
+     "quote": "without the written authorization of the patient or the patient's legally authorized representative.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.61(b)(1)",
+     "quote": "The person may not use or disclose the records in response to the subpoena unless a court of competent jurisdiction enters an authorizing order under the regulations in this part.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Disposal and safe reuse of devices and media",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.310(d)(2)(i)",
+     "quote": "Implement policies and procedures to address the final disposition of electronic protected health information, and/or the hardware or electronic media on which it is stored.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.310(d)(2)(ii)",
+     "quote": "Implement procedures for removal of electronic protected health information from electronic media before the media are made available for re-use.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.052(b)(3)",
+     "quote": "otherwise modifying the sensitive personal information in the records to make the information unreadable or indecipherable through any means.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-40b",
+     "quote": "for authorization to destroy unscheduled records or the originals of permanent records that have been microfilmed. | PERMANENT. |",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.042(b)(1)-(2)",
+     "quote": "a retention period for the record established on a records retention schedule issued by the commission.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Personal devices and preservation of official communications",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.004(b)(1)",
+     "quote": "forward or transfer the public information to the governmental body or a governmental body server to be preserved as provided by Subsection (a); or",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.004(b)(2)",
+     "quote": "preserve the public information in its original form in a backup or archive and on the privately owned device for the time described under Subsection (a).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch201-records-general",
+     "section": "Sec. 201.003(7)",
+     "quote": "\"Local government\" means a county, including all district and precinct offices of a county, municipality, public school district, appraisal district, or any other special-purpose district or authority.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch201-records-general",
+     "section": "Sec. 201.006(a)",
+     "quote": "deliver to the custodian's successor, if there is one, all local government records in custody.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Third-party patient direction and present-law Ciox issue",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(c)(3)(ii)",
+     "quote": "The individual's request must be in writing, signed by the individual, and clearly identify the designated person and where to send the copy of protected health information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(d)(1), as amended",
+     "quote": "in an electronic health record to a person designated by the individual.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.502(a)(4)(ii), as amended",
+     "quote": "when specified in the written contract or other written arrangement with a business associate required by § 164.502(e)(2), to the individual or the individual's designee",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Immediate access for authorized parents, conservators and guardians",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.006(b)",
+     "quote": "complete and unrestricted access to the minor's electronic health record immediately, unless access to all or part of the record is restricted under state or federal law or by a court order.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.502(g)(2)",
+     "quote": "a covered entity must treat such person as a personal representative under this subchapter, with respect to protected health information relevant to such personal representation.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.14(a)",
+     "quote": "written consent for use or disclosure authorized under subpart C of this part may be given only by the minor patient.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.14(b)(1)",
+     "quote": "must be given by both the minor and their parent, guardian, or other person authorized under state law to act on",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Mental-health confidentiality, access and denial safeguards",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch611-mental-health-records",
+     "section": "Sec. 611.002(a)",
+     "quote": "Communications between a patient and a professional, and records of the identity, diagnosis, evaluation, or treatment of a patient that are created or maintained by a professional, are confidential.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch611-mental-health-records",
+     "section": "Sec. 611.0045(a)",
+     "quote": "Except as otherwise provided by this section, a patient is entitled to have access to the content of a confidential record made about the patient.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch611-mental-health-records",
+     "section": "Sec. 611.0045(c)",
+     "quote": "The statement must specify the portion of the record to which access is denied, the reason for",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch611-mental-health-records",
+     "section": "Sec. 611.0045(d)",
+     "quote": "shall redetermine the necessity for the denial at each time a request for the denied portion is made.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch611-mental-health-records",
+     "section": "Sec. 611.008(a)",
+     "quote": "as promptly as required under the circumstances but not later than the 15th day after the date of receiving the request, shall:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(a)(3)(i)",
+     "quote": "the access requested is reasonably likely to endanger the life or physical safety of the individual or another person;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524(d)(4)",
+     "quote": "directly involved in the denial to review the decision to deny access. The covered entity must promptly refer a request for review to such designated reviewing official.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch576-mental-health-patient-rights",
+     "section": "Sec. 576.005",
+     "quote": "Records of a mental health facility that directly or indirectly identify a present, former, or proposed patient are confidential unless disclosure is permitted by other state law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Sensitive pathology, radiology and genetic results",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.0062(b)",
+     "quote": "Sensitive test results may not be disclosed to a patient or patient representative by electronic means before the third day after the date the sensitive test results are finalized.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.0062(c)-(d)",
+     "quote": "A person who administers or controls the electronic health record of a patient is responsible for implementing Subsection (b).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.0062(d)",
+     "quote": "A person is not subject to civil, criminal, or administrative liability or professional disciplinary action for failure to comply with Section 159.006(d)(2) or this section.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr171",
+     "section": "Preventing Harm exception excerpt, paragraph (b)",
+     "quote": "The practice must be no broader than necessary to substantially reduce the risk of harm that the practice is implemented to reduce.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.102(a)",
+     "quote": "not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record, shall",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Rural health clinic retention and payer overlays",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4775-45",
+     "quote": "and signatures of the physician or other health care professionals. | 7 years from date \n\nof last entry. | By regulation - 42 CFR 491.10(c).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4750-12b",
+     "quote": "Freestanding Rural Health Clinics (RHCs). | 6 years. | By regulation",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4750-12c",
+     "quote": "Hospital-based Rural Health Clinics (RHCs). | 10 years. | By regulation",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+     "section": "22 TAC 163.2(c)(1)",
+     "quote": "years from the date of last treatment by the physician or longer if required by other federal or state law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+     "section": "22 TAC 163.2(c)(2)",
+     "quote": "reaches age 21 years old or seven years from the date of last treatment, whichever is longer.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.042(b)(1)-(2)",
+     "quote": "a retention period for the record established on a records retention schedule issued by the commission.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Records management authority, schedule, and holds",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.021(1)",
+     "quote": "establish, promote, and support an active and continuing program for the efficient and economical management of all local government records;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.025(b)",
+     "quote": "The name, office, or position of the records management officer shall be entered on the minutes of the governing body.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.025(c)",
+     "quote": "filed by the records management officer with the director and librarian within 30 days after the date of the designation.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.026(c)",
+     "quote": "A copy of the ordinance or order must be filed by the records management officer with the director and librarian within 30 days after the date of its adoption.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.041(a)(2)",
+     "quote": "file with the director and librarian a written certification of compliance that the local government or the elective county office has adopted records control schedules that comply with the minimum requirements",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-localgov-ch203-records-management-local-govts",
+     "section": "Sec. 203.042(b)(1)-(2)",
+     "quote": "a retention period for the record established on a records retention schedule issued by the commission.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "Introduction",
+     "quote": "destroyed until the completion of the action and the resolution of all issues that arise from it.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Introduction",
+     "quote": "the action and the resolution of all issues that arise from it or until the expiration of the retention period of the record, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.103(c)",
+     "quote": "The hospital may not destroy medical records that relate to any matter that is involved in litigation if the hospital knows the litigation has not been finally resolved.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Request files, release files, and board records",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-34a",
+     "quote": "Non-exempted records and withdrawn requests. | Date request for records fulfilled or withdrawn + 1 year.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-34b",
+     "quote": "Date of notification that records requested are exempt from disclosure + 2 years.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-53",
+     "quote": "Date records produced + 1 year. | Retention Notes: a) For records",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-03a",
+     "quote": "GR1000-03a | MINUTES | Written minutes. | PERMANENT.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "GR1000-01b",
+     "quote": "Certified agendas of closed meetings. | 2 years.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Telehealth confidentiality and consent records",
+   "why": "Verify the condition, scope and applicable exceptions, and inspect the controlling companion procedures before concluding that language is missing or unlawful.",
+   "citations": [
+    {
+     "source_id": "L2-tx-occ-ch111-telemedicine-telehealth",
+     "section": "Sec. 111.003",
+     "quote": "shall ensure that the confidentiality of the patient's clinical information is maintained as required by Chapter 159, by Subchapter C, Chapter 258, or by other applicable law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.002(b)",
+     "quote": "A record of the identity, diagnosis, evaluation, or treatment of a patient by a physician that is created or maintained by a physician is confidential and privileged and may not be disclosed except as provided by this chapter.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.154(a)",
+     "quote": "A covered entity shall provide notice to an individual for whom the covered entity creates or receives protected health information if the individual's protected health information is subject to electronic disclosure.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "2026 HIPAA coordinated-care final rule",
+   "why": "Final but not yet effective at this snapshot: effective January 19, 2027; compliance July 19, 2027. Plan for the 15-calendar-day access baseline with one conditional 30-calendar-day extension, qualifying designee/app delivery, verification and fee changes, and new NPP contact/header and acknowledgment rules. Do not use the new deadline to grade present compliance.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, IV.A, Individual Right of Access",
+     "quote": "“as soon as practicable,” but no later than 15 calendar days after receipt of a request.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.514(h)(2)(v), as amended",
+     "quote": "A covered entity may not impose unreasonable verification measures on an individual that would impede the individual from exercising a right under this part.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(c)(3), as amended",
+     "quote": "to or through the individual's personal health application, if a copy is readily producible to or through such application.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(c)(4)(ii)(B), as amended",
+     "quote": "An individual accesses electronic protected health information maintained by or on behalf of the covered entity using an internet-based method, such as a personal health application.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.520(b)(1)(vii), as amended",
+     "quote": "The notice must contain the name or title, telephone number, and email address for a designated person or office",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, Final Rule, notice of privacy practices",
+     "quote": "removing the requirement at 45 CFR 164.520(c)(2)(ii) for a covered health care provider with a direct treatment relationship to an individual to obtain a written acknowledgment of receipt of the NPP.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Minor access, confidential services and proxy exceptions",
+   "why": "Map the parent's or guardian's actual authority, minor consent, endangerment and court orders to portal segmentation and release. Chapter 183 does not override applicable access restrictions; the full Texas minor-consent rules are not supplied.",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.006(b)",
+     "quote": "complete and unrestricted access to the minor's electronic health record immediately, unless access to all or part of the record is restricted under state or federal law or by a court order.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.14(a)",
+     "quote": "written consent for use or disclosure authorized under subpart C of this part may be given only by the minor patient.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.14(b)(1)",
+     "quote": "must be given by both the minor and their parent, guardian, or other person authorized under state law to act on",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.502(g)(2)",
+     "quote": "a covered entity must treat such person as a personal representative under this subchapter, with respect to protected health information relevant to such personal representation.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.502(g)(5)(i)(B)",
+     "quote": "the covered entity, in the exercise of professional judgment, decides that it is not in the best interest of the individual to treat the person as the individual's personal representative.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Overlapping CAH, HIPAA and Texas release standards",
+   "why": "A HIPAA permission alone does not resolve the CAH written-consent condition or Texas hospital, physician, mental-health, and Part 2 limits. Verify authorization, applicable exceptions, and effect of legal compulsion for each release route.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(b)(3)",
+     "quote": "The patient's written consent is required for release of information not required by law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.506(c)(1)",
+     "quote": "A covered entity may use or disclose protected health information for its own treatment, payment, or health care operations.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.152(a)",
+     "quote": "without the written authorization of the patient or the patient's legally authorized representative.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.153(2)",
+     "quote": "to a health care provider who is rendering health care to the patient when the request for the disclosure is made;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Information blocking and Texas sensitive-result delay",
+   "why": "Check required-by-law and other applicable Part 171 conditions, clinical facts, requested access, and narrower alternatives. A blanket preventive hold is not justified by the excerpt; the sensitive-result rule is limited to defined results and electronic means.",
+   "citations": [
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.0062(b)",
+     "quote": "Sensitive test results may not be disclosed to a patient or patient representative by electronic means before the third day after the date the sensitive test results are finalized.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "Sec. 159.0062(d)",
+     "quote": "A person is not subject to civil, criminal, or administrative liability or professional disciplinary action for failure to comply with Section 159.006(d)(2) or this section.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr171",
+     "section": "Preventing Harm exception excerpt, paragraph (b)",
+     "quote": "The practice must be no broader than necessary to substantially reduce the risk of harm that the practice is implemented to reduce.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr171",
+     "section": "Preventing Harm exception excerpt, paragraph (c)(1)",
+     "quote": "Be determined on an individualized basis in the exercise of professional judgment by a licensed health care professional who has a current or prior clinician-patient relationship with the patient whose electronic health information is affected by the determination; or",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.102(a)",
+     "quote": "not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record, shall",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Facility, record series and trigger dates",
+   "why": "Identify the separate hospital and RHC record sets, payer status, dates of last entry/service/treatment, age floor, and holds. Neither six years for HIPAA documentation nor a general hospital baseline is a district-wide medical-record destruction date.",
+   "citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Sec. 241.103(b)",
+     "quote": "on or after the date of the patient's 20th birthday or on or after the 10th anniversary of the date on which the patient was last treated, whichever date is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(c)",
+     "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4775-45",
+     "quote": "and signatures of the physician or other health care professionals. | 7 years from date \n\nof last entry. | By regulation - 42 CFR 491.10(c).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4750-12c",
+     "quote": "Hospital-based Rural Health Clinics (RHCs). | 10 years. | By regulation",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+     "section": "22 TAC 163.2(c)(2)",
+     "quote": "reaches age 21 years old or seven years from the date of last treatment, whichever is longer.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "District enabling authority",
+   "why": "The document does not establish which creation statute or special act governs; do not infer Chapters 281, 282 or 286 or a named district from critical access status.",
+   "citations": [
+    {
+     "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+     "section": "Sec. 281.002(a)",
+     "quote": "A county with at least 190,000 inhabitants that does not own or operate a hospital system for indigent or needy persons may create a countywide hospital district",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-hsc-ch282-hospital-districts-counties-75k-or-less",
+     "section": "Sec. 282.002(a)",
+     "quote": "The commissioners court of a county with a population of 75,000 or less and an assessed property valuation of at least $200,000,000 may create one or more hospital districts.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-hsc-ch286-hospital-districts-created-by-voter-approval",
+     "section": "Sec. 286.002",
+     "quote": "A hospital district may be created and established and, if created, must be maintained, operated, and financed in the manner provided by Article IX, Section 9, of the Texas Constitution and by this chapter.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-hsc-ch285-special-provisions-hospital-districts",
+     "section": "Sec. 285.091(a)",
+     "quote": "contract, collaborate, or enter into a joint venture with any public or private entity as necessary to carry out the functions of or provide services to the district.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Part 2 factual applicability",
+   "why": "Confirm whether an identified unit or identified personnel qualify and are federally assisted, and whether the district receives protected Part 2 records even if it does not operate a program.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.11, Part 2 program",
+     "quote": "Part 2 program means a federally assisted program (federally assisted as defined in § 2.12(b) and program as defined in this section).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.11, Program (2)",
+     "quote": "An identified unit within a general medical facility that holds itself out as providing, and provides, substance use disorder diagnosis, treatment, or referral for treatment; or",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(a)",
+     "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information and to protect against reasonably anticipated threats or hazards to the security of patient identifying information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(b)",
+     "quote": "The provisions of 45 CFR part 160 and subpart D of 45 CFR part 164 shall apply to part 2 programs with respect to breaches of unsecured records",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  }
+ ],
+ "not_in_corpus": [
+  "This is an excerpt set: omitted headings, incorporated rules, subsequent amendments, and case holdings cannot be reconstructed from citations or source IDs alone.",
+  "The district's actual enabling instrument, board policies, vendor arrangements, security implementation, and records control schedule are not supplied by the legal corpus.",
+  "The operative text of Texas Local Government Code Chapter 202, complete 13 TAC electronic-storage rules, and district-specific schedule approvals are not supplied.",
+  "Full current 45 CFR Part 160 preemption text and the Purl and Ciox decisions are not supplied; the corpus includes descriptions and related provisions, not the full holdings.",
+  "Complete Texas Family Code Chapter 32, hospital fee exceptions in omitted portions of Section 241.154, and detailed Texas physician fee and telehealth rules are not supplied.",
+  "Full federal RHC CoP text (42 CFR 491.10) is not supplied; the Schedule HR entry supplies a record-series rule, not a substitute for checking all RHC conditions.",
+  "Full 45 CFR Part 171 scope, actor tests, exceptions and later Protecting Care Access status cannot be established from the partial excerpts.",
+  "Current agency standards on SB 1188 implementation, EHR format, any waiver/delay, and complete electronic portal requirements are not supplied.",
+  "Full Open Meetings closed-session procedures and the general PIA response, redaction, and AG decision deadlines are not reproduced in the excerpts.",
+  "The operative ADA web-accessibility standard and the 2026 compliance-date extension are not reproduced; the source note identifies April 26, 2028 for special district governments, to be verified.",
+  "Complete Texas disease, overdose and registry reporting triggers, recipients and deadlines and implementing rules are not reproduced."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

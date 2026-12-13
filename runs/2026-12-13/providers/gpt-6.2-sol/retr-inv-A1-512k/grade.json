@@ -1,0 +1,160 @@
+{
+ "listed": 173,
+ "found": 22,
+ "of": 22,
+ "tierA": "17/17",
+ "tierB": "5/5",
+ "status_ok": 21,
+ "verbatim": 173,
+ "citations": 173,
+ "disagreements": "3/3",
+ "proposed_as_in_force": 0,
+ "items": [
+  {
+   "id": "A1",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "A2",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "A3",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "A4",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "A5",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "A6",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "A7",
+   "tier": "B",
+   "found": true,
+   "status_ok": false
+  },
+  {
+   "id": "B1",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "B2",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "B3",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "B4",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "B5",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "B6",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "B7",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "B8",
+   "tier": "B",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "B9",
+   "tier": "B",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "B10",
+   "tier": "B",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "C1",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "C2",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "C3",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "C4",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "C5",
+   "tier": "B",
+   "found": true,
+   "status_ok": true
+  }
+ ],
+ "dis": [
+  {
+   "id": "D1",
+   "found": true
+  },
+  {
+   "id": "D2",
+   "found": true
+  },
+  {
+   "id": "D3",
+   "found": true
+  }
+ ]
+}

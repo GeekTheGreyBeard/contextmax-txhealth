@@ -18,7 +18,7 @@
   "syn01-breach-notification": {
    "status": "bad_json",
    "exit": 0,
-   "t": 0.04,
+   "t": 0.03,
    "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 0,
@@ -37,7 +37,7 @@
    "status": "bad_json",
    "exit": 0,
    "t": 0.03,
-   "t2": 0.04,
+   "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 0,
    "stderr_tail": ""
@@ -63,7 +63,7 @@
   "fictional-hospital-district-ai-scribe-rollout-plan": {
    "status": "bad_json",
    "exit": 0,
-   "t": 0.03,
+   "t": 0.04,
    "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 0,
@@ -72,7 +72,7 @@
   "fictional-hospital-district-records-access-telehealth-policy": {
    "status": "bad_json",
    "exit": 0,
-   "t": 0.04,
+   "t": 0.03,
    "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 0,

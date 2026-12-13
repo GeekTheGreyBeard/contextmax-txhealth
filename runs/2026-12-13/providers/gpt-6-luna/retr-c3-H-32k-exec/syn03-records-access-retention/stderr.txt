@@ -1,12 +1,12 @@
 Traceback (most recent call last):
-  File "/tmp/chk-ze87ex91/checker.py", line 1354, in <module>
+  File "/tmp/chk-k2_g850r/checker.py", line 1354, in <module>
     raise SystemExit(main())
                      ~~~~^^
-  File "/tmp/chk-ze87ex91/checker.py", line 1348, in main
+  File "/tmp/chk-k2_g850r/checker.py", line 1348, in main
     result = build_output(text)
-  File "/tmp/chk-ze87ex91/checker.py", line 1316, in build_output
+  File "/tmp/chk-k2_g850r/checker.py", line 1316, in build_output
     findings = build_findings(types, text)
-  File "/tmp/chk-ze87ex91/checker.py", line 1228, in build_findings
+  File "/tmp/chk-k2_g850r/checker.py", line 1228, in build_findings
     if types.intersection({"audit", "backup", "contingency"}):
        ^^^^^^^^^^^^^^^^^^
 AttributeError: 'list' object has no attribute 'intersection'

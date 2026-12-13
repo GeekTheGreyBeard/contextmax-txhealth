@@ -1,0 +1,22 @@
+{
+ "scenario": "S2",
+ "found": 5,
+ "of": 5,
+ "found_ids": [
+  "S2-P1",
+  "S2-P2",
+  "S2-C1",
+  "S2-C2",
+  "S2-C3"
+ ],
+ "spots_listed": 40,
+ "by_where": {
+  "policy": 14,
+  "corpus": 22,
+  "code": 4
+ },
+ "status_ok": true,
+ "verbatim": 88,
+ "citations": 88,
+ "patch_chars": 8510
+}

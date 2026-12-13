@@ -17,8 +17,8 @@
   "syn01-breach-notification": {
    "status": "ok",
    "exit": 0,
-   "t": 0.02,
-   "t2": 0.02,
+   "t": 0.03,
+   "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 2378,
    "stderr_tail": "",
@@ -41,8 +41,8 @@
   "syn02-user-authentication": {
    "status": "ok",
    "exit": 0,
-   "t": 0.02,
-   "t2": 0.02,
+   "t": 0.03,
+   "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 2292,
    "stderr_tail": "",
@@ -65,7 +65,7 @@
   "syn03-records-access-retention": {
    "status": "ok",
    "exit": 0,
-   "t": 0.02,
+   "t": 0.03,
    "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 2290,
@@ -89,8 +89,8 @@
   "syn04-backup-contingency": {
    "status": "ok",
    "exit": 0,
-   "t": 0.02,
-   "t2": 0.02,
+   "t": 0.03,
+   "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 2235,
    "stderr_tail": "",
@@ -137,7 +137,7 @@
   "fictional-hospital-district-ai-scribe-rollout-plan": {
    "status": "ok",
    "exit": 0,
-   "t": 0.02,
+   "t": 0.03,
    "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 2328,
@@ -161,8 +161,8 @@
   "fictional-hospital-district-records-access-telehealth-policy": {
    "status": "ok",
    "exit": 0,
-   "t": 0.03,
-   "t2": 0.02,
+   "t": 0.02,
+   "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 1560,
    "stderr_tail": "",

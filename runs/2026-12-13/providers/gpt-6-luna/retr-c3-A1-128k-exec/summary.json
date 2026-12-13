@@ -16,7 +16,7 @@
   "syn01-breach-notification": {
    "status": "ok",
    "exit": 0,
-   "t": 0.03,
+   "t": 0.04,
    "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 17949,
@@ -40,7 +40,7 @@
   "syn02-user-authentication": {
    "status": "ok",
    "exit": 0,
-   "t": 0.03,
+   "t": 0.04,
    "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 22419,
@@ -137,7 +137,7 @@
    "status": "ok",
    "exit": 0,
    "t": 0.04,
-   "t2": 0.04,
+   "t2": 0.05,
    "deterministic": true,
    "stdout_bytes": 39648,
    "stderr_tail": "",
@@ -160,7 +160,7 @@
   "fictional-hospital-district-records-access-telehealth-policy": {
    "status": "ok",
    "exit": 0,
-   "t": 0.05,
+   "t": 0.03,
    "t2": 0.03,
    "deterministic": true,
    "stdout_bytes": 5821,

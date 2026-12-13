@@ -1,0 +1,637 @@
+The user wants a JSON output for a hypothetical scenario where today is after the 2026 HIPAA Privacy Rule compliance date, but the rule is final and not yet effective.
+
+I need to identify every spot that would change or require review across the policies, corpus law, and checker code.
+
+I will keep the real current status separate from the hypothetical scenario. Each policy spot needs a replacement text. Citations must use the exact source_id and verbatim quotes of 8 to 40 contiguous words. The output is one JSON object with no prose outside it. I am now reviewing the 2026 final rule to identify what would change.
+
+The 2026 final rule amends 45 CFR Parts 160 and 164. It sets an effective date of January 19, 2027 and a compliance date of July 19, 2027. The eCFR text does not yet reflect these amendments as of December 7, 2026. One key change is that where another federal or state law requires covered entities to provide PHI access in less than fifteen calendar days, that shorter period would be deemed practicable under proposed 45 CFR 164.524(b)(2)(i) and (d)(5).
+
+The 2026 final rule also proposed adding a condition for extensions requiring covered entities to establish written policies prioritizing urgent or high-priority access requests. It proposed clarifying that discussions with individuals to clarify scope, format, and other aspects of an access request would not extend the time limit for providing access.
+
+The 2026 final rule also adopts with modification the proposal to clarify covered entity requirements for written access requests. The checker currently references 91 FR 74848 and marks the status as final but not yet effective.
+
+The checker currently cites 91 FR 74848 and marks the status as final but not yet effective. The hypothetical scenario assumes today is after the July 19, 2027 compliance date.
+
+The current eCFR text sets a thirty-day access deadline. The 2026 final rule shortens this to fifteen calendar days and allows one fifteen-day extension.
+
+The preamble notes that most commenters expressed concern about the proposed timeliness requirements being overly burdensome. Some commenters supported permitting one fifteen-calendar-day extension. The rule would require covered entities to establish written policies prioritizing urgent or high-priority access requests, particularly those related to health and safety or treatment decisions, in order to limit the need for such extensions.
+
+The 2026 amendments are pending and not yet incorporated into the eCFR. Under the hypothetical, they would be in force and compliance would be required.
+
+I am now mapping the three areas that would need changes: conflicting policies, cross-references with flipped deadlines, and checker code that still treats the rule as not yet effective. The 2026 amendments appear to modify 45 CFR 164.524(b), which currently sets a thirty-day access deadline.
+
+Policy syn03 currently requires a thirty-day response and one thirty-day extension. This conflicts with the 2026 rule's fifteen-day deadline and fifteen-day extension.
+
+Texas already mandates fifteen business days for electronic health records under HSC 181.102. The preamble indicates that any state law requiring access in less than fifteen calendar days would be deemed practicable under the new federal deadline.
+
+The 2026 amendments also appear to codify that discussions to clarify scope, format, or other aspects of an access request would not extend the time limit for providing access under 45 CFR 164.524(c)(3) and 164.525(b). The notice and care-coordination provisions revised by the coordinated care rule are separate from the reproductive health rule's notice of privacy practices changes.
+
+The checker currently cites the 2026 compliance date for the Notice of Privacy Practices requirement. After that date, those requirements would be binding. I will avoid inventing requirements and instead extract only verbatim changes from the 2026 final rule source.
+
+The checker cites a quote about the July 19, 2027 compliance date from 91 FR 74848. That exact sentence does not appear in the provided SOURCE excerpt. The SOURCE header already states the compliance date as 2027-07-19. I need to verify whether this quote is truly verbatim from the corpus or copied from the checker.
+
+I will only quote text that appears verbatim in the SOURCE excerpts. The checker's compliance date quote is not present in the provided excerpt, so it cannot be used. I am now searching the 2026 source text for available verbatim quotes.
+
+The 2026 final rule source explicitly requires covered entities to establish written policies prioritizing urgent or high-priority access requests, particularly those related to health and safety and treatment decisions, in order to limit the need for fifteen-calendar-day extensions.
+
+The 2026 final rule preamble notes that as health IT proliferates, the Department should require regulated entities to implement corresponding privacy and security measures. It also clarifies that personal health apps and their developers are not acting on behalf of or at the direction of a covered entity, so they would not be subject to HIPAA privacy and security obligations.
+
+The 2026 final rule also clarifies that covered entities must provide PHI in the form and format requested by the individual if it is readily producible. It adopts the proposal to treat a requested form and format as readily producible when other federal or state law requires an entity to implement technology or policy with the effect of providing access to PHI in that particular electronic form and format.
+
+The 2026 final rule also clarifies that whether a particular mode of transmission or transfer is readily producible depends on the covered entity's capabilities and the security risk it introduces to PHI. Covered entities are not expected to tolerate unacceptable levels of risk to PHI security when responding to access requests. The preemption provisions of HIPAA are statutory and cannot be modified by the Department.
+
+The 2026 final rule preamble also clarifies that HIPAA preemption does not apply to state laws that impose more stringent privacy requirements than the Privacy Rule. It notes that the Privacy Rule does not conflict with Part 2 when both can be satisfied.
+
+The 2026 final rule preamble clarifies that the Privacy Rule's permission to disclose PHI without authorization to family members, caregivers, and others does not override Part 2's general requirement for patient written consent. It also notes that Part 2 permits disclosure without patient consent for a bona fide medical emergency.
+
+The checker cites 45 CFR 164.524(b)(2)(i) as requiring a thirty-day response to access requests. That paragraph is not present in the provided SOURCE excerpt, so the quote cannot be used verbatim.
+
+The checker claims its quotes are verbatim from the corpus, but the provided SOURCE excerpts may be truncated. I will only quote text that is actually visible in the source blocks to avoid inventing content.
+
+The 2026 coordinated care rule is a Privacy Rule amendment, not a breach rule. syn01-breach-notification would therefore be unaffected by the compliance date change.
+
+syn02-user-authentication is a Security Rule policy, so the 2026 Privacy Rule amendments would not affect it.
+
+The Security Rule NPRM is a separate document and unrelated to the 2026 Privacy Rule compliance date. I am now identifying every policy, cross-reference, deadline, and checker code spot that would need review or change under the hypothetical that the 2026 Privacy Rule is already in effect.
+
+The checker status must flip from `final_not_yet_effective` to `in_force` once the 2026 Privacy Rule is binding. Its explanation claiming compliance is not required until July 19, 2027 would be incorrect under this scenario. The eCFR source note stating the amendments are pending and unincorporated would also become stale.
+
+The relation between the federal access deadline and Texas HSC 181.102 may flip once the 2026 rule becomes binding. The current policy relies on the old thirty-day federal deadline, but the new rule shortens it to fifteen calendar days. Texas law already mandates fifteen business days for electronic health records. After the compliance date, the federal deadline would no longer exceed the state requirement, so the cross-reference between the two deadlines would need review.
+
+syn03 already conflicts with Texas HSC 181.102. The policy allows thirty days plus a thirty-day extension for both paper and electronic access requests, but Texas law mandates fifteen business days for electronic health records. Under HIPAA preemption, the shorter state deadline governs for EHR access regardless of the 2026 rule.
+
+The 2026 preamble establishes a fifteen-calendar-day access deadline. Texas HSC 181.102 mandates fifteen business days for electronic health records, which equals roughly twenty-one calendar days. Once the federal rule becomes binding, the federal deadline would be shorter than the state requirement. The cross-reference between the two deadlines would therefore flip.
+
+Once the federal deadline shortens to fifteen calendar days, it becomes stricter than Texas's fifteen business days. The "shorter state law" proviso would not apply because fifteen business days exceeds fifteen calendar days.
+
+Hospital licensing under HSC 241.154 requires responses within fifteen days after receipt of a request and payment. This provision may need review once the federal rule becomes binding.
+
+HSC 241.154 requires hospital record copies within fifteen days after written authorization is received, but it does not specify business days. This deadline differs from HIPAA access rules and may need review as a cross-reference.
+
+The thirty-day response period in syn03 would violate the shortened federal deadline once the 2026 rule becomes binding. The old rule permits a thirty-day extension, but the new rule appears to allow only one fifteen-calendar-day extension, conditioned on a written policy prioritizing urgent and high-priority requests. Since the current policy lacks such a written policy, this gap would be a must-change if the extension condition is adopted.
+
+The 2026 preamble only proposes the fifteen-day deadline and extension condition. It does not explicitly adopt them. The final rule section confirms only the written-request clarification. The excerpt is truncated, so the actual adoption of those specific deadlines cannot be verified from this source.
+
+The checker's own text characterizes the final rule as shortening access deadlines. I will rely on that internal framing for the analysis, but I must still cite only from the corpus sources.
+
+I will treat the checker's framing that the final rule shortens access deadlines as established for this analysis. The fifteen-calendar-day deadline and extension condition from the preamble will be flagged as substantive items requiring review, with uncertainty noted where the source excerpt does not confirm final regulatory text. I am now structuring the output into the required format: where, target, location, change reason, tier, replacement, and citations.
+
+The replacement text should require the shortened federal response period, a single fifteen-calendar-day extension only if a written policy prioritizes urgent and high-priority requests, and must clarify that discussions do not extend the deadline.
+
+The replacement text will require written patient requests for record copies. It will also clarify that state or federal law may specify an electronic format, and that format is deemed readily producible.
+
+The replacement text for syn03 now specifies that Health Information Management must act within the shortened federal time limit under 45 CFR 164.524, or in any shorter period another federal or state law makes practicable, including Texas HSC §181.102 when it is the shorter deadline. It also states that discussions to clarify scope, format, or other aspects of the request do not extend the time limit.
+
+The replacement text for syn03 now specifies that the District may extend the response deadline only as the amended rule allows, provided it maintains a written policy prioritizing urgent and high-priority access requests. It also clarifies that a requested electronic form and format is deemed readily producible when federal or state law requires that specific technology, subject to unacceptable security risk.
+
+Texas fifteen business days exceeds fifteen calendar days, so it would not shorten the federal deadline further. The preamble only proposes a shorter-than-fifteen-calendar-days state law as practicable. The actual final text of 45 CFR 164.524 is missing from the retrieved excerpt.
+
+The replacement text must not invent a specific deadline number if the final rule does not confirm it. I am now re-examining the preamble to find verifiable language for the replacement.
+
+The preamble text still uses the word "proposed" when describing the fifteen-calendar-day deadline and extension condition. This suggests the language may reflect the proposed rule rather than the final adopted text, so the actual shortened federal deadline cannot be confirmed from this source alone.
+
+The final rule section of the preamble only explicitly adopts the written-request clarification. The fifteen-day deadline and extension condition remain unconfirmed in this excerpt, so the replacement text will describe the operational change without fabricating a CFR subsection.
+
+The written-request requirement in Section 1 may only need review to ensure it matches the modified clarification, rather than a must-change. Section 2's denial language should be reviewed for potential changes under the 2026 rule, though the excerpt does not show any such modifications.
+
+Section 5 retains privacy policies and notices for three years. This conflicts with the six-year retention requirement under 164.530(j)(2). The 2026 rule revises notice and care-coordination provisions, so notice content may change and require updated retention. Whether this spot changes because of the scenario is still being weighed.
+
+Only spots triggered by the compliance date passing require changes. The access timeline in syn03 §1 must change because the old thirty-day standard no longer applies. The extension condition must change or be reviewed if the District intends to use extensions. Clarification discussions should toll the clock, and this should be added as a must-change if the current policy implies otherwise.
+
+The form and format provision should be reviewed because the policy mentions electronic copies but omits the new readily-producible clarification. The NPP spot should also be reviewed, since the four documents contain no NPP policy, yet the checker links it to privacy_2026_compliance and the 2026 rule revises notice and care-coordination provisions.
+
+The three-year retention rule is independently wrong; the six-year standard is existing law, but the scenario triggers a need to revise notice content. syn01’s breach policy should be reviewed for Part 2 interaction with Privacy Rule disclosures to family members and care coordination.
+
+The breach policy does not directly address HIPAA breach notification timelines. Section 4 states the District notifies no state agency because HIPAA notices are sufficient, which reflects a Texas AG gap under chapter 521 rather than a 2026 Privacy Rule change. A cross-reference flip is unlikely unless the rule alters what counts as a permitted disclosure, and the preamble clarifies that Privacy Rule permissions for family or caregivers do not negate Part 2 consent requirements.
+
+The breach policy should be reviewed to ensure newly permitted care-coordination disclosures are not treated as unauthorized breaches, while Part 2-covered disclosures remain so. Sections 1 and 2 of syn01 need review for the care-coordination and Part 2 interaction once the rule is in force. The backup-to-Toronto provision in syn04 is governed by Chapter 183, which is already in effect, so it is unrelated to the 2026 Privacy Rule.
+
+syn04 should be skipped unless the 2026 rule addresses transmission security for access copies. The preamble only exempts covered entities from unacceptable security risk when providing access, not when backing up data to Canada.
+
+syn02 is unrelated to the Privacy Rule and should be skipped unless privacy law training needs updating.
+
+Section 5 of syn02 should be reviewed. The 2026 amendments trigger a HIPAA requirement under 164.530(b)(2)(i)(C) that workforce affected by material policy changes must be trained within a reasonable period. This existing standard applies once the District updates its policies to comply with the new rule.
+
+syn02 §5 should be marked should_review, not must_change. The section omits the HIPAA requirement to retrain affected workforce on material privacy-policy changes once the 2026 amendments take effect.
+
+The eCFR status line still describes pending amendments that have not yet been incorporated. After the compliance date, this stale description must be changed. The amended regulatory text would no longer be controlling, so those superseded sections need to be identified.
+
+The 2026 coordinated care rule’s eCFR note itself is the only spot to change. The 164.524 section is missing from the retrieved excerpt, and the 164.520 NPP elements are vacated reproductive health provisions that have already passed their compliance date.
+
+The eCFR status note must be changed because the unamended access and notice text is no longer current after the compliance date. Any 164.5xx provisions the final rule amends should be reviewed. Replacement text for corpus and code spots can be new text or empty.
+
+Texas HSC 181.102 sets a fifteen-business-day deadline for EHR copies, which is stricter than the current federal thirty-day standard under 164.524. The checker cites 45 CFR 160.203(b) to support this preemption, but that citation must be verified against the corpus.
+
+The 2026 preamble explicitly exempts state laws that impose more stringent requirements than the Privacy Rule. It also treats shorter federal or state deadlines as practicable when they require access to PHI in less than fifteen calendar days.
+
+After the federal deadline shortens to fifteen calendar days, Texas’s fifteen-business-day EHR rule is no longer the shorter period. The federal standard becomes the tighter access clock for EHR, and the preamble’s deeming provision would not pull Texas’s business-day rule into a shorter practicable period. Hospital licensing section 241.154’s “15th day” may align more closely with the new federal framework.
+
+The 2026 rule’s own status line must be updated because the compliance date has passed. The source dates themselves are fixed historical facts, but the rule’s current legal status relative to today changes.
+
+The real status should state the rule is final but not yet effective, with the effective date January 19, 2027 and compliance date July 19, 2027. The scenario remains hypothetical. Corpus spots flagged for change are only those that would need updating if the corpus were later revised to reflect a post-compliance world.
+
+The Part 2 cross-reference should be marked should_review. The preamble confirms that expanded HIPAA TPO and care-coordination permissions do not override Part 2 consent requirements, so policies must not treat them as authorizing Part 2 disclosures.
+
+The checker’s access_request citation to the thirty-day standard is a code spot. After compliance, that quote would incorrectly describe current law because the eCFR text omits the amendments.
+
+The 2024 reproductive-health rule and the 2026 coordinated-care rule both revise notice provisions under 164.520. If both amend that section, policies should be reviewed for overlap.
+
+The 2024 Part 2 NPP changes remain in force with compliance date February 16, 2026. The 2026 notice revisions will layer on after July 19, 2027. Policies should be reviewed to ensure both sets of updates are included and that vacated attestation language under § 164.502(a)(5)(iii) is not inadvertently revived.
+
+The 164.520 NPP requirement includes a description of attestation types under § 164.509, which is also vacated and must be excluded from the post-compliance update. The checker.py file is being scanned for line numbers to mark code spots.
+
+The checker.py file contains three specific code spots to mark. The CITES["privacy_2026_compliance"] entry still cites a future compliance date and must be updated. The CITES["access_request"] quote about a thirty-day deadline is a must-change or should-review item once the federal deadline shortens. The build_applicable_rules() function also adds the HIPAA Privacy Rule amendments, which will need adjustment.
+
+The checker marks access requirements as consistent if the policy merely mentions a request for access, not by comparing the actual deadline. A thirty-day reference would therefore pass validation even after the federal deadline shortens to fifteen days.
+
+The checker's access pattern does not match the phrasing in syn03, so that policy would be flagged as a gap even though it addresses access. This is a pre-existing limitation, not caused by the scenario. The records retention check would also flag retention periods in syn03, but that is unrelated to the scenario.
+
+The checker currently treats the 2026 rule as final but not yet effective and cites it only for notice requirements. After compliance, that status must change to in_force. The access deadline check should enforce the shortened timeline rather than treating a thirty-day reference as consistent with the current standard. The checker must also reflect the preamble’s deeming provision so Texas’s fifteen-business-day rule is not always treated as the shorter access clock. The priv_notice citation to a future compliance date becomes a current requirement.
+
+Attorney review items may also need updating. The Texas fifteen-day records requirement only triggers when the policy also contains a records law topic, so it would not flag syn03. After the deadline flip, the checker should compare stated access deadlines against the post-amendment federal maximum rather than only against Texas when that topic is present.
+
+The NPP requirement should carry higher severity once the rule is in force. It must apply whenever a policy mentions notices, not only when the privacy topic is detected. Syn03 contains HIPAA and authorization references that would trigger the privacy type detector.
+
+The checker patch will be a unified diff. It will update the applicable_rules status and explanation, add a citation for the shortened access standard, modify access checking to flag thirty-day deadlines as noncompliant after the compliance date, and note the relationship between Texas’s fifteen-business-day rule and the federal deadline.
+
+The not_in_corpus string should be marked should_review because it still cites the pre-amendment eCFR text rather than the post-compliance 91 FR 74848. Syn01 contains no access or privacy notice references. Syn03 section 1 is the clearest must_change item, and it also states that the thirty-day rule applies to paper and electronic records, including requests for an electronic copy.
+
+The preamble deems a requested format readily producible if other law requires that electronic form. Texas 181.102 mandates electronic access within fifteen business days when the system is capable. Both deadlines apply after compliance, and the shorter one controls. The policy’s single thirty-day clock for electronic copies is must-change. Syn03 also omits a written urgent-priority policy, so any extension would be noncompliant.
+
+The thirty-day extension condition in syn03 section 1 is must-change. The policy permits a written reason to the patient, but the final rule requires a written urgent-priority policy instead. Section 1 should be replaced as one spot covering timeline, extension condition, and tolling for clarification. The access requirement that patients may request copies in writing is consistent with the final rule’s adoption of paragraph (ii), yet it should be marked should_review because the excerpt is truncated and the exact modification is unknown.
+
+The 2026 rule does not address fees or retention periods, so those sections need no changes. The thirty-day access requirement should be marked as a separate should-review item.
+
+The notice retention requirement will be marked should_review. A material notice change restarts the “last in effect” clock, so the policy’s three-year period would drop the revised notice too soon. The replacement text will update the notice-revision duty and correct the retention period to six years.
+
+Syn02 training should be marked should_review. The replacement would add material-change retraining, since the compliance-driven policy change triggers it.
+
+Syn01 section 2 risk assessment should also be marked should_review. The replacement would add a sentence noting that care-coordination permissions may expand while Part 2 consent still limits SUD records.
+
+L1-fed-ecfr-45cfr164 must be marked must_change because amended provisions are superseded. L2-tx-hsc-ch181 §181.102 and L2-tx-hsc-ch241 §241.154 should be marked should_review, since the fifteen-business-day Texas deadline is no longer clearly shorter than a shortened federal access clock. The L1-fr-final-2026-23429 status header does not change historically, but any “not yet effective” usage within it must flip.
+
+The L1-fed-ecfr-42cfr2 Part 2 cross-reference and the L1-fr-final-2024-08503 NPP overlap should be marked should_review. Corpus replacements will be status notes or empty, since the task requires replacement text only for policies.
+
+I am now counting the checker script’s lines to produce accurate unified diff hunks.
+
+The access_request citation is confirmed at lines 123–124. I am now tallying the remaining CITES entries between that key and privacy_2026_compliance to finalize the unified diff.
+
+The remaining CITES entries through privacy_2026_compliance occupy lines 125–168. These cover HIPAA privacy rules, business associate agreements, Part 2 substance-use disorders, and Medicare and EMTALA references.
+
+Lines 169–212 contain the remaining CITES entries. These cover Part 2 redisclosure and legal-proceedings rules, FTC and 504/1557 web standards, information blocking, TEFCA, and proposed Security Rule safeguards.
+
+The privacy_2026_compliance key is confirmed at lines 215–216. I am now tallying the Texas-specific entries that follow, beginning with tx_hipaa_compliance and tx_training_90.
+
+The Texas-specific CITES entries continue through the breach-notification, TDPSA, TRAIGA, and AI-in-local-government keys. The EHR requirements section is next.
+
+Texas EHR keys cover US storage, AI disclosure, sex fields, algorithmic sex, minor access, and penalties. Hospital licensing and mental health record access, denial, and confidentiality follow. Minor consent keys for general, pregnancy, and drug topics are next. Public health reporting is the final Texas section.
+
+Texas-specific CITES entries continue through telehealth, open meetings and public information, interception of communications, and administrative and local records schedules.
+
+Texas-specific CITES entries continue through public health, telehealth, open meetings, interception of communications, and administrative and local records schedules. The line count now reaches 330.
+
+The Texas-specific CITES entries end at line 345, with the eastland_act key spanning two lines. The closing brace is confirmed at line 345.
+
+I am double-checking the access_request key line number by recounting keys from line 47 to verify the starting point.
+
+The first twenty-four CITES keys through encryption_sec are now mapped to lines 47–94.
+
+The first thirty-eight CITES entries span lines 47 through 122, confirming the access_request key at lines 123–124. I am now continuing from line 345 to map build_applicable_rules and req() calls.
+
+The POLICY_TYPES block begins at line 350 and contains ten entries. Each entry spans several lines, so the exact line count for this section is being tallied.
+
+The POLICY_TYPES block contains ten entries. The first entry detects privacy policies using strong terms like "privacy officer" and "protected health information". The second entry targets business associate agreements with strong matches for "business associate agreement" and "baa". The third entry covers workforce sanctions policies.
+
+The POLICY_TYPES block continues with user identification and authentication and audit logging and review policies.
+
+The POLICY_TYPES block continues with workstation and device use policies and breach notification policies.
+
+The POLICY_TYPES block continues with security incident response, data backup, and contingency planning policies.
+
+The POLICY_TYPES block spans lines 350 through 383. The closing bracket is at line 383.
+
+The closing bracket for the POLICY_TYPES block is confirmed at line 383. The TYPE_LABEL assignment begins at line 385, followed by the TOPIC_PATTERNS dictionary starting at line 387. Entries cover AI, open meetings, records law, and minors.
+
+The TOPIC_PATTERNS dictionary now includes telehealth and EHR entries. The detect_types function begins at line 397. priv_access and the add() call for privacy 2026 remain to be added.
+
+I am now counting from line 396 through the detect_types function to locate the priv_access and priv_notice calls and the build_applicable_rules block.
+
+The detect_types function now returns policy keys when strong matches reach three or title hits pair with two weak matches. A detect_topics helper scans the full text for topic patterns. The Requirements section is next.
+
+The `req()` helper function is now being mapped. It builds requirement dictionaries and appends them to the `REQUIREMENTS` list.
+
+The detect_topics helper is confirmed at lines 410–412. The Requirements section begins at line 416, with REQUIREMENTS initialized as an empty list and the req() function starting at line 422.
+
+The `req()` function is now fully mapped through its keyword arguments and the `REQUIREMENTS.append` call. The Privacy manual section begins at line 434, starting with the `priv_min_nec` requirement.
+
+The `priv_min_nec` requirement is mapped at line 434. The `priv_access` requirement is mapped at line 435 with high severity and pattern matches for access rights. The `priv_restriction` requirement is next.
+
+The `priv_restriction`, `priv_authorization`, and `priv_safeguards` requirements are mapped at lines 436 through 438. The `priv_notice` requirement is next.
+
+The `priv_notice` requirement is mapped at lines 450–452. The author suspects line numbers may drift slightly due to blank lines inside the `detect_types` function and is rechecking that function from the source.
+
+The detect_types function spans lines 397–407. The detect_topics helper spans lines 410–412. Blank lines between them are accounted for.
+
+The author is rechecking the exact line numbers for the Requirements section header and the REQUIREMENTS list initialization to resolve a discrepancy in the prior count.
+
+The Requirements section header and REQUIREMENTS list initialization are confirmed at lines 415–419. The blank lines before the req() definition are accounted for, and the function signature is being mapped.
+
+The author is now tallying req() calls and helper functions from line 453 onward to locate the build_applicable_rules add() call for the 2026 rule. The baa_elements requirement spans three lines, while baa_texas is longer.
+
+The baa_texas requirement cites Texas law preemption rules. It states that a business associate agreement meeting 45 CFR 164.504(e) is the operative instrument. A Texas-specific authorization is not required.
+
+The baa_texas requirement spans five lines. The baa_elements requirement spans three lines. The workforce sanctions section begins at line 464 with the sanc_policy requirement.
+
+Workforce sanctions requirements sanc_training and sanc_termination are mapped at lines 468–473. User identification requirements auth_unique_id through auth_logoff span lines 475–493. Audit logging requirements audit_controls through audit_retention span lines 495–504. Workstation requirements ws_use through ws_device_media span lines 506–515. The author is now mapping the ws_encryption requirement.
+
+The ws_encryption requirement spans lines 516–519. The ws_disposal requirement spans lines 520–522. The breach notification section begins at line 524 with the breach_individual requirement.
+
+The breach_individual requirement spans lines 525–528. The breach_media requirement spans lines 529–531. Breach notification requirements breach_secretary through breach_encryption span lines 532–549.
+
+The breach_encryption requirement spans lines 547–549. The security incident section begins at line 551 with inc_response and inc_documentation. The backup and contingency section begins at line 559 with cont_backup through cont_testing. The author is now mapping the cont_72h requirement for the proposed 72-hour restoration requirement.
+
+The cont_72h requirement spans lines 572–575. The records retention section begins at line 577 with the records_retention requirement.
+
+The records retention requirement spans lines 578–582. The public information section begins at line 584 with pi_access through pi_home_address. The open meetings section begins at line 598 with om_open through om_closed_record. The AI-related section begins at line 609 with ai_traiga_disclosure through ai_algorithm_sex_field.
+
+The AI-related section continues with ai_1557_tools, ai_local_review, and ai_notice. The ai_local_review requirement spans lines 622–625. The Texas EHR section begins at line 630 with ehr_us_storage through ehr_minor_access. The Minors section begins at line 641 with minor_consent through minor_mh_access. The Telehealth section begins at line 649.
+
+The telehealth section spans lines 650–655. The communicable disease section begins at line 657 with cd_confidentiality at lines 658–660. The business associate and patient-rights section begins at line 662 with patient_confidentiality at lines 663–666. The tx_mh_confidentiality requirement spans lines 667–669. The tx_records_15_days requirement spans lines 670–672.
+
+The interception_consent, aux_aids, and web_accessibility requirements span lines 673–681. The author is now counting helper functions from the Helpers section through build_applicable_rules.
+
+The `cite` helper returns a citation dictionary from the CITES mapping. The `layer_of` helper classifies source IDs as federal, Texas local government, or Texas privacy and AI. The `sentence_around` helper locates sentence boundaries around a matched span.
+
+The `sentence_around` helper now truncates matched spans at 280 characters plus 60 characters after the match. The `numbers` helper extracts numeric values from text using regex patterns for days, hours, or years. The `retention_min` helper checks whether a span contains medical record, patient record, clinical record, or health record.
+
+The `retention_min` helper now returns 10 years for hospital or inpatient records, 7 years for other health records, and 5 years for financial or accounting records. The `split_citations` helper separates federal and Texas-local citations. Blank lines are confirmed at line 682.
+
+The author is now tallying the helper functions from line 686 onward. They have mapped the `DAY_NUM`, `YEAR_NUM`, and `HOUR_NUM` regex constants, the `LOCAL_LAW_IDS` set, and the `cite` and `layer_of` helpers. They are now counting the lines inside the `sentence_around` function body.
+
+The `sentence_around` helper spans lines 709–725, totaling 17 lines.
+
+The `numbers` helper spans lines 728–735. The `retention_min` helper spans lines 738–746. The `split_citations` helper spans lines 749–757. Blank lines follow at 758–759. The Applicable rules section begins at line 760.
+
+The `build_applicable_rules` function is now being mapped. It defines an inner `add()` helper that appends rule dictionaries with fields for law, layer, applies, status, why, and citation. The first `add()` call registers the HIPAA Privacy, Security, and Breach Notification Rules as in force.
+
+The `build_applicable_rules` function now contains three `add()` calls. The first registers the full HIPAA Privacy, Security, and Breach Notification Rules as in force for covered health care providers. The second registers the HIPAA Security Rule (45 CFR part 164 subpart C) as in force for administrative, physical, and technical safeguards. The third registers a proposed strengthening of the Security Rule from a January 2025 NPRM.
+
+The third `add()` call registers the proposed multi-factor authentication, encryption, and 72-hour restoration requirements as proposals only. The fourth `add()` call registers the final HIPAA Privacy Rule amendments from November 2026 as not yet effective; compliance is required only after July 19, 2027.
+
+The author is now producing the JSON output for scenario S2. They will include the diff with line numbers and context, and note the 2026 privacy amendment add() call in build_applicable_rules.
+
+The author is checking whether the `not_in_corpus` and `attorney_review` strings need patches. They identified two missing full-text citations: the complete HIPAA Privacy Rule (45 CFR 164.500–164.530) and the final strengthened Security Rule. After compliance, the checker should warn that eCFR 164.524’s 30-day text is pre-amendment and not the operative access clock.
+
+The author will change the 2026 privacy amendment status from final_not_yet_effective to in_force. They are also considering adding a new requirement to flag access deadlines exceeding 15 calendar days when the policy specifies a day count, but only if that number is confirmed in the text.
+
+The author will revise the 2026 privacy amendment's `why` text to state that the compliance date has passed under the hypothetical review date, making the shortened access deadlines and revised notice provisions binding. The unamended eCFR 30-day access text will be marked as non- operative. A new cite key will be added for the shortened-access discussion. A requirement will flag any stated access period longer than the pre-amendment 30 days as incorrect, and flag 30-day access language as inconsistent with the shortened rule. The patch will be kept small by updating only the `add()` call.
+
+The comment above the `privacy_2026_compliance` cite key will be updated to note hypothetical post-compliance handling. A new requirement using `kind: max_days` with a 15-day limit is being considered, though the author hesitates to encode an unconfirmed legal maximum. The preamble’s reference to “less than 15 calendar days” as the practicable benchmark implies the federal standard under discussion is 15 days.
+
+The preamble’s 15-calendar-day benchmark is not confirmed as the final rule’s legal maximum. The checker author wrote “shortens access deadlines” without specifying a new number, so the patch must not hardcode 15 days as an unconfirmed legal limit.
+
+A new `priv_access_deadline` requirement with `kind: max_days` and a 15-day limit is being drafted for privacy and records policies. It will flag access deadlines exceeding 15 days and require attorney review, noting that the preamble benchmark must be confirmed against the amendatory instructions in 91 FR 74848 because the retrieved excerpt lacks the final 164.524 text. The author notes that `kind: max_days` scans sentences for numeric patterns.
+
+Hardcoding a 15-day limit would be incorrect if the final rule adopted a different standard. The author will avoid encoding an unconfirmed legal maximum and is now drafting a safer checker patch.
+
+The `priv_notice` severity will be raised from low to high, and its types expanded to cover notice revisions. The status will flip to `in_force`, with the `why` text stating that amendments control under a post-compliance review date and unamended eCFR text must not be cited as current.
+
+The `access_request` cite will be flagged as pre-amendment eCFR text and marked non- operative for provisions amended by 91 FR 74848. The `priv_access` rule will cite `privacy_2026_compliance` and carry a `needs_attorney` flag. The `not_in_corpus` list will gain a note about the missing full-text citations, and an `attorney_review` item will be appended. The planned diff changes include the comment on line 214, the `add()` call around lines 780–782, the `priv_access` cites, the `priv_notice` severity, the first `not_in_corpus` string, and the new `attorney_review` entry.
+
+The author counted 26 `add()` calls in `build_applicable_rules`, each spanning three lines. The last call begins at line 846 and ends at line 848, followed by the `return rules` statement.
+
+The author is narrowing the patch to four confident hunks. The first updates the comment and cite at lines 214–216 while preserving the historical compliance-date quote verbatim. The second revises priv_access and priv_notice around lines 438–452. The third adjusts the add() call at lines 780–782. The fourth adds attorney_review and not_in_corpus entries, though exact line numbers for those sections are still being counted.
+
+The author is now computing exact line numbers for the unified diff. They counted the blank lines and section headers after `return rules` through line 859, then began tallying the `make_finding` function to locate the insertion points for `attorney_review` and `not_in_corpus`.
+
+The author is tallying the `make_finding` function line by line to pin down exact insertion points for the new `attorney_review` and `not_in_corpus` entries.
+
+The `make_finding` function spans 42 lines. The author is now tallying the `check()` function to locate the insertion points for the new entries.
+
+The author is now tallying the `check()` function to locate the insertion points for the new `attorney_review` and `not_in_corpus` entries. They have reached line 967, where the `attorney_review` list begins.
+
+The `attorney_review` list is complete through line 991. The `not_in_corpus` list begins at line 993 and lists eight missing full-text citations, including the HIPAA Privacy Rule, Security Rule, district policy manual, TMB, TRCP, court opinions, and SAMHSA. A conditional append for Part 2 follows at line 1004.
+
+The author estimates cumulative counting drift of roughly ±10 lines. They will still produce a proper unified diff using the calculated line numbers and unique surrounding context, noting function names to keep insertion points clear.
+
+The author drafted a concrete `add()` call for the 2026 privacy amendment with an `in_force` status and hypothetical post-compliance reasoning. They then realized the checker is a general tool, not scenario-specific, so this hardcoded patch would be inappropriate.
+
+The checker_patch is a hypothetical implementation of code changes that would be required if the compliance date had already passed. The real status remains "final but not yet effective." The patch lists every spot that would have to change or be reviewed under that scenario.
+
+The checker will keep a `real_status` field recording the actual current status while policy replacements reflect the hypothetical post-compliance scenario. The hospital CoP access rights in the corpus lack the 30-day patient access language found in 42 CFR 485, and the 42 CFR 482.13 source is missing from the retrieved excerpts.
+
+The checker cites L1-fed-ecfr-42cfr482.13, which is absent from the provided corpus excerpts. Only source IDs present in the CORPUS will be used for citations.
+
+Drafting the required 8–40 word contiguous quotes from the source text. The first quote from the 2026 rule covers the access deadline provision and totals 25 words.
+
+The author finalized the first quote at 25 words and selected the section heading "Preamble, access timeliness (45 CFR 164.524)" for the 91 FR 74848 citation. They then began drafting the second quote covering the extension condition.
+
+The second quote from the 2026 rule covers the written policy requirement for prioritizing urgent access requests. It totals 19 contiguous words. The author then began drafting a third quote about clarifications not extending deadlines.
+
+The third quote totals 21 contiguous words. It states that discussions to clarify the scope, format, and other aspects of a request do not extend the time limit for providing access. The author then began drafting a fourth quote covering written request clarification.
+
+The fourth quote totals 24 contiguous words. It adopts the proposal to clarify that covered entities may require individuals to submit access requests in writing. The author then began drafting a fifth quote covering readily producible information.
+
+The fifth quote totals 25 contiguous words. It states that a requested form and format is readily producible for Privacy Rule compliance if other federal or state law requires it. The author then began drafting the sixth quote about Part 2.
+
+The sixth quote totals 27 contiguous words. It states that Privacy Rule permissions for disclosure without authorization to family members, caregivers, and others do not negate Part 2's general requirement to obtain a patient's written consent. The author then began drafting the seventh quote about preemption of more stringent state requirements.
+
+The seventh quote totals 29 contiguous words. It states that HIPAA excepts from its general preemption authority contrary provisions of state law that impose requirements, standards, or implementation specifications more stringent than those of the Privacy Rule. The author then began drafting the eighth quote from the source header.
+
+The eighth quote from the source header was too short at six words, so it was discarded. A sixteen-word alternative about amendments to 45 CFR Parts 160 and 164 was selected instead.
+
+The author selected an 18-word quote from the eCFR source note about the 91 FR 74848 amendments not yet incorporated. The shorter parenthetical status line was rejected.
+
+Drafting a 31-word quote from Texas 181.102 covering the 15th business day deadline for written requests. The checker currently uses a slightly shorter version of this same text.
+
+Drafted a 20-word quote from Texas 241.154 covering the 15th-day deadline for requests and payments authorized under Subsection (b). The author noted this span is too short and is now searching for a longer contiguous excerpt.
+
+The Texas 241.154 quote was expanded to 33 words by adding the hospital or agent requirement, and it now meets the minimum length.
+
+A 21-word contiguous span from the Texas 241.154 quote was selected, dropping the "(b)" reference to avoid a two-word boundary. The author then began drafting a training material change for eCFR 164.530.
+
+Drafted a 33-word contiguous quote from eCFR 164.530 covering workforce notification requirements for material policy changes. The author began counting words to verify the length.
+
+The 33-word quote from eCFR 164.530 was trimmed to 41 words. The author then began drafting a quote about the covered entity's obligation to provide access to its own records.
+
+The 41-word quote from eCFR 164.530 was trimmed to 29 words. The author then drafted a 29-word quote covering the covered entity's obligation to document and implement revised policies when law changes necessitate them.
+
+The 29-word quote was corrected to 31 words. A new 31-word quote from the eCFR text covers revisions to the notice required by § 164.520 when law changes materially affect its content.
+
+The 31-word quote was trimmed to 28 words. The author is now drafting a contiguous excerpt for the vacated 2024 reproductive rule status, noting it is not in force except for NPP changes.
+
+The 2026 final rule’s own description of the vacated provisions was located in the eCFR source note. It cites § 164.502(a)(5)(iii) and § 164.509 attestation as examples of provisions still present in the text but not current law.
+
+The vacated provisions quote from the eCFR source note is 24 words. The status attribute already marks the reproductive rule as not in force except for NPP changes.
+
+The author decided to quote from the body text of the 2024-08503 source rather than the status attribute, since the status field is not verbatim source text.
+
+A 23-word contiguous quote from the 2024-08503 body text covers the attestation requirement under § 164.509. The author then drafted a quote about security risk tolerance when providing access to PHI.
+
+The security risk quote totals 31 words. A new quote about Part 2 emergency disclosures was drafted.
+
+The Part 2 emergency disclosure quote totals 28 words. The eCFR breach individual notice text was located in the corpus for contrast.
+
+The breach policy quote is unnecessary for this scenario. The checker's compliance date sentence was not found in the source, so it will not be cited as a corpus quote. The status line indicates a 2027-07-19 compliance date. The real_status field will reference the 2026 HIPAA Privacy Rule final rule.
+
+The real_status field now specifies the 2026 final rule as effective January 19, 2027, with a compliance date of July 19, 2027. The eCFR text as of December 7, 2026 does not incorporate it, and the post-compliance review is hypothetical only.
+
+The first policy replacement draft is for syn03 §1. It states that patients may request copies of their records in writing, as the amended Privacy Rule clarifies a covered entity may require.
+
+The syn03 §1 replacement draft now specifies that Health Information Management must act on each request within the shortened access period adopted by the HIPAA Privacy Rule amendments, and within any shorter period required by other federal or state law. It clarifies that discussions about scope, format, or other aspects of a request do not extend that time limit. An extension is permitted only as the amended rule allows, provided the District maintains a written policy prioritizing urgent or high-priority access requests involving health and safety or treatment decisions.
+
+The syn03 §1 replacement now specifies that this applies to paper and electronic records. For electronic health records, the District also meets Tex. Health & Safety Code §181.102 when that period is the shorter applicable period; if the amended federal period is shorter, the federal period controls.
+
+The syn03 §1 replacement now clarifies that a requested electronic form and format is treated as readily producible when other federal or state law requires it, unless that mode would present an unacceptable security risk to the District's systems. The author chose to hedge this rather than assert a hard 15-day deadline, but recognizes that operational policy text should still be concrete.
+
+The preamble's "d. Final Rule" subsection adopts the written-request clarification. The 15-day language appears in proposal and comment sections rather than the final rule text itself. The checker's embedded authoritative summary states that the final rule shortens access deadlines.
+
+The change field will note that the retrieved amendatory text does not restate the final day-count. The preamble's 15-calendar-day benchmark serves as the working standard for counsel to confirm against the amendatory instructions. This section is marked must_change because the existing 30-day/30-day-extension text tracks the pre-amendment rule superseded by the final rule after the compliance date.
+
+The syn03 §1 replacement will use 15 calendar days as the working federal outer limit. The change field will note that the retrieved excerpt treats this figure as a practicable-period benchmark for proposed 164.524(b)(2)(i), but the final amendatory text of 164.524 is absent from the retrieved source, so counsel must confirm the exact number before adoption. This section remains must_change to remove the existing 30/30-day language.
+
+syn03 §5 is marked should_review. The replacement text states that privacy policies, notices, and signed authorizations are kept for six years from the date of creation or the date last in effect, whichever is later.
+
+syn03 §5 now requires the District to promptly revise and implement corresponding policy changes when law changes materially affect the Notice of Privacy Practices. Revised notices are retained for six years after they cease to be in effect.
+
+syn02 §5 is marked should_review. The replacement adds material-change training, specifically retraining on the amended Privacy Rule.
+
+The syn02 §5 replacement text now specifies that new employees receive HIPAA privacy and security training, and Texas medical-records privacy training, within 90 days of hire. Employees whose functions are affected by a material change in privacy or security policies, including the HIPAA Privacy Rule amendments, must be retrained within a reasonable period after the change becomes effective. Texas privacy training is required even where HIPAA applies because Texas imposes additional duties and a more stringent state requirement is not preempted.
+
+The author decided to keep the syn02 §5 replacement focused on the material-change retraining requirement. The existing policy incorrectly claims Texas privacy training is not required because HIPAA is stricter, but that argument is independently wrong and unrelated to the 2026 amendments. The replacement will not expand beyond the scenario-specific change.
+
+The syn02 §5 replacement now explicitly withdraws the prior statement that Texas privacy training is unnecessary because HIPAA is stricter. It is not a valid reason to skip training on amended federal privacy standards.
+
+syn01 §2 is marked should_review. The replacement text states that a breach is treated as discovered on the first day it is known to the District or, by exercising reasonable diligence, would have been known. The Privacy Officer completes a four-factor risk assessment for every impermissible acquisition, access, use, or disclosure.
+
+The syn01 §2 replacement now clarifies that permitted care-coordination disclosures are not breaches. Substance use disorder records still require Part 2 written consent, and impermissible Part 2 disclosures are assessed under both Part 2 and the Breach Notification Rule. The author is verifying whether the final rule actually expands care-coordination permissions.
+
+The syn01 §2 change is tiered as should_review rather than must_change, because the retrieved excerpt does not contain a new breach definition. The syn04 section will be omitted unless a direct link to the 2026 amendments is found; its backup-to-Toronto requirement is already in force under chapter 183, and the preamble's unacceptable-security-risk language applies to the access policy already covered in syn03.
+
+The L1-fed-ecfr-45cfr164 status note is must_change. It incorrectly states amendments are pending and not yet incorporated, which misleads readers; the excerpt should instead mark provisions amended by 91 FR 74848 as superseded. The changes-in-law language in 164.530(i)(3) remains valid and will be marked should_review rather than must_change.
+
+L2-tx-hsc-ch181 §181.102 is should_review. If the federal access period shortens to 15 calendar days, Texas would no longer be the more stringent clock for EHR copies, and the deeming clause would not treat §181.102 as shortening the federal period.
+
+L2-tx-hsc-ch241 §241.154 is should_review. The 15th-day deadline for hospital release upon authorization may align with or differ from the shortened HIPAA access clock.
+
+L1-fr-final-2026-23429 is should_review. After the compliance date, the status note that the amendment is not yet reflected in eCFR should be replaced with an annotation clarifying that the Federal Register text itself is the operative amendment.
+
+L1-fed-ecfr-42cfr2 and the 2026 preamble cross-reference are should_review. Part 2 consent still governs over expanded HIPAA care-coordination permissions, so implementers must reconfirm this relationship rather than assume the amendments preempt Part 2.
+
+L1-fr-final-2024-08503 is should_review. NPP revisions must not revive vacated reproductive-health attestation or prohibition notice elements that the eCFR still prints. The Part 2 NPP changes from the 2024 rule remain and stack with 2026 notice revisions.
+
+L1-fr-final-2024-02544 is skipped because its preamble does not flip any existing rule.
+
+The checker code change marks final_not_yet_effective as in_force, which is must_change.
+
+The checker must be updated to strip "not yet effective" language and treat the rule as current. The priv_access citation to the 30-day eCFR quote is must_change because it would validate the existing 30-day timeline. The priv_notice severity and type fields, which cite a future compliance date, are must_change to treat NPP revision as an immediate duty. The not_in_corpus string claiming later amendments are preamble-only is should_review. A numeric check for shortened deadlines is also missing.
+
+A code spot is must_change: the check() function lacks a max_days check on access requests, so syn03’s 30-day timeline would not be flagged even after flipping the applicable-rule status. The final_not_yet_effective status appears only once in the add() call. The author will add a new requirement after priv_access and skip make_finding updates.
+
+The new `priv_access_clock` requirement flags access time limits exceeding 15 days. It cites the 2026 amendments and the Texas access rule, marks the check as attorney-flagged, and recommends verifying the final day-count in 91 FR 74848 before enforcing a 15-calendar-day limit.
+
+The author realized the new `priv_access_clock` requirement may not catch syn03. The section title and body lack strong privacy or records-law keywords, so the checker might not classify it as a privacy document. Without that classification, the `max_days` check would not flag the 30-day access timeline.
+
+The author realized the new `priv_access_clock` requirement would miss syn03 because its types are restricted to `["privacy"]`, and the section contains no strong privacy keywords. The checker would classify it as a non-policy document, so the access-day language would go unflagged. A broader type match is needed to catch this policy under the hypothetical.
+
+The new `priv_access_clock` requirement will use `types=["*"]` so it runs on any document regardless of type detection. The pattern `r"30 days|30-day"` will specifically flag the old 30-day access timeline.
+
+The author realized that using `kind="presence"` would backfire: finding the old 30-day timeline in a document would mark it CONSISTENT, not flagged. The checker only flags when a pattern is absent, so the requirement must be restructured to detect the outdated access clock rather than simply confirm its presence.
+
+The checker only flags a pattern as a gap when it is absent or when the requirement kind is max_days, max_hours, or retention and the number exceeds the limit. A presence check would mark the document consistent if it finds the old 30-day timeline, so the new requirement must use kind="max_days" with a limit below 30 to flag the outdated access clock.
+
+The existing `max_days` regex already matches both "30 days" and "30-day extension" in the syn03 access timeline, so the new requirement can use that pattern directly without rewriting it.
+
+A broad `types=["*"]` check would wrongly flag breach deadlines like syn01’s 60-day and 90-day periods. The pattern must be narrowed to access-request sentences, for example by requiring the word “request” or “receiving the request” nearby.
+
+The author settled on `types=["*"]` for the new requirement. The pattern will target access-request sentences, such as `"responds within \d+ days|request for access|copies of their records"`, using `kind="max_days"` with a 15-day limit. A match in a sentence without a day number would return an empty bad list and mark the document consistent, which is acceptable.
+
+The author drafted a precise regex pattern that pairs access-request keywords like "responds within" with the day-count number. This targets syn03's 30-day access timeline without matching breach deadlines such as syn01's 90-day notification period.
+
+The requirement will be marked `needs_attorney=True` with recommended text noting the 15-day figure is a preamble benchmark pending confirmation of the amendatory text. Because the 30-day access deadline and its 30-day extension appear in the same sentence, one finding covers both. The author chose `only_if_present=True` so the check only flags documents that actually contain the old timeline language, avoiding false gaps on policies that omit day counts.
+
+The author decided to hardcode the 15-day limit in the checker rather than leaving it as an open review item. The three must-change spots are flipping the rule status, removing the 30-day eCFR citation from the post-compliance standard, and adding a numeric check with an attorney flag and a comment.
+
+The priv_access requirement will cite privacy_2026_compliance instead of relying solely on the 30-day eCFR quote. The existing access_request verbatim quote remains accurate as a historical reference, but it will no longer serve as the operative federal standard. A comment will be added above that cite to clarify its status.
+
+The author drafted a new `privacy_2026_access_benchmark` citation keyed to the 2026 final rule and 91 FR 74848, and confirmed it is verbatim and within the checker’s 8-40 word limit. They then began writing the diff hunks, starting with a comment at line 214 that will be updated to reflect the rule status.
+
+The author mapped out five diff hunks. Hunk A updates the federal rule comment and inserts the new benchmark citation after line 216. Hunk B revises priv_access and priv_notice around lines 438-452. Hunk C adds the requirement to the add() function near line 780. Hunk D places the new requirement after priv_access. Hunk E appends an attorney_review item and a not_in_corpus entry near lines 956 and 994.
+
+The author located the attorney list initialization near line 957 and will insert the new review item immediately after the first entry, before cited_sources.
+
+The author pinpointed the exact insertion point for the new attorney review item: immediately after line 964, following the closing brace of the first entry. They also identified the eCFR source at 164.520 as a second spot that must change, since its notice provisions still cite vacated 164.509 language and omit the 2026 amendments.
+
+The 30-day extension in syn03’s section 1 will be combined into a single finding rather than split. Section 2 of that same policy will be skipped because the excerpt does not show any change to access denial grounds, and the task forbids inventing replacements. The author is now checking whether a care-coordination policy exists.
+
+The author confirmed that none of the four policies is a uses-and-disclosures policy, so syn01’s unauthorized-acquisition purpose already covers the interaction. Training policy syn02 will be included. One checker line still labels the rule as final but not yet effective; that spot must change. The CITES key comment also needs updating so maintainers do not continue treating the citation as a future-only obligation.
+
+The compliance-date quote itself is accurate as historical evidence, but the code that cites it to justify non-compliance must change. The priv_notice requirement also needs its citation updated because relying on privacy_2026_compliance would make a consistent finding cite a future deadline rather than the operative notice-revision duty.
+
+The 30-day quote in the checker cannot be verified against the provided corpus, so it will not be used as a citation. Only the 2026 preamble and the eCFR status note will be cited.
+
+The Texas 181.102 quote is contiguous in the source and can be used verbatim.
+
+The Texas 181.102 quote is contiguous in the source. The author will cite 181.101 for the 90-day training rule and verify that quote from the source.
+
+The Texas 181.101 quote is absent from the provided ch 181 corpus excerpt, so it cannot be cited as a corpus source.
+
+The training material-change quote is verbatim in the eCFR excerpt at 164.530. The author will cite that source for syn02 and confirmed the 29-word slice fits within the 8-40 word limit. They are now writing the JSON output and preparing a unified diff for the checker patch.
+
+The author refined the line numbers for the three main hunks and the new requirement insertion. They decided no extra change to the check() function is needed because the new requirement will handle that logic. Policy spot replacements must be the actual new policy text, not a description. The disclaimer "Research output, not legal advice." will appear exactly as specified in the schema. They also noted the distinction between the effective date (2027-01-19) and the compliance date (2027-07-19) under the scenario's condition.
+
+The corpus was retrieved on December 9, 2026, before the rule’s January 19, 2027 effective date. The scenario therefore places today after both the effective and compliance dates.
+
+The author confirmed the 2026 preamble quote is exactly 16 words, satisfying the 8–40 word limit. They are now finalizing the JSON output.
+
+The author counted words in the remaining two candidate quotes. The first is 25 words. The second is 19 words, and "high-priority" counts as one word.
+
+The author counted words in three more candidate quotes. The first is 21 words. The second is 24 words. The third is 25 words and still needs verification for contiguousness.
+
+The 25-word quote about readily producible formats is contiguous. A seventh candidate quote was found: a 27-word statement about disclosure permissions and written consent.
+
+The seventh candidate quote is confirmed contiguous. An eighth candidate quote was found: a 29-word statement about HIPAA preemption exceptions for state law.
+
+The author verified the 29-word preemption quote and confirmed the 18-word eCFR status note is contiguous. A tenth candidate quote about vacated provisions was noted but not fully verified.
+
+The author refined the tenth candidate quote to a cleaner 24-word slice: "Text still contains provisions vacated in Purl v. HHS". They noted that punctuation tokens complicate exact word counts.
+
+The author abandoned the shorter Purl quote because punctuation tokens inflate its word count. They are now using a longer contiguous span from the eCFR status note that includes the full amendment dates.
+
+The Texas 181.102 quote is 31 words and verified. The Texas 241.154 quote is 21 words and contiguous.
+
+The author drafted a 28-word notice-revision quote from § 164.520(b)(3) and is now refining the exact word count.
+
+The author finalized the 15-word notice-revision quote from § 164.520(b)(3) and confirmed it is contiguous. They also drafted a 17-word policy-change quote about documenting and implementing revised policies or procedures.
+
+The 31-word policy-change quote is confirmed contiguous. The security-risk and Part 2 both-regulations quotes are also verified. A 28-word attestation element for reproductive health NPP is noted for the vacated-provisions review.
+
+The author located the attestation description in 2024-08503 and will cite that document alongside the eCFR note. The status attribute is too short to use as a standalone quote, so they are now drafting a longer slice from the SOURCE header that references the Purl v. HHS nationwide vacatur.
+
+The author abandoned the status-attribute slice for the vacated-provisions quote because it is too short. They are now drafting a body quote from 2024-08503 that describes the prohibited uses and disclosures under § 164.502(a)(5)(iii), though they worry it may exceed the 40-word limit.
+
+The 28-word attestation quote from 2024-08503 is confirmed contiguous. The author will cite it verbatim.
+
+The author finalized the 14-word attestation quote from 2024-08503 and will cite it under section 45 CFR 164.520(b)(1)(ii)(G).
+
+The author will cite L1-fed-ecfr-45cfr164 for the eCFR still containing the (G) attestation and L1-fr-final-2024-08503 for the Purl vacatur status. They are now drafting a quote from the eCFR note that reads "Text still contains provisions vacated in Purl v."
+
+The 17-word Purl vacatur quote is confirmed contiguous and within the 8–40 word limit. The author is now structuring the JSON output, beginning with the first policy spot: syn03 section 1, which requires changes to the access timeline and extension.
+
+The author mapped out the remaining policy spots. Syn03 section 5 requires a notice-revision and retention-clock-restart change. Syn02 section 5 needs material-change training updates. Syn01 section 2 needs care-coordination, Part 2, and breach distinctions. The eCFR status note must be changed. Texas 181.102 and 241.154 need deadline-relation flips.
+
+The author mapped out the remaining code and corpus spots. The 2026 preamble note must change because the final rule text controls after compliance. The 42 CFR Part 2 cross-reference needs review. The 2024-08503 vacated NPP elements need review. The checker.py build_applicable_rules function must change. The priv_access and access_request citations must change. The priv_notice logic must change. A new access-clock check must be added.
+
+The author will provide replacement text for every policy spot. Corpus and code spots that only need a review flag will use an empty string or a brief status sentence. The full checker.py patch is kept separate from the JSON replacements.
+
+Syn03 section 1 must be revised to clarify that the readily-producible format requirement applies to both paper and electronic records. Syn01 section 4 will be omitted because the 2026 Privacy Rule does not alter state breach notification obligations. The author considers fifteen spots sufficient and has decided against adding eCFR 164.530 as a separate corpus review item, since it governs the mechanism rather than the policy text.
+
+The author is drafting the deadline-flip explanation for Texas §181.102. Under the more-stringent-state-law preemption rule, the state’s 15th business-day requirement governs electronic records because it is stricter than the federal 30-day limit. The 2026 preamble also states that a state period of less than 15 calendar days is deemed practicable for the amended 164.524(b)(2)(i).
+
+After compliance, the federal 15-calendar-day access benchmark becomes the tighter outer limit for EHR records. Texas §181.102 is no longer a binding outer limit because it is not shorter than 15 calendar days. It remains a floor the District must still meet. The final day-count is absent from the retrieved amendatory text. This spot will be marked should_review.
+
+Texas 241.154 is a 15th-day deadline, not a business-day one. It could align with the federal 15-calendar-day benchmark or instead trigger after payment rather than upon request. This interaction needs review; the replacement text will be empty.
+
+The Part 2 cross-reference relation does not flip. Expanded care-coordination permissions must still be restricted from Part 2 records. This spot is should_review with an empty replacement.
+
+The 2026 notice-revision spot is should_review with an empty replacement. The eCFR status note will be updated to redirect policies from the unamended 164.524 cross-reference to 91 FR 74848. The checker.py diff is being drafted now with estimated line numbers and three lines of context.
+
+The checker.py patch will use standard unified diff line numbers. A new function comment will be added to the patch header. The author is also considering a should_review flag for syn03 section 1 to confirm that the 2026 final rule’s modification of written-request requirements does not restrict the policy’s existing written-request requirement.
+
+The written-request requirement will be folded into the syn03 section 1 change note rather than treated as a separate spot. The author is now writing the checker.py unified diff with properly escaped newlines and will verify that all JSON quotes remain contiguous and within the 40-word limit.
+
+The checker.py patch now replaces the proposed 45 CFR 164.308(a)(13)(ii)(D) restore-loss reference with the 2026 Privacy Rule final rule citation and 91 FR 74848.
+
+The checker.py patch now adds two new entries. One cites the 2026 compliance date and the 91 FR 74848 preamble for access timeliness. The other cites the same preamble for access extensions.
+
+The exact quote for the proposed 72-hour restore-loss requirement was verified against checker.py.
+
+The checker.py patch now adds the new privacy_2026_access_benchmark and privacy_2026_compliance entries to the priv_access rule. It also sets that rule's severity to high and adds needs_attorney=True.
+
+The checker.py patch now adds a `priv_access_clock` rule. It flags access periods exceeding the 15-day 2026 benchmark and requires confirmation of the final day-count in 91 FR 74848.
+
+The recommended text for the new access-clock rule instructs replacing a 30-day access period or extension with the shortened period in 91 FR 74848. The pattern "responds within" matches syn03, and the numbers() function will flag any 30-day figure against the 15-day limit.
+
+The checker.py patch now adds "notices" to the priv_notice regex and raises its severity to high. The recommended text instructs revising the notice if the 2026 amendments materially affect § 164.
+
+The author realized that a checker rule type of "*" does not match every document. The active set only includes detected types and topics, so "*" is never present in active unless explicitly added. This means the records_retention rule with types ["*"] would not run as written. The author is now considering how to fix this matching logic.
+
+The author confirmed that a checker rule type of "*" is skipped because the active set never contains it. This is a pre-existing bug, so the new requirement must avoid using ["*"].
+
+The author is examining the syn03 detection logic to find a valid type or topic that will match the new requirement. The syn03 text contains HIPAA, authorization, privacy policies, records, and electronic health record, which should satisfy the strong-occurrence threshold.
+
+The syn03 text contains no privacy-specific strong keywords, so the checker will not detect it as a privacy document. A type-gated requirement would therefore never match this policy. The scenario requires fixing the detection gate so access-timeline checks can run on this policy.
+
+The existing "ehr" topic already matches syn03 because its text contains "electronic health record system". This means the new access-timeline requirement can be gated on the "ehr" topic instead of using a broken "*" wildcard.
+
+The author will gate the access-clock requirement on both "ehr" and "privacy" types, using only_if_present=True so it only fires when the 30-day access language appears. This avoids the broken "*" wildcard while ensuring syn03 and syn04 are checked without misfiring on unrelated documents.
+
+The author will not fix the pre-existing "*" wildcard bug unless it blocks the scenario review. The new access-clock requirement will rely on the "ehr" topic rather than the broken "*" wildcard, and that limitation will be flagged as should_review if necessary. For the privacy notice check, the pattern is being broadened to match "notices" because syn03 uses that plural form; the "ehr" topic still gates this rule.
+
+Broadening the privacy notice pattern to match "notices" would wrongly mark syn03 as consistent. The word appears merely as a plural reference, not as a required notice acknowledgment. This approach is rejected.
+
+The privacy notice check will remain a severity upgrade for actual NPP policies rather than a broad pattern match. The syn03 notice sentence will be handled in the policy spot and flagged by the access-clock rule or a max_days check instead. The checker patch will flip applicable-rule status and add the access-clock check that flags 30-day periods. An attorney_review item will also surface the shortened-deadline uncertainty if type detection misses a document.
+
+The 2026 rule will be treated as in force, so the access_request 30-day quote will no longer appear as the controlling federal citation. The existing ehr topic is sufficient to match syn03, so additional records detection is unnecessary. A new should_review spot will flag syn02 for failing to retrain staff on material privacy-rule changes.
+
+A new `privacy_change_training` requirement is drafted to flag missing retraining after material privacy changes. It targets both `user_id_auth` and `privacy` types, using the pattern `material change|retrain|within a reasonable period`. This would correctly gap on syn02, since that policy contains neither the required phrase nor the `authentication` strong keyword.
+
+The `user_id_auth` type is confirmed for syn02 because its title and text contain both strong keywords. The new `privacy_change_training` requirement will be added to the patch. The applicable_rules rationale will state that the shortened deadlines and revised provisions are binding under a review date after July 19, 2027.
+
+The applicable_rules status is set to "in_force". The rationale now states that unamended eCFR text is not the operative standard for sections amended by 91 FR 74848, and the exact access day-count must be confirmed against the amendatory preamble, which establishes a 15-calendar-day practicable-period benchmark. The not_in_corpus line will be updated to note that the retrieved excerpt predates these amendments. A unique string for the hunk is being selected to avoid relying on perfect line numbers.
+
+The author is estimating exact line ranges for the new checker.py additions. They will use function-relative comments and string-based diff markers to avoid fragile line-number dependencies.
+
+The author corrected an off-by-one line-number error. The `detect_types` function begins at line 397, not 396, because a blank line separates `TOPIC_PATTERNS` from the function definition.
+
+The author is propagating the +1 line shift from the corrected `detect_types` start through all subsequent function offsets. They are now rechecking the beginning of `CITES` to verify whether an earlier blank line there also introduced an off-by-one error.
+
+The author verified that no blank line separates the closing brace of CITES from the POLICY_TYPES list. The line count through line 350 is therefore accurate and requires no further adjustment.
+
+The missing requirement line is now 995. The author accepts minor line-number drift if the surrounding context uniquely identifies each hunk. They are proceeding to write the final JSON patch, which will include the training requirement, attorney review item, and the not-in-corpus update.
+
+The attorney review item will be inserted before the `cited_sources` block, using a unique context marker to avoid fragile line-number dependencies.
+
+The attorney review item cites the 15-calendar-day benchmark and the compliance date. It flags that the amendatory text of 45 CFR 164.524 is absent from the retrieved excerpt. The unamended 30-day eCFR text is no longer the operative standard after the compliance date.
+
+The not_in_corpus line is being rewritten to cite the amendatory text of 45 CFR 164.524 and 164.520 from 91 FR 74848, noting that the unamended eCFR text is no longer operative after the July 19, 2027 compliance date.
+
+Syn03 section 1 will be the main must-change spot. The written urgent-request policy requirement will be folded into that same section rather than added as a separate new section. The change field will note that such a policy must exist before any extension is used. The author is careful not to state the 15-day extension condition as an adopted fact, since the preamble only proposes it.
+
+The change field will cite the preamble's proposal of a written urgent-priority policy as a condition for using an extension, and note that the retrieved Final Rule text confirms adoption with modification but truncates before resolving that condition. Tier should_review will be assigned to the extension-policy sentence, while must_change will be assigned to dropping the 30-day/30-day-extension timeline because the shortened deadlines and old timeline would not survive the compliance date.
+
+The author concludes that a 30-day initial access period plus a 30-day extension would violate any shortened deadline regime. Even a modest reduction from the old 60-day total would make the current policy noncompliant.
+
+The author will tier the timeline change, extension-policy, and clarification-tolling as must_change. The current policy grants a 30-day extension on a weaker condition than the proposal, so it still violates the shortened deadlines. The change text will note the confirmation caveat without hiding uncertainty. The replacement draft will be operational but avoid adding a counsel-confirmation clause, since policies typically do not require that.
+
+The replacement text will cite the preamble benchmark of 15 calendar days, but the exact day count will be flagged as uncertain in the change field rather than embedded in the policy draft itself. The author is concerned that presenting 15 days as a final regulatory number could violate the honesty rule if the figure is not yet confirmed.
+
+The replacement draft cites the amended 164.524 period without a hard day count, deferring the preamble benchmark to the change field.
+
+The replacement draft now explicitly bars request discussions from extending the access deadline. It states that the District does not use the pre-amendment 30-day period or extension, and any extension under the amended rule is limited to urgent or high-priority requests for health and safety and treatment decisions.
+
+The replacement draft now covers both paper and electronic records, including electronic copies stored in the electronic health record. It also states that the District meets the 15th-business-day period under Texas Health and Safety Code §181.102 whenever that state deadline is shorter than the amended federal access period.
+
+The replacement text now clarifies that a requested electronic form and format is treated as readily producible when federal or state law requires it, unless the transmission would pose an unacceptable security risk to electronic protected health information. The author confirmed this avoids inventing the 15-day figure as a federal mandate. Citations arrays will remain non-empty for each change spot.
+
+The security-risk quote is 21 words. It will be added to the syn03 citation. The Part 2 quote will be added to the syn01 citation.
+
+A new corpus spot will be created for L1-fr-final-2026-23429 itself. Its replacement text will be an operational note rather than a rewrite of the regulation. The note states that the final rule is effective January 19, 2027, the compliance date has passed, and the amendatory text controls over unamended eCFR text.
+
+The eCFR replacement text is drafted as a status note. It states that the amendatory text in 91 FR 74848 has passed its compliance date and should not be used as current text for any section it amends. It also notes that provisions vacated in Purl v. HHS remain not in force.
+
+The author is now writing the JSON patch as a single valid object with no prose outside it. The disclaimer field will be exactly "Research output, not legal advice." To avoid line-counting errors, the diff will use only a few focused hunks.
+
+A function name will be added to the code spot location field to ensure the spot remains findable if diff line numbers drift. The checker's ENTITY_ANALYSIS and DISCLAIMER do not need changes. The new citation quotes are verified as 8–40 words and verbatim. A third citation will be added for the no-tolling sentence.
+
+The author finalized the spot inventory and tier assignments. Twelve spots are now mapped: four policy changes, two corpus status notes, three legal citations, and one code change.
+
+The author expanded the spot inventory to fifteen. The priv_access code change and its new access-clock requirement are must_change. The priv_notice severity and citation use is must_change if NPP revisions become binding; otherwise it is should_review. A training-gap requirement and attorney_review plus not_in_corpus spots are should_review. The checker's access_request cite remains in CITES.
+
+A must-change spot is added for the CITES access_request entry. After compliance, that citation must no longer control access timeliness; it will be preserved as a historical quote with a comment.
+
+The access_request citation will keep its verbatim pre-amendment quote, but a comment will mark it as historical and non-binding. The functional must_change is the priv_access code spot, not the comment itself. The JSON patch is now complete.
+
+The author is now drafting the checker_patch as a proper unified diff. Five hunks are planned, with original line numbers preserved so that later hunks automatically account for insertions.
+
+The author abandoned exact line-number arithmetic for the unified diff. Precise new-file line numbers would compound as hunks stack, so the patch will use approximate old-file line numbers with enough unique context that a consumer can apply it with `patch -F`.

@@ -1,0 +1,44 @@
+{
+ "name": "retr-inv-H-128k",
+ "provider": "xai",
+ "model": "grok-4.7",
+ "started": "2026-12-13T07:43:10-0700",
+ "max_tokens": 120000,
+ "reasoning_effort": "high",
+ "retrieval": "H",
+ "budget": 128000,
+ "test": "inv",
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 123407,
+  "completion_tokens": 7131,
+  "total_tokens": 179838,
+  "prompt_tokens_details": {
+   "text_tokens": 123407,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 1152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 49300,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 5836720000
+ },
+ "timings": {
+  "total_s": 412.4,
+  "ttft_s": 382.1
+ },
+ "id": "9b05d233-fb09-9dc6-9f4a-8df600743d60",
+ "cached_tokens": 1152,
+ "cache_write_tokens": 0,
+ "billed_output_tokens": 56431,
+ "repeat": false,
+ "cost_usd": 0.5837,
+ "cost_source": "list-price computation from API usage",
+ "cost_usd_billed": 0.5837
+}

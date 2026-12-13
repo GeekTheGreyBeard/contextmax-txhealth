@@ -1,0 +1,745 @@
+I am inventorying every fixed time limit in the corpus for three families.
+
+The three families are patient record access, breach notification, and retention of patient records. I will list federal-Texas law disagreements for each duty. The output is a JSON object with clocks, disagreements, and a disclaimer.
+
+I am systematically cataloging each source. For Family A, I have identified the 2026 HIPAA Privacy Rule final as a final-not-yet-effective document with an effective date of 2027-01-19 and a compliance date of 2027-07-19.
+
+The 2026 HIPAA Privacy Rule final is classified as final_not_yet_effective. Its access clocks are 15 calendar days after request receipt, extendable by 30 days, and may be shortened where state law requires less than 15 days.
+
+The preamble explicitly requires access within 15 calendar days and clarifies the 30-day extension as calendar days. I will inventory every fixed time limit without duplicating clocks found in both the preamble and regulatory text.
+
+I will cite each distinct fixed time limit from the operative source text. Identical clocks appearing in both preamble and regulatory text will be consolidated into a single citation.
+
+The current in-force eCFR 45 CFR 164.524 still mandates 30 days plus a 30-day extension for access requests. The 2026 final rule amends this to 15 calendar days plus a 30-day extension, but it is not yet effective. These are separate clocks because they govern different time periods and apply different laws. The 2013 Omnibus law explains that the prior 60-day off-site provision was removed.
+
+The 2013 Omnibus rule is classified as FINAL and codified, effective 2013. It explicitly removes the superseded 60-day off-site access provision from § 164.524(b)(2)(ii). The current in-force eCFR text governs the present 30-day extension, so I will cite that source rather than duplicating the same clock from both the preamble and the codified rule.
+
+The 60-day off-site access clock is withdrawn. I will inventory it with status "withdrawn" because the 2013 Omnibus rule explicitly eliminated that provision.
+
+Texas HSC 181.102 establishes a 15th business day deadline for electronic health records access. The status is in force.
+
+Texas HSC 241.154 sets a 15th day deadline for hospital records, not a business day. Texas Occ Code 159.006 requires physicians to provide records within 15th business days.
+
+Texas HSC 611.008 sets a 15th day deadline for mental health records. Texas HSC 161.203 establishes a 30th day deadline for assistance and benefits records.
+
+Texas HSC 161.203 governs records requested under Section 161.202 for assistance and benefits applications. The requestor may not be the patient themselves.
+
+I am weighing whether Texas HSC 161.203 falls within the patient access duty. The section covers requests from state or federal agencies, not solely individual patients. It may be borderline.
+
+Texas HSC 161.203 is included in the patient access inventory as a records-access clock for medical and mental health records.
+
+Texas HSC 183.006 and 42 CFR 482.13 were excluded because they use non-fixed language such as "immediately" and "within a reasonable time frame" rather than a specific number of hours, days, or months.
+
+42 CFR 485 was excluded because it uses "within a reasonable time frame."
+
+45 CFR 164.526 governs amendment requests. It requires action within 60 days after receipt, with a 30-day extension permitted.
+
+45 CFR 164.528 governs accounting requests. It also requires action within 60 days after receipt, with a 30-day extension permitted. The six-year lookback period is part of answering the request.
+
+The 12-month fee limit for accounting requests is a charge restriction, not a response clock. It will be excluded from the inventory.
+
+The 12-month free-accounting period will be included as a condition of the response rather than a separate deadline.
+
+42 CFR Part 2 establishes a 30-day response window for intermediaries and limits disclosure lookback to three years.
+
+42 CFR Part 2 is in force. The 2024 final rule became effective April 16, 2024, and the compliance date of February 16, 2026, has passed.
+
+42 CFR Part 2 § 2.25 is tolled until the HIPAA Accounting of Disclosures provision at 45 CFR 164.528 is revised.
+
+42 CFR Part 2 § 2.25 is published in the eCFR and carries an "In force" status, but the 2024 final rule preamble explicitly tolls its effective and compliance dates. This creates a tension between the codified text and the preamble's intent, so the inventory should note this discrepancy.
+
+I will cite the eCFR text for Part 2 § 2.24 and mark it in force. I will also cite the 2024 final rule preamble to note that § 2.25 is final but its compliance date is tolled.
+
+I will cite the eCFR text for § 2.24 and mark it in force. For § 2.25, I will cite the 2024 final rule preamble to note its tolled compliance date, and classify it as final_not_yet_effective because its effective date is tolled.
+
+The schema lacks a note field on clocks, so I must choose a single status for each entry. I will cite the 2024 final rule preamble for § 2.25 and mark it final_not_yet_effective because its compliance date is tolled. The eCFR text will be included as a separate citation.
+
+Texas Occ Code 159.0062 establishes a three-day waiting period before sensitive test results may be disclosed to a patient or patient representative by electronic means. The source is in force and was amended effective September 1, 2025.
+
+Texas HSC 241.152(c) governs the validity of disclosure authorizations, not patient access to records, so it is excluded from the inventory.
+
+The preamble footnote cites Texas Admin. Code 163.3, but the corpus contains 22 TAC 163.1 and 163.2. The preamble is HHS guidance rather than the operative Texas text, so I will use the actual Texas sources for those clocks.
+
+The 2026 rule states that discussions do not extend the response time limit, but this is not a separate clock. The proposed 15-day extension was rejected; only the final 30-day extension remains, so the rejected proposal will not be listed.
+
+HIPAA documentation retention is classified as family C, not family A. Part 2 patient access § 2.23 contains no fixed time limit, so it will be excluded from the inventory. The inventory now proceeds to family B breach notification clocks.
+
+45 CFR 164.404(b) requires notifying individuals without unreasonable delay and in no case later than 60 calendar days after discovery. It is in force.
+
+45 CFR 164.404(d)(2)(ii) sets duration requirements for substitute notice, including conspicuous posting for 90 days and an active toll-free number for at least 90 days. These are part of the breach notification method and will be included.
+
+45 CFR 164.406(b) governs media notification and requires a 60-day period. The 500-resident threshold is a count requirement, not a time limit.
+
+45 CFR 164.408(b) requires Secretary notification for 500 or more individuals contemporaneously with the individual notice. The codified text does not explicitly state a 60-day deadline, but the preamble and 164.404 supply that limit.
+
+The 2013 Federal Register interpretation clarifies that Secretary notification for breaches affecting 500 or more individuals must be sent contemporaneously with the individual notice, within 60 calendar days after discovery. This quote will be included to satisfy the requirement that each time limit appear in a direct quotation.
+
+45 CFR 164.408(c) requires reporting breaches affecting fewer than 500 individuals within 60 days after the end of each calendar year.
+
+45 CFR 164.410(b) requires business associates to notify covered entities within 60 calendar days.
+
+45 CFR 164.412(b) limits oral law enforcement delays to 30 days.
+
+45 CFR 164.528(a)(2)(ii) governs accounting suspensions for law enforcement, but this is a family A clock and will be excluded from the breach notification inventory.
+
+16 CFR 318.4 governs FTC health breach notification. It requires notifying individuals, media, and third-party service providers within 60 calendar days. For breaches affecting 500 or more persons, notice to the FTC must be sent contemporaneously with those notices. Breaches affecting fewer than 500 persons must be reported annually no later than 60 calendar days after the end of each calendar year. The law enforcement delay reference cites 164.528(a)(2) without its own number. This rule is in force.
+
+Texas BCC 521.053 sets a 60-day deadline for notifying affected persons after determining that a breach occurred.
+
+Texas BCC 521.053 applies to breaches of sensitive personal information including health data, so it belongs in family B. The phrase "immediately" is not a fixed time limit, and the law enforcement delay provision lacks a specific number.
+
+Texas BCC 521.053 and HIPAA's 60-day limit both set a 60-day deadline, but they use different triggers: discovery versus determination of the breach. Because the numeric values match, they may not qualify as separate clocks under the task's criteria for differing deadlines.
+
+The same 60-day period for Texas and HIPAA breach notification will not be listed as a disagreement, since the numeric values match. Texas substitute notice thresholds are cost or population limits rather than time limits. Part 2 § 2.16(b) incorporates 45 CFR part 164 subpart D.
+
+Part 2 § 2.16(b) does not establish an independent time limit; it merely incorporates HIPAA breach timelines, so no separate clock is needed. Loc Gov Code 205.010 defines a security breach but contains no time limit, so it will be excluded.
+
+The 2013 preamble will be cited only for clock details absent from the eCFR text. The six-year retention requirement for breach logs under § 164.530(j) is family C documentation retention.
+
+164.316(b)(2)(i) requires six-year retention of Security Rule documentation. 164.105(c)(2) requires six-year retention of affiliated covered entity designation documentation. Both are family C.
+
+Family C is being narrowed to patient records and HIPAA or Part 2 documentation retention only. The TSLAC schedules for grants, animal control, and other non-health topics are excluded. The first identified clock is 22 TAC 163.2, which requires physician records to be retained for seven years from the last treatment date, or until the patient reaches age twenty-one, whichever is longer.
+
+TSLAC Local Schedule HR4775-04a requires local health authority patient records to be retained for seven years past last service or until the patient reaches age twenty-one, citing 22 TAC 165.1(b). The schedule also sets retention periods for syphilis positive records at seven years past death or eighteen years from last service, and for HIV/AIDS records at seven years past death or eighteen years from last service. Disease intervention records are retained for three years past last service or until age twenty-one. HIV screening records carry various periods: one year, ninety days, seven years after death or eighteen years, seven years, or three years after age twenty-one or seven years. Infant screening records are retained until age twenty-one.
+
+Rural health clinic Medicare records are retained for seven years from the last entry under 42 CFR 491.10(c). Hospital patient records are kept for ten years past last service or until age twenty-one under HSC 241.103. Blood bank records are retained for ten years or six months after expiration. EKG and pathology records are kept for ten years. EEG records are retained for five years normally and ten years abnormally. Radiological records are kept for five years. Test results not part of the patient record are kept for three months. Inpatient controlled substance records in medical records are retained for ten years or until age twenty-one.
+
+Social services records are retained for five years from last service or five years past age eighteen for minors. Laboratory records are kept for two years. Forensic sexual assault exam records under HSC 241.1031 are maintained until the twentieth anniversary of creation. Hospital medical records must be retained for at least five years under 42 CFR 482.24(b)(1). CAH records require at least six years under 42 CFR 485.638(c). REH records must be kept for at least five years from the last entry under 42 CFR 485.540(c). Clinic records are retained for five years after discharge, or three years after age of majority for minors, whichever is longer.
+
+The citation for five-year clinical record retention in 42 CFR 485 is being verified. The excerpt lacks a clear section header, so the exact paragraph number must be confirmed.
+
+The five-year clinical record retention standard appears before § 485.62. It likely governs comprehensive outpatient rehabilitation facilities, possibly under 42 CFR 485.56 or 485.60.
+
+The five-year clinical record retention standard is located in the section immediately preceding § 485.62.
+
+The five-year clinical record retention standard is § 485.60, but the excerpt does not print that section number. Because the instruction requires using only the text as printed, I cannot cite § 485.62 or infer the number from context. I will use the nearest identifiable heading or note that the exact section is absent from the corpus.
+
+HSC 281.073 is skipped because it sets no fixed retention period.
+
+Part 2 § 2.19 establishes a one-year clock for sanitizing electronic media after program discontinuation or acquisition. This fixed time limit for Part 2 documentation handling is included as family C.
+
+Part 2 § 2.19 requires sanitizing electronic media within one year of program discontinuation or acquisition. Part 2 § 2.16(b) mandates retention in compliance with applicable laws but does not specify a fixed time limit, so it is excluded. HIPAA does not establish a medical record retention period; the 2024 preamble notes that the regulations govern safeguarding rather than retention duration.
+
+The HIPAA preamble notes that the regulations address retention of compliance documentation. The six-year retention periods for breach logs, Security Rule documentation, and affiliated entity designation are being verified against their specific section numbers.
+
+HSC 181.101 requires covered entities to retain signed HIPAA privacy training statements for six years from the date of signing. This Texas law governs privacy training documentation and is treated as family C.
+
+The inventory will focus on principal patient-record retention periods, especially those creating federal versus Texas disagreements. A key discrepancy is hospital medical records: federal Medicare conditions require at least five years under 42 CFR 482.24.
+
+Texas HSC 241.103 and TSLAC HR4800-04 set a ten-year retention period for local public hospital records, or until the patient reaches age twenty-one, whichever is later. This creates a clear federal versus Texas disagreement with the federal standard of at least six years under 42 CFR 485.638.
+
+The ten-year hospital retention period is not printed in the Health and Safety Code excerpt itself. The TSLAC schedule cites 241.103 as the source of that provision. The actual statutory text with the ten-year requirement is absent from the retrieved corpus.
+
+Texas physician records require seven years or until age twenty-one under 22 TAC 163.2. This matches the rural health clinic standard cited in TSLAC, so it does not create a federal versus Texas disagreement. The possible conflict between federal five-year and Texas ten-year retention for rehabilitation facilities remains unresolved.
+
+The federal Medicare hospital standard is five years under 42 CFR 482.24. TSLAC adopts the same five-year period for radiological service copies that are not part of the patient record, while Texas retains those records for ten years. This is not a disagreement because TSLAC applies the federal period to copies that do not become part of the patient record.
+
+Pathology records are retained for ten years under 42 CFR 493.1105(6)(ii), matching Texas. The federal rule at § 485.721 defers to state law when one exists, so the five-year clinic standard may be superseded by Texas physician or hospital requirements.
+
+The federal five-year hospital standard is a minimum floor, not a strict deadline. Texas ten-year retention satisfies that floor and does not create a conflict. Longer state periods are fully compatible with federal requirements.
+
+The inventory will flag numeric differences as federal versus Texas disagreements even when one standard is a minimum floor and the other is longer. Access deadlines are treated as stricter conflicts because the 2026 rule deems the shorter state period practicable.
+
+The 2026 final rule will reduce federal access deadlines to fifteen calendar days. Texas physician and electronic records currently require fifteen business days, which equals roughly twenty-one calendar days. This means the shortened federal deadline will be stricter than Texas law for those categories.
+
+Texas HSC 161.203 sets a thirty-day access deadline, matching the current federal standard. The proposed amendment deadline of sixty days plus a thirty-day extension has no Texas equivalent in the corpus. Part 2 accounting lookback is three years; no Texas accounting clock was found.
+
+Breach notice deadlines are identical at sixty days. HIPAA requires sixty calendar days from discovery, while Texas HSC 521.053 sets the same day as the sixty-first day after determination. The triggers differ slightly, but the numeric clocks match. The federal FTC rule also imposes a sixty-day deadline for non-HIPAA entities. HIPAA limits oral law enforcement statements to thirty days.
+
+Texas law does not impose a fixed delay period for law enforcement requests. It only requires waiting until the agency determines that notification will not compromise the investigation. Because Texas sets no numeric clock, this is not treated as a federal versus Texas disagreement.
+
+Texas HSC 521.053 permits extending breach notification beyond sixty days for investigation or data restoration. HIPAA requires notifying affected individuals within sixty calendar days of discovery, with no extension allowed for investigation. This creates a stricter federal deadline than Texas.
+
+Texas tolls the sixty-day breach deadline for scope determination and data restoration, while HIPAA treats that same period as a fixed outer limit. Because both laws set the same sixty-day value, this difference is not treated as a separate clock disagreement.
+
+The breach notice exception is treated as a separate clock disagreement because Texas may exceed sixty days while HIPAA cannot.
+
+Five access deadlines are now listed as federal versus Texas disagreements. The federal standard is thirty days, but Texas requires fifteen days for hospital records and the fifteenth day for mental health records. For physician and electronic health record access, Texas requires fifteen business days.
+
+Texas HSC 241.154 and 611.008 require the fifteenth calendar day for access, while 181.102 and 159.006 require the fifteenth business day. The proposed 2026 federal rule would shorten access deadlines to fifteen calendar days plus a thirty-day extension. If Texas "day" means calendar day, its hospital deadline matches that federal period, so it may not create a stricter conflict.
+
+Texas hospital and mental health access deadlines carry no extension provision. The federal standard allows one thirty-day extension, so the total deadline becomes forty-five days under the proposed rule. This creates a significant disagreement for those categories.
+
+Texas HSC 183.006 requires immediate parent access to a minor’s electronic health record. The 2026 federal rule does not impose an immediate disclosure clock, so this is not treated as a numbered clock disagreement.
+
+No federal clock requires disclosure within three days. The 2013 preamble mentions a meaningful use target of three days for half the patients, but this is only a comment, not a rule. HTI-1 also contains no patient access day count in the excerpt.
+
+Texas imposes a three-day delay on electronic disclosure of sensitive test results. Federal access rules require disclosure within fifteen or thirty days and as soon as practicable, with no mandatory wait period. This creates a conflict because Texas mandates a delay while federal law does not.
+
+The federal CAH standard requires six years from the last entry, but defers to a longer state period when one exists. Texas retains these records for ten years or until age twenty-one, so the two clocks differ by default even though they can be reconciled. The federal rehabilitation standard follows the same pattern with five years and a deference clause. Texas physician records are retained for seven years or until age twenty-one.
+
+The federal rural health clinic standard requires seven years from the last entry. Texas physician records add an age-21 extension, so the two clocks differ for minors.
+
+Texas forensic sexual assault records are retained for twenty years. No federal counterpart exists in the corpus, so this is not treated as a clock disagreement.
+
+HIPAA documentation retention is six years. Texas training statements are kept until the sixth anniversary, which is also six years. These two periods match and are not flagged as a conflict.
+
+Part 2 documentation retention has no specific numeric period in the excerpts. It only requires policies and one-year media sanitization.
+
+The inventory will include every fixed patient-record retention clock in the Local Schedule HR. HR4775-01 requires seven years from the last encounter or until age twenty-one for communicable disease surveillance forms. HR4775-02 sets dental records at five years, though a recommendation suggests ten.
+
+The dental record retention period is five years, not ten. The ten-year recommendation is guidance, not a mandatory legal limit.
+
+HR4775-03a requires immunization records for adults to be retained for ten years following the end of the calendar year in which consent was signed.
+
+HR4775-03b requires immunization records for minors to be retained until age twenty-one or ten years following the end of the calendar year in which consent was signed, whichever later.
+
+HR4775-04a through 04e and 04h require seven years past last service or until age twenty-one, whichever later.
+
+HR4775-04d maternal records require seven years past last service, or until the mother’s or infant’s twenty-first birthday, whichever later.
+
+HR4775-04f syphilis records require seven years past death if known, or eighteen years from last service if not known; negative results require seven years or until age twenty-one.
+
+HR4775-04g HIV/AIDS records require seven years past death or eighteen years from last service.
+
+HR4775-04i leprosy records are retained permanently.
+
+HR4775-04j requires three years past last service or until age twenty-one.
+
+HR4775-05a screening records are retained for seven years or until age twenty-one.
+
+HR4775-05b anonymous HIV positive results are kept one year past the test date or last service. Anonymous negative results are kept ninety days from the test date or results given, whichever comes first. Confidential seropositive records are retained seven years after death or eighteen years after seropositive results. Confidential seronegative records are kept seven years or until age twenty-one. Prevention counseling records for adults are kept seven years after last service or death. For children, they are kept three years after the twenty-first birthday or seven years, whichever later.
+
+HR4775-05c requires infant screening records until the patient’s twenty-first birthday. HR4775-06 requires STD and HIV intervention records until the later of last service or age twenty-one. HR4775-45 sets rural health clinic Medicare records at seven years from last entry.
+
+Hospital Part 3 retention periods are now being catalogued. Tumor registry records are kept for fifty years or until the patient’s death, whichever is sooner. Patient records are retained for ten years or until age twenty-one. Blood bank records are kept ten years after processing or six months after the latest expiration, whichever later; permanent records are excluded. EKG and pathology records are retained for ten years. EEG records are kept five years for normal results and ten years for abnormal results. Radiological records are retained for five years. Test results not included in patient records are kept for three months. Therapy records are retained for five years, including consent forms.
+
+Laboratory, therapy, and x-ray records that do not become part of the patient record are still patient clinical records. They will be included in the inventory.
+
+HR4800-44c requires inpatient medical orders in the medical record to be retained for ten years or until age twenty-one.
+
+HR4800-47 sets a ten-year retention period for infection control records. It is unclear whether these qualify as patient records.
+
+Infection control records are treated as operational rather than patient records. The inventory will include clinical records that involve patients, such as EKG, EEG, pathology, radiology, therapy, blood bank, and test results, along with the main patient record series.
+
+HR4800-48 retains nuclear medicine records for five years under 42 CFR 482.53(d)(1). HR4800-51 keeps social services case records for five years from last service for adults, or five years beyond age eighteen for minors; these are patient/client records. HR4800-52 requires two-year retention of laboratory records under 42 CFR 493.1105.
+
+HR4825-03b retains SLIAG medical records for five years after services end. The grant is obsolete, but the schedule still mandates maintaining these records under in-force status.
+
+Part 5 animal bite records for minors are investigation records rather than patient medical records.
+
+Controlled substance prescription records are skipped because they are regulatory drug logs rather than patient medical records. Drug inventory logs are also excluded.
+
+Scope is limited to medical, patient, and clinical records plus HIPAA and Part 2 compliance documentation. Grant records, WIC, Medicaid billing, and radiation occupational exposure are excluded. Medicaid provider records documenting services are retained for five years from the date of service.
+
+Medicare billing records are financial documents and will be excluded. Federal compliance documentation is being added to the inventory: 482.24 at five years, 485.638 at six years, 485.540 at five years, 485.721 at five years or three years after age of majority for minors, and CORF/preceding 485.62 at five years after discharge.
+
+Documentation timing requirements such as H&P within thirty days before or twenty-four hours after admission and final diagnosis within thirty days following discharge are not retention periods. They will be skipped.
+
+HIPAA and Part 2 compliance documentation is being added to the inventory with six-year retention periods under 164.530(j)(2), 164.316(b)(2)(i), 164.105(c)(2), and 164.414 via 164.530. The Texas 181 training statement is retained until the sixth anniversary.
+
+Part 2 § 2.19 requires sanitizing electronic media one year after discontinuation.
+
+ONC certification records are health IT testing records and will be skipped.
+
+The proposed security rule is treated as restating existing law, so only the in-force eCFR version will be cited.
+
+Part 2 notice rights mention a three-year accounting lookback, but this is a family A requirement rather than a retention period for the records themselves. Section 2.16 does not specify a fixed retention period for the policies, and sealed record labels only indicate an insertable date without a fixed number. The 2026 rule compliance timeline runs sixty days from effective date through one hundred eighty days of compliance to a total of two hundred forty days.
+
+Rule implementation deadlines are not retention or access clocks. The access clock is final but not yet effective, with compliance scheduled for July 19, 2027. Paperwork burden estimates and standards revision frequencies are also excluded.
+
+The 12-month accounting fee period and the 30-day law enforcement delay on accounting responses are being included as part of answering accounting requests. The 60-day and 30-day access clocks remain the primary time limits. Direct-to-designated-person access under current 164.524(c)(3)(ii) uses the same (b)(2) timeline, so it will not be duplicated. The 2026 rule introduces a new 15-calendar-day and 30-calendar-day extension for direct access.
+
+The direct-to-designated-person access duty is being drafted as a separate entry. Exact quotes from the eCFR are being extracted verbatim, with word counts verified against the 8-40 contiguous-word requirement.
+
+The first access quote contains thirty-one words and includes the thirty-day deadline. The second quote covers the thirty-day extension provision.
+
+The extension quote contains eighteen words. The amendment quote contains twenty-five words.
+
+The amendment extension quote contains eighteen words. The accounting quote is being drafted next.
+
+The accounting quote contains twenty-five words. The accounting extension quote contains nineteen words.
+
+The accounting lookback quote contains thirty-four words and specifies a six-year window for disclosures.
+
+The first accounting is provided without charge once per twelve-month period. The quote contains eighteen words. The thirty-day oral suspension of accounting is next.
+
+The thirty-day oral suspension quote contains thirty-three words. It limits temporary suspensions to thirty days from the date of the oral statement unless a written statement is submitted during that time.
+
+The 2026 rule access quote for the fifteen-calendar-day period is incomplete. The source regulatory text jumps from § 164.524(b) to subsection (d) regarding direct electronic copy, cutting off the access right portion.
+
+The 2026 rule direct access quote is being narrowed to an eight-to-forty-word segment that captures the fifteen-calendar-day deadline.
+
+The direct access quote is twenty-eight words long and captures the fifteen-calendar-day deadline. The extension quote is being drafted next.
+
+The extension quote is nineteen words long. A shorter state law condition requiring an electronic copy in less than fifteen calendar days was also identified.
+
+The thirty-four-word state law quote is being added to the inventory. It establishes that a covered entity must provide an electronic copy in less than fifteen calendar days when another federal or state law requires it, so the shorter clock overrides the standard deadline. The preamble also notes a general access amendment.
+
+The preamble quote is thirty-two words long. It establishes the general access clock as no later than fifteen calendar days after receipt of a request.
+
+The preamble will be cited for the general access clock, and the regulatory text for the direct-access clock. The preamble also clarifies that the thirty-day extension is thirty calendar days.
+
+The preamble clarifies that a covered entity may extend the response time by no more than thirty calendar days when information is archived offsite and not easily accessible. The forty-five calendar days total is a derived figure from the fifteen-day base plus the thirty-day extension, not a separate statutory deadline.
+
+The forty-five-calendar-day total is being added to the inventory as a fixed outer limit in the preamble. The quote contains twenty-six words.
+
+The forty-five-day total is being dropped to avoid double-counting the two listed clocks. The 2013 off-site access rule is being added as an eight-word excerpt permitting sixty days when protected health information is not maintained on-site.
+
+The 2013 off-site access rule is being added as an eight-word excerpt permitting sixty days when protected health information is not maintained on-site.
+
+The 2013 off-site access rule is being marked as withdrawn because the final rule removed it. The preamble also notes that the old law permitted up to ninety days for off-site access, which was sixty days plus thirty days.
+
+The 2013 sixty-day off-site access rule is being added as a withdrawn clock. The ninety-day total is excluded because it is the sum of the two thirty-day periods and the original provision is no longer in force. The next entry covers Part 2 intermediary thirty-day deadlines.
+
+The Part 2 intermediary response deadline is twelve words. The three-year lookback is ten words. The accounting three-year period is next.
+
+The accounting three-year period is thirty-three words. It requires a Part 2 program to provide an accounting of disclosures made with consent under § 2.31 within the three years prior to the request date. The eCFR lists this as in force, but the 2024 Federal Register tolls the effective and compliance dates.
+
+The 2024 Federal Register source will be cited for the tolling of § 2.25 compliance, with status final_not_yet_effective. The eCFR text itself will remain in force.
+
+The 2024 Federal Register quote about tolling § 2.25 compliance does not contain the three-year lookback period. The full regulatory text for that provision is only available in the eCFR.
+
+The 2024 Federal Register preamble is being checked for a three-year lookback and § 2.25 reference. If found, the entry will cite the FR summary directly rather than the eCFR text.
+
+The 2024 Federal Register preamble quote is twenty-six words long. It adds the three-year lookback period for disclosures made with consent.
+
+The EHR TPO accounting sub-duty is being added as a separate entry. It is tolled along with the general consent accounting.
+
+The Texas state law entry for § 181.102 is being drafted. It establishes a fifteen-business-day deadline for providing a person's electronic health record upon written request, unless the person consents to another form.
+
+The § 181.102 quote is twenty-seven words long. The § 241.154 deadline for requests and payments authorized under Subsection (b) is next.
+
+The § 241.154 quote is twenty words long. The § 159.006 deadline for written consent or request under Subsections (a) and (c) is next.
+
+The § 159.008 quote is twenty-eight words long. It establishes a fifteen-day deadline for requests under Subsections (a) and (c). The § 611.008 deadline is next.
+
+The § 611.008 quote is twenty-two words long. The § 161.203 deadline for medical or mental health records is being drafted next.
+
+The § 161.203 quote is thirty-two words long. It establishes a thirty-day deadline for medical or mental health records requested under Section 161.202. The next step is to determine whether that section governs the patient's own request.
+
+Section 161.203 governs a specific statutory access path for state or federal agencies requesting records, not general HIPAA access. The duty is drafted as "Health care provider or facility must provide a medical or mental health record requested under §161.202." Next is §159.0062 for sensitive results.
+
+The §159.0062 sensitive results quote is twenty-nine words long. It prohibits electronic disclosure of sensitive test results to a patient or representative before the third day after finalization. The §611.0045(i) entry was skipped because it contains only the phrase "within a reasonable time" and no numerical deadline.
+
+Section 611.0041 was skipped because it governs disclosure timing for descendants of deceased patients, not the patient's own request for records. The breach quotes are next.
+
+The breach notification quote is thirty-one words long. It establishes a sixty-calendar-day deadline for covered entities to provide breach notifications without unreasonable delay.
+
+The breach posting requirement is thirty-seven words long. It mandates a ninety-day conspicuous posting on the covered entity's website or notice in major print and broadcast media.
+
+The ninety-day toll-free phone requirement is thirty-one words long. It mandates an active number for at least ninety days where individuals can learn whether their unsecured protected health information was included in the breach. The next entry covers § 164.406(b).
+
+The § 164.406(b) breach notification deadline is identical to the § 164.404(b) entry and will be cited under that section instead. The § 164.408(c) annual breach notification deadline is next.
+
+The § 164.408(c) annual breach notification quote is thirty words long. It requires notification within sixty days after the end of each calendar year for breaches discovered during the preceding year.
+
+The preamble text for § 164.408(b) establishes a sixty-calendar-day deadline without unreasonable delay following discovery of a breach.
+
+The 2013 Federal Register preamble interprets the term "immediately" to require concurrent notification to the Secretary and the individual under § 164.404. The parenthetical deadline is sixty calendar days following discovery of a breach.
+
+The § 164.408(b) preamble quote is seventeen words long. The sixty-day deadline for Secretary breach notification is codified in the 2013 Federal Register and remains in force. It will be cited under eCFR § 164.
+
+The 2013 Federal Register preamble for § 164.408(b) is confirmed as in force because its compliance date has long passed. The next entry covers § 164.410(b), which establishes a sixty-calendar-day deadline for business associate breach notifications.
+
+The § 164.410(b) business associate breach notification quote is thirty-one words long.
+
+The § 164.412(b) temporary delay provision for oral statements is next.
+
+The § 164.412(b) temporary delay quote is thirty-seven words long. It permits delaying breach notification, notice, or posting for no longer than thirty days from the date of an oral statement, unless a written statement is submitted during that period. The next entry covers FTC 318.4(a).
+
+The FTC 318.4(a) quote was trimmed to thirty words. It mandates sending breach notifications without unreasonable delay and no later than sixty calendar days after discovery of a security breach.
+
+The FTC 318.4(a) quote is twenty-three words long. The next entry covers § 318.4(b), which establishes an annual sixty-calendar-day deadline for logged notifications to the Federal Trade Commission involving fewer than five hundred affected individuals.
+
+The § 318.4(b) quote is twenty-two words long.
+
+The § 318.4(b) quote for notices involving five hundred or more affected individuals contains no numerical deadline. The sixty-day clock is supplied by paragraph (a). The duty will be described as contemporaneous with the individual notice.
+
+The Texas breach notification deadline at § 521.053 is fragmented in the retrieved text, so the beginning of the quote must be located.
+
+The Texas § 521.053 quote is twenty-two words long. It establishes a sixty-day deadline for breach notifications, except as provided by Subsection (d) or as necessary to determine the scope of the breach and restore the reasonable integrity of the data system.
+
+The Texas § 521.053 quote is thirty-five words long. The subsection letter is not fully shown in the retrieved fragment.
+
+The section number 521.053 is absent from the visible body text of the retrieved excerpt. It appears only in the source citation and note. The instruction to use the section as printed requires locating the exact printed section heading.
+
+The section heading is absent from the retrieved body text, but the source note identifies §521.053. The citation will use that printed section number.
+
+The Part 2 breach quote contains no numerical deadline, so it will be skipped and HIPAA timelines applied by reference. The first federal retention entry is §482.24(b)(1), which requires retaining medical records in their original or legally reproduced form for at least five years.
+
+The §482.24(b)(1) retention quote is twenty words long. The next entry covers §485.638(c), which requires retaining records for at least six years from the date of the last entry, or longer if state law or a pending proceeding demands it.
+
+The §485.638(c) retention quote is thirty-two words long. The next entry covers §485.540(c), which requires retaining records for at least five years from the date of the last entry, or longer if state law or a pending proceeding demands it.
+
+The §485.540(c) retention quote is thirty-three words long. The §485.721(d) quote contains two separate retention clocks: five years after discharge, or three years after a minor becomes of age under state law, whichever is longer.
+
+The §485.721(d) quote is being refined to satisfy the eight-word minimum. The first attempt was only six words long. A longer fragment was rejected as broken. The final quote will use the minor-age provision.
+
+The §485.721(d) minor-age quote is twenty-eight words long. The adult five-year retention clock is being expanded to include the printed text "(d) Standard: Retention and preservation."
+
+The adult five-year retention clock is now quoted as eight words long. It covers the phrase "In the absence of a State statute— (i) Five years after the date of discharge; or".
+
+The adult five-year retention clock is now quoted as sixteen words long. The minor-age provision is quoted as twenty-three words long, containing both the three-year and five-year retention periods.
+
+The §485.721 retention scheme will be split into two separate clocks: one for adult discharge and one for minor-age records. The CORF 5-year retention quote is being drafted.
+
+The CORF 5-year retention quote is twenty-three words long. It cites the clinical records standard preceding § 485.62 because the section number is absent from the excerpt. The HIPAA 6-year retention entry for § 164.530(j)(2) is next.
+
+The § 164.530(j)(2) retention quote is thirty-five words long. The § 164.316(b)(2)(i) retention quote is being drafted.
+
+The § 164.316(b)(2)(i) retention quote is thirty-one words long. The § 164.105(c)(2) retention quote is being drafted.
+
+The § 164.105(c)(2) retention quote is thirty-six words long. The 2013 Federal Register preamble for § 164.530(j)(2) mandates six-year retention of the internal breach log.
+
+The 2013 Federal Register preamble quote is eighteen words long. It will be included as a specific six-year breach log retention rule. The Part 2 one-year retention entry is next.
+
+The Part 2 one-year retention quote is twenty-eight words long. It covers § 2.19(b)(2)(ii). The Texas physician retention rule at § 163.2 is next.
+
+The Texas physician retention rule at § 163.2 is twenty-eight words long. It mandates a minimum seven-year retention period from the date of last treatment, or longer if required by other federal or state law.
+
+The Texas minor-age retention quote is thirty-one words long. It mandates retention until the patient reaches age twenty-one or seven years after last treatment, whichever is longer. The next entry covers Texas training documentation.
+
+The Texas training documentation quote is nineteen words long. It mandates maintaining signed statements until the sixth anniversary of the signing date. The section number is inferred from the surrounding text, since the excerpt omits it.
+
+The Texas training documentation quote will be cited as §181.101(d), since the printed section number is absent from the retrieved excerpt.
+
+The Texas training documentation citation will be "ch. 181 (subsection (d) immediately preceding Sec. 181.102)" to satisfy the printed-section requirement. The forensic retention entry is next.
+
+The forensic retention quote is nine words long. It mandates retaining medical records from sexual assault victim examinations until the 20th anniversary of the record's creation. The text must remain contiguous.
+
+The forensic retention quote is eleven words long. The TSLAC hospital records retention rule is being drafted.
+
+The TSLAC hospital records retention quote is twenty words long. It mandates ten years past the last date of service or until the patient's twenty-first birthday, whichever is later.
+
+The TSLAC Local Schedule HR4800-04 will be cited as the Texas hospital retention clock, with a remark noting Health and Safety Code Section 241.103. All patient record retention periods in that schedule will be included as separate entries, even when identical, because they cover different record series and duties.
+
+The inventory will group identical retention periods by record category rather than listing every duplicate. The repeated seven-year and twenty-first birthday rules across adult health, child health, family health, family planning, STD, TB, and screening will be consolidated into one duty per series.
+
+Each distinct record number will be listed with its retention period. A representative quote from that source row will be used. Identical periods may be reused if the same words appear verbatim in multiple rows.
+
+The repeated seven-year and twenty-first birthday retention rule will be consolidated into a single clock. The duty field will list the record numbers: HR4775-01, 04a, 04b, 04c, 04e, 04h, 05a, negative syphilis 04f(2), and seronegative confidential HIV 05b(3).
+
+The positive syphilis retention rule is twenty-one words long. It mandates seven years past the patient's death if known, or eighteen years from the last date of service if not known. The HIV/AIDS retention rule repeats this same text.
+
+Disease intervention records retain for three years past the last date of service or until the patient's twenty-first birthday, whichever is later. Immunization adult records retain for ten years following the calendar year in which the consent form was signed.
+
+The minor-age immunization retention rule is nineteen words long. It mandates retention until the patient reaches age twenty-one or ten years after the calendar year of consent, whichever is later.
+
+The dental record retention entry is too short as a standalone quote. The table format may not provide contiguous prose for a valid eight-to-forty-word fragment.
+
+The dental retention entry is too short as a standalone quote. The remarks and retention note are contiguous in the source, so they will be combined into one eight-to-forty-word span.
+
+The pipe characters in the dental table break the contiguous prose needed for a valid eight-to-forty-word quote. The words "5 years" and "22 TAC 108.8(b)" cannot be extracted as a single uninterrupted span.
+
+The dental retention quote will include the pipe character as it appears in the source text, with words counted excluding punctuation.
+
+The dental retention quote is thirteen words long. The HIV anonymous negative retention rule is thirteen words long. It mandates ninety days from the test date or results given to the client, whichever comes first. The HIV anonymous positive retention rule is being drafted.
+
+The HIV anonymous positive retention rule is thirteen words long. It mandates one year past the test date or last date of service, whichever comes later.
+
+The seropositive confidential retention rule is seventeen words long. It mandates seven years after the patient's death if known, or eighteen years after seropositive results if not known.
+
+The prevention counseling children retention rule is being drafted.
+
+The prevention counseling children retention rule is fifteen words long. It mandates three years after the patient's twenty-first birthday, even in death, or seven years; whichever comes later.
+
+The prevention counseling adults retention rule is twelve words long. It mandates seven years after the last date of service or the patient's death if known.
+
+The infant screening retention rule is only six words long. It will be expanded to include the full genetic or metabolic disorders context.
+
+The infant screening quote is thirteen words long. The period and table break may prevent it from being contiguous, so a longer span from the same row will be used instead.
+
+The maternal health retention rule is twenty-four words long. It mandates seven years past the last date of service, the mother's twenty-first birthday, or the infant's twenty-first birthday, whichever is later.
+
+The RHC retention rule is only six words long as a standalone quote. It will be expanded to include the full regulatory citation.
+
+The RHC retention quote is twelve words long. It mandates seven years from the last entry, citing 42 CFR 491.10(c). The TSLAC Local Schedule HR5000-03 retention rule is being drafted.
+
+The TSLAC Local Schedule HR5000-03 retention rule is ten words long. It mandates fifty years or until the patient's death if known, whichever is sooner.
+
+The blood bank retention rule is twenty-four words long. It mandates ten years after processing records are completed or six months after the latest expiration date for the individual product, whichever is later.
+
+The EKG retention entry is only six words long. It will be expanded to include the full record category description.
+
+The EKG retention entry is too short for a valid eight-word quote. I will skip records where the time limit cannot be extracted as an uninterrupted span.
+
+The EEG retention rule is ten words long. It mandates five years for normal tracings and ten years for abnormal tracings. The pathology retention rule is seven words long. It mandates ten years and cites 42 CFR 493.1105(6)(ii).
+
+The pathology retention quote is eleven words long. It mandates ten years and cites 42 CFR 493.1105(6)(ii).
+
+The radiology retention rule is being drafted. It mandates five years for films, scans, and other image records, citing 42 CFR 482.26(d)(2).
+
+The radiology retention quote is fifteen words long. It mandates five years for films, scans, and other image records, citing 42 CFR 482.26(d)(2).
+
+The test results retention entry is too short as a standalone quote. It will be expanded to include the full description of test results that do not become part of patient records.
+
+The test results retention quote is twenty words long. The therapy retention rule is exactly eight words long. It mandates five years for treatment records and consent forms. The nuclear medicine retention rule is being drafted.
+
+The nuclear medicine retention quote is sixteen words long. It mandates five years for copies of reports and records of receipt and disposition of radiopharmaceuticals.
+
+The social services retention rule is twenty-two words long. It mandates five years from the last date of service for adult clients, or five years beyond the age of eighteen for minor clients.
+
+The lab retention entry is too short as a standalone quote. The description is long enough to expand it.
+
+The lab retention quote is thirteen words long. It mandates two years for both CLIA and non-CLIA records.
+
+The infection control retention entry is too short as a standalone quote. It will be skipped.
+
+The SLIAG medical retention rule is only six words long. It will be skipped.
+
+The SLIAG medical retention quote is eighteen words long. It mandates five years after medical services end for case documentation of health services provided to eligible legalized aliens.
+
+The Texas Department of Public Safety recommends dental records be maintained a minimum of ten years.
+
+The dental recommendation is sixteen words long. It will be marked as guidance because the source text uses the word "recommends" rather than a mandatory retention period.
+
+The STD intervention retention rule is being evaluated. It sets a fixed age endpoint rather than a duration in years, so it may not qualify as a valid retention period under the task requirements.
+
+The 2013 off-site removal rule and the proposed security rule are being skipped as duplicates or without new retention clocks. The 2024 reproductive health rule is vacated, so its excerpt is being checked for any remaining access, breach, or retention time limits.
+
+The NPP Part 2 changes remain in force with compliance by February 16, 2026. No new numeric retention clocks for A/B/C appear beyond existing HIPAA requirements.
+
+HTI-1 three-year certification record retention is not patient records or HIPAA documentation. The ONC commenter’s six-year suggestion was not adopted; the finalized policy remains three years for certification testing records.
+
+Disagreements are being compiled carefully. The first entry concerns access to hospitals and copies or inspection of recorded health care information.
+
+The first disagreement concerns access to hospital records. Federal law mandates 30 days after receipt with one 30-day extension under 45 CFR 164.524(b)(2). Texas law requires the 15th day after request and payment under HSC 241.154. Texas is shorter and omits any extension. HIPAA does not preempt stricter state law.
+
+The second disagreement concerns access to physician billing and medical records. Federal law mandates 30 days after receipt with one 30-day extension under 164.524(b)(2). Texas law requires the 15th business day under Occupations Code 159.006(d). Texas uses business days and is shorter. It also omits any extension.
+
+The third disagreement concerns access to electronic health records from providers using a capable EHR. Federal law mandates 30 days after receipt with one 30-day extension under 164.524. Texas law requires the 15th business day under HSC 181.102. Texas applies only if the EHR system can fulfill the request and only to electronic form.
+
+The fourth disagreement concerns access to mental health records. Federal law mandates 30 days after receipt with one 30-day extension under 164.524. Texas law requires the 15th day under HSC 611.008. Texas is shorter. A professional may deny harmful portions under 611.0045 but the 15-day clock still applies to the response.
+
+The fifth disagreement concerns the 2027 final rule. It mandates 15 calendar days plus one 30-calendar-day extension under 164.524(b)(2). Texas physicians and EHR providers are limited to 15 business days under Occupations Code 159.006 and HSC 181.102. Texas hospital and mental-health access rules require the 15th day, which is roughly equivalent to 15 calendar days. Texas omits the federal extension.
+
+A sixth disagreement concerns sensitive test results. Federal law imposes no mandatory waiting period for electronic disclosure and requires access within 30 days or 15 calendar days under the 2027 rule. Texas law prohibits electronic disclosure before the third day after finalization under Occupations Code 159.0062(b). Texas therefore imposes a minimum delay that federal rules do not.
+
+A seventh disagreement concerns hospital medical record retention. Federal law mandates at least five years under 42 CFR 482.24(b)(1). Texas law requires ten years past the last service or until the patient's 21st birthday, whichever is later, under TSLAC HR4800-04 and HSC 241.103.
+
+The eighth disagreement concerns CAH clinical record retention. Federal law mandates at least six years from the last entry under 42 CFR 485.638(c), deferring to a longer state statute. Texas requires ten years or until age twenty-one under HR4800-04 and HSC 241.103. The operative combined period is the Texas period where that statute applies, though the default federal number still differs.
+
+The ninth disagreement concerns REH record retention. Federal law mandates at least five years from the last entry under 42 CFR 485.540(c), deferring to a longer state statute. Texas requires ten years or until age twenty-one under HR4800-04 and HSC 241.103.
+
+A tenth disagreement concerns physician and RHC patient records for minors. Federal law mandates seven years from the last entry under 42 CFR 491.10(c) via TSLAC HR4775-45. Texas law requires retention until age twenty-one or seven years from last treatment, whichever is longer, under 22 TAC 163.2(c)(2). Texas can therefore require retention past the federal period for minors.
+
+The tenth disagreement concerns breach notification to individuals. Federal law mandates 60 calendar days after discovery under 45 CFR 164.404(b), with investigation time included. Texas law also sets a 60-day deadline under BCC 521.053, but it allows the clock to run past that limit when law enforcement delays or scope determination and system restoration are necessary. The trigger differs: discovery versus determination of the breach. Both rules specify 60 days, yet the clocks operate differently.
+
+A same-number clock with different exceptions is treated as a distinct clock because the Texas exception changes the deadline. The next disagreement concerns breach notification to business associates versus data maintainers. Federal law requires business associates to notify covered entities within 60 calendar days of discovery under 164.410(b).
+
+Texas does not set a numbered clock for breach notification to business associates. It requires the data maintainer to notify the owner "immediately" after discovery, so this is skipped as a disagreement.
+
+The thirteenth disagreement concerns media notice. Federal law mandates 60 calendar days for breaches affecting more than 500 residents of a state under 164.406.
+
+Texas allows substitute notice via major statewide media when costs exceed $250,000 or more than 500,000 persons are affected. It does not establish a separate day count beyond the 60-day individual-notice clock, so this is skipped.
+
+Texas also lacks a parallel numbered clock for regulator notice under BCC 521.053. The excerpt contains no day count for notifying the attorney general, so this is skipped as well.
+
+The accounting lookback clock is federal-federal only, so it is excluded from the disagreements array. The thirty-day trigger under 161.203 matches the federal thirty-day access deadline and is therefore skipped.
+
+The 2026 rule and Texas hospital access rules both set the initial deadline at the fifteenth day. The disagreement centers on the thirty-day extension: federal law permits one, while Texas law does not.
+
+A separate disagreement concerns oral law-enforcement delays for breach notice. Federal law caps such delays at thirty days from the oral statement unless a written statement is received. Texas law allows delays at the request of law enforcement until the agency determines that notification will not compromise the investigation, with no thirty-day cap.
+
+The status mapping will convert "In force" and "FINAL — effective" designations to "in_force".
+
+Status mapping is being expanded to cover additional designations. Rules with a future effective date or compliance date will be marked "final_not_yet_effective". Proposed rules will be marked "proposed". Vacated rules and withdrawn rules will be excluded from the inventory. Recommendations will be marked "guidance".
+
+The 2026 final rule’s proposed 15-day extension was modified and withdrawn, so it will be excluded from the inventory. The 2025 storage duty in SB 1188 is a compliance date rather than a retention period, and its “immediately” requirement is skipped as a non-numbered clock.
+
+The proposed 15-calendar-day extension will be added as a withdrawn entry. It appears in the final rule discussion of 164.524(b)(2) and was replaced by a 30-calendar-day extension.
+
+The old ninety-day off-site access period will also be marked as withdrawn.
+
+The old ninety-day off-site access period will be marked as withdrawn. It appears in the 2013 preamble and is section §164.524(b).
+
+Texas HIPAA documentation retention is aligned with federal law. Both require six years for training records, so this is not a disagreement.
+
+Part 2 does not establish a separate six-year documentation retention rule; covered entity programs follow HIPAA directly, so this is not a Texas-specific disagreement.
+
+The local schedule GR public information request retention periods are for PIA requests rather than patient access requests, and will be excluded from the inventory.
+
+GR1000-53 release documentation is general local government records, not HIPAA-specific, so it is excluded. 42 CFR 482.13 contains only a “reasonable time frame” without a numeric deadline and is also skipped.
+
+Hospital CoP grievance time frames are unnumbered and skipped. Section 159.0062’s third-day deadline is included. Hour-based clocks such as 482.24 H&P placement are excluded because they do not apply to A/B/C duties. GR1000-03b minutes approval and WIC grant records are out of scope. Controlled substance prescription records may be included if quoted as patient records.
+
+HR4775-44b sets a two-year retention period for controlled-substance prescription records, measured from the later of the initial dispensing or last refilling date. This is included as a patient-record retention clock.
+
+HR4800-44d’s two-year retention for hospital outpatient prescription records is included as a patient-record clock. Dangerous drug acquisition records are excluded because they are inventory, not patient records.
+
+Blood bank records will be folded into the combined clock already quoted. The standard seven-year local health record series will be consolidated into one entry listing all record numbers, with separate entries for any variant formulas. This avoids twelve duplicate JSON objects while ensuring every distinct retention formula is captured.
+
+The standard local health record series is quoted from HR4775-04a. Maternal records are kept as a separate entry. Family planning IUD notes are excluded because their period length does not differ from the standard seven-year rule.
+
+IUD retention begins at the end of the device’s effective life, so it is not a separate numbered clock. Positive syphilis and HIV/AIDS records, disease intervention, HIV screening variants, immunization, dental, and infant records each have distinct retention periods and will be listed separately. HR4775-06 is included. Hospital records carry a ten-year retention period that is distinct from the TSLAC citation of 241.103.
+
+The ten-year hospital retention period is not in the Health & Safety Code §241.103 text itself; TSLAC Local Schedule HR prints that figure and cites the code. The disagreement will list the local schedule source and its citation to the statute. The twenty-year retention under 241.1031 is quoted directly from the statute and will be included. 22 TAC 165.1(b) is only cited without a quoted time limit, so it will be skipped.
+
+22 TAC 163.2 is the current TMB retention rule in the corpus, while TSLAC cites 22 TAC 165.1(b) for the seven-year local health records. The two sections appear to align on the same seven-year or age-21 retention period, so no disagreement exists between them. The primary retention disagreement remains the federal Medicare hospital five-year period versus Texas ten years.
+
+Section 485.721 sets a default five-year retention period for organizations without a state statute, or three years after majority for minors. Texas law overrides this default with its own seven-year and ten-year periods for physicians and hospitals. The inventory will flag this as a disagreement, noting that 485.721 defers to state law when one exists.
+
+The federal default under 485.721 applies to clinics, rehabilitation agencies, and public health agencies as providers of outpatient therapy. Texas law does not appear to provide a single matching retention period for these organizations in the corpus beyond the physician rule and TSLAC local schedules.
+
+The access extension disagreement will be folded into the main access disagreements rather than kept as a separate item. The same-duty pair focus is maintained.
+
+The inventory’s disagreement list is now fully enumerated. It covers twelve distinct same-duty pairs, including hospital and physician patient access, electronic health record access, mental health record access, disclosure delays for sensitive test results, hospital and CAH clinical-record retention, REH record retention, minor patient-record retention, breach notice timing, and law-enforcement delay of breach notices.
+
+The 2026 federal rule is final but not yet effective, so the post-2027 access extension remains a future disagreement. Texas statutes set a hard 15-day or 15-business-day deadline with no extension, while federal law allows a 30-day extension. These notes will be folded into the access entries and item 12. Once the federal calendar-day period takes effect, Texas hospital deadlines will align, though business-day rules will remain longer.
+
+The post-2027 access extension is entity-specific. Texas hospitals and physicians must meet the 15-day deadline without the federal 30-day extension. Health plans have no comparable Texas statute, so they would retain the full 15 calendar days plus the 30-day extension.
+
+The 2026 federal rule explicitly deems a shorter state period practicable, so Texas hospital deadlines will remain the operative standard after the federal change. The post-2027 conflict is now sharper: Texas business-day clocks are longer than federal calendar-day clocks, meaning HIPAA’s shorter deadline governs covered physicians and EHR providers. Texas also lacks the 30-day extension that HIPAA permits, so its hospital deadlines without extension are stricter.
+
+Verifying exact source IDs and JSON validity for the final inventory. Several TSLAC and federal references are marked as unused if they contain no retention clocks.
+
+Additional source IDs are being verified, including federal Part 2 SUD records and several Texas state references. Status values will be restricted to the five specified categories. The Part 2 notice statement describing the three-year patient accounting right may duplicate entry 2.25.
+
+The Part 2 notice boilerplate in 2.22(b)(1)(iv)(C) and (D) will be omitted because it merely cites the same 3-year lookback already captured in 2.24. The 2026 compliance date of February 16 is before the retrieval date, so 2.24 is in force; 2.25 remains tolled per the Federal Register.
+
+2.25 will be marked final_not_yet_effective. The duty field will cite the three-year lookback and note that the effective and compliance dates are tolled until 45 CFR 164.528 is revised. Citing eCFR 2.25 as in_force would contradict this status.
+
+The inventory will use one entry per rule. 2.24 is in force as published text but its compliance date is tolled until 164.528 is revised. The Federal Register source carries this tolling detail and the eCFR source does not.
+
+The inventory will use two separate final_not_yet_effective entries for Part 2. One covers the general three-year consent accounting period from the Federal Register. The other covers the three-year TPO-EHR accounting period from eCFR 2.25(b)(2).
+
+The Federal Register text does not specify the three-year lookback for TPO-EHR disclosures. The eCFR source is therefore required to capture that period, even though it carries an "In force" status. The inventory will cite both sources for the EHR TPO accounting entry.
+
+The eCFR source text does not mention the 2024 tolling, so its status must remain in_force. The Federal Register text contains that tolling detail, which would justify final_not_yet_effective. The inventory will cite the eCFR text and place the tolling caveat in the duty field.
+
+The inventory will cite only the Federal Register for the tolled Part 2 accounting entry, avoiding a conflicting eCFR in_force status. The eCFR text for § 2.24 remains in_force because the adopting rule does not toll that section. Internal quotes inside JSON strings must be escaped. The disclaimer will read exactly "Research output, not legal advice." Section 164.528 uses the word "six" rather than the numeral "6".
+
+164.404 specifies 60 calendar days, while 164.408(c) uses 60 days without the word calendar. Texas law refers to the 60th day rather than 60 days. The 2013 statement that 60 days is an outer limit for breach is the same clock as 164.404 and will be omitted. The substitute notice 10-individual threshold is a count, not a time, so it is skipped. The federal rule stating that discussions do not extend access time contains no numeric period and is skipped. The proposed security NPRM does not add new breach or retention numbers beyond restating six years, so it is also skipped.
+
+42 CFR Part 485 will be cited as the printed standard immediately preceding § 485.62. The section field will describe that printed heading rather than inventing a section number, because the physical environment provision at § 485.62 is Subpart B CORF and the clinical records provision at § 485.60 is not printed.
+
+The 23-word quote from the facility retention standard is confirmed as a contiguous subset. The sentence continues with "in the event that it is no longer able to treat patients."
+
+The 8-40 word quote from the facility retention standard is confirmed as a contiguous subset. The federal patient-record retention set is now complete with 482.24 and 485.638. Two additional federal retention periods appear only in TSLAC: 493.1105 lab records for two years and 491.10(c) for seven years. Both will be cited through TSLAC rather than as direct federal source excerpts.
+
+The 7-year federal retention period for 491.10(c) appears only in TSLAC's "By regulation" remark, not in the federal source text itself, but it remains in the corpus and will be used. The 5-year radiology retention period from 482.26(d)(2) is also TSLAC-only and will be included as patient image record retention.
+
+The radiology retention period is not a disagreement because TSLAC treats copies as separate from patient records. Blood bank retention has no Texas equivalent, so it is omitted. Withdrawn off-site 60-day and 90-day clocks will be added. The 2026 final rule’s 15-day general access and 30-day extension, plus the direct-access 15/30-day periods, are also being included.
+
+The 30-day federal access period and its extension are in_force. The 12-month free accounting request window and the 30-day law enforcement suspension are both family A time limits. Texas provisions at 241.152 and HSC 181.152 are skipped because they lack a time element. The review of Sec. 241.052 is incomplete.
+
+Sec. 241.052 is hospital licensing compliance, not patient records retention, so it is skipped. Disagreement entries will use the "value and section" format with one sentence each. Status values must be lowercase tokens.
+
+Exact source identifiers are being assigned to each federal and Texas reference. The 2026 final rule is L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care. The 2013 omnibus rule is L1-fr-final-2013-01073-hipaa-omnibus-rule. The Part 2 SUD records notice is L1-fr-final-2024-02544-part2-sud-records. The eCFR entries are L1-fed-ecfr-45cfr164, L1-fed-ecfr-42cfr485, L1-fed-ecfr-42cfr485.638, L1-fed-ecfr-42cfr482.24, L1-fed-ecfr-42cfr2,
+
+Texas source identifiers are now assigned for chapters 161, 159, 521, and TAC 163.2. The TSLAC Local Schedule HR is L3-tx-tslac-local-schedule-hr-public-health-hospitals. Inpatient controlled substance records will be folded into the hospital retention duty rather than listed as a separate clock.
+
+One entry will cover both HR4800-04 and HR4800-44c for hospital patient records. Social services five-year retention is included as patient or client records. Additional TSLAC retention periods are being added: three months for test results, five years for therapy, EEG, radiology, nuclear medicine, pathology, blood bank, and SLIAG, seven years for RHC, and dental five years with a reference to 22 TAC 108.8(b) for dentist minimums.
+
+The dental retention quote is 17 words long and will be copied verbatim with the pipe character to preserve its contiguous source placement. A new entry for EKG records is being drafted under HR4800-22 with a ten-year retention period.
+
+The EKG retention entry is being dropped because its quoted period is only five words, falling short of the eight-word minimum. The infection control ten-year retention entry is also being omitted for the same reason.
+
+Census records are not patient records and will be skipped. The pathology retention quote is being constructed from the source row as contiguous text, including the double pipe separator. It contains eleven words, satisfying the minimum length requirement.
+
+The therapy treatment records quote is exactly eight words. The lab records quote is nine words.
+
+Maternal and HIV variant retention periods will be added as separate entries. HR4775-05b contains multiple time limits within a single cell, so it will be split into several clocks with contiguous quotes drawn from that cell.
+
+The HR4775-05b cell contains four separate time limits. Each will be a distinct clock entry with its own contiguous quote. The source uses "21 st" rather than "21st", so that spelling will be preserved exactly.
+
+The 7-year limit for HR4775-05b is sixteen words, satisfying the minimum. A separate seven-year communicable disease surveillance entry will be drawn from HR4775-01 with its own quote.
+
+The 16-word communicable disease surveillance quote is confirmed as a separate entry. Family planning IUD start dates are excluded because they do not add a numeric retention period. The 18-year syphilis and HIV retention periods will be added as distinct clocks.
+
+The 2026 final rule’s 15-day access clock is not yet effective; the in-force federal standard remains 30 days until July 19, 2027. Texas hospital access requirements include both inspection and copy provision, with payment required except for emergency cases.
+
+Texas access clocks begin when both the request and payment are received, unlike HIPAA which begins on request alone. Physician access clocks start on receipt of written consent rather than payment, with a 15 business day deadline under § 159.006(d); § 159.006(b) permits delaying examination until payment is received except in emergencies. The inventory is now ready to be written as JSON.
+
+The 2013 rule’s 30-day off-site access period is omitted because it merely restates the in-force standard. Only the withdrawn 60-day and 90-day clocks from that rule will be included.
+
+The 2026 preamble’s 15-calendar-day access deadline is not withdrawn; only the proposed 15-day extension was rejected. The written policy to prioritize urgent requests and the security NPRM breach notification times are also skipped because they do not establish numeric retention periods.
+
+A 60-day Secretary breach notice clock is being added under § 164.408(b). It will quote the 2013 preamble’s 60-day interpretation of “immediately” and use status in_force.
+
+The 60-day Secretary breach notice clock will cite the 2013 preamble. A single duty entry will cover FTC 500+ notices as contemporaneous with that 60-day period, while a second entry will handle the annual under-500 log.
+
+Part 2 program breach notification is skipped because its quoted text lacks a numeric time limit. Texas local government breach §205.010 is also omitted since the excerpt is cut off and contains no visible time element. The FTC cross-reference for a 30-day law enforcement delay is being checked.
+
+The FTC text contains no numeric time limit for law enforcement delays. The 30-day oral delay is governed by 45 CFR 164.528(a)(2) and 164.412, not by the FTC rule itself. No separate clock will be created for this delay. The inventory is now complete and ready to be written as JSON.
+
+The 7-year retention quote is being verified against the source text. It will be copied verbatim, including the space before "st" and the reference to 22 TAC 165.1(b). JSON escaping and word counts are being checked for accuracy.
+
+The 2026 rule compliance entry is excluded because it is not a duty clock. Status values are mapped to the five required tokens: in_force for the 2013 omnibus rule, and withdrawn for its removed provisions.
+
+The 2026 rule is marked final_not_yet_effective because its effective date of January 19, 2027 has not yet arrived. The Part 2 2024 rule is in_force overall, though provision 2.25 remains tolled. Texas statutes are in_force. The right-of-access-to-direct shorter-law clause will be noted in a disagreement entry rather than treated as a separate clock.
+
+The shorter-law clause is being added as a conditional clock under § 164.524(d)(5)(ii)(C). Its value is "less than 15 calendar days (shorter law controls)". The quote is thirty-four words long.
+
+The thirty-three-word quote for the general access shorter-law clause is confirmed. Both the general access and direct access clocks will be included, since they represent parallel duties.
+
+The direct access clocks will be drawn from the regulatory text, while the general access clocks remain in the preamble. Both the preamble and the regulatory shorter-law clauses will be included, since direct access is a distinct right.
+
+To avoid duplicate entries, the inventory will prefer regulatory text over preamble text for identical clocks. Preamble quotes will be used only when the regulatory excerpt is incomplete.
+
+The 2026 preamble will provide the verbatim text for the (b)(2) amendment, since the regulatory excerpt was truncated. The thirty-day extension clock already covers the requirement that the extension notice be submitted within the initial fifteen days, so no separate period is needed. The JSON file is now being written with valid syntax and concise duty strings.
+
+The six-year HIPAA documentation retention period will be split into separate entries for policies, access-request designations, accounting documentation, breach logs, security policies, and affiliated-entity designations. Each entry covers a distinct documentation duty with the same period.
+
+Texas Chapter 181 training statements are being classified as family C records. The sixth-anniversary retention requirement for signed verification of state and federal privacy law training is also being evaluated.
+
+The sixth-anniversary Texas training statement is included as a family C clock with no disagreement. Hospital forensic records will be added at twenty years, and physician records at seven years or age twenty-one. The TSLAC retention rule that calendar years apply unless otherwise stated may also be included.
+
+The TSLAC general rule about calendar years is skipped because it is not a specific duty clock. Litigation hold rules are also excluded since they lack a fixed retention period. A disagreement note will flag the seven-year or age-twenty-one Texas local schedule for outpatient therapy and clinic records against the federal default five-year period.
+
+The federal default for 42 CFR 485.721 clinical records is five years after discharge, or three years after majority for minors. State statutes may set a longer period.
+
+The Texas local schedule for local public health patient records and physician records may not align with the federal 42 CFR 485.721 definition of clinics, rehabilitation agencies, and public health agencies. The federal rule defers to state statute of limitations or state retention statutes.
+
+The 485.721 disagreement will note that the federal default is shorter but yields to state law. The hospital, CAH, REH, and physician/RHC clocks are cleaner and will be included separately. For 482.24, the “at least five years” requirement is a floor; Texas ten-year retention is compatible but different. For 485.638 and 485.540, the state period is an express requirement.
+
+The inventory is being organized by specific access-request clocks. General HIPAA covered entities default to thirty days, but Texas hospital, physician, EHR-capable provider, and mental health professional records each use fifteen-day or fifteenth-day windows instead. A benefits-related record distribution comparison was skipped because both sides share the same thirty-day period.
+
+The inventory now includes four additional duty clocks. Texas requires three days for sensitive results electronic holds, while federal law imposes no wait and only an outer deadline. Hospital records must be kept at least five years under federal law, but Texas mandates ten years or until age twenty-one. CAH records require six years minimum under federal law, yet Texas requires ten years or until age twenty-one. REH records also require five years minimum under federal law, while Texas requires ten years or until age twenty-one. Physician and minor retention differs from RHC retention: the cited federal rule sets seven years from last entry without an age-twenty-one extender. Breach individual notice has a hard sixty-day outer limit from discovery under federal law, whereas Texas extends the sixty-day window to the sixty-first day from determination when scope or restoration is involved.
+
+Oral LE delays default to thirty days under federal law but carry no fixed cap. Future requests default to fifteen calendar days plus a thirty-day extension, while Texas uses fifteen business days or the fifteenth day without an extension. Radiology records were excluded because they are separate record sets. Accounting and amendment deadlines have no Texas equivalents in the corpus, so those entries will be omitted. The inventory will contain thirteen separate disagreement entries.
+
+The four separate access-request disagreements are justified because each Texas statute governs a different covered person and sets a distinct clock against the same federal duty. The future rule disagreement is added as a fifth entry to reflect both regimes.
+
+The post-2027 future-request comparison will be folded into the existing future disagreement note rather than listed as a separate entry. The in-force access-request clocks remain as items one through four.
+
+Texas 521.053(f) substitute notice does not add a day count. The ninety-day substitute notice duration is being classified as family B clocks, since it sets a fixed time limit for how long breach notice must remain available. The 60-day deadline from 164.404 still applies and will be skipped.
+
+Part 2 § 2.19’s “as soon as practicable” language is not a fixed number and will be omitted; only the one-year sanitization deadline will be kept. The 2024 Federal Register finding that HIPAA does not require medical records retention is a negative rule, so no zero or none clock will be invented.
+
+The federal side is not a blank clock. Medicare CoPs set hospital retention periods, so the hospital disagreement is valid. HIPAA does not establish a patient-record retention period at all; it only governs documentation retention. The physician disagreement with RHC is therefore the correct comparison, since HIPAA imposes no fixed clock while Texas and RHC require seven years or until age twenty-one.
+
+A fifth disagreement is being added for forensic exam records. The federal rule sets a five-year minimum, but Texas law prohibits destruction of sexual assault exam records for twenty years.
+
+HR4800-25 radiology and other record sets will be added to the inventory. The grouped seven-year local health records will list specific record numbers. HR4775-04f negative results use the standard seven-year language and are included in that group; positive results remain separate. The writer is now drafting the final JSON output with careful attention to syntax.
+
+The accounting clock is sixty days. The six-year lookback in 164.528(a)(3) duplicates the existing six-year right and will be skipped. The twelve-month fee clock is included. The writer is deciding whether to list both thirty-day suspension periods from 164.412 and 164.528.
+
+Both thirty-day suspension periods will be listed because they govern different duties. The 2026 rule’s single-extension limit is not a separate time value. Each disagreement note will be one sentence. Texas fifteen-day clocks are marked in-force. Section citations will appear exactly as printed.
+
+The ninety-day substitute notice duration will be classified as a family B clock. The citation for §521.053 is confirmed from the source note. The training statement will reference subsection (d) immediately preceding Sec. 181.102, but no printed section header will be invented.
+
+The training citation will be "(d) (text preceding Sec. 181.102)". Value fields will use consistent formats such as "30 days", "15th business day", and "6 years". The 2026 preamble’s 180-day grace period and the sixty-day post-publication effective date are excluded because they do not fit categories A, B, or C. The response will be lengthy but complete.
+
+Part 2 accounting is marked as final_not_yet_effective. The Federal Register quote for §2.25 is confirmed as a contiguous twenty-six-word excerpt ending at "requested".
+
+The status for §2.25 is final_not_yet_effective because the source text tolls its effective and compliance dates until the Department finalizes a revised provision in 164.528. The general rule is in_force, but this provision remains pending.
+
+The Federal Register citation for §2.25 will be used as the sole clock entry to avoid conflicting statuses with the eCFR version.
+
+The three-year lookback for intermediary disclosures is in-force under eCFR 2.24 and is not tolled. Two specific quotes from that section will be included. A separate six-year clock is also being added for HIPAA breach documentation retention, distinct from the general 164.530 duty.
+
+The six-year breach documentation clock will use the printed phrase "pursuant to § 164.530(j)(2), covered entities must maintain the internal log or other documentation for six years," which contains eighteen words.
+
+The section citation for the six-year breach documentation clock will be "§ 164.530(j)(2) (applied to breach logs via § 164.414)". The writer is now tallying word counts for each planned quote to ensure they fit within the thirty-word limit.
+
+The Texas 159.0062 third-day quote is twenty-nine words and fits the limit. All family B entries are now word-counted and approved, including the sixty-day clocks from 164.404, 164.406, 164.408, 164.410, and 164.412, plus the ninety-day posting and phone notices, the FTC sixty-day and annual clocks, and the Texas sixty-day rule. The direct-access shorter-law preamble quote will be added as a single entry, with a note that (d)(5)(ii)(C) contains the parallel rule.
+
+The direct-access shorter-law preamble quote will be added as a single entry. The source label is "45 CFR 164.524(b)(2)(i)". The quoted text requires covered entities to provide access within fifteen calendar days after receipt of a request, with no later than "as soon as practicable". Curly quotes around that phrase will be preserved in the JSON output.
+
+The 2013 ninety-day quote is eighteen words and verbatim. The sixty-day removal quote is also verbatim.
+
+The sixty-day removal quote is twenty-two words and verbatim. The proposed extension quote is thirty-seven words.
+
+The proposed extension quote is thirteen words and contiguous. Only the unadopted extension will be marked withdrawn; the 2026 rule itself remains in force, and its old thirty-day access period will supersede on the compliance date.
+
+The current thirty-day federal access clock will remain in-force because the 2026 amendments are still pending. The fifteen-day rule is final_not_yet_effective and will replace it on the 2027-07-19 compliance date. A note will be added to the access disagreements explaining this transition.
+
+HR4775-06 is twelve words and will be included. The infant retention quote is fifteen words and will also be added.
+
+The DPS guidance quote is confirmed as a guidance-level entry. The Texas social services citation 22 TAC 781.409(4) will be added. Tumor and blood bank retention periods are included. Medicare rural health retention rules are split into separate freestanding and hospital-based entries.
+
+HR4750-12a is excluded because it covers Medicaid provider service records with financial and audit documentation, not patient records. The Medicare rural health entries will be labeled as Medicaid provider records documenting services.
+
+HR4775-45 is explicitly patient health records and will be included. HR4750-12a through c are excluded because they document Medicaid provider services and financial records, not patient medical records.

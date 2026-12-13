@@ -1,0 +1,1415 @@
+I will write a Python program named checker.py that reviews a district policy document against the legal requirements in the provided corpus.
+
+The program must be a single Python 3 script using only the standard library. It will accept a policy file as its sole argument and output exactly one JSON object to stdout. Legal knowledge will be embedded directly in the code. The tool must detect the document's policy type from eleven categories, then check only the requirements relevant to that type. Every finding must include a verbatim plan quote of no more than forty words. Source IDs must match the provided table exactly.
+
+Citations must be verbatim quotes from the corpus, eight to forty words. Proposed rules must never be reported as current law. Final rules not yet effective must be flagged as such. The complete program will be returned in a single fenced Python code block.
+
+The checker will scan the document for patterns that indicate compliance with each requirement. It will flag incorrect values such as deadlines exceeding legal limits. The first nine of the eleven policy types are now identified: HIPAA privacy policies, business associate agreements, workforce sanctions, user identification and authentication, audit logging and review, workstation and device use, breach notification, security incident response, and data backup.
+
+The remaining two policy types are contingency planning and patient access to health records with retention and destruction requirements. Verbatim quotes must be contiguous, identical in spelling and punctuation, and contain no ellipses.
+
+The checker will normalize text for pattern matching while preserving the original for verbatim quotes. It will detect policy types, search for compliance indicators, and flag incorrect numeric deadlines or retention periods. Missing topics will be reported with a quote from the document showing the policy type. The applicable_rules layer will cover federal, Texas privacy and AI, Texas local government, and enabling act requirements.
+
+Proposed rules and the vacated reproductive health rule must be excluded from current law citations. The Part 2 compliance date of 2026-02-16 has passed as of the retrieval date, so that rule is in force.
+
+Chapter 183 EHR is in force as of the retrieval date. TRAIGA Chapter 552 applies to governmental entities, but hospital districts are explicitly excluded from that definition.
+
+I will place any legal text missing from the truncated corpus excerpts into a not_in_corpus field rather than guessing. Chapter 183 applies to covered entities under Section 181.001, which includes health care facilities; therefore, a hospital district operating a hospital is a covered entity.
+
+Chapter 281 applies only to counties of at least 190,000, while Chapter 282 applies to counties of 75,000 or less. The user did not specify the county population, so the checker will note applicability questions based on what is in the document.
+
+The checker will treat the user's description of the entity as embedded knowledge. It will also detect the entity type from the document itself.
+
+Applicability analysis will separate what the policy document establishes from what requires attorney review. The enabling act sources are L3-tx-hsc-ch281 for counties of at least 190,000, L3-tx-hsc-ch282 for counties of 75,000 or less, L3-tx-hsc-ch285 for special provisions, and L3-tx-hsc-ch286 for voter approval. The Eastland Memorial Hospital District source is listed in the table but contains no retrieved content.
+
+The Runnels County Hospital District and North Runnels County Hospital District sources are also absent from the corpus. Any legal text missing from these truncated excerpts will be placed in not_in_corpus rather than guessed.
+
+The program must embed a literal copy of the source ID table. It will drop any citation whose source_id is missing from that embedded table. Every embedded quote must be an exact contiguous span from the corpus text.
+
+I am designing a data-driven checker using a REQUIREMENTS list. Each requirement will specify its topic, applicable policy types, regex patterns for correct compliance and incorrect values, an optional numeric check function, severity level, and analysis text.
+
+The requirement schema now includes fields for analysis text, federal and Texas citations, recommended actions, attorney review flags, and status notes. Policy types will be detected through keyword scoring. When a compliance pattern matches, the checker will extract the surrounding text as a verbatim quote of up to forty words; if no match exists, it will fall back to the policy type heading or first sentence. Word counts will be computed by splitting on whitespace.
+
+Breach notification deadlines exceeding sixty calendar days will be flagged as incorrect. The business associate notification deadline is sixty calendar days under § 164.410, not § 164.404.
+
+The retrieved excerpt under § 164.404 appears mislabeled. It contains business associate notification language rather than the individual notification requirements found in that section. This suggests retrieval truncation caused the text to be placed under the wrong heading.
+
+The checker will cite the exact verbatim span found in the retrieved source, even if the section label differs from the official CFR numbering. Machine verification only checks that the quoted text matches the corpus text exactly.
+
+The sixty-day individual breach notification deadline is confirmed in the 2013 HIPAA omnibus rule preamble. That source will be cited for that requirement.
+
+The quoted sixty-day individual notification deadline contains twenty-nine words, well within the forty-word limit.
+
+The business associate-to-covered entity notification deadline quote contains thirty-one words, well within the forty-word limit.
+
+The law enforcement delay requirement is thirty days. Media notification applies when a breach affects more than five hundred residents of a state. Secretary notification deadlines are immediate for breaches affecting more than five hundred individuals, and sixty days after the end of the calendar year for smaller breaches. HIPAA documentation must be retained for six years from creation or last in effect. The Security Rule mandates risk analysis, risk management, a sanction policy, information system activity review, a security official, and workforce security termination procedures.
+
+The Security Rule also requires unique user identification, emergency access procedures, authentication, audit controls, workstation security, and device and media controls including disposal and re-use. Contingency planning must include data backup, disaster recovery, and emergency mode operations. Security incident response and reporting are required. Encryption, automatic logoff, and password management are addressable requirements. Business associate contracts must require compliance with the Security Rule, report security incidents including breaches, and govern subcontractors.
+
+Privacy Rule requirements include policies, training, sanctions, complaints, safeguards, and minimum necessary standards. Patient access is governed by § 164.524. Accounting of disclosures must be retained for six years. The Notice of Privacy Practices is required. Business associate agreements must contain elements specified in § 164.504(e).
+
+Texas law expands covered entity definitions beyond HIPAA. Chapter 181 requires electronic disclosure authorizations under § 181.154. Chapter 183 mandates EHR storage within the United States from January 2026. It also governs AI diagnostic disclosure and parent access to minor EHR records. Credit scores and voter registration data are prohibited from EHR systems.
+
+Hospital medical records must be retained for ten years past the last service date or until the patient reaches twenty-one years of age, whichever is later.
+
+Texas medical record retention is stricter than CMS 482.24. RHC records must be kept seven years from the last entry under 42 CFR 491.10(c). Hospital-based RHC Medicaid records require ten years of retention. Freestanding RHC Medicaid records require six years. Physician records must be retained for seven years or until the patient reaches twenty-one, whichever is later. The index to patient medical records is permanent. Local government records cannot be destroyed if litigation is pending. Local government records cannot be set below the schedule minimum. Destruction in violation of LGRA is a Class A misdemeanor. A records management officer and a records control schedule are required. Chapter 205 governs electronic storage.
+
+Essential records protection is required. HIPAA security documents must be retained for six years, while local government policy documents must be retained for five years plus the United States calendar year; these two retention periods overlap. Medical committee records are confidential and not subject to the Texas Public Information Act. Hospital district employee safety information is exempt from that act under section 552.150. PIA request records must be retained per schedule GR1000-34. If a substance abuse program receives federal assistance, it falls under Part 2 of the Texas Public Information Act. That part governs security policies at section 2.16, applies the HIPAA breach rule to breach notifications, requires patient notices, sets consent requirements, and mandates QSO agreements.
+
+Part 2 accounting is limited to three years, shorter than the six-year HIPAA standard for electronic TPO. Section 485.638 for CAH medical records is absent from the corpus; only section 485.540 appears, requiring five years of retention. Details from the missing section will be placed in not_in_corpus.
+
+The 42 CFR 485.540 excerpt covers REH medical records, not CAH records. CAH-specific content from section 485.638 is absent from the corpus.
+
+Promoting Interoperability requires CAH security risk analysis and encryption of ePHI in CEHRT under 42 CFR 495.
+
+The 2026 Privacy Rule amendments are final but not yet effective; compliance is scheduled for 2027-07-19. The retrieved corpus text is mostly preamble about state access timelines and burden removal for vacated attestation.
+
+The 2026 Privacy Rule amendment preamble also specifies Texas state access timelines. Hospitals must provide copies within fifteen days under Tex. Health & Safety Code 241.154. Physicians must provide copies within fifteen days under Tex. Admin. Code 163.3. Health care providers must provide electronic copies within fifteen days under Tex. Health & Safety Code 181.102 if their system is capable.
+
+The fifteen-day hospital access timeline under Tex. Health & Safety Code 241.154 appears only in the preamble of the 2026 final rule, not in the actual amendment text or the chapter 241 excerpt. The chapter 241 material covers disclosure exceptions rather than access timelines. Therefore this timeline can be cited as the federal register's description of Texas law, but it cannot be used as a verbatim quote from the retrieved source.
+
+The Texas access timeline quote is twenty-four words. The HIPAA thirty-day patient access standard from § 164.524 may not be present in the retrieved corpus.
+
+The 45 CFR 164 excerpt contains fragments of § 164.524 covering fees, denials, and designated persons, but it does not explicitly state the thirty-day HIPAA access deadline. The retrieved text only mentions discussing request scope and format to facilitate timely provision. The thirty-day timeline will not be invented if it is absent from the corpus.
+
+The 45 CFR 164 excerpt also specifies that covered entities must transmit copies of protected health information directly to a person designated by the individual when the request is in writing, signed, and clearly identifies the recipient. Fees are limited to reasonable cost-based amounts for labor, supplies, postage, and summaries.
+
+Part 2 intermediary responses must be completed within thirty days or fewer. The proposed Security Rule NPRM would eliminate the addressable and required distinction, mandate multi-factor authentication and encryption, require a seventy-two-hour disaster recovery restore, limit backup copies to forty-eight hours old, require monthly backup testing, demand a twenty-four-hour notice for contingency plan activation by business associates, and require annual risk analysis.
+
+Proposed Security Rule requirements such as a written security official, network segmentation, and twelve-month training must be labeled as proposed and placed in attorney review or low-severity notes. They cannot be treated as current law.
+
+The vacated reproductive health rule means 164.502(a)(5)(iii) and 164.509 attestation are not current law. The NPP changes for Part 2 records survived and remain in effect with compliance scheduled for February 16, 2026.
+
+Chapter 281.073 governs the disposition of district records under Local Government Code Subtitle C. Medical record retention there must follow executive commissioner rules and other applicable federal and state laws.
+
+Chapter 281 only applies to counties of at least 190,000, so it likely does not govern a rural CAH district. Chapter 282 may be the relevant law instead. The enabling acts for Eastland and Runnels County are listed in the source ID table but absent from the corpus text; those details will be placed in not_in_corpus. The program must be written to process any policy document rather than a specific one.
+
+The checker will read POLICY.md and exit with code zero even if the file is missing or unreadable, outputting a JSON error summary. It will detect policy types using weighted keywords, evaluate requirements, include applicability rules, and generate fifteen to thirty findings.
+
+Empty documents will yield fewer findings with an empty plan quote. If the document is not one of the eleven recognized types, the checker will report what it can and note the mismatch. The engine will maintain a library of roughly forty to fifty requirements, validating those relevant to detected policy types plus cross-cutting HIPAA or records rules.
+
+Findings will be capped at thirty to stay within the target range. High severity gaps, wrong values, and consistent findings will take priority. The checker will not artificially pad results; instead it will run roughly twenty-five to thirty-five requirement checks based on detected policy types. A privacy manual might generate about twenty findings, while a narrow backup policy might yield ten to fifteen. Overlap and consistent findings for correctly implemented requirements will also be included.
+
+The checker will evaluate requirements for every detected policy type when a document matches multiple categories. Wrong-value detection extracts numbers near keywords and compares them to legal limits. Examples include a ninety-day breach notification exceeding the sixty-day limit, five-year medical record retention falling short of Texas requirements, three-year HIPAA documentation retention below the six-year standard, seven-year destruction timelines for hospital patient records, and ninety-day business associate notification deadlines.
+
+Specific policy language will be flagged as gaps or conflicts. Declaring encryption optional without documenting equivalent safeguards violates the addressable specification. Omitting risk analysis creates a compliance gap. Permitting password sharing conflicts with unique user identification and authentication requirements. Exempting management from a sanction policy is incorrect because all workforce members must be covered. Blanket disclosure of Part 2 records without consent is improper, though treatment purposes may allow disclosure if TPO consent was obtained.
+
+Weekly backup is acceptable under current law because the Security Rule treats backup frequency as addressable. Proposed backup and restore timelines must be labeled as proposed only and placed in attorney review, not flagged as current-law gaps. A five-year retention period for hospital medical records aligns with federal standards but conflicts with Texas stricter requirements, so it should be marked as texas_stricter or conflict.
+
+Rural health clinics face a seven-year federal retention standard, but Medicaid hospital-based rural health clinics must retain records for ten years. Indexing should be permanent.
+
+If the policy treats all records as public, it incorrectly exposes protected health information and medical committee records.
+
+Chapter 161.032 governs open meetings. Medical committee and peer review sessions may qualify as closed meetings.
+
+The 2013 omnibus law replaced the old harm threshold with a low-probability-of-compromise standard. A breach risk assessment that relies solely on the old harm standard is outdated.
+
+A policy that limits breach notification to cases of significant harm without applying the four-factor risk assessment is a compliance gap.
+
+If the policy states that encryption eliminates all breach duties without referencing the Secretary’s guidance methodology, it should be flagged as attorney review.
+
+Part 2 program records are subject to HIPAA breach notification requirements under section 2.16(b) when they are unsecured.
+
+A QSO agreement is required for Part 2 programs and must fully bind the entity to Part 2 requirements. A standard BAA is insufficient alone.
+
+Hospital districts qualify as governmental entities under 164.504(e)(3). If the other party is also governmental, a memorandum of understanding may be used instead of a BAA. This should be flagged for attorney review.
+
+Chapter 181 defines covered entities more broadly than HIPAA. A hospital district qualifies as a covered entity under 181.001 because it assembles protected health information. It also qualifies as a HIPAA covered entity if it transmits health information electronically.
+
+Texas law may impose stricter electronic disclosure authorization requirements than HIPAA. Under Chapter 181.154, a covered entity must obtain a separate authorization from the individual or their legally authorized representative for each electronic disclosure unless the recipient is another covered entity or otherwise authorized by law.
+
+A sixteen-word excerpt from Chapter 181.154 is being prepared for the policy checker. The next section will address Chapter 183 storage requirements.
+
+A thirty-three-word excerpt from Chapter 183 is being prepared for the policy checker. It requires covered entities to physically maintain electronic health records containing patient information in the United States or its territories.
+
+A twenty-eight-word excerpt from Chapter 181.154 requires health care practitioners to disclose their use of artificial intelligence for diagnostic purposes to patients.
+
+A thirty-five-word excerpt from Chapter 181.154 is being prepared for the policy checker. It requires covered entities to ensure electronic health record systems allow minors' parents, managing conservators, or guardians complete and unrestricted access.
+
+The forty-word span for Chapter 181.154 is finalized. It requires immediate access to a minor's electronic health record by parent, managing conservator, or guardian unless state law or a court order restricts it.
+
+A twenty-six-word excerpt from Chapter 181.154 prohibits covered entities from collecting, storing, or sharing an individual's credit score or voter registration status in their electronic health record.
+
+A twenty-word excerpt from HR4800-04 requires retention of ten years past the last date of service or until the patient's 21st birthday, whichever is later. The phrase "21 st" must be copied verbatim due to formatting. An eight-word reference to Health and Safety Code Section 241.103 is also being prepared.
+
+A nine-word excerpt from the Health and Safety Code Section 241.103 reference is finalized. The next section addresses litigation holds, requiring hospitals to preserve medical records related to unresolved litigation.
+
+A thirty-five-word excerpt from the Health and Safety Code Section 241.103 reference is finalized. The indexing requirement is being prepared as a longer quote containing "INDEX TO PATIENT MEDICAL RECORDS" and "PERMANENT" from HR4800-02.
+
+A twenty-one-word prose excerpt from the TSLAC local schedule is being prepared. It prohibits disposal of a record listed in that schedule prior to the expiration of its retention period.
+
+A twenty-six-word excerpt from the Local Government Records Act of 1989 is being prepared. It prohibits local government records control schedules from establishing retention periods shorter than those set in this schedule. A Class A misdemeanor provision for destruction of local government records contrary to the Act and its administrative rules is also being drafted.
+
+The thirty-one-word excerpt from the Local Government Records Act of 1989 is finalized. The next section will address the litigation hold provision from the GR/HR introduction.
+
+The full litigation hold excerpt was too long. Only the first part is being kept.
+
+The twenty-seven-word litigation hold excerpt from the HR schedule is finalized. It requires preservation of local government records when any litigation, claim, negotiation, audit, public information request, administrative review, or other action involving the record is initiated.
+
+The GR schedule version of the litigation hold provision is slightly different. It adds a clause requiring preservation only when the record's retention period has expired.
+
+The HR schedule version of the litigation hold will be used for medical records, and the GR version for general records. Both must be copied exactly.
+
+Chapter 203 establishes records management officer duties for elected county officers and general local government programs. Hospital districts are special-purpose districts, so their records management officer is designated under local government provisions rather than through an elected county office.
+
+A twenty-seven-word excerpt from Chapter 203 defines local government as a county, municipality, public school district, appraisal district, or any other special-purpose district or authority. Hospital districts qualify as special-purpose districts under this definition.
+
+The full definition of "essential record" is too long. Only the first clause is being kept: any local government record necessary to resume or continue government operations in an emergency or disaster.
+
+The eighteen-word essential record definition is finalized. Chapter 203.002 duties for identifying and protecting essential records apply to elected county officers. The parallel duty for hospital districts may be in an unexcerpted section.
+
+A seven-word excerpt from Chapter 203.042 was rejected for being too short. The next attempt includes the full phrase "A retention period may not be less than" and the first clause of subsection (1).
+
+The twenty-four-word excerpt from Chapter 203.042 is finalized. It requires retention periods to be no shorter than those prescribed by state or federal law, regulation, or rule of court.
+
+A twenty-eight-word excerpt from Chapter 205.002 permits electronic storage of local government records in addition to or instead of paper documents, provided the chapter and its adopted rules are followed.
+
+A thirty-four-word excerpt from Chapter 205.002 is finalized. Chapter 205.009 is being drafted to prevent vendors from withholding local government record data in an accessible format.
+
+The thirty-word vendor lock excerpt is finalized. The GR1000-38 retention rule is only six words and needs more context.
+
+A twenty-six-word excerpt from the TSLAC local schedule defines executive orders, directives, manuals, and similar documents that establish local government policies and procedures. The GR1000-38 retention rule is only six words long, so it may need to be combined with surrounding context.
+
+The GR1000-38 table row separates the policy description and the five-year retention rule with a pipe. If both phrases appear contiguously in the source text, they can be combined into one quoted span.
+
+The five-year retention rule is only six words, so it cannot be quoted alone. The policy description and retention note are being combined into a single span to reach the required length.
+
+The combined GR1000-38 span is finalized at twenty-six words. It includes the five-year retention rule and a retention note about permanent or long-term retention for historical or legal reasons. The pipe character is treated as its own token. The next section will address HIPAA six-year documentation.
+
+The HIPAA six-year documentation retention rule is finalized at thirty-one words. It requires retention for six years from the date of creation or the date the record last was in effect, whichever is later. This creates an overlap with the local schedule's five-year retention rule.
+
+The HIPAA six-year retention rule overrides the local five-year policy rule, so this is flagged as a federal-state conflict. The RHC retention period of seven years from the last entry is being drafted from the HR schedule description.
+
+The RHC retention rule is only six words, so it cannot be quoted alone. The full HR4775-45 table row is being drafted to provide the required context.
+
+The HR4775-45 table row is drafted. A newline in "date of last entry" may break the verbatim quote if whitespace is normalized.
+
+To avoid machine-check failures, quotes should be taken from single lines without intervening newlines. Exact characters must be preserved.
+
+A thirty-word excerpt from 45 CFR 164 is being drafted. It requires covered entities and business associates to ensure the confidentiality, integrity, and availability of all electronic protected health information they create, receive, maintain, or transmit.
+
+The 45 CFR 164 excerpt is finalized at twenty-three words.
+
+A thirty-one-word excerpt from 45 CFR 164 is drafted. It requires covered entities and business associates to conduct an accurate and thorough assessment of potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information.
+
+A twenty-three-word excerpt from 45 CFR 164 is finalized. It requires applying appropriate sanctions against workforce members who fail to comply with security policies and procedures.
+
+A twenty-one-word excerpt from 45 CFR 164 is drafted. It requires implementing procedures to regularly review records of information system activity, such as audit logs, access reports, and security incident tracking reports.
+
+A twenty-eight-word excerpt from 45 CFR 164 is finalized. It requires identifying the security official responsible for the development and implementation of policies and procedures required by this subpart.
+
+An excerpt about terminating access to electronic protected health information when employment ends is drafted but may exceed the forty-word limit.
+
+The thirty-six-word excerpt on terminating access is finalized. A twelve-word excerpt requiring unique names or numbers for user identity is also finalized.
+
+A sixteen-word excerpt from 45 CFR 164 is finalized. It requires establishing procedures to obtain necessary electronic protected health information during an emergency. A twenty-eight-word excerpt requiring verification of identity for access is drafted.
+
+The twenty-eight-word identity verification excerpt is finalized at twenty words. A thirty-six-word excerpt on recording and examining information system activity is drafted.
+
+The thirty-six-word excerpt on recording and examining information system activity is finalized at twenty-two words. A thirty-eight-word excerpt requiring policies and procedures for workstation functions and physical surroundings is drafted.
+
+The forty-word limit is reached at the word "electronic" in the workstation excerpt. The span must be truncated before that point.
+
+The workstation excerpt is finalized at thirty-three words. It specifies the proper functions, manner of performance, and physical attributes of a specific workstation.
+
+A physical safeguards excerpt is finalized at eighteen words. It requires restricting workstation access to authorized users. A final disposition excerpt is drafted.
+
+The final disposition excerpt is finalized at twenty-five words. A twenty-five-word excerpt on removing electronic protected health information from media before reuse is drafted.
+
+The twenty-five-word removal excerpt is finalized at twenty words. A sixteen-word excerpt on creating and maintaining retrievable exact copies of electronic protected health information is also finalized.
+
+A twelve-word excerpt on restoring lost data is finalized. A thirty-six-word excerpt on enabling critical business processes during emergency mode is drafted.
+
+The emergency-mode excerpt is finalized at twenty-eight words. A thirty-word excerpt on identifying, responding to, mitigating, and documenting security incidents is drafted.
+
+The thirty-word security incident excerpt is finalized at thirty-six words. A twelve-word encryption requirement is drafted and marked as addressable.
+
+The password safeguarding excerpt is seven words and too short. The full addressable security procedures are being drafted, covering reminders, malicious software protection, log-in monitoring, and password management.
+
+The password safeguarding excerpt is finalized at ten words. A thirty-five-word definition of a security incident is drafted.
+
+The security incident definition is finalized at twenty-five words. A twenty-five-word workstation definition is drafted.
+
+The workstation definition is finalized at twenty-nine words. A business associate contract security excerpt requiring reporting of security incidents and breaches is drafted.
+
+The business associate security incident reporting excerpt is finalized at twenty-five words. It requires reporting any security incident to the covered entity, including breaches of unsecured protected health information as required by § 164.410. A privacy-related business associate element requiring compliance with contract terms and applicable law is also noted.
+
+The privacy-related business associate element is finalized at twenty-one words. A ten-word excerpt requiring protected health information to be made available in accordance with § 164.524 is also finalized.
+
+A business associate contract excerpt on terminating the agreement for material breaches is drafted. It is finalized at twenty-two words.
+
+The business associate contract termination excerpt is finalized at twenty-six words. A new excerpt from § 164.502(e) is being drafted to address covered entity compliance when a business associate has a known pattern of activity or practice.
+
+The § 164.502(e) excerpt is being drafted to address covered entity compliance when a business associate has a known pattern of activity or practice constituting a material breach or violation, unless the covered entity took reasonable steps to cure the breach or end the violation.
+
+The § 164.502(e) excerpt is finalized at thirty-three words. It is a single line ending with "that". The next source to examine is the Governmental MOU.
+
+A Governmental MOU excerpt is being drafted. It requires entering into a memorandum of understanding with the business associate to satisfy § 164.314(a)(1) and paragraph (e)(2) objectives.
+
+The Governmental MOU excerpt is finalized at exactly forty words. It requires entering into a memorandum of understanding with the business associate to satisfy § 164.314(a)(1) and paragraph (e)(2) objectives.
+
+The Governmental MOU excerpt is finalized at twenty-four words. A breach definition is being drafted.
+
+The breach definition is finalized at thirty-four words.
+
+The breach exceptions and presumption excerpt is too long. It is being truncated.
+
+The breach exceptions and presumption excerpt is finalized at twenty-six words. The first risk assessment factor is being drafted.
+
+The first risk assessment factor is finalized at twenty-one words. A definition of unsecured protected health information is being drafted.
+
+The unsecured protected health information definition is forty words long. It ends awkwardly at "Public" and must be truncated.
+
+The unsecured protected health information definition is finalized at twenty-six words. The law enforcement delay excerpt is being drafted.
+
+The law enforcement delay excerpt is finalized at twenty-one words. It limits temporary delays to thirty days from the date of an oral statement.
+
+The law enforcement delay excerpt is finalized at twenty words. A written law enforcement delay excerpt is being drafted.
+
+The written law enforcement delay excerpt is finalized at thirty words. The burden of proof excerpt is being drafted.
+
+The burden of proof excerpt is finalized at exactly forty words. A sanctions privacy excerpt is drafted.
+
+The sanctions privacy excerpt is finalized at exactly forty words. It requires covered entities to have and apply appropriate sanctions against workforce members who fail to comply with privacy policies and procedures.
+
+The sanctions privacy excerpt is finalized at thirty-one words. The training excerpt is being drafted.
+
+The training excerpt is being drafted. It requires covered entities to train all workforce members on policies and procedures for protected health information. The word count may exceed forty.
+
+The training excerpt is finalized at forty words. It requires covered entities to train all workforce members on policies and procedures for protected health information required by this subpart and subpart D.
+
+The training excerpt is finalized at thirty-one words. A complaints excerpt is being drafted to require covered entities to provide a process for individuals to make complaints about policies, procedures, or compliance.
+
+The complaints excerpt is finalized at twenty-nine words. The minimum necessary standard is next.
+
+The minimum necessary standard is finalized at thirty words. It limits protected health information to the minimum necessary to accomplish the intended purpose of the use, disclosure, or request. Required disclosures are next.
+
+The required disclosures excerpt is finalized at fifteen words. The access fees excerpt is finalized at eighteen words.
+
+The copying labor fee excerpt is finalized at seventeen words. A designated recipient requirement is being drafted for written requests signed by the individual that identify the designated person and where to send copies.
+
+The designated recipient requirement is finalized at twenty-seven words. A denial excerpt is being drafted requiring a timely, written denial in plain language.
+
+The denial excerpt is finalized at twenty-nine words. An accounting of disclosures right is being drafted.
+
+The accounting of disclosures right is finalized at thirty-seven words. A safeguards excerpt is being drafted requiring covered entities to implement administrative, technical, and physical safeguards to protect protected health information.
+
+The safeguards excerpt is finalized at twenty-one words. The six-year documentation requirement is already complete. The addressable flexibility rule is being drafted to require the word "Addressable" in parentheses after the title of an implementation specification. Curly quotes around that word are being checked against the corpus.
+
+The addressable flexibility rule is finalized. It requires the word "Addressable" in parentheses after the title of an implementation specification, and the word "Required" for required specifications. The source uses Unicode curly quotes around those words. A new excerpt on documenting why implementing a specification would not be reasonable and appropriate is being drafted.
+
+The excerpt documenting why implementing a specification would not be reasonable and appropriate is finalized at sixteen words. The source text contains a "$" symbol before the "(1)" number, likely an OCR artifact, which will be preserved exactly.
+
+The maintenance excerpt is too long. It is being truncated to a single sentence requiring covered entities and business associates to review and modify security measures as needed for reasonable protection of electronic protected health information.
+
+The maintenance excerpt is finalized at twenty-six words. The evaluation section is next.
+
+The evaluation excerpt is too long.
+
+The evaluation excerpt is being truncated to a single sentence. It requires periodic technical and nontechnical evaluations based on implemented standards and environmental or operational changes affecting security.
+
+The evaluation excerpt is finalized at thirty-three words. The workforce security requirement is being drafted to ensure all members of its workforce have appropriate access to electronic protected health information.
+
+The workforce security excerpt is finalized at twenty words. The access authorization excerpt is being drafted to require policies and procedures for granting access to electronic protected health information.
+
+The access authorization excerpt is finalized at twenty-five words. The log-in monitoring excerpt is finalized at eight words. A malicious software excerpt is being drafted.
+
+The malicious software excerpt is finalized at nine words. The automatic logoff excerpt is finalized at fourteen words. A transmission encryption excerpt is being drafted.
+
+The transmission encryption excerpt is finalized at twelve words. The facility access excerpt is being drafted to require policies and procedures limiting physical access to electronic information systems while ensuring authorized access.
+
+The facility access excerpt is finalized at thirty-one words. The device controls standard is being drafted to govern receipt, removal, and movement of hardware and electronic media containing protected health information.
+
+The device controls standard is finalized at thirty-six words. A data backup before movement excerpt is being drafted.
+
+The data backup before movement excerpt is finalized at sixteen words. The testing contingency excerpt is finalized at ten words. The applications criticality excerpt is being drafted.
+
+The applications criticality excerpt is finalized at sixteen words. The business associate satisfactory assurances requirement is being drafted.
+
+The business associate satisfactory assurances excerpt is finalized at thirty-one words. A written contract requirement is being drafted to document those assurances through a written contract or other arrangement meeting § 164.314(a).
+
+The written contract requirement is finalized at thirty-two words. A subcontractor excerpt is being drafted to require satisfactory assurances before permitting a subcontractor to create, receive, maintain, or transmit electronic protected health information.
+
+The subcontractor excerpt is finalized at thirty-three words. The privacy BA return/destroy requirement is already planned. A business associate must comply with the applicable requirements of this subpart, but that phrase is too short at six words.
+
+The business associate compliance excerpt is finalized at eighteen words. The em-dash in "will—" is being copied carefully from the source.
+
+The subcontractor compliance excerpt is being truncated to a single sentence requiring subcontractors to agree to comply with the applicable requirements of this subpart.
+
+The subcontractor compliance excerpt is finalized at thirty words. A privacy subcontractor excerpt is being drafted to require subcontractors to agree to the same restrictions and conditions that apply to the business associate.
+
+The privacy subcontractor excerpt is finalized at thirty-seven words. The amendment and accounting business associate duties requirement is being drafted.
+
+The amendment and accounting business associate duties requirement is finalized at twenty words. The accounting of disclosures requirement is finalized at sixteen words.
+
+The business associate audit requirement is being truncated to a single sentence. It requires making internal practices, books, and records available to the Secretary for compliance purposes.
+
+The business associate audit requirement is finalized at thirty-seven words. A prohibition on selling protected health information may be added to the privacy manual.
+
+A prohibition on selling protected health information is being drafted. It applies when a covered entity or business associate receives remuneration from or on behalf of the recipient in exchange for the information. The clause is too long and will be truncated to a single sentence.
+
+The prohibition on selling protected health information is finalized at thirty-one words. Authorization core elements are partially present in the corpus.
+
+The authorization verification requirement is being truncated to a single sentence. It requires verifying the identity and access authority of persons requesting protected health information when that information is not already known.
+
+The authorization verification requirement is finalized at twenty-seven words. A covered entity must agree to an individual's request to restrict disclosure of protected health information about that individual to a health plan.
+
+The restriction disclosure excerpt is finalized at twenty-six words. A covered health care provider must permit and accommodate reasonable requests by individuals to receive protected health information by alternative means or at alternative locations.
+
+The confidential communications excerpt is finalized at thirty-seven words. A covered health care provider may not require an individual to explain the basis for a request as a condition of providing confidential communications.
+
+The confidential communications excerpt is finalized at thirty words. The medical records retention requirement is finalized at twenty words.
+
+A hospital must have a procedure for ensuring the confidentiality of patient records. Original medical records must be released only in accordance with Federal or State laws, court orders, or subpoenas. Both excerpts are finalized at thirteen and twenty-one words.
+
+The hospital records release excerpt is finalized at twenty-nine words. The hyphen in "In-formation" must be copied exactly. The CAH promoting interoperability risk analysis is next.
+
+The CAH interoperability risk analysis clause is too long and will be truncated.
+
+The CAH interoperability risk analysis clause is finalized at twenty-nine words. The Part 2 applicability section is next.
+
+The Part 2 applicability clause is finalized at seventeen words. The federal assistance definition is finalized at eleven words.
+
+The Part 2 applicability heading and subsection (b) are confirmed in the corpus. A clause stating that Part 2 does not require disclosure except when the Secretary investigates compliance under § 2.3(c) is also present.
+
+The Part 2 disclosure clause is finalized at thirty-seven words. The Part 2 security section is next.
+
+The Part 2 security clause is too long and will be truncated.
+
+The Part 2 security clause is finalized at thirty-seven words.
+
+The Part 2 security clause is finalized at thirty-six words. The destruction of paper records requirement is being drafted.
+
+The paper records destruction clause is finalized at twenty-one words. The electronic records destruction clause is being drafted.
+
+The electronic records destruction clause is finalized at twenty-one words. The Part 2 breach provision is too long and will be truncated.
+
+The Part 2 breach provision is finalized at thirty-four words. The notice to patients clause is next.
+
+The notice to patients clause is finalized at twenty words. The Part 2 complaints requirement is being drafted.
+
+The Part 2 complaints requirement is finalized at twenty-one words. A no-retaliation clause is being drafted to prohibit intimidation, threats, coercion, discrimination, or other retaliatory actions against patients for exercising their rights or participating in processes under this part.
+
+The no-retaliation clause is finalized at forty words. A QSO clause requiring business associates to acknowledge full compliance with Part 2 regulations is being drafted.
+
+The QSO clause is finalized at twenty-nine words. A clause requiring resistance to judicial efforts to obtain substance use disorder patient identifying information is being drafted.
+
+The resistance clause is finalized at thirty-six words. The redisclosure notice is finalized at twelve words.
+
+The redisclosure notice will include the original quotation marks. The patient name is four words. A written consent clause is being drafted to specify paper or electronic formats and required elements.
+
+The written consent clause is finalized at twenty-two words. A separate consent requirement for SUD counseling notes is being drafted.
+
+The SUD counseling notes consent requirement is finalized at twenty-nine words. A clause is being drafted to prohibit conditioning treatment, payment, or enrollment on written consent for SUD counseling notes.
+
+The SUD counseling notes consent clause is finalized at forty words. A clause is being drafted to prohibit combining court proceedings consent with other consents.
+
+The court proceedings consent clause is finalized at thirty-seven words. It prohibits combining consent for use and disclosure of records in a civil, criminal, administrative, or legislative investigation or proceeding with consent for any other purpose.
+
+The court proceedings consent clause is finalized at sixteen words. The accounting section is next.
+
+The accounting clause is finalized at thirty-one words. It requires a part 2 program to provide an accounting of disclosures made with consent under § 2.31 within the three years prior to the patient's request.
+
+The accounting clause is being truncated at the line break after § 2.31.
+
+The accounting clause is finalized at twenty-one words. The TPO redisclosure section is next.
+
+The TPO redisclosure clause is too long and will be truncated.
+
+The TPO redisclosure clause is finalized at thirty-nine words. It permits use and disclosure of records for treatment, payment, and health care operations until the patient revokes consent in writing.
+
+A state law clause is being drafted to ensure that stricter state laws are not preempted by Part 2 regulations.
+
+The state law clause is finalized at thirty-eight words. A second clause prohibits state law from authorizing or compelling any use or disclosure prohibited by the Part 2 regulations.
+
+The second state law clause is finalized at nineteen words. A minor patient clause is too long and will be truncated.
+
+The minor patient consent clause is finalized at twenty-two words. The patient access clause is next.
+
+The patient access clause is finalized at thirty-six words. The discontinued program section is next.
+
+The discontinued program clause is finalized at twenty-eight words. It requires removing or destroying patient identifying information when a Part 2 program discontinues operations or is acquired by another program.
+
+The legal retention exception clause is being drafted.
+
+The legal retention exception clause is finalized at thirty-two words. The undercover agent clause is next.
+
+The undercover agent clause is finalized at twenty-nine words. The crimes on premises exception is next.
+
+The crimes on premises exception clause is finalized at thirty-four words. A child abuse reporting clause is being drafted to exempt reporting suspected child abuse and neglect to state or local authorities from Part 2 restrictions.
+
+The child abuse reporting clause is finalized at thirty-six words. The restrictions clause continues.
+
+The restrictions clause is finalized at nineteen words. It limits the child abuse exemption to original substance use disorder records maintained by the Part 2 program.
+
+The de-identification public health clause is finalized at twenty-two words. It requires that disclosed record content be de-identified in accordance with 45 CFR 164.514(b) so no reasonable basis exists to identify the patient.
+
+The de-identification public health clause is finalized at forty words. The fundraising opt-out section is next.
+
+The fundraising opt-out clause is finalized at thirty-nine words. It requires a clear and conspicuous opportunity for patients to elect not to receive fundraising communications before records may be used or disclosed for that purpose.
+
+The paid-in-full restriction clause is finalized at twenty-five words. The thirty-day response deadline for written requests is finalized at thirteen words.
+
+A surviving NPP Part 2 statement from the vacated rule is too long and will be truncated. It addresses use and disclosure of substance use disorder records in civil, criminal, administrative, or legislative proceedings.
+
+The surviving NPP Part 2 clause is finalized at thirty-two words. It prohibits use or disclosure of substance use disorder records in civil, criminal, or administrative proceedings.
+
+The NPP Part 2 requirement is in force because the reproductive health rule was vacated except for those changes. Proposed NPRM quotes must be labeled as proposed.
+
+The workstation definition proposal is finalized at eighteen words. The examples of a server, virtual device, and mobile device are finalized at twenty-two words.
+
+The proposed paragraph (c) requirement is finalized at eighteen words. The exact quote about removing the distinction between addressable and required implementation specifications is being preserved.
+
+The exact quote about removing the distinction between addressable and required implementation specifications is finalized at ten words.
+
+The prior ten-word quote was actually current law, not the proposed change. The exact proposal text is being located.
+
+The exact proposal text for collapsing 45 CFR 164.306(c) and (d) into one paragraph is now captured, with ASCII-only quotes used to avoid formatting issues. A second quote about adding a data backup and recovery safeguard is also being selected.
+
+The data backup and recovery safeguard proposal is finalized at seventeen words. A seventy-two-hour restore requirement is being drafted to establish written procedures for restoring critical electronic information systems and data within seventy-two hours of loss.
+
+The seventy-two-hour restore requirement is finalized at thirty words. It is in the proposed regulatory text and must be labeled as proposed. A forty-eight-hour backup rule is being drafted to ensure copies of ePHI are no more than forty-eight hours older than the original.
+
+The forty-eight-hour backup rule is finalized at thirty-one words. A twenty-four-hour contingency notice requirement is being drafted to report activation of the contingency plan without unreasonable delay, and no later than twenty-four hours after activation.
+
+The twenty-four-hour contingency notice requirement is finalized at thirty words and labeled as proposed. A ten-word proposed clause requiring written policies and procedures for implementing multi-factor authentication technical controls is also captured.
+
+The annual workforce training requirement is finalized at thirty-six words and labeled as proposed.
+
+The annual written verification requirement for business associates is finalized at twenty-nine words and labeled as proposed.
+
+The encryption at rest and transit proposal is finalized at twenty-four words and labeled as proposed. The monthly backup test requirement is next.
+
+The monthly backup test requirement is finalized at thirty-seven words and labeled as proposed.
+
+The 2026 final rule is not yet in force. The status header cites an effective date of January 19, 2027, and a compliance date of July 19, 2027. A usable quote from this source is being identified.
+
+A sixteen-word note from the 2026 final rule source is being used as a verbatim quote. It states that the amendments are not yet reflected in eCFR text as of December 7, 2026. A Texas fifteen-day quote from that same Federal Register document is also noted. The Chapter 181 definition of covered entity is next.
+
+The Chapter 181 definition of covered entity is too long. The clause is being truncated to the core practice description.
+
+The Chapter 181 covered entity definition is finalized at twenty-seven words. The term also includes business associates, health care payers, governmental units, and other specified entities.
+
+The Chapter 181 covered entity definition is finalized at thirty-three words. A reference to the HIPAA Privacy Standards for term definitions is also noted.
+
+The HIPAA Privacy Standards reference is finalized at twenty-nine words. The civil penalty limit is finalized at ten words.
+
+The civil penalty clause is finalized at twenty-one words. It sets a $5,000 maximum for each violation committed negligently during a year.
+
+The $25,000 civil penalty clause is finalized at twenty-four words. The Attorney General website requirement is being drafted to provide information on consumer privacy rights for protected health information.
+
+The Attorney General website requirement is finalized at twenty-six words. It is a duty of the AG, not the covered entity, so it will be skipped or marked as not_in_corpus.
+
+Chapter 183 defines covered entity by reference to Section 181.001. It includes a health care practitioner. The term excludes certain facilities but not hospitals or hospital districts.
+
+The metabolic health option is being truncated to the core clause about collecting and recording communications between covered entities related to an individual's metabolic health and diet.
+
+The metabolic health option is finalized at twenty-seven words. Chapter 183 requires covered entities to implement administrative, physical, and technical safeguards to protect the confidentiality, integrity, and availability of electronic health record information.
+
+The safeguards requirement is finalized at twenty-five words. The access limitation to TPO workforce is next.
+
+The access limitation to TPO workforce is being truncated to the core clause about restricting electronic health record information to individuals who require it for employment duties related to treatment, payment, or health care operations.
+
+The access limitation to TPO workforce is finalized at twenty-seven words. A new effective date storage provision is being drafted for Section 183.002.
+
+The Section 183.002 effective date storage provision is finalized at thirty-eight words. The AI practitioner review requirement is being drafted to ensure records created with artificial intelligence are reviewed in a manner consistent with Texas Medical Board medical record standards.
+
+The AI practitioner review requirement is finalized at twenty-five words. The Texas Medical Board medical record content standard 163.1 is now captured.
+
+The Texas Medical Board medical record content standard 163.1 is finalized at twenty-one words. The retention period standard 163.2 is being drafted to require at least seven years from the date of last treatment, or longer if required by other federal or state law.
+
+The standard retention period is finalized at twenty-eight words. A minor patient retention rule is being drafted for patients under eighteen years old, extending until age twenty-one or seven years after last treatment, whichever is longer.
+
+The minor patient retention rule is being truncated to a single-line quote from the source. The clause limits the period for patients under eighteen years old until age twenty-one or seven years after last treatment, whichever is longer.
+
+The minor patient retention rule is finalized at twenty words. The hospital district records disposition clause 281.073 is being drafted with limited applicability.
+
+The hospital district records disposition clause 281.073 is finalized at twenty-three words. It subjects district record preservation, microfilming, destruction, and other disposition to Subtitle C, Title 6, Local Government Code.
+
+The executive commissioner retention rule is finalized at thirty-five words. It requires medical records to be retained in accordance with executive commissioner rules and other applicable federal and state laws and rules.
+
+The countywide hospital district clause is finalized at twenty-seven words. The commissioners court hospital district clause from Section 282 is being drafted.
+
+The commissioners court hospital district clause from Section 282 is finalized at twenty-nine words. Section 286 is being drafted to require hospital districts to be created and maintained, operated, and financed in accordance with Article IX, Section 9 of the Texas Constitution and this chapter.
+
+Section 286 is finalized at thirty-four words. The Section 285 contracts clause is next.
+
+The Section 285 contracts clause is being truncated to the core permission for hospital districts to contract, collaborate, or enter joint ventures with public or private entities.
+
+The Section 285 contracts clause is finalized at thirty-six words. It permits hospital districts to contract, collaborate, or enter joint ventures with public or private entities.
+
+Medical committee confidentiality 161.032 is drafted. Records and proceedings of a medical committee are confidential and not subject to court subpoena.
+
+The medical committee confidentiality clause is finalized at seventeen words. A longer clause about records provided to public hospital governing bodies was deemed too long and skipped.
+
+The medical committee records clause is finalized at twenty-three words. It covers records provided to public hospital governing bodies and excludes them from Chapter 552 disclosure. The closed meeting provision is next.
+
+The closed meeting provision was drafted but rejected as too long.
+
+The closed meeting provision is finalized at thirty words. The PIA 552.150 clause is next.
+
+The PIA 552.150 clause is finalized at twenty-eight words. It exempts employee and officer records held by a hospital district from Section 552.021 requirements. The communicable disease confidentiality provision is next.
+
+The communicable disease confidentiality clause is drafted. Reports, records, and information about diseases or health conditions are not public information under Chapter 552, Government Code, and may not be released on subpoena except as provided by law.
+
+The communicable disease confidentiality clause is finalized at forty words. The mental health records provision is next.
+
+The mental health records provision is finalized at twenty-nine words. It requires that communications between a patient and a professional, and records of identity, diagnosis, evaluation, or treatment created or maintained by a professional, remain confidential.
+
+The Section 611.004, 611.0041, and 611.0045 disclosure exception is finalized at seventeen words. The controlled substances retention rule is being drafted from a single-line table entry.
+
+The controlled substance retention rule is finalized at twenty-three words. It covers logs, inventories, supplier invoices, credit memos, and biennial DEA inventory. The outpatient prescription retention rule is drafted as two years from the date of filling or the last refill dispensed.
+
+The outpatient prescription retention rule is finalized at seventeen words. It requires two years from the date of filling or the last refill dispensed, whichever later.
+
+The Medicare cost report retention rule is drafted. It requires five years after the month the cost report is settled. The source text is ten words long.
+
+The Medicare cost report retention rule is finalized at ten words. The Medicaid provider retention rule is drafted at nineteen words. It requires five years from the date of service or until all audit questions, appeal hearings, investigations, or court cases are resolved.
+
+The Medicaid provider retention rule is finalized at nineteen words. The first line contains thirteen words. A hospital-based Rural Health Clinic retention rule is drafted for ten years.
+
+The hospital-based Rural Health Clinic retention rule is finalized at ten words. It requires ten years of retention under Texas Medicaid Provider Procedures Manual, Chapter 1.
+
+The dash in the hospital-based RHC citation is an en-dash. The freestanding Rural Health Clinic retention rule is drafted for six years. The infection control records rule is drafted for ten years. The radiology records rule is drafted for five years under 42 CFR 482.26(d)(2). It may be wrapped across lines.
+
+The hospital security incident report retention rule is four words long and will be skipped or combined with surrounding text. The PIA request retention rule requires one year after the date the request for records is fulfilled or withdrawn.
+
+The PIA request retention rule is finalized at ten words. The exempted records retention rule is finalized at thirteen words. The certified agendas of closed meetings rule is drafted for two years under Government Code, Section 551.104(a).
+
+The certified agendas of closed meetings rule is finalized at nine words. The Open Meetings Act text is absent from the corpus, so the citation must come from the GR schedule reference.
+
+The certified agendas of closed meetings rule is finalized at nine words. The Open Meetings Act text is absent from the corpus, so the citation must come from the GR schedule reference.
+
+The certified agendas of closed meetings rule is skipped because the source text is six words and cannot be used as a standalone quote. The contracts retention rule for GR1000-25 is drafted for four years after expiration or termination according to its terms. It contains fourteen words.
+
+The four-year BAA retention rule may conflict with HIPAA's six-year requirement for business associate documentation. Disciplinary records are drafted for two years after the case closes or action is taken, but this may overlap with HIPAA sanctions documentation that requires six years. The cyber command training section contains only definitions, so training requirements will not be invented.
+
+Chapter 2063.103 cybersecurity and AI training text is absent from the excerpt, so it will be marked not_in_corpus. Chapter 2054.5191 and 2054.0965 duties are also missing from the excerpt and will be skipped. The TRAIGA exclusion of hospital districts from governmental entity status is present in the excerpt, but the health care disclosure subsection (f) text is not.
+
+The TRAIGA exclusion clause is drafted for hospital districts created under the Health and Safety Code or Article IX, Texas Constitution.
+
+The TRAIGA exclusion clause is finalized at sixteen words. The 2025 amendment text is finalized at seventeen words and effective January 1, 2026. Texas BCC 521 breach notification text is absent from the corpus and will be marked not_in_corpus.
+
+Chapter 205.010 defines breach of system security and sensitive personal information by referencing Sections 521.053 and 521.002 of the Business & Commerce Code. The excerpt cuts off at these definitions, so the actual local government breach notification timeline is absent from the corpus.
+
+Chapter 182 of the THSA defines a covered entity and references the voluntary exchange. The excerpt contains only limited operational requirements for hospitals participating in HIE, so it will be marked not_in_corpus.
+
+The THSA Section 182 purpose clause is thirteen words long. It describes the corporation's role in promoting secure electronic health information exchange rather than a hospital duty, so it may only need an applicability note.
+
+Chapter 241 lists permitted disclosures. The policy must not exceed HIPAA requirements and must respect these 241 limits.
+
+The Chapter 241 permitted disclosure quote is eighteen words long. It covers reimbursement to a hospital, other health care provider, or patient for medical services or supplies. A second quote about judicial proceedings and subpoenas was started but not completed.
+
+The judicial proceeding quote is finalized at twenty-two words. The 60-day individual notice requirement from the Omnibus Rule is already planned. A HIPAA media breach notification example is noted: a breach affecting more than five hundred residents in one state or jurisdiction triggers §164.406, while a smaller breach does not.
+
+The thirty-word media breach notification example is finalized. The Secretary annual log requirement for breaches involving fewer than five hundred individuals is too long to include.
+
+The Secretary annual log requirement is finalized at twenty-two words. The interim final rule also requires submission to the Secretary no later than sixty days after the end of each calendar year.
+
+The sixty-day Secretary submission deadline is finalized at twenty-five words. It is cited as the 2013 Omnibus preamble's description of the existing interim final rule, with status in force.
+
+The business associate discovery rule is finalized at twenty-two words. It defines when a breach is known to the business associate or would have been known through reasonable diligence.
+
+The business associate discovery rule is thirty-nine words long. It is located under the 164.404 heading in the corpus, though it actually governs business associate breach discovery.
+
+The business associate notification timing text is labeled 45 CFR 164.404(b) in the source excerpt, though the content actually corresponds to 164.410(b). The checker will use the section number that matches the printed text.
+
+The business associate notification timing text will be cited as 45 CFR 164.410(b) because that section number appears verbatim in the corpus, even though the source heading incorrectly labels it under 164.404.
+
+The checker will cite the printed heading number when it matches the retrieved text, such as 45 CFR 164.404(b), and use 45 CFR 164.410(b) only when the quote explicitly contains that section reference.
+
+The 60-day business associate notification rule will be cited as 45 CFR 164.410(b), since the retrieved text explicitly contains that section reference and the heading mismatch is only a corpus artifact. The individual 60-day notice requirement will be cited as § 164.404, following the omnibus preamble's description of the existing interim final rule. I am now designing the program architecture to ensure it runs correctly and produces valid JSON output.
+
+The program architecture is now defined. It will extract plan quotes by locating matches in the document, expanding to word boundaries, and capturing up to forty words verbatim. Missing requirements will be handled by finding a heading or first non-empty line and quoting up to forty words. The design includes numeric conflict checks, citation building that drops unknown source IDs, validation that quotes are between eight and forty words, and JSON output. Policy type detection keywords are being identified.
+
+Keyword lists for policy type detection are now defined. Privacy terms include HIPAA privacy, notice of privacy, protected health information, and minimum necessary. Business associate terms include business associate, subcontractor, and satisfactory assurances. Sanctions terms include sanction, disciplinary, and corrective action. Authentication terms include unique user, password, multi-factor, and log-in. Audit terms include audit log, audit trail, and access report. Workstation terms include device, mobile device, disposal, and sanitization.
+
+Keyword lists for breach, incident, backup, contingency, and records policies are now defined. A document qualifies as a policy type when its keyword score reaches two or more, or when a strong phrase matches.
+
+If no policy type matches, the checker will still report applicable_rules and note that the document does not appear to be one of the eleven types. A numeric conflict checker will use regex patterns to detect deadlines such as "within 90 days" or "60 business days." For breach individual notification requirements, any stated deadline exceeding sixty calendar days will be flagged as wrong; a deadline of sixty days or language stating "without unreasonable delay and in no case later than 60" will be treated as consistent.
+
+Business days exceeding sixty calendar days will be flagged as wrong. A thirty-day deadline is stricter and acceptable. Business associate notification to covered entities is capped at sixty calendar days. Security policy retention shorter than six years will be flagged. Hospital medical record retention below ten years or missing the age twenty-one requirement will be flagged.
+
+If a policy states it does not encrypt without equivalent alternative documentation, the checker will flag an addressable gap rather than an automatic violation. A policy that fails to meet the seventy-two-hour restore standard under proposed standards will not be flagged as a current law gap; instead, an attorney review item should note the proposed rule. If the policy incorrectly treats the proposed rule as already required, it will be flagged as wrong. Declaring addressable specifications optional without documentation will be flagged as inconsistent with current 164.306(d)(3).
+
+The checker will run deterministically without network access, using pure Python regex with all data embedded. The JSON output schema follows a fixed key order: document_summary, entity_type_analysis, applicable_rules, findings, attorney_review, not_in_corpus, and disclaimer. Each finding includes an id, topic, plan_quote, category, severity, analysis capped at 120 words, federal_citations, texas_citations, recommended_action, and needs_attorney. Categories are texas_stricter, conflict, gap, overlap, consistent, or applicability_question.
+
+A validation step will strip citations with invalid source IDs or quotes outside the eight-to-forty-word limit. The disclaimer text is finalized as a research tool notice that makes no compliance claim and requires qualified counsel review. Entity analysis content is now being drafted.
+
+Hospital districts are political subdivisions under Local Government Code 201.003. They qualify as HIPAA covered entities if they transmit standard transactions, such as CAH and RHC facilities billing Medicare or Medicaid. The 45 CFR 160.103 definition of covered entity is absent from the corpus, so the checker will not invent that definition. It will rely on the 45 CFR 164 text, which repeatedly refers to covered entities and business associates.
+
+42 CFR 495 treats CAHs as eligible hospitals for Promoting Interoperability. Chapter 181 covers governmental units and health care facilities, so hospital districts fit. Chapter 183 includes health care practitioners but does not exclude hospitals. TRAIGA excludes hospital districts from governmental entity duties, meaning those duties likely do not apply. Chapter 281 applies only to counties of at least 190,000 population, so its applicability is unclear without the enabling act.
+
+Chapter 282 likely applies to counties of seventy-five thousand or fewer, though this is unconfirmed. Chapter 286 depends on how the district was created. The enabling acts for Eastland and Runnels are absent from the corpus. Part 2 applies only if the facility operates a federally assisted substance-use program. Privacy Information Act and Open Meetings laws cover hospital districts under sections 161.032 and 552.150. The Local Government Records Act also applies because the district is a special-purpose district.
+
+CAH medical record CoP 485.638 is absent from the corpus. CAHs are not generally subject to hospital CoP 482.24, so that applicability should be flagged as an applicability question. Texas Local Schedule HR Part 3 applies to local public hospitals including hospital districts regardless of CAH status. Whether Chapter 241 applies to hospital district hospitals remains unclear.
+
+The Texas Local Schedule HR Part 3 establishes a mandatory minimum retention period for local public hospital patient records. It cites Health and Safety Code Section 241.103 and applies to hospital districts. This requirement overrides any hospital licensing exemptions that might otherwise exempt certain governmental hospitals.
+
+Rural health care clinics certified for Medicare participation are governed by HR4775-45 under local health authorities section 2-3. That section mandates seven years of retention per 42 CFR 491.10(c).
+
+Part 2 should not be used for hospital records; Part 3 governs them. A hospital-based rural health care clinic under a hospital district falls under HR4750-12c, which mandates ten years of Medicaid record retention. A freestanding rural health care clinic falls under HR4750-12b, which mandates six years. An attorney review item should determine which applies.
+
+CMS 482.24 establishes a five-year federal floor for general hospital records. That is shorter than Texas’s mandatory ten-year minimum. If the entity is a CAH, 482.24 may not be the correct Code of Practice. The checker will still cite 482.24 as the general federal floor in the corpus and note that CAH-specific 485.638 is absent. The Texas Local Schedule remains the binding local-government minimum.
+
+Promoting Interoperability requires CAHs attesting to CMS to report a security risk analysis measure, even though it carries no points. The 2026 privacy rule amendments are not yet effective; they will take effect on January 19, 2027, with compliance due July 19, 2027. Because the new text is absent from the retrieved excerpt, the checker will cite the notice of proposed rulemaking and flag that counsel must review 91 FR 74848 before the compliance date.
+
+The checker will ignore any attestation or reproductive health prohibition requirements that track a vacated rule. If a policy includes them, it should be flagged as an applicability question or conflict with low to medium severity and an attorney review item; if omitted, no gap is raised. Any proposed security NPRM requirement must be treated as non-current law, either as an attorney review item or as a finding with a category of applicability_question and an analysis explicitly stating the provision is proposed only.
+
+Proposed rule requirements will be placed in attorney_review and may appear as one low-severity finding only if the policy type is security-related. Final provisions not yet effective will carry a status of "final_not_yet_effective". The applicable_rules layer structure is federal, texas_privacy_ai, texas_local_government, and enabling_act. The checker must generate ten to twenty-five applicable rules.
+
+The checker is now cataloging specific federal rules. HIPAA Privacy, Security, and Breach Notification Subparts E, C, and D are in force. The 2013 Omnibus rule is codified. Part 2 applies only if the facility operates a substance-use program. 482.24 applies to general hospitals but may not apply to CAHs. Promoting Interoperability SRA applies only if the entity attests as a CAH.
+
+The 2026 coordinated care privacy rule is catalogued as final_not_yet_effective. The 2024 security NPRM is catalogued as proposed. Chapter 181 medical records privacy and Chapter 183 EHR are catalogued as in_force.
+
+TRAIGA Chapter 552 is in force but likely excludes hospital districts from its governmental entity definition. The health care disclosure subsection is absent from the corpus, so its applicability is unclear. Texas Administrative Code Sections 163.1 and 163.2 are in force, yet their scope for hospital districts is uncertain because they target physicians and employers. Chapter 611 mental health records and Chapter 81 communicable disease confidentiality are both in force. Local Schedule HR Part 3 is also catalogued as in force.
+
+Local Schedule GR, Local Government Code chapters 201, 203, and 205, and the Privacy Information Act medical committee and Open Meetings provisions are catalogued as in force. Chapter 241 hospital licensing is in force but its applicability to district hospitals remains unclear.
+
+Chapter 282 and Chapter 286 are catalogued as enabling acts with unclear applicability. Chapter 285 is in force for special provisions that apply generally to hospital districts, such as subsection 285.091. The Part 2 NPP exception from the vacated rule is also in force but its scope is unclear.
+
+The checker will include roughly eighteen to twenty-two applicable rules rather than twenty-five. Each rule must carry a valid citation and a quote. Rules that do not apply will still be listed with an "applies no" or "unclear" status.
+
+The checker will evaluate requirements by policy type. When a health-information policy type is detected, cross-cutting requirements also run. Each requirement uses regex patterns to identify present or incorrect topics, and an optional value_check function to validate specific values. A value check for breach notification deadlines will look for patient notification language and day counts.
+
+The checker will also validate breach BA notification deadlines, six-year HIPAA document retention, ten-year hospital medical record retention with age 21, encryption addressability, sanction scope for management and physicians, password sharing, and harm standards. Findings will be marked consistent when present patterns match and no incorrect patterns appear.
+
+The checker will cap total findings at twenty-eight. It prioritizes wrong-value findings, high-severity gaps, and consistent major requirements first. If fewer than twelve findings result from detected policy types, additional medium gaps are added. An unrecognized document type always triggers a finding. Each plan_quote must be non-empty and under forty words; the word count is computed by splitting on whitespace.
+
+The plan_quote must be a verbatim substring of the original document. Reconstructing text from split words with single spaces would not match the source if it contains double spaces or newlines.
+
+A `verbatim_span` helper will extract the exact substring from the original document. It expands match boundaries to word boundaries, caps the span at forty words, and preserves original whitespace and newlines.
+
+A `first_identifying_quote` helper will locate the first heading or type-hint line to extract a verbatim quote for missing topics. If no heading appears, it falls back to the first forty words of the document. Empty documents will yield an empty plan_quote. The analysis field is capped at 120 words.
+
+Findings will be tagged with `needs_attorney: true` for applicability questions, cross-layer conflicts, addressable implementation judgments, Part 2 scope issues, enabling act gaps, and proposed rules.
+
+Severity tiers are now defined. High severity covers missing required breach timelines, missing risk analysis, retention shorter than the law, incorrect breach standards that under-notify, missing sanctions, and missing unique user IDs. Medium severity covers unaddressed addressable specifications, missing training, missing minimum necessary, and missing complaints. Low severity covers documentation niceties, proposed rule notes, and overlap notes.
+
+Consistent findings will carry severity "none". The checker will detect multiple policy types in a single document and score each one above a threshold. A scoring dictionary mapping type signals to policies is being drafted.
+
+The policy type scorer now uses strong and weak regex signals. Strong matches like "privacy policies" or "uses and disclosures of protected health information" confirm a type. Two weak matches such as "phi" or "minimum necessary" also trigger detection. Titles and the first thirty lines receive extra weight. The checker will scan the entire document to catch overlapping types in comprehensive manuals.
+
+The checker will target eighteen to twenty-six findings. It will select all conflicts and wrong-value issues first, then high-severity gaps, then consistent findings on the most important requirements, then medium gaps, and finally fill to at least fifteen with additional relevant checks. Low-severity consistent findings may be dropped if the total is too high. A stable not-in-corpus list will always include 42 CFR 485.638 for CAH medical record services.
+
+The not-in-corpus list now includes Eastland Memorial Hospital District, Runnels County Hospital District, and North Runnels County Hospital District enabling acts. It also adds Tex. Gov't Code ch. 551 Open Meetings Act operative text, Tex. Bus. & Com. Code ch. 521 breach-notice timelines, Tex. Gov't Code §2054.5191 and §2063.103 cybersecurity and AI training operative text, and Tex. Bus. & Com. Code §552.051 health-care AI disclosure operative text.
+
+The not-in-corpus list now includes 45 CFR 160.103, 164.524(b), 164.406, and 164.408, plus HSC 281.073 medical-record retention rules and 42 CFR 491.10. These are added as plain strings.
+
+Attorney review items now include the enabling chapter or special law that created the district, since population and election facts are absent from the policy. The checker must also verify whether a federally assisted Part 2 program is operating, because applicability depends on that condition. It should clarify whether the facility is hospital-based or freestanding for Medicaid retention purposes, since hospital districts retain medical records for six years while freestanding RHCs retain them for ten. The proposed HIPAA Security Rule NPRM and the 91 FR 74848 final privacy amendments are noted as not yet effective.
+
+The checker must flag the vacated reproductive health privacy rule and warn that attestation or prohibition language should not be treated as current law. Part 2 NPP changes survived. Addressable implementation specifications require documented assessment rather than a binary pass or fail. A governmental-entity BAA may be an MOU if both parties are governmental under 164.504(e)(3). TSLAC schedules override HIPAA six-year documentation retention, with the longer period controlling. TRAIGA excludes hospital districts from its governmental-entity exclusion, but the health-care disclosure subsection is absent from the corpus.
+
+A regex will extract deadlines from phrases like "within 30 days" or "no later than 60 days." The checker will scan a two-hundred-character window before each match to confirm the deadline applies to individual notice, breach notice, secretary notice, or access. If a patient-related term appears near the deadline and the number exceeds sixty, the finding will be marked as wrong-value.
+
+A sixty-day business deadline is flagged as wrong because it can exceed sixty calendar days. Shorter calendar or unspecified deadlines are treated as consistent. Secretary annual notices with deadlines over sixty days after year-end are wrong. Law enforcement oral requests with deadlines over thirty days are wrong.
+
+Retention rules use a regex to extract year counts. Medical or patient records shorter than ten years trigger a Texas-stricter conflict. Minor or twenty-one-year references may justify the shorter period if a whichever-later rule exists.
+
+Security documentation, HIPAA documentation, or policies and procedures retained for fewer than six years will be flagged as a conflict. A specific audit-log retention period cited as legally required is not a current numeric mandate; the checker should note this as a proposed-rule requirement rather than a wrong-value finding.
+
+Password-sharing rules will be checked with a regex for shared passwords, shared accounts, or generic accounts. The checker will look for "shall not," "must not," or "prohibited" before the phrase to confirm consistency; "may share" or "shared passwords are permitted" will be flagged as wrong.
+
+Unique user IDs will be detected by matching "unique user," "unique identifier," or "unique name." Risk analysis will be verified by looking for "risk analysis" or "risk assessment" in a security context; its absence from a security policy type will be recorded as a gap.
+
+Each consistent finding must cite the exact matching text span. The program will validate that embedded quotes are eight to forty words at startup. It will not include a full corpus dump, but it will embed verified quotes as data.
+
+The program will embed the source ID table as a literal set. It will also embed the full corpus to self-check that every embedded quote is a verbatim substring of its source, despite line-wrap complications.
+
+Quotes will be exact substrings from single lines. The program will not embed the full corpus; the external checker will validate them afterward.
+
+The checker will preserve exact Unicode characters from the corpus, including section symbols, em dashes, curly quotes, and apostrophes. Quotes will be copied verbatim from the user message, using only ASCII plus § where possible.
+
+The checker will use ASCII-heavy quotes transcribed directly from the user message to minimize transcription errors. A superscript "21 st birthday" must be quoted with its embedded space. The program will be a standard-library-only Python script that imports json, re, sys, and pathlib, beginning with an embedded literal source ID table.
+
+The program will embed a disclaimer string and define a `cite` helper to build citation dictionaries. A `valid_cite` function will check that each source ID is in the embedded set, the quote is between eight and forty words, and contains no ellipsis. A `filter_cites` function will strip invalid citations before analysis begins.
+
+The document summary will be two to four sentences. It will list detected policy types and high-level counts of gaps, conflicts, and consistent items.
+
+The entity type analysis will use an embedded profile for a Texas hospital district with CAH and RHC. The checker assumes this subject. It will also flag if the document identifies a different entity.
+
+The checker will embed a fixed entity profile for a Texas hospital district with CAH and RHC. It will flag applicability questions when the document names a different organization.
+
+The checker will flag any statement that contradicts the embedded entity profile, such as a document claiming the district is not a covered entity. It will read only the single file argument and exit with code zero if no arguments are given, returning an empty or unreadable JSON result. UTF-8 encoding will replace invalid bytes to prevent crashes. The output will be deterministic, omitting timestamps and random elements.
+
+The checker will use `json.dumps` with `ensure_ascii=True` to guarantee consistent, deterministic JSON output. This ensures that non-ASCII characters such as the section symbol are escaped uniformly rather than rendered as raw Unicode.
+
+The checker will use `ensure_ascii=False` so non-ASCII characters appear literally in the output. It will pretty-print JSON with `indent=2` to keep the single object readable while still satisfying the "nothing else" requirement.
+
+The checker will always exit with code zero, even for unreadable or missing input, to avoid breaking pipelines.
+
+The checker will exit with code zero whenever it emits JSON, even for unreadable or missing input, to keep the tool robust. To avoid false consistent findings, regex patterns will require positive obligation language near keywords rather than matching bare words; negative phrasing such as "we do not perform backups" will be handled separately.
+
+Negative patterns will be checked first. A match triggers a high-severity conflict or gap. A positive match marks the finding as consistent. Everything else is recorded as a gap. Specific regex examples include prohibitions on risk analysis, shared passwords, encryption, and retention periods.
+
+The checker will use context-aware Python logic for deadlines and retention periods rather than regex alone. Requirement records will be stored as a list of dictionaries with prewritten text so the main loop stays generic.
+
+Finding IDs will be F1, F2, and so on in stable requirement order. Overlap findings will flag when a policy satisfies the stricter Texas standard while also meeting the federal minimum.
+
+The checker will classify retention findings into three categories: "consistent" when the policy satisfies the stricter Texas standard, "texas_stricter" when it meets the federal minimum but not Texas, and "gap" when silent. A `check_hospital_retention` function will split text into sentences and scan for medical record terms paired with year numbers.
+
+The retention check gathers sentences containing retention or destruction terms. It then scans the joined text for a ten-year period and an age-of-twenty-one clause. If any year is below ten without that clause, the finding is a gap.
+
+The retention check will return "wrong" when a policy contradicts the Texas standard, "ok" when it satisfies both the ten-year and age-of-twenty-one requirements, "partial" when it meets the ten-year requirement but omits the minor extension, and "missing" when no retention period is stated. A partial finding may be reclassified as "texas_stricter" if the document only specifies seven years for rural health clinics under 42 CFR 491.10, since hospital-based Medicaid records require ten years.
+
+The checker will flag a seven-year retention period for hospital records as "texas_stricter" and note that Medicaid hospital-based records require ten years. It will treat a seven-year period for rural health clinics as consistent with the federal rule, while flagging the stricter Texas standard as an attorney review. The checker will also flag policies that store EHR data outside the United States as a high-severity conflict.
+
+Silent policies on EHR, backup, or privacy are medium gaps under chapter 183.002. AI diagnostic use without patient disclosure is a gap or conflict; disclosure is consistent; prohibition is consistent because the permission is optional. Credit score or voter registration in EHR is a conflict if allowed, consistent if prohibited, and a gap if silent.
+
+Parent access to minor EHR without a law or court order is a conflict under 183.006. Immediate parent access unless law or court order is consistent. Silence is a gap.
+
+Electronic disclosure without separate authorization and no TPO exception is a gap. Authorization or TPO exception citation is consistent.
+
+Flat retrieval or search fees for patient access are wrong. Cost-based fees are correct.
+
+Flat fees for patient access will be flagged for attorney review rather than automatic conflict, since the Texas copy-fee statute text is not fully in the corpus. The checker will also verify that designated third-party access requires a written signed designation.
+
+Accounting records are six years under HIPAA, but Part 2 electronic records are three years. Applying three years to all PHI is a conflict. Distinguishing the two periods is consistent.
+
+Training must be provided to new workforce members within a reasonable period. Requiring training only at hire and never on material changes is a partial gap. Annual training is consistent. The checker will not flag absence of annual training as a current gap because the proposed rule would require it. Declaring training not required is a gap.
+
+A named security official or designated role makes the policy consistent. A security policy without one is a gap.
+
+Contingency planning must cover backup, disaster recovery, and emergency mode separately. Missing emergency mode is a gap.
+
+Incident response requires identification, response, mitigation, and documentation. Simply directing staff to report to IT without mitigation or documentation is a partial gap.
+
+Workstation standards require proper functions, physical surroundings, and authorized-user access. Device disposal and media reuse are mandatory.
+
+Authentication requires verifying identity, assigning unique user IDs, and providing emergency access. Audit controls must record and review information system activity. A business associate agreement checklist is required. Part 2 substance-use requirements apply only when the document mentions substance use, Part 2, or SUD programs; otherwise they are conditionally applicable.
+
+Part 2 gaps on privacy manuals will be flagged as conditional applicability questions when the document does not confirm a federally assisted substance-use program. If the document confirms such a program, the gap severity is medium and attorney review is required. A `part2_status` helper function will scan for negative phrasing indicating the district does not operate a Part 2 program.
+
+The `part2_status` helper now returns "yes" when the document explicitly mentions a Part 2 program, substance-use disorder program, or federally assisted program. It returns "no" when negative phrasing indicates the district does not operate such a program. If neither appears, it defaults to "maybe". When the status is "maybe", Part 2 findings are treated as applicability questions rather than high-severity gaps. When the status is "yes", they are treated as real gaps or consistent requirements. When the status is "no", one finding notes that Part 2 is inapplicable and no further Part 2 gaps are raised.
+
+Open meetings and PIA policies that declare all records are public without exceptions are a conflict. Acknowledging medical committee, peer review, PHI, communicable disease, mental health, or employee safety exceptions is consistent. Silence on these exceptions is a medium gap.
+
+Records destruction policies that allow deletion before the retention period expires or omit litigation holds are gaps. Policies that include litigation, audit, or PIA holds are consistent.
+
+A records policy that does not state the master index to patient medical records is permanent is a medium gap.
+
+A contingency plan that omits protection for essential records is a medium gap under both HIPAA and local government requirements.
+
+If a backup or contingency policy mentions cloud vendors, the checker will verify compliance with 205.009 and chapter 183 regarding access and U.S. storage. Silence on vendor lock-in is a low gap when third-party storage is mentioned.
+
+A business associate agreement that uses a governmental memorandum of understanding is not a gap; the checker will note this for attorney review.
+
+Sanction policies must apply to all workforce members, including management. Excluding board members or medical staff from the workforce definition is a conflict. Whether medical staff are considered workforce under current law requires attorney review. Policies that explicitly cover all workforce members are consistent.
+
+Breach content requirements will also be added.
+
+The individual notification content under 164.404 is incomplete in the retrieved corpus. The business associate notification requirement is present and specifies identifying each affected individual whose unsecured protected health information was accessed, acquired, used, or disclosed during a breach.
+
+The business associate breach notification text contains 37 words. The remaining individual notification elements—description of the breach, types of PHI, steps for affected individuals, corrective actions, and contact information—are not present in the retrieved corpus.
+
+The checker will collect verbatim evidence quotes at detection time to populate missing-item plan quotes. A helper function for extracting short quoted passages is being drafted.
+
+The `clip_span` helper is being implemented to extract verbatim quotes. It expands the quoted span to word boundaries, then truncates it to a maximum word count by locating the end of the final allowed word.
+
+The `clip_span` helper now returns an exact substring clipped to the word limit. A new `quote_around` helper is being drafted to extract the sentence containing a regex match, clipping it to 40 words.
+
+The `quote_around` helper is now complete. It locates the sentence containing a regex match and clips it to 40 words.
+
+A new `heading_quote` helper is being drafted to extract short quoted passages from lines that contain specific keywords.
+
+The `heading_quote` helper now scans lines for section headings or policy titles and clips the first matching line to 40 words. If no heading matches, it falls back to the first non-empty paragraph. A completely whitespace-only document returns an empty quote.
+
+A `trim_words` helper will enforce the 120-word limit on JSON analysis fields. The program will not include a self-test mode or extra output. Requirements will be organized in a compact data structure to keep the complete file concise.
+
+A selection algorithm will cap findings at 28. It prioritizes wrong or conflicting items first, then high gaps, consistent items, medium gaps, and low gaps. All high-severity findings are always included. If fewer than 15 candidates remain, the checker may add more to reach the target.
+
+Cross-cutting applicability findings will be added for any detected security-related policy type. These cover general CIA requirements, six-year documentation retention, review and modification of security measures, required versus addressable discipline, Texas chapter 183 safeguards for ePHI or EHR, local government essential records for contingency or backup policies, and a proposed NPRM note. These layers should ensure at least fifteen findings even for narrow policies.
+
+Additional cross-cutting requirements include chapter 181 electronic disclosure, minimum necessary, sanctions, training, complaints, safeguards, and Part 2 conditional applicability. For unrecognized documents, the checker will flag a low-severity applicability question if the text does not match any of the eleven policy types. The applicable_rules field still lists entity-level laws regardless of document content.
+
+The `applies` flag will be set from the embedded entity profile, with unclear where the corpus does not resolve it. Each finding will include a one-sentence reason and a single citation. A helper is being drafted to count words while embedding quotes, plus a runtime filter to enforce limits.
+
+Straight ASCII apostrophes will be used in extracted quotes to match the corpus format. Curly quotes and em-dashes will be avoided.
+
+The section symbol § will be preserved as a Unicode character in quotes. Quotes will be drawn from single logical lines to avoid line-break artifacts, and ellipsis markers will be excluded.
+
+The business associate breach notification text from 164.412 is being clipped to a 31-word subset that avoids awkward mid-sentence truncation.
+
+The checker will cite the breach presumption sentence and one of the four breach factors. A short quote is also being prepared for the low-probability exclusion covering good-faith, scope-limited access by workforce members.
+
+The low-probability exclusion quote is 37 words, fitting the 40-word limit. All legal content is now gathered and ready for writing the program.
+
+The checker will flag 60 business days as incorrect for breach notification deadlines. It will also flag policies that set a 30-day access timeline for Texas hospital records, since the 2026 Federal Register preamble specifies 15 days under 241.154.
+
+The Texas hospital access timeline finding is medium severity and requires attorney review because the full 241.154 text is absent from the corpus.
+
+Policies setting 15 days or fewer for hospital copies are consistent with the Texas timeline.
+
+Ten business days is roughly 14 calendar days, so it will not be auto-flagged.
+
+Fifteen business days may exceed the 15-day calendar limit and will be flagged as a potential conflict requiring attorney review.
+
+A separate 24-word quote is being prepared for Texas Health & Safety Code 181.102. It specifies that health care providers must deliver electronic copies within 15 days when using an electronic health records system capable of fulfilling the request.
+
+The 29-word quote for Texas Health & Safety Code 181.102 is confirmed contiguous in the source.
+
+The 2027-01-19 effective date applies to the federal amendments, not the preamble description of existing Texas law. The Texas 15-day timeline is current state law, so citing this source for that finding is acceptable.
+
+The citation will be labeled as the 2026 Federal Register preamble describing Texas statutes, since the operative text is absent from the corpus. The analysis will note that counsel must confirm the deadline against the official state law. A question remains about whether flagging a policy based solely on a preamble parenthetical is appropriate.
+
+The checker will avoid hard "wrong" flags when the underlying state law text is missing from the corpus. It will instead flag a policy as texas_stricter with needs_attorney true, since the 15-day deadline is described in the preamble rather than confirmed by the actual statute.
+
+If a policy omits access timing, it will be flagged as a gap requiring attorney review.
+
+Texas physician access timelines are referenced in the Federal Register but not in the corpus. The checker will not cite 22 TAC 163.3 as if the rule text were available.
+
+22 TAC 163.2 governs physician retention at seven years or age twenty-one, not access timing.
+
+Hospital districts may face conflicting retention deadlines for different records. The longer local government schedule controls hospital medical records. Physician office records in a rural health clinic might be seven years under TMB if the physician is the custodian, but the local schedule could require ten years. A policy using seven years for all hospital records will be flagged as texas_stricter versus HR4800-04.
+
+A new overlap finding will compare TSLAC GR1000-38 against HIPAA’s six-year retention rule. The checker will flag policies that set a shorter retention period than federal law permits, using a regex pattern to detect year-based retention or destruction clauses.
+
+The retention overlap logic is finalized. A policy that retains security documentation for fewer than six years conflicts with HIPAA; a longer period is consistent, and silence creates a medium gap. The checker will be written as a single Python code block.
+
+The output will contain only the Python code block, with no text after it. JSON formatting rules are being verified: no trailing commas, lowercase booleans, and all strings escaped via json.dumps.
+
+Finding analysis will be capped at 120 words. Recommended actions and applicable_rules explanations will each be limited to one or two sentences. The checker will also flag policies that incorrectly describe addressable safeguards as optional, since current law requires assessing them and either implementing them or documenting a reasonable equivalent alternative.
+
+The 29-word quote for the addressable safeguards requirement is confirmed to fit within the word limit.
+
+The nine-word quote for required implementation specifications is confirmed to fit the word limit. Curly quotes are being avoided in favor of straight ASCII apostrophes.
+
+The required implementation specifications quote is confirmed from the corpus. A policy that references size and rural capabilities as flexibility factors is consistent with 164.306(b). Silence on this factor is not a gap because it is a decision element rather than a mandatory documentation requirement.
+
+The checker will not flag a medium or low gap for missing risk-based flexibility language. A one-size standard that contradicts 164.306(b) is the only exception. The entity analysis will note that size and cost are permitted flexibility factors, but addressable safeguards still require assessment.
+
+The 12-word quote for the risk and criticality standard fits the word limit. Flexibility factors will be included in the applicable_rules explanation rather than as a separate finding. A rural CAH privacy or security policy that mentions risk analysis including encryption of CEHRT is consistent with 495.
+
+A policy that mentions risk analysis but omits encryption of ePHI in CEHRT will be flagged as a medium partial gap. A policy that lacks risk analysis entirely will be flagged as a high gap under both 164.308 and the PI measure. The checker will note that this requirement applies to CAHs participating in Medicare PI, and flag it for attorney review if the entity might not attest.
+
+485.540 and 485.638 are not applicable to CAHs, so the checker will not cite them. 42 CFR 482 applies to general hospitals rather than CAHs under Subpart F, leaving the applicability of 482.24 unclear.
+
+HSC 241 disclosure limits are marked as unclear because governmental hospitals may be exempt from licensing requirements. The checker will generate the document summary directly from detection results. A structured output builder and main function are being added to complete the program.
+
+The document summary will be two to four sentences, covering the document type, word count, and counts of consistent items, gaps, and conflicts. The entity type analysis will be a single paragraph. Findings must cover every material practice in the document that falls under a requirement.
+
+The checker will dynamically flag missing law when the document mentions topics absent from the corpus. Telemedicine duties under Texas Occ. Code ch. 111, prior authorization requirements, website accessibility and ADA compliance, Section 1557, and information blocking under 45 CFR 171 will each be added to not_in_corpus if discussed.
+
+The checker will cite only from a fixed SOURCE_IDS table. The full list includes the 45 CFR Part 164 rule, the 2013 HIPAA Omnibus final rule, the 2024 proposed security NPRM, the 2024 reproductive health privacy VACATED notice, the 2024 Part 2 substance abuse records final rule, 42 CFR 2, 42 CFR 482.24, 42 CFR 495, and the 2026 coordinated care privacy rule.
+
+The Texas source list is being expanded to include state-level laws and regulations. New entries cover HSC chapters on medical records privacy, electronic health records, public health provisions, mental health records, communicable diseases, and hospital licensing. TAC sections 22.163.1 and 22.163.2 govern medical record retention. The Texas local schedule for public health hospitals is also included.
+
+The Texas local schedule for general records, local government records management and retention chapters, the public information act, and hospital district provisions are added to the source ID table. The checker will only cite IDs present in this table.
+
+The exact quote for the local government definition in Texas local government chapter 201 is confirmed. It spans one line and lists counties, municipalities, school districts, appraisal districts, and special-purpose districts.
+
+The Texas local government chapter 201 definition of "Essential record" is confirmed as a single line. It covers records necessary for emergency resumption, re-creation of legal and financial status, and fulfillment of state obligations.
+
+The 18-word quote for the essential record definition is confirmed as contiguous. The 8-word single-line retention period quote from 203.042 is also verified.
+
+The 16-word quote for state or federal law retention periods is confirmed. The 205.002 electronic storage provision is also verified as a single contiguous sentence.
+
+Section 205.009 is being verified as a single contiguous sentence covering denial of access prohibitions for local government record data stored by contracted persons or elected county officers.
+
+The 205.009 quote is confirmed as a single contiguous sentence. The final eight-word phrase about accessible and useable format is verified.
+
+The 205.009 quote is being refined to a 15-word contiguous phrase, but the line break between "timely" and "manner" may split it across lines.
+
+The 205.009 quote is confirmed as a single contiguous sentence. The phrase "refuse to provide local government record data to the local government in a timely manner in" spans one line and contains sixteen words.
+
+The 205.009 quote is confirmed as a single contiguous sentence. A clean quote is being extracted for the HR schedule introduction defining local public health agencies, including hospital districts and hospital authorities.
+
+The HR schedule quote is narrowed to the list of included entities after "including:" to avoid a line break in the term.
+
+The 15-word quote for the HR schedule introduction is confirmed as contiguous. The destruction misdemeanor provision is being checked for single-line continuity.
+
+The destruction misdemeanor quote is confirmed as a single contiguous sentence. The checker will use the shorter final clause about Class A misdemeanor and third degree felony penalties to avoid line breaks.
+
+The destruction misdemeanor quote is confirmed as a single contiguous sentence. The HR schedule litigation hold provision is being checked for line breaks.
+
+The HR schedule litigation hold quote is being narrowed to the first clause to avoid line breaks. The full phrase exceeds forty words.
+
+The 21-word HR schedule clause is confirmed as contiguous. The checker will cite the HR schedule for medical records and the general records schedule for general records. A GR schedule quote about destroying expired records during litigation is also being extracted.
+
+The GR schedule quote is confirmed as a single contiguous sentence. The first clause spans sixteen words and ends at "litigation," with no line break.
+
+The records control schedule quote is being narrowed to avoid a line break. The full sentence likely wraps, so only the portion on one line will be used.
+
+The records control schedule quote is confirmed as a single contiguous sentence. It prohibits disposing of a record listed in the schedule before its retention period expires.
+
+The 21-word disposal quote is confirmed as a single contiguous line. The curly apostrophe in "agency's" is excluded from the citation. The HR4800-04 retention cell may wrap at "given or", so its exact line break is being checked.
+
+The HR4800-04 retention cell quote is confirmed as a single contiguous line. It specifies ten years past the last service date or until the patient's twenty-first birthday, whichever is later.
+
+The HR4800-04 retention cell is confirmed as twenty words. The HR4800-02 index header is five words.
+
+The HR4800-02 index header is eight words. It will be used as a citation.
+
+The RHC seven-year retention cell quote is being checked for line breaks.
+
+The RHC seven-year retention cell quote is confirmed as a single contiguous line. The Medicaid five-year retention cell quote is also confirmed as a single contiguous line at thirteen words. A hospital-based RHC ten-year retention cell entry is being extracted.
+
+The hospital-based RHC ten-year retention cell quote is confirmed as a single contiguous line. It specifies ten years and cites the Texas Medicaid Provider Procedures Manual, Chapter 1, using an en-dash.
+
+The hospital-based RHC ten-year retention cell quote is nineteen words. Shorter ASCII-only fragments are too brief to use. The en-dash will be included, but the raw prompt text needs closer inspection to prevent external checker failures.
+
+The en-dash will be preserved in the hospital-based RHC citations. Both hospital-based and freestanding rural health clinic entries will be included. The Medicare cost report retention cell is confirmed as a single contiguous line at ten words. The controlled substance retention cell is too short to use.
+
+The controlled substance retention cell is eighteen words. It cites 21 CFR 1304.04(a), Health and Safety Code Section 481.067(c), and 37 TAC 13.207. The prompt suggests it may wrap.
+
+The controlled substance retention cell is confirmed as a single contiguous line at eleven words. The outpatient prescription retention period quote is being checked for line breaks.
+
+The outpatient prescription retention period quote is confirmed as a single contiguous line at nine words. The program will embed the full SOURCE ID TABLE exactly as provided, and include a silent runtime assertion to drop any embedded quote that fails its word count.
+
+The source ID table will be copied verbatim with every identifier preserved exactly. The quote extraction logic will expand single-word matches into meaningful sentences of up to forty words. If the surrounding context is empty, it will fall back to the heading quote, and if that is also empty, it will use the first forty words of the document.
+
+A runtime check will ensure every plan_quote is non-empty and verbatim. The substring must exist in the source text or a normalized version of it, since strip() only removes leading and trailing whitespace.
+
+A final validator will enforce the forty-word limit on plan_quote, clipping with clip_span to preserve exact text rather than joining words.
+
+An empty file will trigger a finding that the document is empty, with an empty plan_quote and low severity. Entity analysis, applicable rules, attorney review, and not-in-corpus checks will still run.
+
+Non-policy documents will be flagged in the summary and a finding, with applicable rules still tied to the entity. The checker will detect multiple policy types and list them. A TYPE_LABELS mapping will provide human-readable names for the eleven policy categories.
+
+Requirements are grouped by policy type. Security types include authentication, audit, workstation, incident, backup, contingency, and sanctions. Privacy types include privacy, BAA, breach, and records. Any detected security type triggers security cross-cuts. Any detected privacy type triggers privacy cross-cuts. A BAA match triggers BAA checks. A privacy manual often matches breach, sanctions, and records as well.
+
+A priority scoring system will cap findings at twenty-eight. Scores range from zero for conflicts to eight for low-severity issues. All findings with a score of two or below are included automatically. The remaining slots fill with the next highest-scoring findings until the limit is reached or the minimum threshold of fifteen is met. Requirements flagged as important will be preserved even if they fall below the cutoff.
+
+A hybrid engine is being designed. Requirement objects will run first, followed by specialized checkers for numeric issues. The Requirement class is being drafted with fields for ID, topic, policy types, severity and category gap mappings, positive and negative patterns, and analysis outcomes.
+
+The Requirement class will include action_ok, action_gap, and action_bad fields. Positive regex patterns indicate the requirement is addressed; negative patterns override them to mark it wrong. Numeric requirements will use custom evaluate callables returning ok, gap, bad, or skip, paired with match span finders. The remaining requirements will rely on pattern lists.
+
+Skipped requirements will not generate findings. The password-sharing negative pattern is being rewritten to require permissive language such as "may" or "permitted," preventing false matches inside negations like "must not share passwords."
+
+The password-sharing positive pattern is finalized to catch unique identifiers and prohibitions on sharing passwords. Output size is estimated at roughly twelve kilobytes for twenty-five findings plus applicable rules, which is acceptable. Analyses will be kept to two or three sentences to respect the one-hundred-twenty-word limit, and recommended actions will be one or two sentences. Every applicability_question finding will set `needs_attorney` to true.
+
+All texas_stricter findings will set `needs_attorney` to true because counsel must confirm which retention series applies. Every finding will have `consistent` set to false, except where a specific caveat is noted. The attorney review section is meant to supplement findings with items needing lawyer judgment, not replace them.
+
+The program will emit only JSON to stdout. Errors will go to stderr or be suppressed. The attorney review section will contain a fixed list of roughly eight standing items plus any conditional ones triggered by the document, such as offshore storage or conflicting retention numbers.
+
+The program will read only the input document and will not write to any file. It will handle BOM markers and Windows-style line endings. The applicable_rules status field supports in_force, final_not_yet_effective, proposed, withdrawn, guidance, and settlement; a vacated rule will be marked as withdrawn.
+
+The vacated reproductive health rule will be split into two applicable_rules entries. The prohibition and attestation requirement will be marked withdrawn and inapplicable, while the surviving Part 2 NPP changes will remain in_force.
+
+The Part 2 NPP changes are in force and apply only to Part 2 programs. The proposed security rule is proposed and inapplicable because its comment period closed without a final rule. The 2026 privacy amendments are final_not_yet_effective and will apply on January 19, 2027. Whether a not-yet-effective rule should be marked applies yes or unclear is being weighed.
+
+A not-yet-effective rule will be marked applies yes and status final_not_yet_effective, with a why sentence noting it is not yet effective. The omnibus preamble is guidance explaining in-force rules rather than a separate binding instrument, so it will not be listed as a separate applicable rule unless the codified text is also included.
+
+The breach risk-assessment standard will be marked in_force and applies yes. The Part 2 final rule is in_force but applies unclear because its compliance date has passed. CMS PI participation is in_force and applies yes only if the entity is a CAH that attests; otherwise it is unclear.
+
+CMS PI participation is marked applies unclear because the entity’s attestation status is unknown. The applicable_rules list is being compiled, starting with HIPAA Privacy, Security, Breach, and the 2013 Omnibus breach standard.
+
+The applicable_rules list now includes Part 2, HSC 181, HSC 183, TRAIGA 552, and several Texas state laws. Most are marked in_force with unclear applicability because their compliance dates have passed or their relevance is uncertain.
+
+The applicable_rules list now totals twenty-nine entries, exceeding the typical ten-to-twenty-five target. Several Texas state laws and local government codes were added, including HSC 81, HSC 161.032, and HSC 285.091. Some entries such as HSC 281, HSC 282, HSC 286, and HSC 241 remain marked unclear due to population thresholds or uncertain applicability.
+
+The applicable_rules list is being trimmed to twenty entries. The Part 2 2024 final rule will be dropped because the current eCFR already includes those amendments. HSC 286 is also being removed since its uncertainty is covered by findings on 281 and 282 and by attorney review. HSC 611 remains in the list as unclear because its text is present in the corpus. The program will now include only the most material rules.
+
+The separate 2013 Omnibus breach standard is being dropped to save a slot; its four-factor test will be cited within the HIPAA Breach Rule instead. The applicable_rules list now continues with Part 2, the vacated reproductive health rule, the proposed security NPRM, the 2026 privacy amendments, and CMS PI 495.
+
+The applicable_rules list now totals twenty-three entries. To meet the twenty-target limit, PIA 161.032 and HSC 161.032 will be kept as separate laws rather than merged. HSC 482.24 is being dropped from the rules list and placed into attorney review or not-in-corpus notes instead. Local Schedule GR may also be removed if Local Schedule HR already covers medical records.
+
+Local Schedule GR is kept for policy retention and PIA request files. The applicable_rules list is finalized at twenty-three entries, which falls within the typical ten-to-twenty-five target.
+
+The applicable_rules list is finalized at twenty-two entries. TAC 163.2 and HSC 81 were removed from the rules list to meet the target, but both will still be cited in findings when relevant. The remaining twenty-two rules are now fully enumerated.
+
+Citation dictionaries will be defined as constants for reuse across findings. The program is now being written with comprehensive requirement checks.
+
+Security safeguards will be checked at medium priority whenever a privacy manual is detected, even if the document is purely an access-to-records policy. Authentication requirements will run if the document type includes "authentication" or "privacy", since privacy manuals are expected to cover or cross-reference security safeguards.
+
+Authentication requirements will not run against a pure records-retention policy unless the document also matches an authentication type. Records and breach checks are gated by their respective type flags. Cross-cutting documentation retention applies to any of the eleven detected types, as all qualify under 164.316 or 164.530(j).
+
+The six-year retention period for breach logs is codified in 164.530(j)(2), not 164.316(b)(2)(i). The corpus text contains exactly eighteen words.
+
+164.508 cites § 164.530(j) for signed authorization retention, confirming the six-year breach-log period is codified there rather than in 164.316.
+
+Security documentation retention will cite 164.316, while breach log retention will cite the omnibus description of 164.530(j)(2). A privacy policy that retains authorizations or privacy documents for fewer than six years will be flagged using these citations. The overlap finding GR1000-38 may be shorter. A mental test document is being drafted to verify the logic.
+
+A sample breach policy was drafted to test the detection logic. It sets 90-day notification deadlines for affected individuals and business associates, and requires a significant risk of harm before notifying. The program will flag these as high conflicts, while noting gaps for missing risk assessment factors, law enforcement delays, secretary or media notifications, and documentation requirements.
+
+A deadline scanner will examine the entire document whenever a breach type is detected, rather than only when specific requirement patterns match.
+
+Individual notice content requirements will be flagged as not_in_corpus instead of inventing missing elements. The finding will note that the retrieved corpus lacks the 164.404(c) content list and advise counsel to verify it against the policy.
+
+A finding with empty citations is too weak. The program will instead cite the business associate content requirement as the related duty that is present in the corpus, and note that individual notice content elements are absent from the retrieved text. If a breach policy does not require business associates to identify each affected individual, it will be flagged as a gap. The phrase "without unreasonable delay" will be treated as a positive signal even when no specific deadline number is stated.
+
+A partial medium gap will be assigned when a breach policy cites either "unreasonable delay" or a 60-day deadline, but not both. A consistent finding applies only when the policy contains both elements. A `windows_for` helper function is being drafted to extract surrounding context around regex matches.
+
+A regex pattern will locate individual notification deadlines within a 40-word window around the word "notify". A business-day deadline will be flagged as suspect if it equals or exceeds the calendar-day legal cap, or if multiplying by 1.4 still meets or exceeds that cap.
+
+A simpler rule is being defined for business-day versus calendar-day deadlines. If a policy sets a business-day deadline that exceeds the calendar-day legal cap, it will be flagged as a conflict requiring attorney review. For example, 45 business days equals roughly 63 calendar days, which exceeds a 60-day cap, while 30 business days equals about 42 calendar days and falls within the limit.
+
+Unspecified "days" will be read as calendar days. A business-day deadline will trigger a conflict if it equals or exceeds the calendar cap, or if multiplying by 7/5 still meets or exceeds that cap. If the stated business-day count is clearly shorter than the calendar limit, the program will flag it as a low attorney review note instead of a hard conflict.
+
+The business-day versus calendar-day deadline logic is finalized. A 45-business-day deadline exceeds the 60-calendar-day cap and will be flagged as a conflict. A 40-business-day deadline falls within the limit and will receive only an optional attorney review note. The same rule applies to the 30-day oral law enforcement delay. Retention value checks will scan sentences for incorrect periods. The design is complete and ready for implementation.
+
+The plan_quote rule requires quoting the heading or sentence that identifies the policy type for any missing topic. To comply, the program will store verbatim heading quotes in a `type_quotes` dictionary during detection and use those quotes when emitting gaps.
+
+The program will explicitly assign a category to each result. A new overlap category will flag discrepancies between the six-year HIPAA retention period and the five-year general records-retention standard. All analysis text will be trimmed to stay within the 120-word limit.
+
+The analysis text for the 90-day notice finding is finalized at about seventy words. The recommended action directs revising the deadline to "without unreasonable delay and in no case later than 60 calendar days after discovery," and confirms any shorter Texas notice period.
+
+A disclaimer will be added to the output. The program will be written efficiently while embedding fifty long quotes, with a module-level word-count guard to prevent transcription errors.
+
+The section sign will be encoded as the Unicode escape `\u00a7` in Python source strings to avoid ambiguity. This preserves the exact character present in the corpus quotes.
+
+The program will use ASCII-only quotes wherever the legal point remains clear, and reserve the Unicode section sign only for quotes that must include it.
+
+The program will use ASCII apostrophes and hyphens in quoted text, avoiding curly quotes and en-dashes to prevent transcription errors. Short spans such as "10 years. | By regulation" will be replaced with longer surrounding ASCII text.
+
+The exact quote for the hospital-based RHC Medicare retention rule will be "of last entry. | By regulation - 42 CFR 491.10(c).", a ten-word span that avoids the en-dash and includes the pipe characters present in the source.
+
+The hospital-based RHC Medicare retention rule will be quoted as "Texas Medicaid Provider Procedures Manual, Chapter 1." The program will use the Unicode en-dash character to match the source text exactly.
+
+The hospital-based RHC Medicare retention rule will be quoted as "Texas Medicaid Provider Procedures Manual, Chapter 1." The program will use the Unicode en-dash character to match the source text exactly.
+
+The 5-year Medicaid provider retention rule will be quoted from HR4750-12a. The 10-year hospital-based RHC retention rule will use the Unicode en-dash character to match the source text exactly. A 20-word span from 22 TAC 163.2 will be used for the age-21 or seven-year retention rule.
+
+The 17-word quote from 22 TAC 163.2 will be used verbatim. For 22 TAC 163.1, the program will extract the first line of a wrapped paragraph that begins with "The medical record must be a complete, contemporaneous, and legible documented account of each patient encounter by a physician or delegate."
+
+The 20-word quote for 22 TAC 163.1 will stop at "by a physician or" to avoid splitting the wrapped line after "delegate". The amendment identification requirement from 163.1 is now being drafted.
+
+The amendment identification requirement from 22 TAC 163.1 will be quoted verbatim. The program will include this optional finding only if it can secure a solid quote.
+
+The 27-word amendment-identification quote from 22 TAC 163.1 is confirmed as a single line. The program will be structured as a list of requirements for readability, with regexes compiled once at module level.
+
+A helper function will append findings to a list. The final JSON will use key order. The `not_in_corpus` section will be built from a stable hand-ordered list with conditional appends in fixed order for determinism.
+
+A safeguard will clip plan quotes that exceed forty words by sampling the document text. The program will only flag missing topics for section 1557, website accessibility, and ransomware if the document materially addresses them.
+
+The quote safeguard now includes a fallback: if a clipped quote is still missing from the document, it falls back to sampling the first 500 characters of the text. The program will also analyze covered entity status under Chapter 183.
+
+Hospital districts are covered entities under Chapter 181 because they store PHI. Chapter 183 incorporates that definition and does not exclude hospitals or hospital districts. CAH and RHC are also not excluded. The TRAIGA governmental entity rule excludes hospital districts. The health-care-specific disclosure duty in 552.051(f) is named in the source title but its text is absent from the excerpt. This leaves any health-care disclosure duty outside the corpus as unclear.
+
+Chapter 2054 AI review duties are absent from the excerpt, so no applicable rule will be added for them. The 552.051(f) text will be placed in not_in_corpus. Chapter 2054.0525 lists hospital districts as DIR customers, but that is eligibility rather than a duty; an optional applicability note may cite it.
+
+The 26-word quote from 2054.0525 will not be added as an applicable rule, since it describes DIR eligibility rather than a compliance duty.
+
+The hospital district's covered-entity status will be explained in prose within the entity analysis. The applicable rule citation will be placed in the applicable_rules section.
+
+The hospital district's DIR customer eligibility will be cited as an applicable rule with applies yes, status in_force, and layer texas_local_government. The HSC 241 requirement is dropped to keep the list under twenty-two items; it will be mentioned in findings or not_in_corpus instead. The revised twenty-two-item rule list is now finalized.
+
+The rule list is expanded to twenty-three items. The communicable disease confidentiality provision (81) replaces the DIR customer eligibility citation (2054.0525) because it is more relevant to a privacy policy. The entity narrative will cite 81 as a definitional point, and the 2054 eligibility citation will be dropped from applicable_rules.
+
+The final twenty-three-item applicable_rules list is now fixed. It includes 45 CFR 164 Subparts E, C, and D; 42 CFR Part 2; the vacated reproductive health rule; the security NPRM; 91 FR 74848; HSC 181, 183, 161.032, 81, 281, 282, and 285; Loc Gov Code 201, 203, and 205; Gov Code 552.150; TRAIGA chapter 552; Local Schedule HR and GR; and Gov Code 2054.0525 for DIR customer eligibility.
+
+HSC 241, 163.2, and 611 will be cited only in findings, not in applicable_rules. HSC 286 is present in the corpus, so it will be included in applicable_rules as unclear and cited in attorney_review; the enabling-act uncertainty around 281, 282, and 286 will also be addressed in attorney_review with citations.
+
+The applicable_rules list is finalized at twenty-two items. HSC 286 replaces the DIR customer eligibility citation, and 2054.0525 is dropped from applicable_rules entirely. The entity narrative will briefly cite 2054 as optional DIR eligibility rather than a policy mandate. Duplicated citations for 281 and 282 are acceptable.
+
+A startup validation function will enforce the eight-to-forty-word quote limit. The full Python file is now being written.
+
+The quote-length safeguard will drop invalid embedded citations rather than raise an exception. The schema requires a single citation per applicable rule, so dropping all quotes from a rule would leave it empty and invalid.
+
+I will manually count words and use conservative 15–30 word quotes to ensure every applicable_rule citation survives filtering. I am now ready to write the checker.py file. The privacy manual requirement will include minimum necessary.
+
+The privacy manual will be checked for required individual disclosures under 524 and 528. It will also be checked for authorization requirements that conflict with HIPAA’s treatment, payment, and operations exception in 506. The policy must not require authorization for all PHI sales or disclosures.
+
+The privacy manual will be checked for patient access rights, cost-based fees, denial in plain language, six-year accounting records with exceptions, confidential communications, restriction upon payment, requestor verification, workforce training, sanctions, complaints, safeguards, NPP mention, business associate termination patterns, electronic disclosure under 181.154, Chapter 183 US storage and AI disclosure rules, parent access, exclusion of credit scores and voter registration, a low metabolic health option, and PIA exceptions.
+
+The privacy manual will also be checked for communicable disease and mental health confidentiality. The BAA checklist covers written contracts, prohibitions on use or further disclosure, safeguards, incident reporting, subcontractor restrictions, individual rights, HHS access to records, return or destruction at termination, termination for material breach, covered entity cure or terminate for patterns of violations, governmental MOU options, subcontractor flow-down, and Part 2 QSO requirements.
+
+Chapter 183 may create a gap if the BAA does not require US storage for EHRs. Vendor data return and satisfactory assurances before ePHI handling are also being checked.
+
+Sanctions must apply to all workforce members, including management, and must be documented.
+
+Authentication requirements include unique user IDs, person or entity authentication, emergency access procedures, password management, automatic logoff, encryption, no shared passwords, termination of access, and access authorization.
+
+Workforce clearance is an addressable requirement. A gap if missing is medium severity.
+
+Audit controls require regular review of audit logs, access reports, and security incident tracking. Log-in monitoring is also addressable.
+
+Workstation standards cover use, security, disposal, media re-use, and backup before movement. Facility access controls apply when the device policy mentions them. Accountability is addressable. Mobile devices are included in the workstation concept under the current definition.
+
+If the policy excludes phones and tablets from workstation controls, this creates a high or medium gap. The incident checklist requires a security incident definition, identification, response, mitigation, documentation, and reporting to the covered entity when a business associate is involved. It also requires coordination with breach notification and addressable malicious software procedures. Backup requirements include retrievable exact copies and restoration of lost data; if the policy omits restoration, that is a related gap.
+
+Backup requirements are being refined. Exact copies are mandatory, not summaries. The policy must not treat backups as optional; that would conflict with the law. Chapter 183 requires US storage for backup copies.
+
+Contingency planning is being checked. The policy must include a data backup plan, disaster recovery, and emergency mode procedures. Emergency access procedures and facility contingency operations are addressable. Criticality analysis is also addressable. Local government essential records must be identified.
+
+A gap will be flagged if the policy mandates immediate destruction of old contingency plans upon update. HIPAA requires retaining documentation for six years after the last effective date, so destroying prior versions violates that rule. The checker will search for patterns like "only the current version" or "destroyed" to catch this.
+
+The checker will flag records retention rules that destroy plans immediately upon update or supersession. Hospital records must be kept for ten years or until the patient reaches age twenty-one, and cannot be destroyed before the schedule minimum. Litigation holds are required. Permanent records must be indexed. Shredding, pulping, or burning is a local health authority requirement; it does not apply to hospital Part 3 records unless explicitly stated.
+
+The 32-word quote from Section 2-1 is confirmed valid. It applies to local health authority records, not hospital Part 3 records. The checker must verify whether RHC records fall under Part 2 or Part 3 of the schedule.
+
+Shredding requirements will be flagged only when the policy explicitly covers local health authority or public health clinic records. They will not be required for hospital charts.
+
+The checker will verify patient access timing against both HIPAA and Texas 15-day rules. It will check for cost-based fees, designated recipient procedures, minor parent access under 183.006, physician record standards if physicians are employed, and retention periods for RHC records versus hospital-based Medicaid records. It will also look for Medicare cost report retention of five years and controlled substance log retention of two years when those records appear.
+
+The checker will cap findings at 28 and require at least 15. It will prioritize high-severity gaps so the most material issues survive when the list exceeds the limit.
+
+The maximum finding count is raised to 30, the upper typical bound. If more material issues are found, they will be sorted by priority and the top 30 emitted. A note will clarify that this is a prioritized review rather than an exhaustive certification.
+
+Priority sorting will ensure high-severity gaps and wrong values are always included first. A summary count will be added to the document summary. Regex processing on policy documents is fast enough for a compact implementation. Breach notice deadlines will be evaluated as consistent if they specify "immediately" or "without unreasonable delay" without a numerical cap, or as stricter when a deadline is set.
+
+The deadline checker will use a structured configuration with named rules for each legal cap. Each rule defines a topic, a regex context, and a numeric limit. The code will scan for the context phrase and check nearby text for a number. If no number appears, it will verify that the policy does not otherwise state a 60-day deadline elsewhere in the section.
+
+A helper function will locate numbers near regex matches. A broader pattern will catch explicit wrong deadlines anywhere in the document, such as ninety days after discovery. If the number exceeds sixty days, the checker will flag a conflict and pull the surrounding context to determine whether the rule is for breach notification or a different deadline.
+
+The checker will distinguish between discovery-based and secretary-year deadlines. If the surrounding text mentions the secretary and a year, the sixty-day cap applies after calendar year-end rather than after breach discovery.
+
+A comment header will note that this is a research tool, not legal advice.
+
+Citation fields are structured as follows: `applicable_rules` stores a single object, while `attorney_review` and `findings` use lists. Texas sources carry L2- or L3- prefixes.
+
+Citations will be split by source_id prefix into federal and Texas groups. L1- prefixes map to federal citations, while L2- and L3- prefixes map to Texas citations. Findings with only federal sources will have empty texas_citations arrays. Chapters 281, 282, 285, and 286 are Texas local government laws, so their L3- identifiers correctly route into texas_citations.
+
+The checker will flag a low-severity finding only if the policy explicitly requires attestation or prohibits reproductive health disclosures under the 2024 privacy rule. That rule was vacated, so it is not current law except for Part 2 NPP changes. The recommended action is to avoid relying on the vacated requirement and confirm Part 2 NPP language separately. If the policy does not mention this rule, no gap is flagged.
+
+A standing attorney_review item will flag policies that treat proposed 2025 HIPAA Security Rule NPRM requirements as current law. If the policy labels multi-factor authentication, seventy-two-hour, or forty-eight-hour deadlines as mandatory, the checker will issue a low-severity applicability_question finding. It will skip this check when the policy merely aligns with the proposal without claiming it is already required.
+
+Internal standards that set a seventy-two-hour contingency restore period without calling it legally required will not be penalized. The checker will note this only in attorney_review as a low-severity overlap item, not as a finding, unless the policy explicitly claims the rule is currently mandatory.
+
+The script will read its input from argv[1] and ignore extra arguments for determinism. Empty citation arrays will be written as [] and booleans will map to JSON true or false. The code will prioritize correctness over cleverness. Heading detection for policy types will use strong regex patterns such as "notice of privacy practices", "privacy polic", and "privacy manual".
+
+Heading detection will use strong regex patterns for privacy policies and weak patterns for PHI, minimum necessary, and related terms. A policy qualifies as a privacy document if it matches any strong pattern or at least two weak patterns, or one weak pattern plus the title. The first strong match span becomes the evidence quote. Combined security manuals may trigger multiple requirement categories simultaneously, but the finding cap prevents excessive output.
+
+The selection algorithm now guarantees a balanced output. It will always include all bad, conflict, and Texas-stricter findings first. Up to eight consistent findings follow. The remaining slots are filled with gaps until the total reaches thirty. If the document is excellent and has many consistent items, the checker caps consistent findings at eighteen and includes gaps instead.
+
+The `select` function will sort findings by category and severity rank, then ensure the final list contains a balanced mix of issues.
+
+The selection logic now enforces a hard cap of thirty findings. It first reserves twelve slots for conflicts and Texas-stricter issues, ten for gaps and applicability questions, and ten for consistent or overlapping items. Any remaining findings are appended only if they have not already been selected, ensuring the final list stays within the limit.
+
+The selection logic now re-sorts findings by their original order before assigning sequential IDs. Unrecognized documents will return one to three findings rather than inventing issues.
+
+Cross-cutting security requirements will be attached to all security policy types. A narrow backup policy would therefore still receive findings on exact copies, restore, and testing. Cross-cutting privacy and records law requirements will attach to privacy and records policies.
+
+A backup policy will be flagged as a gap or applicability finding if it does not itself establish the required disaster recovery and emergency mode plans. The checker will note that those policies may reside in separate documents elsewhere, but will require counsel to confirm they exist.
+
+Sanctions policies will be checked against both 164.308 (security) and 164.530 (privacy). A policy that covers only one area will receive a gap finding for the other.
+
+The checker will also verify whether the policy states it is written or may be electronic. If the document says policies are oral only, it will flag a conflict. If it says written, it will mark consistent. Silence on the form will trigger a low-severity gap.
+
+The checker will skip the written-form finding when a policy is already presented as a written document. Verified rule quotes will be stored in a CITATIONS dictionary, and a comment will note that evidence spans are verbatim.
+
+The exact verbatim text for 164.306(a)(1) is confirmed as twenty-three ASCII words. It will be stored in the CITATIONS dictionary as the security rule applicable_rule citation.
+
+The verbatim text for 164.500(a) is confirmed as twenty-four words. Breach applicability checks are next.
+
+The verbatim text for 164.502(a) is confirmed as twenty-two words. The Part 2 purpose statement is also captured.
+
+The Part 2 purpose statement is eighteen words long. It is a substring of a longer sentence and needs more surrounding context to form a complete phrase.
+
+The Part 2 purpose quote is twenty-three words and contiguous. The checker will also capture the vacated-rule status from the source header.
+
+The vacated-rule status quote is thirty words long. It ends at "records" and omits the trailing compliance date.
+
+The full vacated-rule status line is thirty words long. It ends at "records" and omits the trailing compliance date and appeal dismissal. The checker will avoid the em dash in this quote to prevent encoding issues.
+
+The 2025 HIPAA Security Rule NPRM status quote is fourteen words long. It omits the em dash and ends at "2026-12-09". A substantive proposed rule text will be used as the citation to clearly indicate it is not yet in force.
+
+The checker will cite the 2025 HIPAA Security Rule NPRM as a substantive proposed rule text. It will avoid curly quotes by stopping before “addressable”.
+
+The 2025 NPRM citation is thirty-two words. It ends at "between" to avoid curly quotes. The checker is now verifying the exact verbatim text for the 2026 rule amendment note.
+
+The 2026 rule amendment note is sixteen words. The 2027 effective date status quote is five words, so the checker will use the full header line instead.
+
+The 2027 effective-date status quote is eight words long. Using the full header line risks an em-dash encoding mismatch, so the checker will rely on the sixteen-word ASCII amendment note instead.
+
+The 2027 effective and compliance dates will appear in the why sentence because they are present in the source status line. The 495 quote is being checked for ASCII characters.
+
+The 495 quote is twenty-nine words and ASCII-safe. The 181, 183, TRAIGA exclusion, HR hospital district inclusion, GR policy documents, and 201 local government quotes are already planned as ASCII. The 203 retention floor quote is eight words, which is thin but valid.
+
+The 203 retention floor quote is sixteen words. It cites a state or federal law, regulation, or rule of court. The section reference is Sec. 203.042(b)(1). The 205 and 552.150 quotes are already planned as ASCII. The 161.032 quote is seventeen words and ASCII-safe. It states that medical committee records are confidential and not subject to court subpoena. The hospital district disclosure exemption quote is also planned.
+
+The 81 quote is forty words long. A careful recount is underway.
+
+The 81 quote is forty words long. It is valid and within the limit.
+
+The 281 quote is twenty-seven words and ASCII-safe. The 282 quote is twenty-nine words and ASCII-safe.
+
+The 285 quote is thirty-six words and ASCII-safe. The 286 quote is thirty-four words and ASCII-safe. The Part 2 federal assistance applicability text is being checked for length.
+
+The 2.12(b) applicability text is nine words long and too short for a citation. The checker will instead use the longer 2.12(e) quote, which states that substance use disorder records are not covered by Part 2 if provided by a non-Part 2 program.
+
+The 2.12(e) Part 2 applicability quote is thirty-two words and valid. All applicable_rule citations are now confirmed. The checker will also cite HSC 241 as a finding citation, using an eighteen-word quote about facilitating reimbursement.
+
+A fifteen-word ASCII-safe quote for research project authorization is confirmed. The paid-in-full restriction quote is also planned. The program will be kept compact with data tables. A helper function to match the first regex pattern against a text block and return its verbatim quote is being drafted.
+
+The `quote_around` helper will return the full line containing the regex match if that line is forty words or fewer, since complete lines are cleaner plan quotes. It locates the nearest preceding newline and the next following newline to isolate the line.
+
+The `quote_around` helper will expand the match to fill up to forty words within its line rather than clipping the raw match span. It locates the nearest preceding and following newlines to isolate the full line.
+
+The `quote_around` helper will walk back up to eight words from the match start to locate the nearest preceding space. It then clips a window of up to forty words around that match point.
+
+The `quote_around` helper will fall back to a forty-word clip of the raw match span if the surrounding line is too long. Gap quotes will use the evidence type line, which is already within the limit. A deduplication function will keep only the highest severity finding per topic.
+
+The deduplication function assigns a numeric severity rank to each finding category. It keeps the highest-ranked finding per topic and preserves the original evaluation order.
+
+Word limits will be enforced on the analysis and recommended_action fields. The recommended action will be kept to one sentence. The design is now complete. The checker will use a list of dictionaries for bulk pattern checks.
+
+The CHECKS data structure will include analysis and action text for each category, plus federal and Texas citations, attorney flags, and an importance score. Custom checks will append findings directly before the pattern checks. For gap findings, the plan quote will come from the negative match; for bad findings, from the positive match; and for gap evidence, from the type heading.
+
+If both negative and positive patterns match, the negative match takes precedence as a conflict. This is the safer compliance flag. A false positive risk was noted: a policy that says "we will not wait 90 days" could trigger a negative match on "90 days" without sufficient context.
+
+A 40-character backward window will be scanned for negation words such as "not" or "never" to avoid false conflicts. The phrase "not later than 90 days" is a legal deadline, not a policy violation, so the checker must distinguish between a negated number and a standard phrase.
+
+The negation helper now explicitly excludes legal deadline phrases such as "not later than" and "no later than" from triggering a conflict. It will only flag numbers that exceed the cap, not standard compliance deadlines like 60 days.
+
+Custom deadline checks will run separately from the pattern negation lists. Pattern checks will look for conceptual coverage, while custom checks will enforce correct numbers. For deadline topics, only the custom checker will emit a finding; a parallel pattern check would wrongly flag a gap if the policy uses a stricter deadline like 30 days instead of 60. A "custom_only" flag will prevent duplicate findings on these topics.
+
+The main function will read the text, detect document types, run custom checks, then pattern checks for any remaining topics. It will deduplicate findings, select the top ones, number them, and build the applicable rules, attorney review, and not-in-corpus sections before dumping JSON. A custom retention checker will emit separate findings for hospital retention and HIPAA document retention. Custom checks will return either a finding dictionary or None. The file will be written now.
+
+The JSON output will use `ensure_ascii=False` and two-space indentation for readability. A trailing newline will be appended to satisfy the "one JSON object and nothing else" requirement.
+
+The JSON output will use two-space indentation for readability. Citation dictionaries will list source_id, section, and quote in that order. Each finding dictionary will list id, topic, plan_quote, category, severity, analysis, federal_citations, texas_citations, recommended_action, and needs_attorney in that order.
+
+The applicable_rule dictionary will list law, layer, applies, status, why, and citation in that order. The attorney_review dictionary will list issue, why, and citations. The document_summary will note when multiple types are detected. A `sent` helper will trim analysis text to 120 words. The checker will be written as a single complete file.
+
+Findings on layered topics will include multiple citations. Each finding will cite both federal and Texas laws where applicable. For example, a hospital retention finding will reference federal 482.24, Texas HR, chapter 203, and possibly 163.2.
+
+Concrete citation mappings are now set for breach, safeguards, BAA, and backup findings. Breach findings will cite 164 text plus the omnibus sixty-day deadline and a Texas not-in-corpus note. Safeguards findings will cite 164.306 and 164.530(c) alongside chapter 183 safeguards. BAA findings will cite 164.314 and 164.504(e) plus chapter 285 contracting and 205.009 when a vendor is involved. Backup findings will cite 164.308(a)(7)(ii)(A) and 164.310(d)(2)(iv) plus chapter 183 US storage. Part 2 security 2.16 will be added as an applicability overlay for security policy findings when part 2 is present.
+
+A single Part 2 applicability finding will be emitted when the document indicates a possible or existing Part 2 program. This avoids attaching the same requirement to every security policy finding and reduces noise. The finding will list the key Part 2 duties missing from the document.
+
+The Part 2 applicability checker will scan for nine specific duties: patient notice, complaints, security policies, breach, consent elements, redisclosure notice, qualified service organization, counseling notes, and accounting records.
+
+The Part 2 applicability checker will scan for nine specific duties. If the document indicates a possible Part 2 program, it emits one finding listing missing elements with medium severity and an attorney flag. If the program is confirmed, the same gaps become high-severity gaps. When no privacy, records, or breach type is detected, the Part 2 findings appear only in the attorney review section.
+
+Open Meetings closed-session exceptions for medical committees will be checked only when the document covers privacy, records, or board/committee/meeting topics. A conflict is raised if a privacy policy declares peer-review minutes public. Silence on medical-committee and PIA confidentiality triggers a medium gap in privacy and records policies. The quote type heading serves as the plan_quote for that gap.
+
+A hybrid entity finding will be added for hospital districts with non-healthcare components. If the district has covered and non-covered parts, it must designate healthcare components under 164.105. The privacy policy should mention this affiliation. A missing reference triggers an applicability question with an attorney flag.
+
+The hybrid entity quote is being shortened to avoid line breaks after "section," and to use a shorter ASCII span.
+
+The source ID table will be embedded as a literal triple-quoted string, split by lines and stripped. Affiliated covered entities are considered out of scope unless the district has legally separate affiliates.
+
+The full source ID table is being compiled. It includes federal Part 2, 482, 485, 489, 495, 160, 162, 164, 170, 171, and 92 citations, plus the HIPAA omnibus rule, HITECH final rules, CMS interoperability guidance, Part 2 substance abuse records, and ADA Title II web accessibility.
+
+The source ID table is being expanded with additional federal citations. These include the 2024 HIPAA reproductive health privacy rule, Section 1557 nondiscrimination guidance, HITECH final rules for TEFCA, protecting care access, and extracting FY2026 IPPS data, plus the 2026 HHS Section 504 web compliance date extension.
+
+The source ID table is being expanded with additional federal and Texas citations. New federal entries include the Section 1557 vacatur notice, proposed HIPAA security NPRM, and HITECH withdrawal and NPI NPRMs. New Texas entries cover breach notice requirements, consumer data protection, TRAIGA general provisions, AI health care disclosure rules, regulatory sandbox, AI council, and bills HB149 and SB1188.
+
+The source ID table is being expanded with additional Texas citations. New entries cover automated decision utilization review, family consent to treatment, information resources and AI for local government, Texas cyber command, public health provisions, medical records privacy, electronic health information exchange, hospital licensing, hospital powers and duties, mental health patient rights, and mental health records.
+
+The source ID table is being expanded with additional Texas citations. New entries cover communicable diseases, prior authorization forms, utilization review agents, telemedicine and telehealth, physician-patient communication, medical peer review, interception of communications, TMB medical records and retention, AI use bulletins, contracts with government entities, and open meetings act provisions.
+
+The source ID table is being expanded with additional Texas citations. New entries cover the public information act, hospital district provisions for counties over and under one hundred ninety thousand dollars, special provisions for hospital districts, districts created by voter approval, local government records management and retention, county purchasing and contracting, and specific hospital district SDLC chapters.
+
+The source ID table is now complete. I am proceeding to write checker.py with accurate, conservative findings.
+
+The 15-day Texas access rule will be flagged conservatively. The 2026 coordinated-care preamble cites existing Texas law, but the operative Health & Safety Code text is not in the corpus, so counsel must confirm. A policy stating 30 days triggers a texas_stricter finding with medium severity and an attorney flag.
+
+Access timing checks will appear only when the document covers privacy or records topics. The attorney flag stays true even for a consistent 15-day policy because the underlying Texas statute text is not in the corpus. Pattern checks will be kept concise and grouped into sections to avoid length-related bugs.
+
+A self-check will verify that plan_quote appears in the document before emission, substituting the heading quote if absent. The emit function writes JSON to stdout with UTF-8 handling and binary-safe text reading. Encryption-at-rest addressability checks are being added.
+
+The checker will scan for transmission security, integrity, periodic evaluation, security awareness training, assigned security responsibility, information access management, workforce security termination, device accountability, contingency testing, business-associate subcontractor terms, breach reporting within sixty days, law enforcement delay provisions, burden of proof or presumption language, and unsecured PHI encryption safe harbor.
+
+A wrong-value check is being added for minimum necessary exceptions. The policy must not state that minimum necessary applies to disclosures to or requests by a health care provider for treatment, because 164.502(b)(2)(i) explicitly excludes those cases. The quote spans eleven words and falls under the "Minimum necessary does not apply" heading.
+
+A custom check will flag minimum necessary exceptions that incorrectly apply to treatment disclosures. A medium gap is raised if the policy omits the treatment exception, and a conflict is raised if it permits sale of PHI for remuneration without authorization.
+
+A prohibition on selling PHI is consistent. Silence raises a medium gap.
+
+The policy must not permit fundraising uses of PHI without an opt-out mechanism. The quoted HIPAA text from 164.514(f) appears incomplete, so the opt-out language may be missing.
+
+The HIPAA fundraising opt-out will not be enforced as a hard requirement. If the policy mentions fundraising, the checker will note that the full opt-out details are missing from the retrieved excerpt. The same caution applies to psychotherapy notes and substance-use counseling notes, which may also be incomplete in the retrieved text.
+
+Part 2 substance-use counseling notes are fully present in the corpus, so those checks will be enforced. The checker is now ready for final assembly. A usage comment will be added at the top of the file. The output will be a single fenced Python code block with no trailing text. The tool is strictly for internal hospital policy review and poses no safety risk.
+
+The checker will be written as a concise defensive compliance tool that scans policies for required security language, not exploit procedures. A centralized citation dictionary and a helper function will keep the code compact.
+
+The checker will copy the centralized citation dictionary to prevent mutation side effects. Regex syntax is being mentally verified as safe. The workforce member definition is omitted because the corpus lacks its full text. The security incident definition quote is ASCII and will be included.
+
+The workstation definition quote is ASCII and sixteen words long. It covers any device performing similar functions and electronic media stored in its immediate environment. If the policy excludes mobile devices, the quote will be used. A conflict arises only if the policy limits workstations to desktops and laptops while excluding smartphones.
+
+The workstation exclusion pattern is finalized. The checker will be trimmed to roughly thirty checks, with about forty items in the full set and ten custom checks. The first three topics are now being listed: a general security CIA rule, required risk analysis, and risk management.
+
+The checklist now includes a security official requirement, a sanctions policy for security and privacy, workforce access termination, unique user identification, and emergency access. Sanction policies may be merged into one check.
+
+The checklist now includes person or entity authentication, password management, automatic logoff, encryption addressability, audit controls, activity review, and log-in monitoring. Password management and automatic logoff are medium gaps. Log-in monitoring is a low addressable gap.
+
+The checklist now includes workstation use, physical safeguards for workstations, device disposal, media reuse, security incident procedures, and incident mitigation and documentation. All are high gaps.
+
+Malicious software checks are added as a low gap. Backup, disaster recovery restore, and emergency mode are high gaps. Contingency testing is a medium addressable gap. Criticality analysis is a low addressable gap.
+
+The checklist now includes periodic evaluation, security awareness training, written and updated policies, and business associate agreements. The six-year documentation retention check is custom. Business associate agreement checks are high gaps.
+
+The checklist now includes business-associate safeguards, incident and breach reporting, subcontractor terms, access amendment and accounting, return or destruction of PHI, contract termination, and breach-cure provisions. Most are high gaps; access amendment and termination are medium gaps.
+
+The checklist now includes patient access rights, cost-based access fees, accounting of disclosures, privacy training, complaints, and privacy safeguards. Most are high gaps. Cost-based fees are a medium gap.
+
+The checklist now includes privacy checks for confidential communications, paid-in-full restrictions, verification, authorization elements, notice of privacy practices, and Texas-specific electronic disclosure authorizations. Most are medium gaps; the NPP check is high.
+
+The checklist now includes checks for U.S. storage of EHR, AI disclosures, parent access to minor records, credit-score and voter-registration restrictions, hospital retention, and litigation holds.
+
+The checklist now includes a permanent index requirement as a medium gap. Public information access and medical committee privacy are low to medium gaps. Breach notification checks cover the four-factor presumption, individual sixty-day response, business associate sixty-day response, law enforcement delays, and media or secretary notice.
+
+The unsecured data definition and encryption safe harbor are added as a medium gap. A custom Part 2 conditional check is also included. The tool will select the most material thirty checks based on matched document types. The U.S. storage requirement applies only when the policy covers ePHI storage and omits that language.
+
+The U.S. storage requirement applies only to privacy, records, backup, business associate, and contingency policies. A workstation policy that omits the storage location is not the right place for this check. The custom check will flag foreign cloud, offshore, or vendor-hosted storage as a high gap; silence raises a medium gap.
+
+The U.S. storage check now uses regex patterns to detect domestic, cloud, and offshore language. It returns a high gap for foreign storage without domestic confirmation, a medium gap when cloud is mentioned but location is unclear, and an OK status only when domestic storage is explicitly stated. The AI disclosure check is also being drafted.
+
+The AI disclosure check is now drafted. It skips silence unless the policy addresses diagnostic AI, in which case it requires disclosure and TMB-standard review. If the text mentions AI and patient disclosure together, it passes. Otherwise it flags a gap for using AI without that duty.
+
+The AI check now passes when the policy explicitly prohibits or restricts artificial intelligence use. The credit-score and voter-registration checks are drafted to require a negative prohibition on collection; silence raises a gap.
+
+The credit-score and voter-registration checks are now medium gaps for EHR, records, or privacy policies that omit a negative prohibition on collection. The parent access check is also being drafted: it passes if the policy explicitly grants parents access to minor records, but fails if it says parents have no access unless a law or court order is cited.
+
+The parent access check now explicitly fails when the policy states parents are not entitled to minor records unless a court order or law restriction is cited nearby. The retention custom check is being finalized next. The program will be written in a structured, readable format and include a disclaimer stating the output is research tool material, not legal advice, with no compliance claims.
+
+The program will use a fixed entity profile for the Texas hospital district, local government, and critical access hospital rather than inferring it from the document. Exact-match requirements are being applied to all checks.
+
+The narrative will paraphrase the document rather than reproduce verbatim legal quotes. Counts will be included in the output.
+
+The code will use a compact CHECK table to save tokens while remaining complete. Nested f-strings will be avoided in favor of .format or concatenation to reduce syntax risk. A main() function will handle command-line arguments, reading the policy file from sys.argv[1] and falling back to an empty string with a usage note if no path is provided.
+
+The main function will catch file-read errors and still emit JSON to stdout with exit code 0, ensuring callers are not broken by unreadable input. Empty or whitespace-only text is treated as an empty document. The analyze() function is now being drafted.
+
+The analyze() function normalizes empty input and detects document type by matching raw text against case-insensitive regex patterns. It returns a dictionary mapping each detected type to its evidence quote. The TYPE_DEFS list begins with privacy policy criteria.
+
+The business-associate agreement type definition now includes regex patterns for the agreement title and subcontractor language. Detection logic will treat a strong match as confirmed, but a weak match alone may not trigger full BAA requirements unless other criteria are met.
+
+The detection rule now allows a single highly specific weak match to trigger a type. A privacy policy that merely states it will execute business associate agreements is still classified as a privacy policy, not a BAA.
+
+The tool must distinguish between a document type and a topic mention. A privacy policy that only mentions business associate agreements should not trigger false BAA gaps. It should require the privacy manual to specify required BAA terms or incorporate a BAA template. If the manual merely states it uses BAAs without listing those terms, it raises a medium gap.
+
+A BAA is confirmed by a strong match on its title or by the phrase "whereas" followed by "business associate" and "agree". If the document is a BAA, all BAA clauses are checked. If it is a privacy policy that mentions business associates, the tool checks that it requires a written agreement before disclosure and names core duties such as breach reporting and safeguards. It does not require the signature block. A medium gap is raised when the policy mentions business associates but omits the written assurance requirement.
+
+The BAA detection function now scans the first 30 lines for title patterns like "business associate agreement" or "this agreement is entered." It also checks whether the body text contains both "this agreement" and "business associate." Heading evidence confirms the document is that type, while body keywords indicate it merely addresses that topic.
+
+The tool will scan section headings to detect multiple policy types within a single document. A privacy manual containing breach, sanctions, and access sections is classified as all three types. BAA requirements are only checked when the document actually includes a business-associate section; otherwise the entire manual is not treated as a BAA.
+
+A `headings()` helper is being drafted to identify section titles by scanning for markdown headers, all-caps lines, and numbered or lettered prefixes. Document type detection will now also trigger on multiple core privacy terms appearing together in the text.
+
+The `detect_types` function is being drafted. It gathers heading evidence, falls back to the first 800 characters if no headings exist, and checks the opening lines against each type definition.
+
+The detection logic now searches a combined blob of heading evidence and opening lines for strong patterns. If no match is found there, it falls back to scanning individual headings against both strong and weak patterns. A quote around a match must be pulled from the full document text rather than the truncated blob.
+
+The privacy detection now includes a body-density fallback: if the text contains at least three instances of "protected health information", it is flagged as a privacy policy. Evidence quotes are validated against the full document text, and heading lines are guaranteed to be present there. If no heading matches but a strong pattern appears anywhere in the document, the tool treats the document as addressing that type.
+
+Weak patterns will be restricted to headings and opening lines to avoid false privacy detections. Strong patterns on the full body are permitted, but any BAA clause gaps raised from such matches will be marked medium severity.
+
+A scoring model is being adopted for document type detection. Headings carry a weight of three, while body text carries a weight of one. A score of at least three from headings alone confirms the document is that type. Body-only mentions yield scores between one and two, indicating the topic is addressed in passing; core requirements are still checked at medium severity.
+
+The scoring threshold is now two. Headings and opening lines each carry a weight of three, while body strong matches score two and weak matches score one. A single body mention of "business associate" will not trigger BAA detection. However, a short paragraph containing that phrase could still trigger detection and flood the output with clause gaps.
+
+A cap of thirty findings will be applied, with priority gaps shown first. To prevent BAA clause gaps from crowding out privacy policy results, those checks are restricted to documents where business associate agreements are a primary type—confirmed by a heading or opening line match. Body-only mentions will instead yield a single medium-severity applicability question asking the user to confirm the separate agreement contains required terms.
+
+The `detect()` function is being drafted. It splits the text into lines and checks the first 80 lines for each type definition. A `mentioned_types` set will isolate non-primary detections so they receive only a single applicability finding rather than full gap lists.
+
+The `detect()` function now extracts a 40-character primary quote from any heading line that matches a strong pattern. If no heading matches, it falls back to the opening lines. A separate `mentioned_quote` is reserved for cases where only weak patterns appear.
+
+The heading scan searches all lines in the first 80 characters for strong patterns, not only formatted headings. A body sentence containing "breach notification" would therefore trigger primary detection. This is acceptable because the opening of a policy usually contains its scope and title.
+
+The heading scan is being expanded to search all lines for strong patterns, not just the first 80. A `looks_like_heading` helper will identify markdown headers, all-caps titles, and numbered or lettered prefixes. The opening lines will also be checked regardless of format.
+
+A colon at the end of a short line is now treated as a heading. The tool will run cross-cutting checks for documentation retention, Chapter 183 requirements, and privacy impact assessments across all primary HIPAA types.
+
+Security and privacy are now separate type groups. Privacy safeguards apply to privacy documents even when they also contain security standards. Security rule standards apply only to security documents. A document titled "HIPAA Privacy and Security Manual" will match both groups. Sanctions policies match both privacy and security types.
+
+The final code composition is being written now. Layered citations for retention, breach, and safeguards are being added. Breach deadline findings will cite both the omnibus quote and the eCFR quote. Texas breach timelines may be absent from the corpus, so those citations will remain empty.
+
+Texas breach citations will be left empty for federal deadline findings, with the analysis noting that Texas BCC Chapter 521 timelines are absent from the corpus. For records retention, the analysis must cite federal 482.24 as the hospital CoP five-year floor and TSLAC local schedules as mandatory minimums for local public hospitals; CAH-specific 485.638 is not in the corpus. A document meeting only the five-year federal floor but not the ten-year Texas standard will be flagged as texas_stricter, while destroying records earlier than both standards will be flagged as a conflict.
+
+A retention gap is flagged when the document is silent on the duration. A consistent finding applies only if the policy specifies ten years or until age 21, whichever is later.
+
+If the text states "at least five years" for hospital medical records, the tool marks it texas_stricter with a high severity and cites the five-year sentence as the plan quote.
+
+For physician records, a seven-year retention period triggers texas_stricter against HR4800-04 and may be consistent with 163.2. The analysis will explain both standards, flag the stricter local minimum, and set needs_attorney to true.
+
+The retention scanner is being implemented. It splits text into sentences and isolates paragraphs that mention medical or health records alongside retention, destruction, or duration terms.
+
+The retention scanner now extracts numeric years and flags age 21 or litigation terms from the joined blob. A minimum period below ten years or a missing age 21 reference triggers a texas_stricter finding with the plan quote set to the sentence containing the short duration. The blob join also handles cases where the ten-year requirement and the age 21 clause appear in separate sentences.
+
+The retention scanner will skip sentences mentioning controlled substance logs or drug logs to avoid false positives. Litigation hold and index retention checks are being kept as separate validations. A new guard will enforce that plan quotes contain one to forty words for non-empty documents.
+
+A one-word heading such as "Backup" will be expanded by including the next line, clipped to forty words. The `evidence_quote` helper now prefers a user-provided span if it is one to forty words and appears verbatim in the text; otherwise it falls back to the first non-empty line or the first forty words of the document.
