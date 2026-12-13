@@ -136,6 +136,8 @@ are not like-for-like and not an improvement claim.
 | Checker c2 (Savant-written, offline) | 80% on the licensed-template set | 7.0/19 on the synthetic set |
 | Checker c3 (adds records type, source-id table, quote per finding) | not run | **13.5/19**, control 6.0/19, 1 of 128 findings without a quote, 0 wrong source ids, 13 of 459 quotes not found in their source; needed one repair round; the key was not blind for c3 |
 
+**Retrieval rerun (Dec 12, Greydesk GPU):** with the same keys, hybrid retrieval found 2-6 of 22 inventory clocks at 32k-128k (Savant-planned A1: 9-17) vs 22 for full context; at 512k A1 found 21. Checkers written from a 512k retrieved slice scored 16.0 (H) and 15.5 (A1) vs 13.5 for full context, with higher control scores too. Full table and caveats: `docs/baseline-comparison.md`. Demo video: `demo/demo-v4.mp4`.
+
 The app's checker mode defaults to c3. Details: `docs/checker-evaluation.md`, `docs/inventory-evaluation.md`,
 `docs/change-impact-evaluation.md`; raw outputs in `runs/2026-12-12/`.
 

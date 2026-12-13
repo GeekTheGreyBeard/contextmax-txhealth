@@ -1,0 +1,185 @@
+{
+  "document_summary": "The document is empty. No policy text was available, so no type-specific requirement could be checked.",
+  "entity_type_analysis": "The district is a Texas hospital district, a political subdivision and governmental unit. It is a HIPAA covered entity when it transmits health information electronically in covered transactions, and Texas Health & Safety Code ch. 181 expressly includes governmental units and health care facilities in its covered-entity definition. 42 CFR Part 2 applies only if the district operates a federally assisted substance use disorder program. Health & Safety Code ch. 281 applies by its terms only in counties of at least 190,000; the corpus notes it is not applicable to Eastland or Runnels counties, so the county population must be confirmed.",
+  "applicable_rules": [
+    {
+      "law": "HIPAA Security Rule (45 CFR Part 164, Subpart C)",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district is a HIPAA covered entity operating a critical access hospital and a rural health clinic, so the administrative, physical, and technical safeguards apply.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-45cfr164",
+        "section": "45 CFR 164.308(a)(1)(ii)(A)",
+        "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate."
+      }
+    },
+    {
+      "law": "HIPAA Privacy Rule and business associate requirements (45 CFR Parts 160 and 164)",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district is a covered entity and must obtain satisfactory assurances from business associates.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-45cfr164",
+        "section": "45 CFR 164.308(b)(3)",
+        "quote": "Document the satisfactory assurances required by paragraph (b)(1) or (b)(2) of this section through a written contract or other arrangement with the business associate that meets the applicable requirements of § 164.314(a)."
+      }
+    },
+    {
+      "law": "HIPAA Breach Notification Rule (45 CFR 164.402 and 164.404)",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "A covered entity must assess and notify breaches of unsecured protected health information.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-45cfr164",
+        "section": "45 CFR 164.402",
+        "quote": "Breach means the acquisition, access, use, or disclosure of protected health information in a manner not permitted under subpart E of this part which compromises the security or privacy of the protected health information."
+      }
+    },
+    {
+      "law": "42 CFR Part 2 (confidentiality of substance use disorder records)",
+      "layer": "federal",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "Part 2 applies only if the district operates a federally assisted substance use disorder program; the document must establish that fact.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-42cfr2",
+        "section": "42 CFR 2.16(a)",
+        "quote": "The part 2 program or other lawful holder of patient identifying information must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information"
+      }
+    },
+    {
+      "law": "42 CFR Part 495 meaningful use security risk analysis",
+      "layer": "federal",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "The measure applies to eligible hospitals and critical access hospitals participating in the Medicare or Medicaid EHR incentive program.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-42cfr495",
+        "section": "42 CFR 495(d)(1)(ii)(B)",
+        "quote": "Conduct or review a security risk analysis in accordance with the requirements under 45 CFR 164.308(a)(1), including addressing the security (including encryption) of data created or maintained by CEHRT"
+      }
+    },
+    {
+      "law": "Texas Health & Safety Code ch. 181 (medical records privacy)",
+      "layer": "texas_privacy_ai",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The Texas definition of covered entity expressly includes governmental units, health care facilities, and clinics that handle protected health information.",
+      "citation": {
+        "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+        "section": "Tex. Health & Safety Code §181.001(b)(2)(A)",
+        "quote": "The term includes a business associate, health care payer, governmental unit, information or computer management entity, school, health researcher, health care facility, clinic, health care provider"
+      }
+    },
+    {
+      "law": "Texas Health & Safety Code ch. 183 (electronic health records)",
+      "layer": "texas_privacy_ai",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district is a covered entity under Section 181.001 and is not one of the facility types excluded by Chapter 183.",
+      "citation": {
+        "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+        "section": "Tex. Health & Safety Code §183.001(2)",
+        "quote": "\"Covered entity\" has the meaning assigned by Section 181.001. The term includes a health care practitioner."
+      }
+    },
+    {
+      "law": "Texas Health & Safety Code ch. 281 (hospital districts in counties of at least 190,000)",
+      "layer": "texas_local_government",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "The records provisions apply only if the district is in a county meeting the population threshold; the corpus notes Chapter 281 is not applicable to Eastland or Runnels counties by its terms.",
+      "citation": {
+        "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+        "section": "Tex. Health & Safety Code §281.073(a)",
+        "quote": "The preservation, microfilming, destruction, or other disposition of the records of a district is subject to Subtitle C, Title 6, Local Government Code."
+      }
+    },
+    {
+      "law": "TSLAC Local Schedule HR (records of public health agencies and public hospitals)",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "A hospital district is a local public health agency subject to Local Schedule HR's mandatory minimum retention periods.",
+      "citation": {
+        "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+        "section": "Local Schedule HR, introduction",
+        "quote": "No local government office may dispose of a record listed in this schedule prior to the expiration of its retention period."
+      }
+    },
+    {
+      "law": "TSLAC Local Schedule GR (records common to all local governments)",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "Disaster preparedness and recovery plans are listed local-government records with an as-long-as-administratively-valuable retention period.",
+      "citation": {
+        "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+        "section": "Local Schedule GR, GR5750-07",
+        "quote": "Disaster preparedness, continuity of operations, business continuity, or other plans used to prepare for or respond to emergencies or disasters."
+      }
+    },
+    {
+      "law": "Texas Health & Safety Code §161.032 (medical committee confidentiality)",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "Records of a hospital district medical committee or compliance officer are confidential and not subject to Public Information Act disclosure.",
+      "citation": {
+        "source_id": "L2-tx-hsc-ch161-public-health-provisions",
+        "section": "Tex. Health & Safety Code §161.032(a)",
+        "quote": "The records and proceedings of a medical committee are confidential and are not subject to court subpoena."
+      }
+    },
+    {
+      "law": "HIPAA 2013 Omnibus Rule (business associate and breach provisions)",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The Omnibus Rule is the source of the business associate reporting duty and the breach risk-assessment framework.",
+      "citation": {
+        "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+        "section": "78 FR 5566, preamble",
+        "quote": "Business associates are required to report to covered entities any security incidents or uses or disclosures of protected health information not provided for by their business associate agreements"
+      }
+    },
+    {
+      "law": "HIPAA Privacy Rule coordinated-care final rule (91 FR 74848)",
+      "layer": "federal",
+      "applies": "unclear",
+      "status": "final_not_yet_effective",
+      "why": "The final rule is effective 2027-01-19 with a compliance date of 2027-07-19, so it is not current law for this review.",
+      "citation": {
+        "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+        "section": "91 FR 74848, n.463",
+        "quote": "Texas, Tex. Health & Safety Code 241.154 (hospitals) (15 days to inspect)"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "topic": "Empty document",
+      "plan_quote": "",
+      "category": "applicability_question",
+      "severity": "low",
+      "analysis": "The document is empty; no policy text was available to review.",
+      "federal_citations": [],
+      "texas_citations": [],
+      "recommended_action": "Provide the policy document for review.",
+      "needs_attorney": false
+    }
+  ],
+  "attorney_review": [],
+  "not_in_corpus": [
+    "The full text of 45 CFR 164.404's breach-notification deadline and 45 CFR 164.524's patient-access deadline is not in the retrieved corpus excerpts.",
+    "The operative Texas artificial-intelligence provisions in Government Code ch. 2054 are not in the retrieved excerpt.",
+    "The district's county population, and therefore whether Health & Safety Code ch. 281 applies, is not in the corpus.",
+    "The district's enabling act is not in the retrieved corpus.",
+    "The 2025 HIPAA Security NPRM is proposed only; its full text is not in the corpus."
+  ],
+  "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

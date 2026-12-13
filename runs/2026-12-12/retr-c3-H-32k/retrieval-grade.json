@@ -1,0 +1,22 @@
+{
+ "run": "retr-c3-H-32k",
+ "prompt_tokens": 33402,
+ "completion_tokens": 50385,
+ "seconds": 310.49,
+ "as_generated": {
+  "ran": "7/7",
+  "all_ok": true,
+  "failing": [],
+  "score": 8.0,
+  "cross": 3.5,
+  "C": 4,
+  "P": 8,
+  "M": 7,
+  "empty_plan_quote": 1,
+  "findings": 71,
+  "bad_source": 0,
+  "citations": 181,
+  "verbatim": 181,
+  "proposed_as_law": 0
+ }
+}

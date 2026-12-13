@@ -1,0 +1,56 @@
+{
+ "cols": [
+  "Test",
+  "Full",
+  "H 32k",
+  "H 128k",
+  "H 512k",
+  "A1 32k",
+  "A1 128k",
+  "A1 512k"
+ ],
+ "rows": [
+  [
+   "Inventory (of 22)",
+   "22/22",
+   "2/22",
+   "6/22",
+   "17/22",
+   "9/22",
+   "17/22",
+   "21/22"
+  ],
+  [
+   "What-if S1 (of 8)",
+   "7/8",
+   "\u2013",
+   "\u2013",
+   "7/8",
+   "6/8",
+   "\u2013",
+   "\u2013"
+  ],
+  [
+   "What-if S2 (of 5)",
+   "4/5",
+   "3/5",
+   "2/5",
+   "\u2013",
+   "3/5",
+   "4/5",
+   "4/5"
+  ],
+  [
+   "Checker c3 (of 19)",
+   "13.5*",
+   "8",
+   "\u2013",
+   "16",
+   "7.5",
+   "\u2013",
+   "15.5"
+  ]
+ ],
+ "legend": "H = hybrid retrieval (BGE-M3 + BM25 + reranker). A1 = H plus Savant-planned queries. Budget = tokens of retrieved law. * = after one code-only repair. \u2013 = not finished. One run per cell; small keys.",
+ "takeaway": "On the query-free inventory, full context wins clearly at 32k-128k with no retrieval stack. At 512k, Savant-planned retrieval nearly ties it, the what-if tests barely separate the arms, and retrieval-built checkers scored higher, though also on the control."
+}

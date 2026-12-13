@@ -1,0 +1,7 @@
+retr-c3-A1-32k: streaming reasoning=0 answer=0
+retr-c3-A1-32k: streaming reasoning=0 answer=0
+retr-c3-A1-32k: streaming reasoning=0 answer=0
+retr-c3-A1-32k: streaming reasoning=0 answer=0
+retr-c3-A1-32k: streaming reasoning=1 answer=458
+retr-c3-A1-32k: streaming reasoning=1 answer=2280
+retr-c3-A1-32k {'prompt_tokens': 33569, 'completion_tokens': 50539, 'total_tokens': 84108, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 31556}} 30540

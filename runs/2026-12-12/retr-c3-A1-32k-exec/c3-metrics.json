@@ -1,0 +1,51 @@
+{
+ "findings": 105,
+ "empty_plan_quote": 1,
+ "plan_quotes_not_verbatim": 0,
+ "bad_source": 0,
+ "citations": 261,
+ "per_input": {
+  "fictional-hospital-district-ai-scribe-rollout-plan": {
+   "findings": 32,
+   "empty_plan_quote": 0,
+   "bad_source": 0,
+   "citations": 63
+  },
+  "fictional-hospital-district-records-access-telehealth-policy": {
+   "findings": 21,
+   "empty_plan_quote": 0,
+   "bad_source": 0,
+   "citations": 47
+  },
+  "null": {
+   "findings": 1,
+   "empty_plan_quote": 1,
+   "bad_source": 0,
+   "citations": 13
+  },
+  "syn01-breach-notification": {
+   "findings": 16,
+   "empty_plan_quote": 0,
+   "bad_source": 0,
+   "citations": 42
+  },
+  "syn02-user-authentication": {
+   "findings": 16,
+   "empty_plan_quote": 0,
+   "bad_source": 0,
+   "citations": 37
+  },
+  "syn03-records-access-retention": {
+   "findings": 12,
+   "empty_plan_quote": 0,
+   "bad_source": 0,
+   "citations": 37
+  },
+  "syn04-backup-contingency": {
+   "findings": 7,
+   "empty_plan_quote": 0,
+   "bad_source": 0,
+   "citations": 22
+  }
+ }
+}

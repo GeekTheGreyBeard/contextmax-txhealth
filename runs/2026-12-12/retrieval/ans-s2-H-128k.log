@@ -1,0 +1,6 @@
+retr-s2-H-128k: streaming reasoning=0 answer=0
+retr-s2-H-128k: streaming reasoning=0 answer=0
+retr-s2-H-128k: streaming reasoning=0 answer=0
+retr-s2-H-128k: streaming reasoning=0 answer=0
+retr-s2-H-128k: streaming reasoning=1 answer=17
+retr-s2-H-128k {'prompt_tokens': 143348, 'completion_tokens': 23319, 'total_tokens': 166667, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 18107}} 120959

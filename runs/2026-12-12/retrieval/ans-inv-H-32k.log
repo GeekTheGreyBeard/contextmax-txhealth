@@ -1,0 +1,7 @@
+retr-inv-H-32k: streaming reasoning=0 answer=0
+retr-inv-H-32k: streaming reasoning=3933 answer=0
+retr-inv-H-32k: streaming reasoning=8596 answer=0
+retr-inv-H-32k: streaming reasoning=13583 answer=0
+retr-inv-H-32k: streaming reasoning=18876 answer=0
+retr-inv-H-32k: streaming reasoning=23270 answer=914
+retr-inv-H-32k {'prompt_tokens': 31178, 'completion_tokens': 25488, 'total_tokens': 56666, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 23270}} 30624

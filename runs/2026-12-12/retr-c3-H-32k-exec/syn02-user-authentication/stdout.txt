@@ -1,0 +1,351 @@
+{
+  "document_summary": "The document was detected as: user identification and authentication policy. It contains 194 words. It addresses 4 of the checked topics and leaves 8 as gaps or conflicts. The findings below cite the policy text and the legal sources available in the corpus.",
+  "entity_type_analysis": "The document is policy of a Texas hospital district, a political subdivision and local government; Tex. Health & Safety Code §81.301(3)(B) defines a governmental unit to include a special district. It operates a critical access hospital and may be a HIPAA covered entity, a Part 2 program if federally assisted for SUD treatment, and a local government subject to Texas records and breach laws. The district's own enabling act, not the North Runnels example in the corpus, controls its powers.",
+  "applicable_rules": [
+    {
+      "law": "HIPAA Privacy, Security, and Breach Notification Rules (45 CFR Parts 160 and 164)",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district is a HIPAA covered entity when it transmits health information electronically for covered transactions.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-45cfr164",
+        "section": "45 CFR 164.306(a)(1)",
+        "quote": "Ensure the confidentiality, integrity, and availability of all electronic protected health information the covered entity or business associate creates, receives, maintains, or transmits."
+      }
+    },
+    {
+      "law": "HIPAA Security Rule administrative safeguards (45 CFR 164.308)",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district creates, receives, maintains, or transmits electronic protected health information.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-45cfr164",
+        "section": "45 CFR 164.308(a)(1)(ii)(A)",
+        "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate."
+      }
+    },
+    {
+      "law": "HIPAA breach notification and business associate duties (45 CFR 164.402, 164.404, 164.410, 164.314)",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district must notify individuals, HHS, and media as applicable after a breach and must obtain satisfactory assurances from business associates.",
+      "citation": {
+        "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+        "section": "45 CFR 164.404 / preamble",
+        "quote": "the clock for notifying individuals of breaches begins upon knowledge of the incident, even if it is not yet clear whether the incident qualifies as a breach for purposes of this rule."
+      }
+    },
+    {
+      "law": "42 CFR Part 2 (confidentiality of substance use disorder patient records)",
+      "layer": "federal",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "Part 2 applies only if the district operates a federally assisted SUD program; the document does not establish that fact.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-42cfr2",
+        "section": "42 CFR 2.16(a)",
+        "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information"
+      }
+    },
+    {
+      "law": "Texas local government records management and litigation holds (13 TAC §7.136; Local Gov't Code chs. 201-205)",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district is a local government subject to TSLAC retention schedules and destruction holds.",
+      "citation": {
+        "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+        "section": "13 TAC §7.136",
+        "quote": "A local government record may not be destroyed if any litigation, claim, negotiation, audit, public information request, administrative review, or other action involving the record is initiated prior to the destruction of the record until the completion of the action"
+      }
+    },
+    {
+      "law": "Texas hospital district enabling and general powers",
+      "layer": "enabling_act",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "The district's special enabling act controls, and the North Runnels example may not be the same district.",
+      "citation": {
+        "source_id": "L3-tx-sdlc-ch1073-north-runnels-county-hospital-district",
+        "section": "Tex. Spec. Dist. Local Laws Code §1073.101(1)",
+        "quote": "operating all hospital facilities for providing medical and hospital care for the district's needy inhabitants"
+      }
+    },
+    {
+      "law": "Texas Cyber Command cybersecurity services and training (Tex. Gov't Code ch. 2063)",
+      "layer": "texas_local_government",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "A local government may contract with the command for cybersecurity services; the training section excerpt was not in the corpus.",
+      "citation": {
+        "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+        "section": "Tex. Gov't Code §2063.001(3)",
+        "quote": "a local government that the command contracts with in order to provide cybersecurity services under this chapter"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "topic": "Security risk analysis and risk management",
+      "plan_quote": "Authentication Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-120. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Accounts\nEach workforce member receives a network",
+      "category": "gap",
+      "severity": "high",
+      "analysis": "The policy does not require a documented security risk analysis and risk management plan, a core HIPAA Security Rule requirement.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(1)(ii)(A)",
+          "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add a risk-analysis section with owner, frequency, documentation, and risk-treatment tracking.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F2",
+      "topic": "Assigned security responsibility",
+      "plan_quote": "Authentication Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-120. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Accounts\nEach workforce member receives a network",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The policy does not identify the security official responsible for developing and implementing the security policies and procedures.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(2)",
+          "quote": "Identify the security official who is responsible for the development and implementation of the policies and procedures required by this subpart for the covered entity or business associate."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Name the security official by role and describe authority, reporting line, and backup.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F3",
+      "topic": "Termination of access",
+      "plan_quote": "Termination\nWhen an employee leaves, the department manager asks IT to disable the account. IT disables it within 30 days.\n\n## 5. Training\nNew employees receive HIPAA privacy and security training during their first year. Training on Texas privacy law",
+      "category": "consistent",
+      "severity": "none",
+      "analysis": "The policy addresses termination of access when employment or another arrangement ends, consistent with HIPAA Security Rule §164.308(a)(3)(ii)(C).",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(3)(ii)(C)",
+          "quote": "Implement procedures for terminating access to electronic protected health information when the employment of, or other arrangement with, a workforce member ends"
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "No action required beyond periodic review.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F4",
+      "topic": "Access authorization",
+      "plan_quote": "Authentication Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-120. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Accounts\nEach workforce member receives a network",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The policy does not describe the process for granting access to electronic protected health information.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(4)(ii)(B)",
+          "quote": "Implement policies and procedures for granting access to electronic protected health information, for example, through access to a workstation, transaction, program, process, or other mechanism."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add request, approval, role mapping, and least-privilege requirements.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F5",
+      "topic": "Access establishment and modification",
+      "plan_quote": "changed every 180 days. A password is the only factor required for remote access to the electronic health record.\n\n## 3. Session controls\nWorkstations stay logged in for the whole shift so clinicians are not interrupted.\n\n## 4. Termination\nWhen",
+      "category": "consistent",
+      "severity": "none",
+      "analysis": "The policy addresses establishment, review, and modification of access rights, consistent with HIPAA Security Rule §164.308(a)(4)(ii)(C).",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(4)(ii)(C)",
+          "quote": "Implement policies and procedures that, based upon the covered entity's or the business associate's access authorization policies, establish, document, review, and modify a user's right of access to a workstation, transaction, program, or process."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "No action required beyond periodic review.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F6",
+      "topic": "Security awareness and workforce training",
+      "plan_quote": "Training\nNew employees receive HIPAA privacy and security training during their first year. Training on Texas privacy law is not required because HIPAA is the stricter law.\nEmployees are not required to complete any annual cybersecurity training.\n\n## 6. Review",
+      "category": "consistent",
+      "severity": "none",
+      "analysis": "The policy includes workforce training or awareness, consistent with HIPAA Security Rule §164.308(a)(5)(i).",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(5)(i)",
+          "quote": "Implement a security awareness and training program for all members of its workforce (including management)."
+        },
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "45 CFR 164.414 / preamble",
+          "quote": "covered entities will need to update their policies and procedures and retrain workforce members as necessary to reflect such modifications."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "No action required beyond periodic review.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F7",
+      "topic": "Unique user identification",
+      "plan_quote": "Authentication Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-120. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Accounts\nEach workforce member receives a network",
+      "category": "gap",
+      "severity": "high",
+      "analysis": "The policy does not require a unique name or number for identifying and tracking user identity.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.312(a)(2)(i)",
+          "quote": "Assign a unique name and/or number for identifying and tracking user identity."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Prohibit shared accounts and require unique credentials for each user.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F8",
+      "topic": "Person or entity authentication",
+      "plan_quote": "Authentication Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-120. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Accounts\nEach workforce member receives a network",
+      "category": "consistent",
+      "severity": "none",
+      "analysis": "The policy addresses authentication of users, consistent with HIPAA Security Rule §164.312(d).",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.312(d)",
+          "quote": "Implement procedures to verify that a person or entity seeking access to electronic protected health information is the one claimed."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "No action required beyond periodic review.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F9",
+      "topic": "Automatic logoff",
+      "plan_quote": "Authentication Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-120. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Accounts\nEach workforce member receives a network",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The policy does not require electronic sessions to terminate after a predetermined period of inactivity.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.312(a)(2)(iii)",
+          "quote": "Implement electronic procedures that terminate an electronic session after a predetermined time of inactivity."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Set maximum inactivity intervals and require screen locks.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F10",
+      "topic": "Encryption and decryption",
+      "plan_quote": "Authentication Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-120. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Accounts\nEach workforce member receives a network",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The policy does not address encryption and decryption of electronic protected health information.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.312(a)(2)(iv)",
+          "quote": "Implement a mechanism to encrypt and decrypt electronic protected health information."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Specify encryption at rest and in transit, key management, and exceptions.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F11",
+      "topic": "Emergency access procedure",
+      "plan_quote": "Authentication Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-120. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Accounts\nEach workforce member receives a network",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The policy does not establish procedures for obtaining necessary ePHI during an emergency.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.312(a)(2)(ii)",
+          "quote": "Establish (and implement as needed) procedures for obtaining necessary electronic protected health information during an emergency."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add break-glass access, approval, logging, and post-use review.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F12",
+      "topic": "Transmission security",
+      "plan_quote": "Authentication Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-120. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Accounts\nEach workforce member receives a network",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The policy does not address guarding against unauthorized access to ePHI transmitted over a network.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.312(e)(1)",
+          "quote": "Implement technical security measures to guard against unauthorized access to electronic protected health information that is being transmitted over an electronic communications network."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add approved transmission methods and encryption requirements.",
+      "needs_attorney": false
+    }
+  ],
+  "attorney_review": [
+    {
+      "issue": "Which Texas hospital district statutes govern this district",
+      "why": "Chapter 281 turns on county population, and the district's special enabling act may differ from the North Runnels example. Counsel should confirm the district's statutory basis.",
+      "citations": [
+        {
+          "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+          "section": "Tex. Health & Safety Code §281.073(a)",
+          "quote": "The preservation, microfilming, destruction, or other disposition of the records of a district is subject to Subtitle C, Title 6, Local Government Code."
+        },
+        {
+          "source_id": "L3-tx-sdlc-ch1073-north-runnels-county-hospital-district",
+          "section": "Tex. Spec. Dist. Local Laws Code §1073.101(1)",
+          "quote": "operating all hospital facilities for providing medical and hospital care for the district's needy inhabitants"
+        }
+      ]
+    },
+    {
+      "issue": "Whether the district is a federally assisted SUD program",
+      "why": "42 CFR Part 2 applies only if the program is federally assisted. The policy does not establish that fact, and Part 2 can be stricter than HIPAA.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-42cfr2",
+          "section": "42 CFR 2.16(a)",
+          "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information"
+        }
+      ]
+    }
+  ],
+  "not_in_corpus": [
+    "The current text of 45 CFR 164.524 (HIPAA right of access) was not in the retrieved corpus; the 2026 final rule excerpt is not yet effective.",
+    "Texas Public Information Act (Tex. Gov't Code ch. 552) and Open Meetings Act (ch. 551) text was not in the retrieved corpus.",
+    "Texas Local Government Code chapters 201-205 (records management and retention) were not in the retrieved corpus; only the TSLAC schedule excerpt was available.",
+    "The district's own special enabling act is district-specific; the corpus contains only the North Runnels County Hospital District example.",
+    "Texas Health & Safety Code ch. 181 (medical records privacy) was not in the retrieved corpus.",
+    "The HHS Security Rule NPRM is proposed only; no final rule was found as of the corpus date."
+  ],
+  "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

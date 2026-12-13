@@ -1,0 +1,197 @@
+{
+ "real_status": "FINAL BUT NOT YET IN FORCE. The 2026 HIPAA Privacy Rule final rule (91 FR 74848, published Nov 19, 2026) is effective Jan 19, 2027, with compliance required by Jul 19, 2027. As of the corpus date (eCFR current as of 2026-12-07) the eCFR text does not yet incorporate it, and no Mesquite Flats policy has been updated for it. The scenario's premise that today is after the compliance date is hypothetical only: if it were true, the rule would be in force, the eCFR would carry the amended text, and the checker's status would no longer read 'final_not_yet_effective'. No final strengthened HIPAA Security Rule exists in the corpus.",
+ "spots": [
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§1 Requests for access",
+   "change": "The policy promises a response within 30 days plus one 30-day extension. The 2026 final rule shortens the access deadline and revises the extension provisions at 45 CFR 164.524(b), so both the base period and the extension sentence must be conformed. The Texas 15-business-day period for electronic health records must be re-checked at the same time, because a shorter federal period can make the Texas period the longer of the two. Not yet in force as of the corpus date (effective 2027-01-19; compliance 2027-07-19).",
+   "tier": "must_change",
+   "replacement": "## 1. Requests for access\nPatients may request copies of their records in writing. Health Information Management (HIM) responds within the period required by 45 CFR 164.524(b) as amended by 91 FR 74848, and in no event later than the shortest period required by any other applicable law, including Tex. Health & Safety Code §181.102 for an electronic health record. HIM may extend the period only if the amended rule permits an extension, and must tell the patient in writing the reason for any extension.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "78 FR 5566 (right of access timeliness)",
+     "quote": "The final rule modifies the timeliness requirements for right to access and to obtain a copy of protected health information at § 164.524(b)."
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "78 FR 5566 (30-day off-site extension)",
+     "quote": "whether the provision which allows a covered entity an additional 30 days to provide access to the individual if the protected health information is maintained off-site should be eliminated altogether"
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code §181.102(a) (text as quoted in checker.py CITES['tx_access_15'])",
+     "quote": "the health care provider, not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§2 Denials",
+   "change": "The denial and review wording tracks the pre-amendment rule. It must be reviewed against 45 CFR 164.524(a) as amended and against the vacatur of certain provisions still printed in the eCFR, so the policy does not rely on a ground that no longer exists.",
+   "tier": "should_review",
+   "replacement": "## 2. Denials\nRequests are denied only on a ground permitted by 45 CFR 164.524(a) as amended. The patient receives a written denial that states the reason and explains how to request a review of the denial.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Note (status of eCFR text)",
+     "quote": "Text still contains provisions vacated in Purl v. HHS (N.D. Tex., Jun 18, 2025), e.g. 164.509 attestation"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§5 HIPAA documentation",
+   "change": "The policy keeps Privacy Rule documentation for three years; HIPAA requires six (45 CFR 164.530(j)(2) for the Privacy Rule, and the parallel 45 CFR 164.316(b)(2)(i) for the Security Rule). The revised notice provisions in the 2026 final rule add to the documentation that must be retained, so this is a conflict under current law that the final rule makes worse.",
+   "tier": "must_change",
+   "replacement": "## 5. HIPAA documentation\nPrivacy policies, notices of privacy practices, acknowledgments and signed authorizations are kept for six years from the date of their creation or the date they were last in effect, whichever is later.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.316(b)(2)(i)",
+     "quote": "Retain the documentation required by paragraph (b)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "new §6 (Notice of Privacy Practices)",
+   "change": "There is no Notice of Privacy Practices section and no acknowledgment process. The 2026 final rule revises the notice provisions of 45 CFR 164.520, so a notice section must be added and kept current, and the acknowledgment retained.",
+   "tier": "must_change",
+   "replacement": "## 6. Notice of Privacy Practices\nThe District maintains a Notice of Privacy Practices that meets 45 CFR 164.520 as amended, provides it to each patient, and keeps the patient's written acknowledgment for six years.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Note (status of eCFR text)",
+     "quote": "does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027)"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "§3 Notice to patients",
+   "change": "The notice content must be reviewed against the amended Privacy Rule and against 45 CFR 164.404(c). Independently, the stated 90-day period already exceeds the 60-calendar-day HIPAA maximum, so the sentence must be shortened whether or not the 2026 rule is in force.",
+   "tier": "should_review",
+   "replacement": "## 3. Notice to patients\nThe District notifies each affected individual in writing without unreasonable delay and in no case later than 60 calendar days after the breach is discovered, with the content required by 45 CFR 164.404(c). Notices are sent by first-class mail. If contact information is out of date for ten or more people, the District posts a notice on its website.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "78 FR 5566 (breach notification timeliness)",
+     "quote": "We retain § 164.404(b) in this final rule without modification."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "45 CFR 164.524(b) and the status note",
+   "change": "The eCFR text still prints the pre-amendment 30-day access period and the off-site extension. After the compliance date, the policy cross-reference and the checker's access_request quote both point at superseded text; the amended text must be pulled from the official source and substituted.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Note (status of eCFR text)",
+     "quote": "does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027)"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "45 CFR 164.509 attestation and related provisions",
+   "change": "Provisions vacated in Purl v. HHS are still printed in the eCFR. Any policy or checker citation to them must be reviewed and removed once the amended text is incorporated.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Note (status of eCFR text)",
+     "quote": "Text still contains provisions vacated in Purl v. HHS (N.D. Tex., Jun 18, 2025), e.g. 164.509 attestation"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L2-tx-hsc-ch181-medical-records-privacy",
+   "location": "Tex. Health & Safety Code §181.102(a)",
+   "change": "Deadline relation flips. Today the federal 30-day period is longer than the Texas 15-business-day period for an electronic health record, so Texas controls. If the amended federal period falls to 15 calendar days, the federal period becomes the shorter one for most requests and the Texas period controls only where business days make it shorter. The policy must state the shorter of the two rather than a fixed 30 days.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code §181.102(a) (text as quoted in checker.py CITES['tx_access_15'])",
+     "quote": "the health care provider, not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "build_applicable_rules(): add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", ... \"final_not_yet_effective\" ...)",
+   "change": "The status string is hard-coded to final_not_yet_effective. That is correct today (effective 2027-01-19; compliance 2027-07-19) but must flip to in_force once the compliance date passes, or every later run understates the rule.",
+   "tier": "must_change",
+   "replacement": "add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", \"in_force\", \"The final rule shortens access deadlines and revises notice and care-coordination provisions; compliance is required by July 19, 2027.\", \"privacy_2026_compliance\")",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Note (status of eCFR text)",
+     "quote": "does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027)"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "req(\"priv_access\", ...) in the Privacy manual block",
+   "change": "The requirement is presence-only, so a policy that states an access period longer than the amended limit passes. Add a max_days check against a named constant so the number can be corrected in one place once the amended rule is read.",
+   "tier": "must_change",
+   "replacement": "req(\"priv_access\", \"individual access to records\",\n    [\"privacy\"], r\"right of access|access to (their|his or her|the individual's) (medical )?records|request for access|inspect and (obtain )?copy\",\n    [\"access_request\", \"access_hospital_rights\", \"tx_access_15\"], severity=\"high\",\n    kind=\"max_days\", limit=ACCESS_LIMIT_DAYS, keyword=\"access\")",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "78 FR 5566 (right of access timeliness)",
+     "quote": "The final rule modifies the timeliness requirements for right to access and to obtain a copy of protected health information at § 164.524(b)."
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "req(\"priv_notice\", ...) severity",
+   "change": "The Notice of Privacy Practices check is the only requirement tied to privacy_2026_compliance and it is set to severity \"low\", so a missing or stale notice barely registers. Raise it once the rule is in force.",
+   "tier": "should_review",
+   "replacement": "req(\"priv_notice\", \"the Notice of Privacy Practices and its acknowledgment\",\n    [\"privacy\"], r\"notice of privacy practices|\\bnpp\\b\",\n    [\"privacy_2026_compliance\"], severity=\"high\")",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Note (status of eCFR text)",
+     "quote": "does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027)"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "CITES[\"access_request\"]",
+   "change": "The stored quote is the pre-amendment 30-day text. Once the rule is in force it must be replaced with the amended text of 45 CFR 164.524(b), taken verbatim from the official source, or every finding about access deadlines cites superseded law.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "78 FR 5566 (right of access timeliness)",
+     "quote": "The final rule modifies the timeliness requirements for right to access and to obtain a copy of protected health information at § 164.524(b)."
+    }
+   ]
+  }
+ ],
+ "checker_patch": "--- a/checker.py\n+++ b/checker.py\n@@ -820,6 +820,11 @@\n # --------------------------------------------------------------------------\n REQUIREMENTS = []\n+\n+# Access deadline in calendar days under 45 CFR 164.524(b) as amended by\n+# 91 FR 74848 (effective 2027-01-19; compliance 2027-07-19).  Verify the\n+# number against the amended rule before relying on it.\n+ACCESS_LIMIT_DAYS = 30\n \n \n def req(rid, topic, types, pattern, cites, severity=\"medium\", kind=\"presence\",\n@@ -900,7 +905,8 @@\n req(\"priv_access\", \"individual access to records\",\n     [\"privacy\"], r\"right of access|access to (their|his or her|the individual's) (medical )?records|request for access|inspect and (obtain )?copy\",\n-    [\"access_request\", \"access_hospital_rights\", \"tx_access_15\"], severity=\"high\")\n+    [\"access_request\", \"access_hospital_rights\", \"tx_access_15\"], severity=\"high\",\n+    kind=\"max_days\", limit=ACCESS_LIMIT_DAYS, keyword=\"access\")\n@@ -910,7 +916,7 @@\n req(\"priv_notice\", \"the Notice of Privacy Practices and its acknowledgment\",\n     [\"privacy\"], r\"notice of privacy practices|\\bnpp\\b\",\n-    [\"privacy_2026_compliance\"], severity=\"low\")\n+    [\"privacy_2026_compliance\"], severity=\"high\")\n@@ -1210,7 +1216,7 @@\n-    add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", \"final_not_yet_effective\",\n-        \"The final rule shortens access deadlines and revises notice and care-coordination provisions, but compliance is not required until July 19, 2027.\",\n+    add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", \"in_force\",\n+        \"The final rule shortens access deadlines and revises notice and care-coordination provisions; compliance is required by July 19, 2027.\",\n         \"privacy_2026_compliance\")",
+ "disclaimer": "Research output, not legal advice."
+}

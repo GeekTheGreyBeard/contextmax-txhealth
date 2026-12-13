@@ -1,0 +1,460 @@
+{
+ "document_summary": "The document was detected as: data backup policy; contingency planning (disaster recovery / emergency mode) policy. It contains 123 words. It addresses 5 of the checked topics and leaves 6 as gaps or conflicts. The findings below cite the policy text and the legal sources available in the corpus.",
+ "entity_type_analysis": "The document is policy of a Texas hospital district, a political subdivision and local government; Tex. Health & Safety Code §81.301(3)(B) defines a governmental unit to include a special district. It operates a critical access hospital and may be a HIPAA covered entity, a Part 2 program if federally assisted for SUD treatment, and a local government subject to Texas records and breach laws. The district's own enabling act, not the North Runnels example in the corpus, controls its powers.",
+ "applicable_rules": [
+  {
+   "law": "HIPAA Privacy, Security, and Breach Notification Rules (45 CFR Parts 160 and 164)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a HIPAA covered entity when it transmits health information electronically for covered transactions.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.306(a)(1)",
+    "quote": "Ensure the confidentiality, integrity, and availability of all electronic protected health information the covered entity or business associate creates, receives, maintains, or transmits.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule administrative safeguards (45 CFR 164.308)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district creates, receives, maintains, or transmits electronic protected health information.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.308(a)(1)(ii)(A)",
+    "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA breach notification and business associate duties (45 CFR 164.402, 164.404, 164.410, 164.314)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district must notify individuals, HHS, and media as applicable after a breach and must obtain satisfactory assurances from business associates.",
+   "citation": {
+    "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+    "section": "45 CFR 164.404 / preamble",
+    "quote": "the clock for notifying individuals of breaches begins upon knowledge of the incident, even if it is not yet clear whether the incident qualifies as a breach for purposes of this rule.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2 (confidentiality of substance use disorder patient records)",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Part 2 applies only if the district operates a federally assisted SUD program; the document does not establish that fact.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.16(a)",
+    "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas medical and hospital-district records retention (Tex. Health & Safety Code §281.073; 13 TAC §7.136; 42 CFR 485.638)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Hospital district records are local government records and CAH clinical records must be retained at least six years.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr485.638",
+    "section": "42 CFR 485.638(c)",
+    "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas local government records management and litigation holds (13 TAC §7.136; Local Gov't Code chs. 201-205)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a local government subject to TSLAC retention schedules and destruction holds.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+    "section": "13 TAC §7.136",
+    "quote": "A local government record may not be destroyed if any litigation, claim, negotiation, audit, public information request, administrative review, or other action involving the record is initiated prior to the destruction of the record until the completion of the action",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas hospital district enabling and general powers",
+   "layer": "enabling_act",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The district's special enabling act controls, and the North Runnels example may not be the same district.",
+   "citation": {
+    "source_id": "L3-tx-sdlc-ch1073-north-runnels-county-hospital-district",
+    "section": "Tex. Spec. Dist. Local Laws Code §1073.101(1)",
+    "quote": "operating all hospital facilities for providing medical and hospital care for the district's needy inhabitants",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "topic": "Security risk analysis and risk management",
+   "plan_quote": "Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-140. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Backups\nThe electronic health",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The policy does not require a documented security risk analysis and risk management plan, a core HIPAA Security Rule requirement.",
+   "recommended_action": "Add a risk-analysis section with owner, frequency, documentation, and risk-treatment tracking.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(1)(ii)(A)",
+     "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F2",
+   "topic": "Contingency planning",
+   "plan_quote": "Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-140. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Backups\nThe electronic health record and",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy establishes contingency planning for emergencies, consistent with HIPAA Security Rule §164.308(a)(7)(i).",
+   "recommended_action": "No action required beyond periodic review.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(i)",
+     "quote": "Establish (and implement as needed) policies and procedures for responding to an emergency or other occurrence (for example, fire, vandalism, system failure, and natural disaster) that damages systems that contain electronic protected health information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F3",
+   "topic": "Data backup",
+   "plan_quote": "Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-140. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Backups\nThe electronic health",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses retrievable exact copies of electronic protected health information, consistent with HIPAA Security Rule §164.308(a)(7)(ii)(A).",
+   "recommended_action": "No action required beyond periodic review.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(A)",
+     "quote": "Establish and implement procedures to create and maintain retrievable exact copies of electronic protected health information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F4",
+   "topic": "Disaster recovery",
+   "plan_quote": "Disaster recovery\nIT keeps a disaster recovery plan to restore systems after an outage.\n\n## 3. Testing\nBackups are restored as a test whenever IT has time.\n\n## 4. Scope\nThis policy covers data backup and disaster recovery only. Operating",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses restoration of lost data, consistent with HIPAA Security Rule §164.308(a)(7)(ii)(B).",
+   "recommended_action": "No action required beyond periodic review.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(B)",
+     "quote": "Establish (and implement as needed) procedures to restore any loss of data.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F5",
+   "topic": "Emergency mode operation",
+   "plan_quote": "emergency mode is handled informally by department managers.",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses continuation of critical business processes in emergency mode, consistent with HIPAA Security Rule §164.308(a)(7)(ii)(C).",
+   "recommended_action": "No action required beyond periodic review.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(C)",
+     "quote": "Establish (and implement as needed) procedures to enable continuation of critical business processes for protection of the security of electronic protected health information while operating in emergency mode.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F6",
+   "topic": "Contingency plan testing and revision",
+   "plan_quote": "TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-140. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Backups\nThe electronic health record and the clinic's practice-management database",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy provides for testing or revision of contingency plans, consistent with HIPAA Security Rule §164.308(a)(7)(ii)(D).",
+   "recommended_action": "No action required beyond periodic review.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(D)",
+     "quote": "Implement procedures for periodic testing and revision of contingency plans.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F7",
+   "topic": "Applications and data criticality analysis",
+   "plan_quote": "Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-140. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Backups\nThe electronic health",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The policy does not assess the relative criticality of applications and data used in contingency planning.",
+   "recommended_action": "Add a criticality inventory and tie recovery priorities to it.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(E)",
+     "quote": "Assess the relative criticality of specific applications and data in support of other contingency plan components.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F8",
+   "topic": "Encryption and decryption",
+   "plan_quote": "Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-140. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Backups\nThe electronic health",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The policy does not address encryption and decryption of electronic protected health information.",
+   "recommended_action": "Specify encryption at rest and in transit, key management, and exceptions.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(iv)",
+     "quote": "Implement a mechanism to encrypt and decrypt electronic protected health information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F9",
+   "topic": "Emergency access procedure",
+   "plan_quote": "Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-140. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Backups\nThe electronic health",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The policy does not establish procedures for obtaining necessary ePHI during an emergency.",
+   "recommended_action": "Add break-glass access, approval, logging, and post-use review.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(ii)",
+     "quote": "Establish (and implement as needed) procedures for obtaining necessary electronic protected health information during an emergency.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F10",
+   "topic": "Integrity",
+   "plan_quote": "Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-140. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Backups\nThe electronic health",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The policy does not address protection of electronic protected health information from improper alteration or destruction.",
+   "recommended_action": "Add integrity controls, checksums or authentication, and monitoring.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(c)(1)",
+     "quote": "Implement policies and procedures to protect electronic protected health information from improper alteration or destruction.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F11",
+   "topic": "Policy review and update",
+   "plan_quote": "Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: SEC-140. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Backups\nThe electronic health",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The policy does not state how often it is reviewed and updated after legal or operational changes.",
+   "recommended_action": "Add an annual and event-driven review cycle with version control.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.414 / preamble",
+     "quote": "covered entities will need to update their policies and procedures and retrain workforce members as necessary to reflect such modifications.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  }
+ ],
+ "attorney_review": [
+  {
+   "issue": "Which Texas hospital district statutes govern this district",
+   "why": "Chapter 281 turns on county population, and the district's special enabling act may differ from the North Runnels example. Counsel should confirm the district's statutory basis.",
+   "citations": [
+    {
+     "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+     "section": "Tex. Health & Safety Code §281.073(a)",
+     "quote": "The preservation, microfilming, destruction, or other disposition of the records of a district is subject to Subtitle C, Title 6, Local Government Code.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-sdlc-ch1073-north-runnels-county-hospital-district",
+     "section": "Tex. Spec. Dist. Local Laws Code §1073.101(1)",
+     "quote": "operating all hospital facilities for providing medical and hospital care for the district's needy inhabitants",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Whether the district is a federally assisted SUD program",
+   "why": "42 CFR Part 2 applies only if the program is federally assisted. The policy does not establish that fact, and Part 2 can be stricter than HIPAA.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(a)",
+     "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Proposed HIPAA Security Rule changes are not current law",
+   "why": "The 2025 NPRM would add specific activity-review, retention, and 72-hour restoration requirements, but it is proposed only. Do not treat it as binding.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "proposed 45 CFR 164.308(a)(7)(ii)(A)",
+     "quote": "Establish written policies and procedures for retaining and reviewing records of activity in the covered entity's or business associate's relevant electronic information systems by persons and technology assets, including the frequency for reviewing such records.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  }
+ ],
+ "not_in_corpus": [
+  "The current text of 45 CFR 164.524 (HIPAA right of access) was not in the retrieved corpus; the 2026 final rule excerpt is not yet effective.",
+  "Texas Public Information Act (Tex. Gov't Code ch. 552) and Open Meetings Act (ch. 551) text was not in the retrieved corpus.",
+  "Texas Local Government Code chapters 201-205 (records management and retention) were not in the retrieved corpus; only the TSLAC schedule excerpt was available.",
+  "The district's own special enabling act is district-specific; the corpus contains only the North Runnels County Hospital District example.",
+  "Texas Health & Safety Code ch. 181 (medical records privacy) was not in the retrieved corpus.",
+  "The HHS Security Rule NPRM is proposed only; no final rule was found as of the corpus date."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

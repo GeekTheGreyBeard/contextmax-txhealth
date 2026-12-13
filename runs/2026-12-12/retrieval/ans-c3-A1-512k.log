@@ -1,0 +1,16 @@
+retr-c3-A1-512k: streaming reasoning=0 answer=0
+retr-c3-A1-512k: streaming reasoning=0 answer=0
+retr-c3-A1-512k: streaming reasoning=0 answer=0
+retr-c3-A1-512k: streaming reasoning=0 answer=0
+retr-c3-A1-512k: streaming reasoning=0 answer=0
+retr-c3-A1-512k: streaming reasoning=0 answer=0
+retr-c3-A1-512k: streaming reasoning=0 answer=0
+retr-c3-A1-512k: streaming reasoning=0 answer=0
+retr-c3-A1-512k: streaming reasoning=0 answer=0
+retr-c3-A1-512k: streaming reasoning=0 answer=0
+retr-c3-A1-512k: streaming reasoning=0 answer=0
+retr-c3-A1-512k: streaming reasoning=0 answer=0
+retr-c3-A1-512k: streaming reasoning=1 answer=464
+retr-c3-A1-512k: streaming reasoning=1 answer=1557
+retr-c3-A1-512k: streaming reasoning=1 answer=2791
+retr-c3-A1-512k {'prompt_tokens': 482034, 'completion_tokens': 82980, 'total_tokens': 565014, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 61001}} 478876

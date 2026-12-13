@@ -1,0 +1,5 @@
+retr-inv-H-512k: streaming reasoning=0 answer=0
+retr-inv-H-512k: streaming reasoning=0 answer=0
+retr-inv-H-512k: streaming reasoning=0 answer=0
+retr-inv-H-512k: streaming reasoning=1 answer=962
+retr-inv-H-512k {'prompt_tokens': 481246, 'completion_tokens': 21494, 'total_tokens': 502740, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 16747}} 480495

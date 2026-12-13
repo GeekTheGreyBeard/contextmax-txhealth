@@ -1,0 +1,517 @@
+{
+ "real_status": "The HIPAA Security Rule NPRM, 90 FR 898 (Jan. 6, 2025), is PROPOSED ONLY: the comment period closed March 7, 2025 and no final rule has issued as of December 9, 2026. The scenario assumes it is adopted exactly as proposed; that is hypothetical. Nothing marked for the NPRM below is law today, and the district's policies must still be measured against the current Security Rule at 45 CFR part 164 subpart C.",
+ "spots": [
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "§2 Discovery and risk assessment",
+   "change": "The policy describes only the four-factor breach assessment. The Security Rule separately requires an accurate and thorough security risk analysis; the NPRM would elevate that to a standard with eight documented elements (technology asset inventory, network map, threats, vulnerabilities, likelihood, impact, risk level, and business-associate risk). The breach assessment should be kept distinct from the security risk analysis.",
+   "tier": "must_change",
+   "replacement": "The Privacy Officer completes a written security risk analysis that identifies the District's technology assets and network map, reasonably anticipated threats, potential vulnerabilities, the likelihood and impact of each threat exploiting a vulnerability, and an assessed risk level for each threat/vulnerability pair; it is updated at least annually and whenever the environment or operations change. A separate four-factor assessment determines whether an incident is a breach.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(1)(ii)(A)",
+     "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(2)(i)",
+     "quote": "Conduct an accurate and comprehensive written assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of all electronic protected health information created, received, maintained, or transmitted by the covered entity or business associate."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "§3 Notice to patients",
+   "change": "The 90-day deadline exceeds the 60-calendar-day outer limit that applies today under 45 CFR 164.404(b) and would remain unchanged if the NPRM were adopted. The 60-day clock runs from discovery, not from completion of the investigation.",
+   "tier": "must_change",
+   "replacement": "The District notifies each affected individual in writing without unreasonable delay and no later than 60 calendar days after discovery of the breach. If contact information is insufficient or out of date for 10 or more individuals, the District provides substitute notice as required by 45 CFR 164.404(d)(2).",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.404(b)",
+     "quote": "a covered entity shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "§4 Notice to regulators",
+   "change": "The statement that no state agency need be notified is wrong under Texas law today: a local government must give the Texas attorney general notice within 30 days of determining a breach affecting 250 or more Texas residents, and a cybersecurity incident must be reported to the Texas Cyber Command within 48 hours. The NPRM does not displace these requirements.",
+   "tier": "must_change",
+   "replacement": "In addition to notifying HHS, the District notifies the Texas attorney general as soon as practicable and no later than 30 days after determining that a breach affected 250 or more Texas residents, and reports a cybersecurity incident to the Texas Cyber Command no later than 48 hours after discovery.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Tex. Bus. & Com. Code §521.053(i)",
+     "quote": "notify the attorney general of that breach as soon as practicable and not later than the 30th day after the date on which the person determines that the breach occurred"
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Tex. Gov't Code §2063.302(a)(2)",
+     "quote": "not later than 48 hours after the discovery of the cybersecurity incident, notify: (A) the command, including the chief"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "§6 Business associates",
+   "change": "The 90-day business-associate reporting period exceeds the existing 60-day breach-notification limit at 45 CFR 164.410(b). Under the NPRM scenario the business associate agreement would also have to require notice within 24 hours after the business associate activates its contingency plan (proposed 45 CFR 164.314(a)(2)(i)(D)).",
+   "tier": "must_change",
+   "replacement": "Business associates must report a breach of unsecured protected health information to the District without unreasonable delay and no later than 60 calendar days after discovery, and must report activation of their contingency plan without unreasonable delay and no later than 24 hours after activation.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.410(b)",
+     "quote": "a business associate shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.314(a)(2)(i)(D)",
+     "quote": "Report to the covered entity activation of its contingency plan under § 164.308(a)(13) without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "§7 Cybersecurity incidents",
+   "change": "The policy treats cybersecurity incidents as purely internal and requires no outside reporting. Texas law requires reporting to the Cyber Command within 48 hours, and the Security Rule already requires the District to identify, respond to, mitigate and document security incidents; the NPRM would add a written, tested incident response plan and annual testing.",
+   "tier": "must_change",
+   "replacement": "Ransomware and other cybersecurity incidents are handled under a written incident response plan that is reviewed and tested at least once every 12 months and documents the investigation, mitigation, root cause and remediation. The District reports cybersecurity incidents to the Texas Cyber Command within 48 hours of discovery and to HHS and other regulators as required by law.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(6)(ii)",
+     "quote": "Identify and respond to suspected or known security incidents; mitigate, to the extent practicable, harmful effects of security incidents that are known to the covered entity or business associate; and document security incidents and their outcomes."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(12)(ii)(A)(3)",
+     "quote": "Review and test security incident response plan(s) and procedures required by paragraph (a)(12)(ii)(A)(1) of this section at least once every 12 months, document the results of such tests, and modify security incident response plan(s) and procedures as reasonable and appropriate."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "§8 Records",
+   "change": "Three years is shorter than the six-year HIPAA documentation retention requirement, which the NPRM would keep.",
+   "tier": "must_change",
+   "replacement": "Breach documentation and all HIPAA compliance documentation are retained for at least six years from creation or from the date last in effect, whichever is later, and longer where Texas retention schedules require.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.316(b)(2)(i)",
+     "quote": "Retain the documentation required by paragraph (b)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "§1 Accounts",
+   "change": "A shared emergency-department login violates the unique user identification requirement today; the NPRM would make unique identification of each user and technology asset explicit.",
+   "tier": "must_change",
+   "replacement": "Each workforce member receives a unique network account and must authenticate individually. Shared logins on triage workstations are prohibited; emergency access is provided through documented break-glass procedures that are logged and reviewed.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(i)",
+     "quote": "Assign a unique name and/or number for identifying and tracking user identity."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(a)(2)(i)",
+     "quote": "Assign a unique name, number, and/or other identifier for tracking each user and technology asset in the covered entity or business associate's relevant electronic information systems."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "§2 Passwords",
+   "change": "A password as the only factor for remote access is not multi-factor authentication. MFA is proposed, not required today, but the current authentication standard requires procedures that verify identity, and the policy should at least document why a single factor is reasonable. Under the NPRM MFA would be mandatory for all technology assets and for privilege changes.",
+   "tier": "should_review",
+   "replacement": "Passwords must be unique, at least 14 characters, not reused or shared, consistent with current authoritative recommendations, and never left at a default value. Multi-factor authentication is required for all EHR access and for any action that changes a user's privileges; a password alone is never sufficient for remote access.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(d)",
+     "quote": "Implement procedures to verify that a person or entity seeking access to electronic protected health information is the one claimed."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(f)(2)(ii)(A)",
+     "quote": "Deploy multi-factor authentication to all technology assets in the covered entity's or business associate's relevant electronic information systems to verify that a person seeking access to the relevant electronic information system(s) is the user that the person claims to be."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "§2 Passwords (180-day rotation)",
+   "change": "Forced 180-day rotation is no longer recommended by current authoritative guidance and is not required by HIPAA. The NPRM would instead require unique passwords consistent with current recommendations and would prohibit default and shared passwords.",
+   "tier": "should_review",
+   "replacement": "Passwords are changed when there is evidence of compromise or at the user's initiative, not on a fixed 180-day cycle, in line with current authoritative recommendations.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(5)(ii)(D)",
+     "quote": "Password management (Addressable). Procedures for creating, changing, and safeguarding passwords."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "§3 Session controls",
+   "change": "Leaving workstations logged in for an entire shift conflicts with the automatic logoff implementation specification. That specification is currently addressable, so the District must implement it or document why not; the policy does neither, and the NPRM would require technical session termination after a reasonable inactivity period.",
+   "tier": "must_change",
+   "replacement": "Workstations automatically terminate the session after a predetermined period of inactivity that is reasonable for the setting, and re-authentication is required to resume work.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(iii)",
+     "quote": "Implement electronic procedures that terminate an electronic session after a predetermined time of inactivity."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(a)(2)(iv)",
+     "quote": "Deploy technical controls that terminate an electronic session after a predetermined time of inactivity that is reasonable and appropriate."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "§4 Termination",
+   "change": "A 30-day delay leaves a departed workforce member with live access. The current rule requires termination procedures when the arrangement ends, and the NPRM would set a one-hour outer limit plus a 24-hour notice duty where other entities' access is involved.",
+   "tier": "must_change",
+   "replacement": "Access is terminated as soon as possible and no later than one hour after employment or other arrangement ends. Where the workforce member had access to another covered entity's or business associate's systems, the District notifies that entity as soon as possible and no later than 24 hours after the change or termination.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(3)(ii)(C)",
+     "quote": "Implement procedures for terminating access to electronic protected health information when the employment of, or other arrangement with, a workforce member ends"
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(9)(ii)(C)(2)",
+     "quote": "A workforce member's access must be terminated as soon as possible but no later than one hour after the employment of, or other arrangement with, a workforce member ends."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "§5 Training",
+   "change": "The policy omits annual cybersecurity training and Texas privacy training. Texas law requires local government employees and officials to complete certified cybersecurity training and artificial intelligence training, and HIPAA requires a security awareness program for all workforce members. Under the NPRM training would be required annually and within 30 days for new workforce members.",
+   "tier": "must_change",
+   "replacement": "All workforce members complete HIPAA, cybersecurity and Texas privacy law training within 30 days of joining and at least once every 12 months thereafter, including the Texas-certified cybersecurity and artificial intelligence training required by Tex. Gov't Code §§2054.5191 and 2063.103. Completion is documented.",
+   "citations": [
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Tex. Gov't Code §2054.5191(b)(1)",
+     "quote": "verify and report on the completion of a cybersecurity training program and an artificial intelligence training program by employees and officials of the local government"
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(5)(i)",
+     "quote": "Implement a security awareness and training program for all members of its workforce (including management)."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "§6 Review",
+   "change": "A three-year review cycle does not reflect the current requirement to review and update documentation in response to environmental or operational changes. The NPRM would require review and testing at least every 12 months.",
+   "tier": "should_review",
+   "replacement": "This policy and its procedures are reviewed, tested and modified at least once every 12 months and whenever environmental or operational changes affect the security of electronic protected health information.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.316(b)(2)(iii)",
+     "quote": "Review documentation periodically, and update as needed, in response to environmental or operational changes affecting the security of the electronic protected health information."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§4 Retention and destruction",
+   "change": "The five-year destruction period is shorter than the Texas minimum of 10 years for hospital patient records (or the patient's 21st birthday for minors) and shorter than the 6-year CAH Medicare minimum. Destroying at age 18 for a minor is also contrary to the 21st-birthday minimum.",
+   "tier": "must_change",
+   "replacement": "Hospital medical records are retained at least 10 years after the patient's last visit, and for minors until age 21 or 10 years after the last visit, whichever is later, unless a longer period applies under federal law, a Medicare condition of participation, or a litigation hold. Patients are told how to obtain records and how retention works.",
+   "citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(c)",
+     "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§5 HIPAA documentation",
+   "change": "Three years is shorter than the required six-year retention for HIPAA policies, notices and authorizations.",
+   "tier": "must_change",
+   "replacement": "HIPAA privacy and security documentation, notices and signed authorizations are retained at least six years from creation or from the date last in effect, whichever is later.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(j)(2)",
+     "quote": "A covered entity must retain the documentation required by paragraph (j)(1) of this section for six years from the date of its creation or the date when it last was in effect, whichever is later."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn04-backup-contingency",
+   "location": "§1 Backups",
+   "change": "Replicating the EHR to a data center in Toronto, Canada conflicts with Texas Health & Safety Code ch. 183, which requires electronic health records containing patient information to be physically maintained in the United States or a U.S. territory (applies to storage on or after January 1, 2026).",
+   "tier": "must_change",
+   "replacement": "The EHR and the clinic practice-management database are backed up at least nightly, and all copies, including replicas, are stored in the United States or a territory of the United States. The District does not store electronic health records in a foreign data center.",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Tex. Health & Safety Code §183.002(a)",
+     "quote": "A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn04-backup-contingency",
+   "location": "§2 Disaster recovery",
+   "change": "The policy has no criticality analysis and no restoration target. If the NPRM were adopted, critical systems and data would have to be restored within 72 hours and other systems according to a documented criticality analysis.",
+   "tier": "should_review",
+   "replacement": "The disaster recovery plan includes a documented criticality analysis, provides for restoration of critical systems and data within 72 hours where feasible, and restores other systems in the order the analysis establishes.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(13)(ii)(D)",
+     "quote": "restore loss of the covered entity's or business associate's critical relevant electronic information systems and data within 72 hours of the loss"
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(B)",
+     "quote": "Establish (and implement as needed) procedures to restore any loss of data."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn04-backup-contingency",
+   "location": "§3 Testing",
+   "change": "Testing only 'whenever IT has time' does not meet the requirement for periodic testing and revision of contingency plans, and the policy documents no assessment. The NPRM would require testing at least every 12 months, documented results, and modification, and would add monthly restoration testing of ePHI backups.",
+   "tier": "must_change",
+   "replacement": "Backups are restored and tested at least monthly for ePHI and at least every six months for information systems, with results documented. Contingency plans are tested at least once every 12 months, results are documented, and plans are revised as needed.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(D)",
+     "quote": "Implement procedures for periodic testing and revision of contingency plans."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(13)(ii)(F)(2)",
+     "quote": "Review and test contingency plans required by this paragraph (a)(13) at least once every 12 months, document the results of such tests, and modify such contingency plans as reasonable and appropriate in accordance with the results of those tests."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn04-backup-contingency",
+   "location": "§4 Scope / emergency mode",
+   "change": "Emergency mode operations are a required implementation specification, and handling them 'informally' leaves no documented plan. The policy covers only backup and disaster recovery.",
+   "tier": "must_change",
+   "replacement": "Emergency mode operations are documented in a written plan, exercised at least annually, and maintained by the Security Officer. The plan covers continuation of critical business processes while protecting electronic protected health information in emergency mode.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(C)",
+     "quote": "Establish (and implement as needed) procedures to enable continuation of critical business processes for protection of the security of electronic protected health information while operating in emergency mode."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "45 CFR 164.306(d)(3) and every '(Addressable)' implementation specification",
+   "change": "The current text distinguishes required and addressable specifications. The NPRM would eliminate that distinction and require every standard and implementation specification, so the '(Addressable)' labels in §§164.308(a)(3)(ii)(C), 164.308(a)(5)(ii)(D), 164.312(a)(2)(iii) and 164.312(a)(2)(iv), and §164.306(d)(2)-(3), would be removed or rewritten.",
+   "tier": "must_change",
+   "replacement": "§164.306(c): 'Standards and implementation specifications. A covered entity or business associate must comply with the applicable standards, including their implementation specifications, as provided in this subpart.' The '(Addressable)' designations in §§164.308(a)(3)(ii)(C), 164.308(a)(5)(ii)(D), 164.312(a)(2)(iii) and (iv) would be removed.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(d)(3)",
+     "quote": "When a standard adopted in § 164.308, § 164.310, § 164.312, § 164.314, or § 164.316 includes addressable implementation specifications, a covered entity or business associate must"
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Section II.C (proposal to remove the addressability distinction)",
+     "quote": "the Security Rule sets a floor for cybersecurity protections and that its flexibility is in allowing them to choose the manner in which they meet the standards and implementation specifications, not whether they meet them."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "45 CFR 164.314(a)(2)(i) business associate contracts",
+   "change": "The BAA specification currently requires breach reporting under (C). The NPRM would add (D), a 24-hour contingency-plan-activation report, which is a much shorter deadline than the 60-day breach deadline at 164.410(b) and must be distinguished in the BAA.",
+   "tier": "must_change",
+   "replacement": "Add §164.314(a)(2)(i)(D): 'Report to the covered entity activation of its contingency plan under § 164.308(a)(13) without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan.'",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.410(b)",
+     "quote": "a business associate shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.314(a)(2)(i)(D)",
+     "quote": "Report to the covered entity activation of its contingency plan under § 164.308(a)(13) without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-42cfr495",
+   "location": "Medicare Promoting Interoperability security risk analysis measure (cross-reference to 45 CFR 164.312(a)(2)(iv) and 164.306(d)(3))",
+   "change": "The measure cross-references the addressable encryption specification and the addressability provision. If the NPRR is adopted, encryption moves to a standard at proposed §164.312(b)(2) and addressability disappears at §164.306(c), so the cross-reference would point to provisions that no longer exist in that form.",
+   "tier": "must_change",
+   "replacement": "Update the cross-reference to the redesignated encryption standard and to §164.306(c), or retain the current citation only until the final rule's effective date and then revise the attestation instructions.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr495",
+     "section": "42 CFR 495.8 / Promoting Interoperability security risk analysis measure",
+     "quote": "including addressing the encryption/security of data stored in Certified EHR Technology in accordance with requirements under 45 CFR 164.312(a)(2)(iv) and 45 CFR 164.306(d)(3)"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-42cfr485.638",
+   "location": "42 CFR 485.638(c) retention of CAH clinical records",
+   "change": "The CAH condition sets a 6-year minimum from last entry. Texas requires up to 10 years for hospital patient records, so the federal floor is not the operative retention period for this District; the policy's 5-year rule is shorter than either.",
+   "tier": "should_review",
+   "replacement": "Retain records for at least 10 years from the last date of service (or the patient's 21st birthday for minors), which satisfies the 6-year CAH minimum and the Texas schedule.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(c)",
+     "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute"
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-42cfr2",
+   "location": "42 CFR 2.16 security for records",
+   "change": "If the District operates a federally assisted SUD program, Part 2's formal policies-and-procedures requirement and its breach-notification alignment apply alongside the Security Rule. The NPRM would raise the HIPAA security baseline for the same records, and Part 2 remains stricter on consent and redisclosure.",
+   "tier": "should_review",
+   "replacement": "Confirm whether the District's SUD services are 'federally assisted'; if so, keep Part 2 consent and redisclosure controls in the same policy set as the HIPAA Security Rule controls.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(a)",
+     "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "REQUIREMENTS: req(\"auth_mfa\", ...) and CITES[\"prop_mfa\"]",
+   "change": "The MFA check currently cites the NPRM as a proposal with medium severity. Under the scenario it would cite a final Security Rule requirement and should be high severity; today the citation must remain labeled as proposed.",
+   "tier": "must_change",
+   "replacement": "req(\"auth_mfa\", \"multi-factor authentication\", [\"user_id_auth\"], r\"multi-factor|\\bmfa\\b|two-factor|2fa\", [\"final_mfa\"], severity=\"high\") with a CITES[\"final_mfa\"] entry pointing to the final 45 CFR 164.312(f)(2)(ii)(A) text.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(f)(2)(ii)(A)",
+     "quote": "Deploy multi-factor authentication to all technology assets in the covered entity's or business associate's relevant electronic information systems to verify that a person seeking access to the relevant electronic information system(s) is the user that the person claims to be."
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "REQUIREMENTS: req(\"ws_encryption\", ...) and CITES[\"prop_encrypt\"]",
+   "change": "The encryption check cites the NPRM alongside current addressable encryption. If the NPRM were final, encryption at rest and in transit would be a standard and the finding severity should rise; today the proposed citation must be described as proposed.",
+   "tier": "must_change",
+   "replacement": "req(\"ws_encryption\", ..., [\"encryption_sec\", \"transmission_security\", \"final_encrypt\"], severity=\"high\") with CITES[\"final_encrypt\"] pointing to final 45 CFR 164.312(b)(2).",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(b)(2)",
+     "quote": "Encrypt all electronic protected health information at rest and in transit, except to the extent that an exception at paragraph (b)(3) of this section applies."
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "REQUIREMENTS: req(\"cont_72h\", ...)",
+   "change": "The 72-hour check is coded as low severity with no attorney flag because it is proposed only. Under the scenario it would become a binding restoration deadline and should be high severity with a real max_hours check; as written today it correctly reflects a proposal.",
+   "tier": "must_change",
+   "replacement": "req(\"cont_72h\", \"the proposed 72-hour restoration requirement for critical systems\", [\"backup\", \"contingency\"], r\"72 hours|72-hour|restore\", [\"final_restore_72h\"], severity=\"high\", kind=\"max_hours\", limit=72, keyword=\"restore\")",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(13)(ii)(D)",
+     "quote": "restore loss of the covered entity's or business associate's critical relevant electronic information systems and data within 72 hours of the loss"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "build_applicable_rules(): entry 'Security Rule strengthening (NPRM, 90 FR 898, Jan. 2025)'",
+   "change": "The rule is listed with status 'proposed' and the explanation 'no final rule has issued, so these are proposals only.' That stays correct today; if the NPRM were adopted, the status would become 'in_force' and the explanation would have to describe binding requirements.",
+   "tier": "must_change",
+   "replacement": "add(\"HIPAA Security Rule (45 CFR part 164 subpart C), as strengthened\", \"federal\", \"yes\", \"in_force\", \"The Security Rule requires administrative, physical and technical safeguards for ePHI, including the strengthened standards.\", \"final_mfa\")",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(f)(2)(ii)(A)",
+     "quote": "Deploy multi-factor authentication to all technology assets in the covered entity's or business associate's relevant electronic information systems to verify that a person seeking access to the relevant electronic information system(s) is the user that the person claims to be."
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "check(): attorney review entry 'Reliance on the proposed Security Rule requirements (MFA, encryption, 72-hour restoration)'",
+   "change": "The entry is conditioned on the NPRM being cited and warns that the requirements are not law. Under the scenario it would be removed or rewritten as an implementation-timing question; today it should stay.",
+   "tier": "must_change",
+   "replacement": "Delete the entry once a final rule issues, or replace it with: 'Timing of compliance with the strengthened Security Rule and its effect on existing business associate agreements.'",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(b)(2)",
+     "quote": "Encrypt all electronic protected health information at rest and in transit, except to the extent that an exception at paragraph (b)(3) of this section applies."
+    }
+   ]
+  }
+ ],
+ "checker_patch": "",
+ "disclaimer": "Research output, not legal advice."
+}

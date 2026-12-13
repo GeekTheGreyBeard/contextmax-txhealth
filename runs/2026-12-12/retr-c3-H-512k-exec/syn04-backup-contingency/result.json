@@ -1,0 +1,993 @@
+{
+ "document_summary": "The document is 801 characters and matches 2 policy type(s): data backup policy; contingency planning / disaster recovery policy. The review produced 12 findings, including 5 consistent points and 7 gaps, conflicts, or questions. Findings use verbatim policy excerpts and corpus citations; proposed rules are labeled and are not treated as current law.",
+ "entity_type_analysis": "The document describes a Texas hospital district, a political subdivision that operates under Article IX, Section 9, and an enabling act. Texas TRAIGA's definition of 'governmental entity' expressly excludes a hospital district, although separate local-government AI duties such as Tex. Gov't Code § 2054.711 may still apply; the TDPSA exempts political subdivisions and HIPAA-covered PHI.",
+ "applicable_rules": [
+  {
+   "law": "HIPAA Security Rule (45 CFR Part 164, Subpart C)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district's hospital and clinic are covered entities when they transmit health information electronically for standard transactions.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.312(b)",
+    "quote": "Implement hardware, software, and/or procedural mechanisms that record and examine activity in information systems that contain or use electronic protected health information.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Privacy Rule (45 CFR Part 164, Subpart E)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district maintains protected health information in its hospital and rural health clinic.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.530(b)(1)",
+    "quote": "A covered entity must train all members of its workforce on the policies and procedures with respect to protected health information required by this subpart and subpart D of this part",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Breach Notification Rule (45 CFR Part 164, Subpart D)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Covered entities and business associates must notify individuals, HHS, and sometimes media after a breach of unsecured PHI.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.404(b)",
+    "quote": "Except as provided in § 164.412, a covered entity shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2 (confidentiality of SUD patient records)",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Part 2 applies only if the district operates a federally assisted substance use disorder program, which the document may not establish.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.16(a)",
+    "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "ACA section 1557 (45 CFR Part 92)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A hospital district receiving federal financial assistance through Medicare or Medicaid is a covered health program or activity.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr92",
+    "section": "45 CFR 92.10(a)",
+    "quote": "A covered entity must provide a notice of nondiscrimination to participants, beneficiaries, enrollees, and applicants of its health programs and activities, and members of the public.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Information Blocking (45 CFR Part 171)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a health care provider and likely a business associate of other actors, so the information blocking rules apply.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr171",
+    "section": "45 CFR 171.203(a)",
+    "quote": "The practice must be directly related to safeguarding the confidentiality, integrity, and availability of electronic health information.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule NPRM (90 FR 898)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "proposed",
+   "why": "The NPRM would strengthen Security Rule requirements such as MFA and asset inventories, but no final rule is in the corpus and it is not current law.",
+   "citation": {
+    "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+    "section": "Proposed 45 CFR 164.312(f)(2)(ii)(A)",
+    "quote": "proposed 45 CFR 164.312(f)(2)(ii)(A) would require a regulated entity to deploy MFA to all technology assets in its relevant electronic information systems",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Medical Records Privacy Act (Tex. Health & Safety Code ch. 181)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The chapter applies to covered entities that assemble, collect, analyze, use, evaluate, store, or transmit PHI in Texas.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+    "section": "Tex. Health & Safety Code § 181.101(a)",
+    "quote": "provide training to employees of the covered entity regarding the state and federal law concerning protected health information",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Electronic Health Records (Tex. Health & Safety Code ch. 183)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a covered entity using electronic health records; the U.S.-storage duty applies from January 1, 2026.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+    "section": "Tex. Health & Safety Code § 183.002(a)",
+    "quote": "A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Identity Theft Enforcement and Protection Act (Tex. Bus. & Com. Code ch. 521)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A person who owns or licenses computerized data containing sensitive personal information must notify affected individuals after a breach.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+    "section": "Tex. Bus. & Com. Code § 521.053(b)",
+    "quote": "shall disclose any breach of system security, after discovering or receiving notification of the breach, to any individual whose sensitive personal information was, or is reasonably believed to have been, acquired by an unauthorized person",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Cyber Command incident reporting (Tex. Gov't Code § 2063.302)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A local government that owns, licenses, or maintains covered data must report cybersecurity incidents to the Texas Cyber Command within 48 hours.",
+   "citation": {
+    "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+    "section": "Tex. Gov't Code § 2063.302(a)(2)",
+    "quote": "not later than 48 hours after the discovery of the cybersecurity incident, notify: (A) the command, including the chief; or (B) if the cybersecurity incident involves election data, the secretary of state",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas AI notice for local government (Tex. Gov't Code § 2054.711)",
+   "layer": "texas_privacy_ai",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The statute applies to a local government deploying or using public-facing or consequential AI; the document may not establish whether it does.",
+   "citation": {
+    "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+    "section": "Tex. Gov't Code § 2054.711(a)",
+    "quote": "Each state agency and local government deploying or using an artificial intelligence system that is public-facing or that is a controlling factor in a consequential decision shall include a standardized notice on all related applications, Internet websites, and public computer systems.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Public Information Act (Tex. Gov't Code ch. 552)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A hospital district is a governmental body subject to the PIA, although PHI is not public information.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch552-public-information-act",
+    "section": "Tex. Gov't Code § 552.002(d)",
+    "quote": "\"Protected health information\" as defined by Section 181.006, Health and Safety Code, is not public information and is not subject to disclosure under this chapter.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Open Meetings Act (Tex. Gov't Code ch. 551)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The hospital district's governing board is a governmental body subject to the Open Meetings Act.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch551-open-meetings-act",
+    "section": "Tex. Gov't Code § 551.001(3)(H)",
+    "quote": "the governing board of a special district created by law",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Local Government Records Act (Tex. Loc. Gov't Code ch. 201)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A hospital district is a local government whose records are governed by the Local Government Records Act and TSLAC schedules.",
+   "citation": {
+    "source_id": "L3-tx-localgov-ch201-records-general",
+    "section": "Tex. Loc. Gov't Code § 201.003(7)",
+    "quote": "Local government means a county, including all district and precinct offices of a county, municipality, public school district, appraisal district, or any other special-purpose district or authority.",
+    "check": {
+     "quote": "near",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "TSLAC Local Schedule HR (public health and hospitals)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The schedule sets mandatory minimum retention periods for hospital district patient records.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+    "section": "Local Schedule HR, item HR4800-04",
+    "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "TSLAC Local Schedule GR (records common to all local governments)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The schedule governs common administrative and IT records, including system security records.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+    "section": "Local Schedule HR, Introduction",
+    "quote": "No local government office may dispose of a record listed in this schedule prior to the expiration of its retention period.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Texas Medical Board record retention (22 Tex. Admin. Code § 163.2)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Physician and physician-employer records are subject to the TMB's 7-year minimum, longer if other law requires.",
+   "citation": {
+    "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+    "section": "22 Tex. Admin. Code § 163.2(c)(1)",
+    "quote": "The standard retention period is at least seven years from the date of last treatment by the physician or longer if required by other federal or state law.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "CMS Conditions of Participation: patient rights (42 CFR 482.13)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district's hospital is a Medicare-participating hospital subject to the patient-rights CoP, including record access.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr482.13",
+    "section": "42 CFR 482.13(d)(2)",
+    "quote": "The patient has the right to access their medical records, including current medical records, upon an oral or written request, in the form and format requested by the individual, if it is readily producible in such form and format",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "CMS Conditions of Participation: medical record services (42 CFR 482.24)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The hospital must maintain, retain, and protect medical records under the Medicare CoP.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr482.24",
+    "section": "42 CFR 482.24(b)(1)",
+    "quote": "Medical records must be retained in their original or legally reproduced form for a period of at least 5 years.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "CMS Conditions of Participation: critical access hospital clinical records (42 CFR 485.638)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district operates a critical access hospital subject to the CAH clinical-records CoP.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr485.638",
+    "section": "42 CFR 485.638(c)",
+    "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "CMS Conditions of Participation: CAH emergency preparedness (42 CFR 485.625)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The CAH must maintain an emergency preparedness program, including plans, policies, training, and exercises.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr485",
+    "section": "42 CFR 485.625(a)",
+    "quote": "The CAH must develop and maintain an emergency preparedness plan that must be reviewed and updated at least every 2 years.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas hospital district enabling act (e.g., Tex. Spec. Dist. Local Laws Code chs. 1023, 1072, 1073)",
+   "layer": "enabling_act",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The document does not identify which hospital district it belongs to, so the specific enabling act cannot be selected from the corpus.",
+   "citation": {
+    "source_id": "L3-tx-sdlc-ch1023-eastland-memorial-hospital-district",
+    "section": "Tex. Spec. Dist. Local Laws Code § 1023.003",
+    "quote": "The district is a public entity performing an essential public function.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "topic": "Emergency access",
+   "plan_quote": "# Mesquite Flats Hospital District — Data Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The document does not appear to address this topic. Covered entities must have procedures for obtaining necessary ePHI during an emergency.",
+   "recommended_action": "Add break-glass procedures, approval, logging, and post-emergency review.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(ii)",
+     "quote": "Establish (and implement as needed) procedures for obtaining necessary electronic protected health information during an emergency.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F2",
+   "topic": "Secure destruction and sanitization",
+   "plan_quote": "# Mesquite Flats Hospital District — Data Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The document does not appear to address this topic. Records and media must be destroyed or sanitized so that ePHI cannot be recovered; Part 2 has parallel requirements for SUD records.",
+   "recommended_action": "Specify destruction methods, certificates of destruction, and vendor oversight.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.310(d)(2)(i)",
+     "quote": "Implement policies and procedures to address the final disposition of electronic protected health information, and/or the hardware or electronic media on which it is stored.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.310(d)(2)(ii)",
+     "quote": "Implement procedures for removal of electronic protected health information from electronic media before the media are made available for re-use.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.19(b)(2)(i)(A)",
+     "quote": "Transferred to a portable electronic device with implemented encryption to encrypt the data at rest so that there is a low probability of assigning meaning without the use of a confidential process or key",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F3",
+   "topic": "Encryption",
+   "plan_quote": "# Mesquite Flats Hospital District — Data Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The document does not appear to address this topic. Encryption and decryption are addressable safeguards; if not implemented, the entity must document why and implement an equivalent measure.",
+   "recommended_action": "State where encryption is required, how keys are managed, and how exceptions are documented.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(iv)",
+     "quote": "Implement a mechanism to encrypt and decrypt electronic protected health information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(e)(2)(ii)",
+     "quote": "Implement a mechanism to encrypt electronic protected health information whenever deemed appropriate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F4",
+   "topic": "Data backup",
+   "plan_quote": "# Mesquite Flats Hospital District — Data Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The document addresses this topic. HIPAA requires procedures to create and maintain retrievable exact copies of ePHI.",
+   "recommended_action": "No change needed for this point; keep the documented control and review it on the stated cycle.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(A)",
+     "quote": "Establish and implement procedures to create and maintain retrievable exact copies of electronic protected health information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F5",
+   "topic": "Backup restoration testing",
+   "plan_quote": "IT keeps a disaster recovery plan to restore systems after an outage.\n\n## 3. Testing\nBackups are restored as a test whenever IT has time.",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The document addresses this topic. Backups are only useful if restoration is tested and documented.",
+   "recommended_action": "No change needed for this point; keep the documented control and review it on the stated cycle.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(A)",
+     "quote": "Establish and implement procedures to create and maintain retrievable exact copies of electronic protected health information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(D)",
+     "quote": "Implement procedures for periodic testing and revision of contingency plans.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F6",
+   "topic": "Backup encryption",
+   "plan_quote": "# Mesquite Flats Hospital District — Data Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The document does not appear to address this topic. Backups should be protected with encryption and access controls, especially for portable media and SUD records.",
+   "recommended_action": "Require encryption at rest and in transit, with key management described.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.19(b)(2)(i)(A)",
+     "quote": "Transferred to a portable electronic device with implemented encryption to encrypt the data at rest so that there is a low probability of assigning meaning without the use of a confidential process or key",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(iv)",
+     "quote": "Implement a mechanism to encrypt and decrypt electronic protected health information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F7",
+   "topic": "Contingency plan",
+   "plan_quote": "# Mesquite Flats Hospital District — Data Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The document addresses this topic. HIPAA requires a contingency plan for responding to emergencies or other occurrences that damage systems containing ePHI.",
+   "recommended_action": "No change needed for this point; keep the documented control and review it on the stated cycle.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(B)",
+     "quote": "Establish (and implement as needed) procedures to restore any loss of data.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(C)",
+     "quote": "Establish (and implement as needed) procedures to enable continuation of critical business processes for protection of the security of electronic protected health information while operating in emergency mode.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F8",
+   "topic": "Disaster recovery",
+   "plan_quote": "## 2. Disaster recovery",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The document addresses this topic. The contingency plan must include procedures to restore lost data.",
+   "recommended_action": "No change needed for this point; keep the documented control and review it on the stated cycle.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(B)",
+     "quote": "Establish (and implement as needed) procedures to restore any loss of data.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F9",
+   "topic": "Emergency mode operations",
+   "plan_quote": "This policy covers data backup and disaster recovery only. Operating in emergency mode is handled informally by department managers.",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The document addresses this topic. The contingency plan must enable continuation of critical business processes for protecting ePHI while in emergency mode.",
+   "recommended_action": "No change needed for this point; keep the documented control and review it on the stated cycle.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(C)",
+     "quote": "Establish (and implement as needed) procedures to enable continuation of critical business processes for protection of the security of electronic protected health information while operating in emergency mode.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F10",
+   "topic": "Contingency plan testing",
+   "plan_quote": "# Mesquite Flats Hospital District — Data Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The document does not appear to address this topic. Contingency plans must be tested periodically; CAH emergency exercises are required at least twice per year.",
+   "recommended_action": "Add test scenarios, frequency, documentation, and revision after tests.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(D)",
+     "quote": "Implement procedures for periodic testing and revision of contingency plans.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485",
+     "section": "42 CFR 485.625(d)(2)",
+     "quote": "The CAH must conduct exercises to test the emergency plan at least twice per year.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F11",
+   "topic": "Litigation hold",
+   "plan_quote": "# Mesquite Flats Hospital District — Data Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "The document does not appear to address this topic. Records involved in known litigation may not be destroyed until the matter is finally resolved.",
+   "recommended_action": "Add a legal-hold procedure that suspends destruction and covers backups.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Tex. Health & Safety Code § 241.103(c)",
+     "quote": "The hospital may not destroy medical records that relate to any matter that is involved in litigation if the hospital knows the litigation has not been finally resolved.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F12",
+   "topic": "Confidentiality of records",
+   "plan_quote": "# Mesquite Flats Hospital District — Data Backup and Contingency Planning Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "The document does not appear to address this topic. Clinical records are confidential, and cybersecurity details can also be excepted from disclosure under Texas law.",
+   "recommended_action": "State confidentiality obligations, permitted disclosures, and security exceptions.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr482.13",
+     "section": "42 CFR 482.13(d)(1)",
+     "quote": "The patient has the right to the confidentiality of his or her clinical records.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Tex. Gov't Code § 552.1391(b)(1)",
+     "quote": "Information is excepted from the requirements of Section 552.021 if it is information that relates to: (1) a cybersecurity measure, policy, or contract solely intended to protect a critical infrastructure facility located in the jurisdiction of the governmental body",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch182-electronic-exchange-health-information",
+     "section": "Tex. Health & Safety Code § 182.104(a)(3)",
+     "quote": "establish the highest levels of security and protection for access to and control of individually identifiable health information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  }
+ ],
+ "attorney_review": [
+  {
+   "issue": "Whether the 2025 HIPAA Security Rule NPRM's proposed MFA, asset-inventory, 72-hour restoration, and 48-hour backup requirements are in force.",
+   "why": "They are proposed only; the corpus contains no final Security Rule adopting them, so they must not be treated as current law.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(f)(2)(ii)(A)",
+     "quote": "proposed 45 CFR 164.312(f)(2)(ii)(A) would require a regulated entity to deploy MFA to all technology assets in its relevant electronic information systems",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Whether the 2026 HIPAA Privacy Rule coordinated-care amendments apply to this policy as of its date.",
+   "why": "The final rule is effective January 19, 2027, with compliance July 19, 2027, so it is not current law for earlier dates.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "91 FR 74848 (effective date)",
+     "quote": "The effective date of this final rule is 60 days after publication. Accordingly, the final rule is effective on January 19, 2027.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ]
+  },
+  {
+   "issue": "How Texas patient-access and medical-record retention timelines interact with HIPAA.",
+   "why": "Texas requires 15 business days for electronic health record requests in some cases, while HIPAA currently allows up to 30 days; the 2026 HIPAA 15-day rule is not yet effective, and hospital, CAH, and physician retention periods differ.",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code § 181.102(a)",
+     "quote": "not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr482.13",
+     "section": "42 CFR 482.13(d)(2)",
+     "quote": "The patient has the right to access their medical records, including current medical records, upon an oral or written request, in the form and format requested by the individual, if it is readily producible in such form and format",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "91 FR 74848 (effective date)",
+     "quote": "The effective date of this final rule is 60 days after publication. Accordingly, the final rule is effective on January 19, 2027.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Tex. Health & Safety Code § 241.103(a)",
+     "quote": "A hospital may authorize the disposal of any medical record on or after the 10th anniversary of the date on which the patient who is the subject of the record was last treated in the hospital.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(c)",
+     "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+     "section": "22 Tex. Admin. Code § 163.2(c)(1)",
+     "quote": "The standard retention period is at least seven years from the date of last treatment by the physician or longer if required by other federal or state law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Whether the district operates a 'part 2 program' and how Part 2 consent, breach notice, and redisclosure rules interact with HIPAA.",
+   "why": "Part 2 applies only to federally assisted SUD programs and does not preempt more protective state law.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(a)",
+     "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.20",
+     "quote": "If a use or disclosure permitted under the regulations in this part is prohibited under state law, neither the regulations in this part nor the authorizing statute may be construed to authorize any violation of that state law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(b)",
+     "quote": "shall apply to part 2 programs with respect to breaches of unsecured records in the same manner as those provisions apply to a covered entity",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Whether TRAIGA's exclusion of hospital districts from 'governmental entity' leaves other deployer duties, and how the Texas AI notice applies to clinical AI.",
+   "why": "The exclusion is definitional, while Tex. Gov't Code § 2054.711 separately addresses local governments and hospital districts.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Tex. Bus. & Com. Code § 552.001(3)",
+     "quote": "The term does not include: (A) a hospital district created under the Health and Safety Code or Article IX, Texas Constitution",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Tex. Gov't Code § 2054.711(a)",
+     "quote": "Each state agency and local government deploying or using an artificial intelligence system that is public-facing or that is a controlling factor in a consequential decision shall include a standardized notice on all related applications, Internet websites, and public computer systems.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Tex. Health & Safety Code § 183.005(b)",
+     "quote": "A health care practitioner who uses artificial intelligence for diagnostic purposes as described by Subsection (a) must disclose the practitioner's use of that technology to the practitioner's patients.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Whether the reproductive-health privacy attestation provisions are in force.",
+   "why": "The 2024 rule was vacated except for certain Part 2 notice changes; the corpus marks the source as VACATED.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2024-08503-hipaa-reproductive-health-privacy-VACATED",
+     "section": "89 FR 32976 (discussion of 45 CFR 164.502(a)(5)(iii))",
+     "quote": "permits a regulated entity to presume reproductive health care provided by another person was lawful unless the regulated entity has actual knowledge",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Whether the district is a hybrid entity or affiliated covered entity and which components are in its health care component.",
+   "why": "The document does not describe the district's HIPAA designation, which affects how policies apply across hospital, clinic, and non-health components.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.105(a)(2)(ii)",
+     "quote": "The covered entity that is a hybrid entity must ensure that a health care component of the entity complies with the applicable requirements of this part.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  }
+ ],
+ "not_in_corpus": [
+  "Whether this district is a HIPAA hybrid entity, affiliated covered entity, or single covered entity.",
+  "The district's specific enabling act, boundaries, and tax rate.",
+  "Whether the district actually operates a federally assisted substance use disorder program to which 42 CFR Part 2 applies.",
+  "Whether the district has adopted a TSLAC records control schedule for its offices and IT systems.",
+  "The current status of the 2025 HIPAA Security Rule NPRM; the corpus contains no final Security Rule.",
+  "The exact current text of 45 CFR 164.524 in the corpus.",
+  "Whether the district has a designated security official, privacy official, or records management officer.",
+  "Whether the district's EHR vendors and cloud providers store all patient data in the United States."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

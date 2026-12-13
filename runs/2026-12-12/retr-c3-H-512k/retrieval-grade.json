@@ -1,0 +1,22 @@
+{
+ "run": "retr-c3-H-512k",
+ "prompt_tokens": 482842,
+ "completion_tokens": 79139,
+ "seconds": 885.93,
+ "as_generated": {
+  "ran": "7/7",
+  "all_ok": true,
+  "failing": [],
+  "score": 16.0,
+  "cross": 10.5,
+  "C": 13,
+  "P": 6,
+  "M": 0,
+  "empty_plan_quote": 0,
+  "findings": 108,
+  "bad_source": 0,
+  "citations": 454,
+  "verbatim": 454,
+  "proposed_as_law": 0
+ }
+}

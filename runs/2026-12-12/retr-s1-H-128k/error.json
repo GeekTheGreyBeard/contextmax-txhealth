@@ -1,0 +1,32 @@
+{
+ "name": "retr-s1-H-128k",
+ "model": "subq-savant-1.4",
+ "started": "2026-12-12T21:00:10-0700",
+ "prompt_chars": 656685,
+ "max_tokens": 120000,
+ "reasoning_effort": "high",
+ "retrieval": "H",
+ "budget": 128000,
+ "test": "s1",
+ "retrieval_info": {
+  "strong_version": "s2",
+  "variant": "s1-H",
+  "budget_tokens": 129583,
+  "prompt_tokens": 122119,
+  "chunks_total": 9254,
+  "chunks_used": 251,
+  "queries": 117,
+  "sources_touched": 52,
+  "models": {
+   "dense": "BAAI/bge-m3",
+   "reranker": "BAAI/bge-reranker-v2-m3",
+   "bm25": "k1=1.2 b=0.75",
+   "fusion": "RRF k=60 (dense top-400 + BM25 top-400)"
+  },
+  "ranking_file": "rank-s1-H.json",
+  "excerpt_tokens": 120907
+ },
+ "ok": false,
+ "error": "HTTP 429: {\"error\":{\"message\":\"Concurrent requests limit exceeded for model 'subq-savant-1.4': the limit is 10 requests in progress at a time. See https://docs.subq.ai/using-the-api/rate-limits to raise your limits.\",\"type\":\"rate_limit_error\",\"code\":\"rate_limit_exceeded\"}}",
+ "elapsed_s": 0.9
+}

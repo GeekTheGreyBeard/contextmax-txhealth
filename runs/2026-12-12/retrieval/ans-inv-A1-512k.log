@@ -1,0 +1,5 @@
+retr-inv-A1-512k: streaming reasoning=0 answer=0
+retr-inv-A1-512k: streaming reasoning=0 answer=0
+retr-inv-A1-512k: streaming reasoning=0 answer=0
+retr-inv-A1-512k: streaming reasoning=1 answer=774
+retr-inv-A1-512k {'prompt_tokens': 479579, 'completion_tokens': 17643, 'total_tokens': 497222, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 12149}} 478570

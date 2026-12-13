@@ -1,0 +1,22 @@
+{
+ "run": "retr-c3-A1-32k",
+ "prompt_tokens": 33569,
+ "completion_tokens": 50539,
+ "seconds": 346.52,
+ "as_generated": {
+  "ran": "7/7",
+  "all_ok": true,
+  "failing": [],
+  "score": 7.5,
+  "cross": 6.0,
+  "C": 4,
+  "P": 7,
+  "M": 8,
+  "empty_plan_quote": 1,
+  "findings": 105,
+  "bad_source": 0,
+  "citations": 261,
+  "verbatim": 261,
+  "proposed_as_law": 0
+ }
+}

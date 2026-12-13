@@ -1,0 +1,342 @@
+{
+  "document_summary": "The document was detected as: HIPAA privacy policies and procedures; patient access to health records and medical records retention / destruction policy. It contains 200 words. It addresses 3 of the checked topics and leaves 5 as gaps or conflicts. The findings below cite the policy text and the legal sources available in the corpus.",
+  "entity_type_analysis": "The document is policy of a Texas hospital district, a political subdivision and local government; Tex. Health & Safety Code §81.301(3)(B) defines a governmental unit to include a special district. It operates a critical access hospital and may be a HIPAA covered entity, a Part 2 program if federally assisted for SUD treatment, and a local government subject to Texas records and breach laws. The district's own enabling act, not the North Runnels example in the corpus, controls its powers.",
+  "applicable_rules": [
+    {
+      "law": "HIPAA Privacy, Security, and Breach Notification Rules (45 CFR Parts 160 and 164)",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district is a HIPAA covered entity when it transmits health information electronically for covered transactions.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-45cfr164",
+        "section": "45 CFR 164.306(a)(1)",
+        "quote": "Ensure the confidentiality, integrity, and availability of all electronic protected health information the covered entity or business associate creates, receives, maintains, or transmits."
+      }
+    },
+    {
+      "law": "HIPAA Security Rule administrative safeguards (45 CFR 164.308)",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district creates, receives, maintains, or transmits electronic protected health information.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-45cfr164",
+        "section": "45 CFR 164.308(a)(1)(ii)(A)",
+        "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate."
+      }
+    },
+    {
+      "law": "HIPAA breach notification and business associate duties (45 CFR 164.402, 164.404, 164.410, 164.314)",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district must notify individuals, HHS, and media as applicable after a breach and must obtain satisfactory assurances from business associates.",
+      "citation": {
+        "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+        "section": "45 CFR 164.404 / preamble",
+        "quote": "the clock for notifying individuals of breaches begins upon knowledge of the incident, even if it is not yet clear whether the incident qualifies as a breach for purposes of this rule."
+      }
+    },
+    {
+      "law": "42 CFR Part 2 (confidentiality of substance use disorder patient records)",
+      "layer": "federal",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "Part 2 applies only if the district operates a federally assisted SUD program; the document does not establish that fact.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-42cfr2",
+        "section": "42 CFR 2.16(a)",
+        "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information"
+      }
+    },
+    {
+      "law": "Texas Business & Commerce Code ch. 521 (breach notification)",
+      "layer": "texas_privacy_ai",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district handles sensitive personal information and must give Texas breach notice within 60 days.",
+      "citation": {
+        "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+        "section": "Tex. Bus. & Com. Code §521.053(b)",
+        "quote": "later than the 60th day after the date on which the person determines that the breach occurred, except as provided by Subsection (d)"
+      }
+    },
+    {
+      "law": "Texas medical and hospital-district records retention (Tex. Health & Safety Code §281.073; 13 TAC §7.136; 42 CFR 485.638)",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "Hospital district records are local government records and CAH clinical records must be retained at least six years.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-42cfr485.638",
+        "section": "42 CFR 485.638(c)",
+        "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding."
+      }
+    },
+    {
+      "law": "Texas local government records management and litigation holds (13 TAC §7.136; Local Gov't Code chs. 201-205)",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district is a local government subject to TSLAC retention schedules and destruction holds.",
+      "citation": {
+        "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+        "section": "13 TAC §7.136",
+        "quote": "A local government record may not be destroyed if any litigation, claim, negotiation, audit, public information request, administrative review, or other action involving the record is initiated prior to the destruction of the record until the completion of the action"
+      }
+    },
+    {
+      "law": "Texas hospital district enabling and general powers",
+      "layer": "enabling_act",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "The district's special enabling act controls, and the North Runnels example may not be the same district.",
+      "citation": {
+        "source_id": "L3-tx-sdlc-ch1073-north-runnels-county-hospital-district",
+        "section": "Tex. Spec. Dist. Local Laws Code §1073.101(1)",
+        "quote": "operating all hospital facilities for providing medical and hospital care for the district's needy inhabitants"
+      }
+    },
+    {
+      "law": "HIPAA right of access final rule (91 FR 74848)",
+      "layer": "federal",
+      "applies": "unclear",
+      "status": "final_not_yet_effective",
+      "why": "The 2026 final rule on access form and format is final but not effective until 2027-01-19.",
+      "citation": {
+        "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+        "section": "45 CFR 164.524(c)(2)",
+        "quote": "a covered entity must provide an individual with access to their PHI in the form and format requested by the individual, if it is readily producible in such form and format."
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "topic": "Privacy safeguards",
+      "plan_quote": "Privacy policies, notices and signed authorizations are kept for three years.",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The policy does not require reasonable safeguards against impermissible uses and disclosures.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "45 CFR 164.530(c) / preamble",
+          "quote": "covered entities must implement reasonable safeguards to protect against impermissible uses and disclosures"
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add administrative, physical, and technical privacy safeguards.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F2",
+      "topic": "Minimum necessary",
+      "plan_quote": "Privacy policies, notices and signed authorizations are kept for three years.",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The policy does not address limiting access and disclosures to the minimum necessary.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "45 CFR 164.502(b) / preamble",
+          "quote": "The Privacy Rule's minimum necessary standard requires a covered entity to make reasonable efforts to limit access to protected health information to those persons or classes of persons who need access to protected health information to carry out their duties"
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add role-based access and disclosure review criteria.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F3",
+      "topic": "Policy review and update",
+      "plan_quote": "Privacy policies, notices and signed authorizations are kept for three years.",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The policy does not state how often it is reviewed and updated after legal or operational changes.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "45 CFR 164.414 / preamble",
+          "quote": "covered entities will need to update their policies and procedures and retrain workforce members as necessary to reflect such modifications."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add an annual and event-driven review cycle with version control.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F4",
+      "topic": "Medical records retention",
+      "plan_quote": "Retention (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: HIM-305. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Requests for access\nPatients may request copies of",
+      "category": "consistent",
+      "severity": "none",
+      "analysis": "The policy addresses medical records retention, consistent with the CAH six-year minimum and Texas hospital-district retention rules.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-42cfr485.638",
+          "section": "42 CFR 485.638(c)",
+          "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding."
+        }
+      ],
+      "texas_citations": [
+        {
+          "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+          "section": "Tex. Health & Safety Code §281.073(b)",
+          "quote": "The period that medical records are retained shall be in accordance with rules relating to the retention of medical records adopted by the executive commissioner and with other applicable federal and state laws and rules."
+        }
+      ],
+      "recommended_action": "No action required beyond periodic review.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F5",
+      "topic": "Litigation hold and records destruction",
+      "plan_quote": "Privacy policies, notices and signed authorizations are kept for three years.",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The policy does not prohibit destruction while litigation, audit, public information request, or other action is pending.",
+      "federal_citations": [],
+      "texas_citations": [
+        {
+          "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+          "section": "13 TAC §7.136",
+          "quote": "A local government record may not be destroyed if any litigation, claim, negotiation, audit, public information request, administrative review, or other action involving the record is initiated prior to the destruction of the record until the completion of the action"
+        }
+      ],
+      "recommended_action": "Add a legal-hold procedure and suspension of destruction.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F6",
+      "topic": "Records disposal and destruction",
+      "plan_quote": "destroyed five years after the patient's last visit. For patients treated as minors, records are destroyed when the patient turns 18.\nThe District does not give patients any notice about when their records may be destroyed.\n\n## 5. HIPAA documentation",
+      "category": "consistent",
+      "severity": "none",
+      "analysis": "The policy addresses records disposal, consistent with TSLAC and CAH confidentiality requirements.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-42cfr485.638",
+          "section": "42 CFR 485.638(b)(1)",
+          "quote": "The CAH maintains the confidentiality of record information and provides safeguards against loss, destruction, or unauthorized use."
+        }
+      ],
+      "texas_citations": [
+        {
+          "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+          "section": "13 TAC §7.136",
+          "quote": "Local governments in their records management programs should establish policies and procedures to provide for the systematic disposal of copies."
+        }
+      ],
+      "recommended_action": "No action required beyond periodic review.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F7",
+      "topic": "Release of information and patient access",
+      "plan_quote": "Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)\n\nFictional district, written 2026-12-12 for testing only. Not a real policy. Not legal advice.\n\nPolicy number: HIM-305. Adopted by the Board of Directors: January 15, 2026.\n\n## 1. Requests for",
+      "category": "consistent",
+      "severity": "none",
+      "analysis": "The policy addresses release of information, consistent with 42 CFR 485.638(b)(2).",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-42cfr485.638",
+          "section": "42 CFR 485.638(b)(2)",
+          "quote": "Written policies and procedures govern the use and removal of records from the CAH and the conditions for the release of information."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "No action required beyond periodic review.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F8",
+      "topic": "Patient access form and format",
+      "plan_quote": "Privacy policies, notices and signed authorizations are kept for three years.",
+      "category": "gap",
+      "severity": "low",
+      "analysis": "The policy does not address the form and format of patient access; the 2026 final rule on this point is final but not yet effective.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(c)(2)",
+          "quote": "a covered entity must provide an individual with access to their PHI in the form and format requested by the individual, if it is readily producible in such form and format."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Track the 2027 compliance date and update access procedures accordingly.",
+      "needs_attorney": true
+    }
+  ],
+  "attorney_review": [
+    {
+      "issue": "Which Texas hospital district statutes govern this district",
+      "why": "Chapter 281 turns on county population, and the district's special enabling act may differ from the North Runnels example. Counsel should confirm the district's statutory basis.",
+      "citations": [
+        {
+          "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+          "section": "Tex. Health & Safety Code §281.073(a)",
+          "quote": "The preservation, microfilming, destruction, or other disposition of the records of a district is subject to Subtitle C, Title 6, Local Government Code."
+        },
+        {
+          "source_id": "L3-tx-sdlc-ch1073-north-runnels-county-hospital-district",
+          "section": "Tex. Spec. Dist. Local Laws Code §1073.101(1)",
+          "quote": "operating all hospital facilities for providing medical and hospital care for the district's needy inhabitants"
+        }
+      ]
+    },
+    {
+      "issue": "Whether the district is a federally assisted SUD program",
+      "why": "42 CFR Part 2 applies only if the program is federally assisted. The policy does not establish that fact, and Part 2 can be stricter than HIPAA.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-42cfr2",
+          "section": "42 CFR 2.16(a)",
+          "quote": "must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information"
+        }
+      ]
+    },
+    {
+      "issue": "Patient access scope and deadline",
+      "why": "The current 45 CFR 164.524 text was not in the retrieved corpus. The 2026 final rule on form and format is final but not effective until 2027-01-19, so counsel should confirm the current rule.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(c)(2)",
+          "quote": "a covered entity must provide an individual with access to their PHI in the form and format requested by the individual, if it is readily producible in such form and format."
+        },
+        {
+          "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+          "section": "45 CFR 164.524 / Part 2 preamble",
+          "quote": "when part 2 records are received by or for a covered entity and are part of a designated record set they become PHI and are subject to the HIPAA Privacy Rule access requirements."
+        }
+      ]
+    },
+    {
+      "issue": "State-law preemption and Part 2 overlays",
+      "why": "Texas records law and 42 CFR Part 2 may impose stricter limits than HIPAA. The applicability depends on facts about the program and the records.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-42cfr2",
+          "section": "42 CFR 2.20",
+          "quote": "If a use or disclosure permitted under the regulations in this part is prohibited under state law, neither the regulations in this part nor the authorizing statute may be construed to authorize any violation of that state law."
+        },
+        {
+          "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+          "section": "Tex. Health & Safety Code §281.073(b)",
+          "quote": "The period that medical records are retained shall be in accordance with rules relating to the retention of medical records adopted by the executive commissioner and with other applicable federal and state laws and rules."
+        }
+      ]
+    }
+  ],
+  "not_in_corpus": [
+    "The current text of 45 CFR 164.524 (HIPAA right of access) was not in the retrieved corpus; the 2026 final rule excerpt is not yet effective.",
+    "Texas Public Information Act (Tex. Gov't Code ch. 552) and Open Meetings Act (ch. 551) text was not in the retrieved corpus.",
+    "Texas Local Government Code chapters 201-205 (records management and retention) were not in the retrieved corpus; only the TSLAC schedule excerpt was available.",
+    "The district's own special enabling act is district-specific; the corpus contains only the North Runnels County Hospital District example.",
+    "Texas Health & Safety Code ch. 181 (medical records privacy) was not in the retrieved corpus.",
+    "The HHS Security Rule NPRM is proposed only; no final rule was found as of the corpus date."
+  ],
+  "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

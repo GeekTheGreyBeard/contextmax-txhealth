@@ -1,0 +1,3 @@
+retr-inv-A1-32k: streaming reasoning=0 answer=0
+retr-inv-A1-32k: streaming reasoning=0 answer=0
+retr-inv-A1-32k {'prompt_tokens': 31274, 'completion_tokens': 16050, 'total_tokens': 47324, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 13297}} 30647

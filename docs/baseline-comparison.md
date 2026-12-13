@@ -215,3 +215,56 @@ controlling sections in the packed context. It is a diagnostic only and was not 
   the corpus metadata" without the section text. That helps retrieval, not full context, and is counted as partial.
 - **At 512k (about 23% of the corpus), A1 matched full context on doc 1 and beat it on doc 2** (14 vs 13). The margin is
   one secondary item and is within run-to-run variance. Savant also spends 2 extra planning calls there.
+
+## 2026-12-12 rerun: full context vs. H / A1 on the Dec 12 tests
+
+Spec frozen before any output: `docs/retrieval-rerun-spec.md` (commit `00797af`). Same prompts, keys and graders as the
+Dec 12 full-context runs; only `<CORPUS>` changes. Retrieval on Greydesk (RTX 4070 Ti): BGE-M3 + BM25 + RRF +
+bge-reranker-v2-m3; A1 adds 59-70 Savant-planned queries per test. Budget = tokens of retrieved corpus excerpts.
+Outputs: `runs/2026-12-12/retr-*`, rankings and query sets in `runs/2026-12-12/retrieval/`.
+
+| Test | Full | H 32k | H 128k | H 512k | A1 32k | A1 128k | A1 512k |
+|---|---|---|---|---|---|---|---|
+| Inventory (of 22) | 22/22 | 2/22 | 6/22 | 17/22 | 9/22 | 17/22 | 21/22 |
+| What-if S1 (of 8) | 7/8 | 6/8 | pending | 7/8 | 6/8 | pending | pending |
+| What-if S2 (of 5) | 4/5 | 3/5 | 2/5 | pending | 3/5 | 4/5 | 4/5 |
+| Checker c3 (of 19) | 13.5 (rep.) | 8 | pending | 16 | 7.5 | pending | 15.5 |
+
+Cells: key items found (inventory 22 clocks; S1 8 and S2 5 policy/corpus spots) or checker score on the 19-item key
+(run on the 4 synthetic policies, the empty file and the 2 samples). "(rep.)" = after the one allowed code-only repair
+(full-context c3 crashed as generated). "pending" = the run had not finished when this table was written (see below).
+
+Checker detail (score / cross-policy control / citations verbatim / empty plan_quote):
+- full context c3 (repaired): 13.5 / 6.0 / 446 of 459 / 1 of 128
+- H 32k: 8.0 / 3.5 / 181 of 181 / 1 of 71 (ran as generated)
+- A1 32k: 7.5 / 6.0 / 261 of 261 / 1 of 105 (ran as generated)
+- H 512k: **16.0 / 10.5** / 454 of 454 / 0 of 108 (ran as generated)
+- A1 512k: **15.5 / 10.5** / 446 of 446 / 1 of 89 (ran as generated)
+
+Inventory detail: citations verbatim in every arm; one H-128k clock from the proposed Security Rule labelled in_force.
+Disagreements found: full 3/3, H 32k/128k 2/3, H 512k 3/3, A1 32k/128k 2/3, A1 512k 3/3.
+
+### Read (plain words)
+- **Small budgets: full context wins clearly.** On the query-free inventory, H found 2 and 6 of 22 clocks at 32k and
+  128k, A1 9 and 17, against 22 for full context. This repeats Dec 10.
+- **At 512k, Savant-planned retrieval nearly ties.** A1 512k found 21 of 22 clocks and matched full context on S2; H
+  512k matched it on S1. On these small, easy keys the what-if tests do not separate the arms.
+- **Checker: retrieval at 512k scored higher than full context** (16.0 and 15.5 vs 13.5), and both ran as generated,
+  while the full-context c3 needed a repair round. Their control scores also rose (10.5 vs 6.0), so part of the gain is
+  more generic findings, but the real-minus-control gap (5.5 and 5.0) is close to full context's (7.5). Full context
+  also had 13 quotes not found in their source; the retrieval checkers had none. Honest conclusion: on this test a
+  512k retrieved slice was at least as good a basis for writing the checker as the whole corpus.
+- Overall: full context is the simplest way to get top results with no retrieval stack and no tuning, and it dominates
+  at 32k-128k. A strong retriever with Savant-planned queries at 512k (about 1/7 of the corpus) reaches roughly the
+  same results on these tests. That matches the Dec 10 finding.
+
+### Caveats
+- One run per cell; Dec 10 showed swings of a few points between identical runs.
+- Keys are small (22, 8, 5, 19 items) and written by the same person; ceiling effects on inventory and impact. The c3 key
+  is not blind for c3 (all c3 arms share that bias, including retrieval).
+- The impact grader matches target plus keywords and is lenient; code spots and patches are not scored.
+- The S1/S2 rankings were computed in one de-duplicated GPU job (each query is ranked independently, so this equals four
+  separate jobs); `tools/rerun/split_scomb.py`.
+- Some answer calls first failed with HTTP 429 (SubQ's limit is 10 requests in progress); they were rerun unchanged and the
+  failed attempts are in `runs/2026-12-12/calls.jsonl`.
+- c2 was not rerun with retrieval (H ranking computed only), to keep within time and the request limit.
