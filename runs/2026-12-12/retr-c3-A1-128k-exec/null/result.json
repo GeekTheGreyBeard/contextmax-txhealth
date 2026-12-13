@@ -1,0 +1,600 @@
+{
+ "document_summary": "The document is empty. No policy type could be detected and no type-specific requirement was applied. The output reports only general applicability notes.",
+ "entity_type_analysis": "The entity is a Texas hospital district, a political subdivision and local government that operates a critical access hospital and rural health clinic. It is a HIPAA covered entity when it transmits health information electronically in covered transactions, and it is a covered entity under Texas Health & Safety Code ch. 181; 42 CFR Part 2 applies only if it operates a federally assisted substance use disorder program. Texas hospital-district statutes apply according to county population and the district's enabling act, while TRAIGA's governmental-entity definition expressly excludes hospital districts even though other AI duties may apply. Its records are also subject to the Public Information Act, Open Meetings Act, Local Government Records Act, and TSLAC schedules.",
+ "applicable_rules": [
+  {
+   "law": "HIPAA Privacy Rule (45 CFR Part 164, Subpart E)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district is a HIPAA covered entity when it transmits health information electronically in covered transactions, and its privacy manual must implement Subpart E.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.502(b)",
+    "quote": "Minimum necessary applies. When using or disclosing protected health information or when requesting protected health information from another covered entity or business associate",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule (45 CFR Part 164, Subpart C)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Covered entities and business associates must protect electronic PHI with administrative, physical, and technical safeguards.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.306(a)(1)",
+    "quote": "Ensure the confidentiality, integrity, and availability of all electronic protected health information the covered entity or business associate creates, receives, maintains, or transmits.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Breach Notification Rule (45 CFR Part 164, Subpart D)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A covered entity must notify affected individuals and the Secretary after a breach of unsecured PHI, and business associates must report breaches to the covered entity.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.404(b)",
+    "quote": "Except as provided in § 164.412, a business associate shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2 (SUD patient records)",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Part 2 applies only if the district operates a federally assisted program that holds substance use disorder records; the policy must say whether it does.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.13(a)",
+    "quote": "The patient records subject to the regulations in this part may be used or disclosed only as permitted by the regulations in this part",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Tex. Health & Safety Code ch. 181 (medical records privacy)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Chapter 181 defines covered entity broadly enough to include a governmental unit and health care provider that handles PHI.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+    "section": "Tex. Health & Safety Code 181.001(b)(2)(A)",
+    "quote": "engages, in whole or in part, and with real or constructive knowledge, in the practice of assembling, collecting, analyzing, using, evaluating, storing, or transmitting protected health information.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Tex. Health & Safety Code ch. 183 (electronic health records)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Chapter 183 applies to covered entities under Chapter 181 and regulates EHR storage, access, safeguards, and AI use.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+    "section": "Sec. 183.002(a)",
+    "quote": "A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Tex. Health & Safety Code ch. 611 (mental health records)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Mental health records, including records of alcohol or drug addiction, are confidential under Chapter 611.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch611-mental-health-records",
+    "section": "Tex. Health & Safety Code 611.002(a)",
+    "quote": "Communications between a patient and a professional, and records of the identity, diagnosis, evaluation, or treatment of a patient that are created or maintained by a professional, are confidential.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Public Information Act (Tex. Gov't Code ch. 552)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A hospital district is a governmental body subject to the Public Information Act, with specific safety-related exceptions.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch552-public-information-act",
+    "section": "Tex. Gov't Code 552.150(a)",
+    "quote": "Information in the custody of a hospital district that relates to an employee or officer of the hospital district is excepted from the requirements of Section 552.021 if:",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Local Government Records Act (Tex. Loc. Gov't Code chs. 201, 203, 205)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A hospital district is a local government whose records are governed by the Local Government Records Act and TSLAC schedules.",
+   "citation": {
+    "source_id": "L3-tx-localgov-ch201-records-general",
+    "section": "Tex. Loc. Gov't Code 201.003(7)",
+    "quote": "\"Local government\" means a county, including all district and precinct offices of a county, municipality, public school district, appraisal district, or any other special-purpose district or authority.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "TSLAC Local Schedule HR (public health and hospital records)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Local Schedule HR sets mandatory minimum retention for public hospital and hospital district medical records.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+    "section": "HR4800-04",
+    "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "TSLAC Local Schedule GR (records common to all local governments)",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Local Schedule GR covers records common to all local governments, including policy documentation, contracts, and disaster plans.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+    "section": "GR1000-38",
+    "quote": "Executive orders, directives, manuals, and similar documents that establish and define the policies, procedures, rules, and regulations governing the operations or activities of a local government",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Texas Responsible AI Governance Act (TRAIGA; Tex. Bus. & Com. Code ch. 552)",
+   "layer": "texas_privacy_ai",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "TRAIGA's governmental-entity definition excludes hospital districts, but deployer/developer and health-care disclosure duties may still apply.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+    "section": "Tex. Bus. & Com. Code 552.001(3)",
+    "quote": "\"Governmental entity\" means any department, commission, board, office, authority, or other administrative unit of this state or of any political subdivision of this state, that exercises governmental functions under the authority of the laws of this state.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Tex. Gov't Code ch. 2054 (information resources; AI provisions)",
+   "layer": "texas_privacy_ai",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "A hospital district is an eligible DIR customer, but the AI review and training duties depend on provisions not included in the retrieved excerpt.",
+   "citation": {
+    "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+    "section": "Tex. Gov't Code 2054.0525",
+    "quote": "a public hospital owned or operated by this state or a political subdivision or municipal corporation of this state, including a hospital district or hospital authority;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Tex. Health & Safety Code ch. 281 (hospital districts, 190,000+ counties)",
+   "layer": "enabling_act",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Chapter 281 applies only in counties with at least 190,000 inhabitants; the district's county population is not in the document.",
+   "citation": {
+    "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+    "section": "Tex. Health & Safety Code 281.002(a)",
+    "quote": "A county with at least 190,000 inhabitants that does not own or operate a hospital system for indigent or needy persons may create a countywide hospital district",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Tex. Health & Safety Code ch. 282 (hospital districts, 75,000 or fewer)",
+   "layer": "enabling_act",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Chapter 282 applies only in counties with 75,000 or fewer inhabitants and sufficient assessed valuation; applicability cannot be determined from the policy.",
+   "citation": {
+    "source_id": "L3-tx-hsc-ch282-hospital-districts-counties-75k-or-less",
+    "section": "Tex. Health & Safety Code 282.002(a)",
+    "quote": "The commissioners court of a county with a population of 75,000 or less and an assessed property valuation of at least $200,000,000 may create one or more hospital districts.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Tex. Health & Safety Code ch. 285 (special hospital-district provisions)",
+   "layer": "enabling_act",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Chapter 285 provides hospital districts with contracting and collaboration authority and population-specific provisions.",
+   "citation": {
+    "source_id": "L3-tx-hsc-ch285-special-provisions-hospital-districts",
+    "section": "Tex. Health & Safety Code 285.091(a)",
+    "quote": "may, directly or through a nonprofit corporation created or formed by the district, contract, collaborate, or enter into a joint venture with any public or private entity",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Open Meetings Act / closed meetings for medical-committee records",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Hospital district governing-body meetings are subject to the Open Meetings Act, and medical committee records may be received in closed session.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch161-public-health-provisions",
+    "section": "Tex. Health & Safety Code 161.032(b)",
+    "quote": "Notwithstanding Section 551.002, Government Code, the following proceedings may be held in a closed meeting following the procedures prescribed by Subchapter E, Chapter 551, Government Code:",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Tex. Health & Safety Code ch. 161 (medical committee confidentiality)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Medical committee, peer review, and compliance officer records provided to a hospital district governing body are confidential and excepted from the PIA.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch161-public-health-provisions",
+    "section": "Tex. Health & Safety Code 161.032(a)",
+    "quote": "The records and proceedings of a medical committee are confidential and are not subject to court subpoena.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Tex. Health & Safety Code ch. 81 (communicable disease confidentiality)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Reports and information about communicable disease cases received by the district are confidential and not public information.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch81-communicable-diseases",
+    "section": "Tex. Health & Safety Code 81.046(a)",
+    "quote": "furnished to a public health district, a health authority, a local health department, or the department that relate to cases or suspected cases of diseases or health conditions are confidential",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Tex. Health & Safety Code ch. 182 (electronic exchange of health information)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The Texas Health Services Authority promotes voluntary secure electronic exchange, and exchange policies must still comply with privacy laws.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch182-electronic-exchange-health-information",
+    "section": "Tex. Health & Safety Code 182.051(a)",
+    "quote": "The corporation is established to: (1) promote, implement, and facilitate the voluntary and secure electronic exchange of health information; and",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "topic": "empty document",
+   "plan_quote": "",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The input file is empty, so no policy type or practice could be reviewed. The general applicability notes still describe the laws that can apply to the district.",
+   "recommended_action": "Provide the policy document to be reviewed.",
+   "federal_citations": [],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "empty"
+  }
+ ],
+ "attorney_review": [
+  {
+   "issue": "Whether 42 CFR Part 2 applies to the district's SUD program",
+   "why": "Part 2 applies only to federally assisted SUD programs; if it applies, HIPAA alone is not enough and consent, QSO, breach, and destruction rules differ.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.13(a)",
+     "quote": "The patient records subject to the regulations in this part may be used or disclosed only as permitted by the regulations in this part",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(a)",
+     "quote": "The part 2 program or other lawful holder of patient identifying information must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "TRAIGA's treatment of hospital districts",
+   "why": "TRAIGA excludes hospital districts from its governmental-entity definition, but deployer/developer and health-care disclosure duties may still reach the district's AI use.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Tex. Bus. & Com. Code 552.001(3)",
+     "quote": "\"Governmental entity\" means any department, commission, board, office, authority, or other administrative unit of this state or of any political subdivision of this state, that exercises governmental functions under the authority of the laws of this state.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Tex. Bus. & Com. Code 552.001(3)(A)",
+     "quote": "a hospital district created under the Health and Safety Code or Article IX, Texas Constitution; or",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Status of the 2024 HIPAA reproductive-health privacy rule",
+   "why": "The rule was vacated nationwide except for NPP changes for Part 2 records; do not treat the eCFR text as current law without checking the court's order.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2024-08503-hipaa-reproductive-health-privacy-VACATED",
+     "section": "45 CFR 164.502(a)(5)(iii)(A)",
+     "quote": "The prohibition standard finalized in 45 CFR 164.502(a)(5)(iii)(A) applies directly to all regulated entities; meaning, all HIPAA covered entities and business associates.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Which hospital-district enabling act and population-based chapter applies",
+   "why": "Chapters 281 and 282 turn on county population and assessed valuation, and the district's special enabling act is not in the corpus.",
+   "citations": [
+    {
+     "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+     "section": "Tex. Health & Safety Code 281.002(a)",
+     "quote": "A county with at least 190,000 inhabitants that does not own or operate a hospital system for indigent or needy persons may create a countywide hospital district",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-hsc-ch282-hospital-districts-counties-75k-or-less",
+     "section": "Tex. Health & Safety Code 282.002(a)",
+     "quote": "The commissioners court of a county with a population of 75,000 or less and an assessed property valuation of at least $200,000,000 may create one or more hospital districts.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "AI use in diagnosis and treatment",
+   "why": "HSC 183.005 permits AI diagnostic use only with practitioner review and patient disclosure, and TRAIGA or TDI guidance may add duties.",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(a)",
+     "quote": "A health care practitioner may use artificial intelligence for diagnostic purposes, including the use of artificial intelligence for recommendations on a diagnosis or course of treatment based on a patient's medical record, if:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Sec. 183.005(b)",
+     "quote": "A health care practitioner who uses artificial intelligence for diagnostic purposes as described by Subsection (a) must disclose the practitioner's use of that technology to the practitioner's patients.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure",
+     "section": "Tex. Bus. & Com. Code 552.001(3)(A)",
+     "quote": "a hospital district created under the Health and Safety Code or Article IX, Texas Constitution; or",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Medical-record retention conflicts",
+   "why": "TSLAC HR (10 years), the TMB rule (7 years), and the CMS conditions (5 years) overlap; the longest applicable period and litigation holds control.",
+   "citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+     "section": "22 Tex. Admin. Code 163.2",
+     "quote": "The standard retention period is at least seven years from the date of last treatment by the physician or longer if required by other federal or state law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr482.24",
+     "section": "42 CFR 482.24(b)(1)",
+     "quote": "Medical records must be retained in their original or legally reproduced form for a period of at least 5 years.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Public Information Act versus medical-committee confidentiality",
+   "why": "The PI Act exceptions and medical-committee confidentiality interact, so counsel should review any release of committee or compliance records.",
+   "citations": [
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Tex. Gov't Code 552.150(a)",
+     "quote": "Information in the custody of a hospital district that relates to an employee or officer of the hospital district is excepted from the requirements of Section 552.021 if:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch161-public-health-provisions",
+     "section": "Tex. Health & Safety Code 161.032(c)",
+     "quote": "records, information, or reports provided by a medical committee, medical peer review committee, or compliance officer to the governing body of a public hospital, hospital district, or hospital authority are not subject to disclosure under Chapter 552",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Proposed HIPAA Security Rule enhancements",
+   "why": "MFA, expanded audit-log procedures, and 48-hour backups are proposed only in the 2025 NPRM, not current law.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(10)(ii)(C)",
+     "quote": "establish and implement written policies and procedures for verifying the identities of users and technology assets before accessing the regulated entity's relevant electronic information systems",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(7)(ii)(A)",
+     "quote": "The proposed implementation specification for policies and procedures at proposed 45 CFR 164.308(a)(7)(ii)(A) would require a regulated entity to establish written policies and procedures for retaining and reviewing records of activity",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(i)(2)(i)",
+     "quote": "45 CFR 164.312(i)(2)(i), would require a regulated entity to create copies of ePHI in a manner that ensures that such copies are no more than 48 hours older than the ePHI",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  }
+ ],
+ "not_in_corpus": [
+  "The district's specific enabling act and county population, so applicability of Health & Safety Code Chapters 281, 282, 285, or 286 cannot be finally determined.",
+  "Full text of the Texas Open Meetings Act (Gov't Code ch. 551) and Public Information Act procedures (ch. 552) beyond the hospital-district safety exception.",
+  "Texas breach-notification statute text (Bus. & Com. Code ch. 521) is not in the retrieved excerpts.",
+  "The 2026 HIPAA coordinated-care final rule is final but not yet effective (effective 2027-01-19; compliance 2027-07-19), and its text is not in the retrieved eCFR excerpts.",
+  "Whether the district's substance use disorder program is a 'part 2 program' and whether particular records are Part 2 records.",
+  "The full text of the district's TSLAC-approved records control schedule and any local retention periods longer than the state minimums."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

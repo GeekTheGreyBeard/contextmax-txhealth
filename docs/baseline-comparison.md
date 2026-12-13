@@ -226,18 +226,19 @@ Outputs: `runs/2026-12-12/retr-*`, rankings and query sets in `runs/2026-12-12/r
 | Test | Full | H 32k | H 128k | H 512k | A1 32k | A1 128k | A1 512k |
 |---|---|---|---|---|---|---|---|
 | Inventory (of 22) | 22/22 | 2/22 | 6/22 | 17/22 | 9/22 | 17/22 | 21/22 |
-| What-if S1 (of 8) | 7/8 | 6/8 | pending | 7/8 | 6/8 | pending | pending |
-| What-if S2 (of 5) | 4/5 | 3/5 | 2/5 | pending | 3/5 | 4/5 | 4/5 |
-| Checker c3 (of 19) | 13.5 (rep.) | 8 | pending | 16 | 7.5 | pending | 15.5 |
+| What-if S1 (of 8) | 7/8 | 6/8 | 7/8 | 7/8 | 6/8 | 7/8 | 7/8 |
+| What-if S2 (of 5) | 4/5 | 3/5 | 2/5 | 4/5 | 3/5 | 4/5 | 4/5 |
+| Checker c3 (of 19) | 13.5 (rep.) | 8 | failed (stream ended early) | 16 | 7.5 | 10 | 15.5 |
 
 Cells: key items found (inventory 22 clocks; S1 8 and S2 5 policy/corpus spots) or checker score on the 19-item key
 (run on the 4 synthetic policies, the empty file and the 2 samples). "(rep.)" = after the one allowed code-only repair
-(full-context c3 crashed as generated). "pending" = the run had not finished when this table was written (see below).
+(full-context c3 crashed as generated). "failed" = the H 128k checker stream ended before completion (one attempt, not retried).
 
 Checker detail (score / cross-policy control / citations verbatim / empty plan_quote):
 - full context c3 (repaired): 13.5 / 6.0 / 446 of 459 / 1 of 128
 - H 32k: 8.0 / 3.5 / 181 of 181 / 1 of 71 (ran as generated)
 - A1 32k: 7.5 / 6.0 / 261 of 261 / 1 of 105 (ran as generated)
+- A1 128k: 10.0 / 8.0 / 469 of 469 / 1 of 141 (ran as generated)
 - H 512k: **16.0 / 10.5** / 454 of 454 / 0 of 108 (ran as generated)
 - A1 512k: **15.5 / 10.5** / 446 of 446 / 1 of 89 (ran as generated)
 
@@ -248,7 +249,7 @@ Disagreements found: full 3/3, H 32k/128k 2/3, H 512k 3/3, A1 32k/128k 2/3, A1 5
 - **Small budgets: full context wins clearly.** On the query-free inventory, H found 2 and 6 of 22 clocks at 32k and
   128k, A1 9 and 17, against 22 for full context. This repeats Dec 10.
 - **At 512k, Savant-planned retrieval nearly ties.** A1 512k found 21 of 22 clocks and matched full context on S2; H
-  512k matched it on S1. On these small, easy keys the what-if tests do not separate the arms.
+  512k matched it on S1; at 128k and 512k both retrieval arms reached 7/8 on S1 and A1 4/5 on S2. On these small, easy keys the what-if tests do not separate the arms.
 - **Checker: retrieval at 512k scored higher than full context** (16.0 and 15.5 vs 13.5), and both ran as generated,
   while the full-context c3 needed a repair round. Their control scores also rose (10.5 vs 6.0), so part of the gain is
   more generic findings, but the real-minus-control gap (5.5 and 5.0) is close to full context's (7.5). Full context
