@@ -1,9 +1,14 @@
 # Texas Hospital District Reg Cross-Walk (working title)
 
 > **Research tool, not legal advice. Makes no compliance or certification claim.** See [DISCLAIMER.md](DISCLAIMER.md).
-> Status: **Draft. Not published yet.**
+> Status: **Entry for the SubQ Savant contest (#BuiltWithSavant).** Public law and fictional or synthetic documents only; no patient data.
 
 Powered by SubQ
+
+**How Savant was used, in short.** `subq-savant-1.4` (SubQ Savant) reads the whole 83-source, ~3.5M-token corpus plus one
+document in a **single request** and returns the cited cross-walk. Savant also planned the search queries for the retrieval
+baselines, wrote the standalone policy checker from the full corpus, and reviewed and drafted parts of this project.
+Details, with every call logged: [How Savant is used](#how-savant-is-used) and [docs/savant-contributions.md](docs/savant-contributions.md).
 
 ## What it does
 
@@ -231,7 +236,7 @@ MIT for code and original documentation (see [LICENSE](LICENSE)). The text under
 
 ### Demo video v5 (2026-12-13)
 [demo/demo-v5.mp4](demo/demo-v5.mp4) (about 6 min 56 s, 1920x1080, no audio) is rendered by `demo/make_video_v5.py`.
-It answers Rodney's review of v4: every slide is held after it finishes building (at least 4 s, about 1 s per 3.5 words,
+It answers the review of v4: every slide is held after it finishes building (at least 4 s, about 1 s per 3.5 words,
 at least 10 s for tables), and the 3.5M-token corpus (83 sources, 3,498,210 tokens) is the only corpus shown. The scenes
 that replayed the first demo run on the earlier 58-source, 2.09M-token set (the run, comparison and Dec 10 results scenes)
 are replaced by a "One request" scene from the Dec 12 full-context inventory run on the 3.5M corpus, or dropped. The
@@ -241,7 +246,7 @@ earlier 58-source set, and the slides do not state a corpus size.
 ### Narrated videos (2026-12-13, with voice-over)
 Rodney asked for voice-over so viewers read less. Both videos below are rendered by `demo/make_video_narrated.py`
 (`x` or `v6`): slides carry short headlines, numbers and charts, and a narrator carries the explanation. The narration is
-an ElevenLabs stock voice (Brian, `eleven_v4`; no clone of Rodney's voice exists), script in
+an ElevenLabs stock voice (Brian, `eleven_v4`; stock voice, not a clone), script in
 `demo/narration/script.json`, clips in `demo/narration/*.mp3`. Each slide lasts its clip plus a short pause; the audio is
 normalized to -16 LUFS and muxed as AAC (48 kHz stereo). Charts come from `tools/charts/make_charts.py` (no model calls).
 

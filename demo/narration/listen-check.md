@@ -13,5 +13,4 @@ Every difference is transcription formatting, not a spoken error: "cross-walk" â
 "one hundred and twenty-eight", and "Grok" spelled "Groq" by the transcriber. "Powered by SubQ" is heard twice in each
 (title and close). No mention of the earlier ~2M-token corpus or any internal project name.
 
-Transcripts: `transcript-x.txt`, `transcript-v6.txt`. Voice: ElevenLabs premade "Brian" (stock; no clone of Rodney's
-voice exists in the workspace).
+Transcripts: `transcript-x.txt`, `transcript-v6.txt`. Voice: ElevenLabs premade "Brian" (stock voice, not a clone).
