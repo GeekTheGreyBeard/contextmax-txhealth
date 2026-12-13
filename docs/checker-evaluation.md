@@ -195,3 +195,38 @@ Read: the new checker runs offline and its quotes are real, but it is much weake
 Texas 15-business-day EHR deadline and the hospital 10-year / age-20 retention rule), and the control score (4.5) is
 not far below the real score (7.0), so some findings are generic rather than document-specific. The keys and documents
 differ, so the two rows are not a like-for-like comparison.
+
+## 2026-12-12 condition c3 (new condition beside c2; c2 rows above are not rescored)
+
+Spec `docs/checker-test-spec-c3.md` and prompt `tools/checker/checker_prompt_c3.py` frozen in `4a41b5d` before the
+generation. Changes from c2: (1) an eleventh policy type, patient records access / retention; (2) a fixed table of the 83
+source ids appended after the corpus; (3) every finding must carry a verbatim `plan_quote`. Same model, corpus, harness,
+key (`7561e4d2...`), grader and control. Outputs: `runs/2026-12-12/checker-c3-*` (commits `ba31fc4`, `5057a95`).
+**Caveat: the key is not blind for c3**, because the changes were chosen after seeing c2's scores on it, and change (1)
+targets the policy c2 scored zero on.
+
+| | c2 | c3 |
+|---|---|---|
+| Generation | 3,498,850 prompt / 81,970 completion tokens, 1,153 s | 3,500,454 / 85,244, 1,388 s; 2,167 lines |
+| As generated | ran on 5 of 7 inputs (`KeyError`) | crashed on all 7 (`SyntaxError`: an unterminated string literal) |
+| After one code-only repair | ran on 7/7, deterministic | ran on 7/7, deterministic, no forbidden imports |
+| Score on the key (real) | 7.0/19 (3 C, 8 P, 8 M) | **13.5/19 (13 C, 1 P, 5 M)** |
+| Same, without syn03 (items K01-K11, K17-K19) | 7.0/14 | 11.5/14 |
+| Cross-policy control | 4.5/19 | 6.0/19 |
+| Real minus control | +2.5 | **+7.5** |
+| Per policy (syn01 / 02 / 03 / 04) | 3.0 / 2.5 / 0.0 / 1.5 | 6.0 / 3.0 / 2.0 / 2.5 |
+| Findings with empty plan_quote | 34 of 77 | **1 of 128** |
+| Plan quotes not verbatim | 0 | 0 |
+| Citations with wrong source id (bad_source) | 32 of 331 | **0 of 459** |
+| Citations verbatim (exact or near) | 299/331 (the rest bad_source) | 446/459; **13 absent** (quote not found in the cited source) |
+| Proposed rule stated as law | 0 | 0 |
+
+Read: c3 is clearly better on the test it was built for, and the gain is not only syn03. Without syn03 it scores 11.5/14
+vs 7.0/14, the real-minus-control gap tripled, empty plan quotes went from 44% to under 1%, and the wrong-id problem is
+gone. Costs and limits: (a) it needed its repair round to run at all (a syntax error in a 2,000-line program); (b) 13
+citation quotes are not found in their cited source (c2 had none, only wrong ids), so some embedded quotes were
+mistranscribed, for example a Section 92 quote repeated on documents that have nothing to do with 1557; the app re-checks
+every quote and shows the verdict; (c) syn03 is still only 2.0/5, and the empty file now reports 1 finding;
+(d) one generation per condition and a key that is not blind, so treat the size of the gain as upper-bound. Decision rule
+in the spec (runs on all inputs after at most one repair, beats c2 on the real key and on the other three policies,
+control not rising as much) is met, so **c3 (repaired) is now the app's default checker**; c2 stays as a fallback.

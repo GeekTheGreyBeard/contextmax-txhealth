@@ -10,8 +10,8 @@ Three ways to get a cross-walk for a document:
            samples ship with their full-context and retrieval-baseline answers in samples/demo-output/). Quotes are
            re-checked against corpus/ every time, so the check is live even when the answer is cached.
   checker  Offline, no model at run time. Runs a standalone policy checker that Savant wrote from the whole corpus
-           (see docs/checker-evaluation.md) in a temp dir with no network. Default: the checker generated on 2026-12-12
-           from public law only (runs/2026-12-12/checker-gen-full*/checker.py); CONTEXTMAX_CHECKER or --checker overrides.
+           (see docs/checker-evaluation.md) in a temp dir with no network. Default: the c3 checker generated on 2026-12-12
+           from public law only (runs/2026-12-12/checker-c3-gen-repair/checker.py); CONTEXTMAX_CHECKER or --checker overrides.
   live     One full-context SubQ Savant request (~3.5M input tokens, roughly 15-30 minutes). Needs
            SUBQ_CONTEST_API_KEY in the environment; the key is read by src/savant.py only and never printed or saved.
            The answer is cached under out-local/app-runs/, so the next look at the same document is offline.
@@ -108,9 +108,11 @@ def load_saved(path, variant):
 
 # ---------------------------------------------------------------- checker (Savant-written, offline)
 
-# The checker Savant generated on 2026-12-12 from public law only (docs/checker-test-spec.md). The repaired one is
-# preferred when a repair round was needed. CONTEXTMAX_CHECKER or --checker overrides.
-DEFAULT_CHECKERS = [os.path.join(ROOT, "runs", "2026-12-12", n, "checker.py") for n in ("checker-gen-full-repair", "checker-gen-full")]
+# The checker Savant generated on 2026-12-12 from public law only. Default: condition c3 after its one repair round
+# (docs/checker-test-spec-c3.md; scored 13.5/19 vs 7.0 for c2 on the same key). The c2 checkers remain as fallbacks.
+# CONTEXTMAX_CHECKER or --checker overrides.
+DEFAULT_CHECKERS = [os.path.join(ROOT, "runs", "2026-12-12", n, "checker.py")
+                    for n in ("checker-c3-gen-repair", "checker-gen-full-repair", "checker-gen-full")]
 
 
 def checker_path(cli=None):

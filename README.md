@@ -125,10 +125,19 @@ python tools/grade_demo.py out-local/run1/result.json
 
 ### 2026-12-12 rerun
 After a box restore the specs, keys and the original checker were lost. The tests were re-specified and frozen before
-any output (`docs/checker-test-spec.md`, `docs/inventory-spec.md`, `docs/change-impact-spec.md`) and rerun on synthetic
-policies. The regenerated checker (public law only) runs on every test input after one self-repair round, with no
-model call, but scored 7.0 of 19 on the new key, well below the Dec 10 checker's 80% on its own set; see
-`docs/checker-evaluation.md`. The local app's checker mode uses it by default. Raw outputs: `runs/2026-12-12/`.
+any output (`docs/checker-test-spec.md`, `docs/checker-test-spec-c3.md`, `docs/inventory-spec.md`,
+`docs/change-impact-spec.md`) and rerun on synthetic policies, full context only. Smaller, easier keys than Dec 10, so these
+are not like-for-like and not an improvement claim.
+
+| Test | Dec 10 | Dec 12 |
+|---|---|---|
+| Inventory (full context) | 39/49 clocks | 22/22 on the new key, 52/52 citations verbatim |
+| Change-impact S1 / S2 | 16/37 and 9/19 | 7/8 and 4/5; generated checker patches still do not apply cleanly |
+| Checker c2 (Savant-written, offline) | 80% on the licensed-template set | 7.0/19 on the synthetic set |
+| Checker c3 (adds records type, source-id table, quote per finding) | not run | **13.5/19**, control 6.0/19, 1 of 128 findings without a quote, 0 wrong source ids, 13 of 459 quotes not found in their source; needed one repair round; the key was not blind for c3 |
+
+The app's checker mode defaults to c3. Details: `docs/checker-evaluation.md`, `docs/inventory-evaluation.md`,
+`docs/change-impact-evaluation.md`; raw outputs in `runs/2026-12-12/`.
 
 ## Local demo app
 

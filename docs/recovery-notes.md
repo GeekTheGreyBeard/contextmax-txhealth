@@ -43,6 +43,6 @@ recovered, how, and what is still missing, so every claim in the repo can be tra
   (commit `5aa96e4`); results in `docs/checker-evaluation.md` (2026-12-12 section). The app's checker mode now uses it
   by default.
 - Inventory full-context rerun: see `docs/inventory-evaluation.md` / `runs/2026-12-12/inventory-full/` if present.
-- Change-impact S1/S2 reruns: spec, key, runner and grader are frozen (`440e928`) but **not run yet**.
+- Change-impact S1/S2 reruns done (`301300d`, `7f5d0d7`); inventory rerun `fb714c5`; checker condition c3 `4a41b5d`, `ba31fc4`, `5057a95` (app default).
 - Retrieval arms (H, A1) cannot be rerun (they needed the GPU ranking machine).
 - Every API call is logged in `runs/2026-12-12/calls.jsonl`.
