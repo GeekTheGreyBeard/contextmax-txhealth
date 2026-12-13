@@ -3,3 +3,5 @@ retr-s1-H-128k: streaming reasoning=0 answer=0
 retr-s1-H-128k: streaming reasoning=0 answer=0
 retr-s1-H-128k: streaming reasoning=0 answer=0
 retr-s1-H-128k: streaming reasoning=0 answer=0
+retr-s1-H-128k: streaming reasoning=1 answer=678
+retr-s1-H-128k {'prompt_tokens': 143298, 'completion_tokens': 33752, 'total_tokens': 177050, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 24444}} 120907

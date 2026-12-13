@@ -3,3 +3,7 @@ retr-s1-A1-128k: streaming reasoning=0 answer=0
 retr-s1-A1-128k: streaming reasoning=0 answer=0
 retr-s1-A1-128k: streaming reasoning=0 answer=0
 retr-s1-A1-128k: streaming reasoning=0 answer=0
+retr-s1-A1-128k: streaming reasoning=0 answer=0
+retr-s1-A1-128k: streaming reasoning=1 answer=169
+retr-s1-A1-128k: streaming reasoning=1 answer=1341
+retr-s1-A1-128k {'prompt_tokens': 142879, 'completion_tokens': 39815, 'total_tokens': 182694, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 30740}} 120673

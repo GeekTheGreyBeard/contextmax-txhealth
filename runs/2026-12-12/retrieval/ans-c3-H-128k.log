@@ -26,3 +26,21 @@ retr-c3-H-128k: streaming reasoning=109664 answer=0
 retr-c3-H-128k: streaming reasoning=113829 answer=939
 retr-c3-H-128k: streaming reasoning=113829 answer=5995
 retr-c3-H-128k: streaming reasoning=113829 answer=10563
+retr-c3-H-128k: streaming reasoning=113829 answer=15349
+retr-c3-H-128k: streaming reasoning=113829 answer=19594
+Traceback (most recent call last):
+  File "/workspace/contextmax-txhealth/tools/rerun/retrieval_rerun.py", line 134, in <module>
+    main()
+    ~~~~^^
+  File "/workspace/contextmax-txhealth/tools/rerun/retrieval_rerun.py", line 130, in main
+    answer(sys.argv[2], sys.argv[3], int(sys.argv[4]))
+    ~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/contextmax-txhealth/tools/rerun/retrieval_rerun.py", line 103, in answer
+    content, rec = call(name, system, u, max_tokens=200000, meta={**meta, "prompt_version": test})
+                   ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/contextmax-txhealth/tools/rerun/common.py", line 48, in call
+    r = chat(msgs, max_tokens=max_tokens, reasoning_effort=effort, on_progress=prog,
+             metadata={"app": "contextmax-txhealth", "run": name})
+  File "/workspace/contextmax-txhealth/src/savant.py", line 99, in chat
+    raise SavantError(f"stream ended before [DONE] (finish_reason={finish}); treat as failed")
+savant.SavantError: stream ended before [DONE] (finish_reason=None); treat as failed

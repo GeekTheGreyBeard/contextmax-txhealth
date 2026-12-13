@@ -17,3 +17,5 @@ retr-c3-A1-128k: streaming reasoning=61827 answer=5434
 retr-c3-A1-128k: streaming reasoning=61827 answer=10478
 retr-c3-A1-128k: streaming reasoning=61827 answer=15298
 retr-c3-A1-128k: streaming reasoning=61827 answer=19830
+retr-c3-A1-128k: streaming reasoning=61827 answer=24677
+retr-c3-A1-128k {'prompt_tokens': 123586, 'completion_tokens': 87627, 'total_tokens': 211213, 'prompt_tokens_details': {'cached_tokens': 1536}, 'completion_tokens_details': {'reasoning_tokens': 61827}} 120477

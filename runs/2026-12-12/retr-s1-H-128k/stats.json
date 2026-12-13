@@ -1,0 +1,48 @@
+{
+ "name": "retr-s1-H-128k",
+ "model": "subq-savant-1.4",
+ "started": "2026-12-12T21:05:15-0700",
+ "prompt_chars": 656685,
+ "max_tokens": 120000,
+ "reasoning_effort": "high",
+ "retrieval": "H",
+ "budget": 128000,
+ "test": "s1",
+ "retrieval_info": {
+  "strong_version": "s2",
+  "variant": "s1-H",
+  "budget_tokens": 129583,
+  "prompt_tokens": 122119,
+  "chunks_total": 9254,
+  "chunks_used": 251,
+  "queries": 117,
+  "sources_touched": 52,
+  "models": {
+   "dense": "BAAI/bge-m3",
+   "reranker": "BAAI/bge-reranker-v2-m3",
+   "bm25": "k1=1.2 b=0.75",
+   "fusion": "RRF k=60 (dense top-400 + BM25 top-400)"
+  },
+  "ranking_file": "rank-s1-H.json",
+  "excerpt_tokens": 120907
+ },
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 143298,
+  "completion_tokens": 33752,
+  "total_tokens": 177050,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 24444
+  }
+ },
+ "timings": {
+  "total_s": 353.34,
+  "first_token_s": 273.42,
+  "first_answer_token_s": 273.42
+ },
+ "id": "chatcmpl-mxlbm1lm_lthmfn"
+}

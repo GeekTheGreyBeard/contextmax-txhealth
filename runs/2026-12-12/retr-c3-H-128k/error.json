@@ -1,0 +1,33 @@
+{
+ "name": "retr-c3-H-128k",
+ "model": "subq-savant-1.4",
+ "started": "2026-12-12T20:42:17-0700",
+ "prompt_chars": 595398,
+ "max_tokens": 200000,
+ "reasoning_effort": "high",
+ "retrieval": "H",
+ "budget": 128000,
+ "test": "c3",
+ "retrieval_info": {
+  "strong_version": "s2",
+  "variant": "c3-H",
+  "budget_tokens": 129583,
+  "prompt_tokens": 121959,
+  "chunks_total": 9254,
+  "chunks_used": 242,
+  "queries": 13,
+  "sources_touched": 41,
+  "models": {
+   "dense": "BAAI/bge-m3",
+   "reranker": "BAAI/bge-reranker-v2-m3",
+   "bm25": "k1=1.2 b=0.75",
+   "fusion": "RRF k=60 (dense top-400 + BM25 top-400)"
+  },
+  "ranking_file": "rank-c3-H.json",
+  "excerpt_tokens": 120747
+ },
+ "prompt_version": "c3",
+ "ok": false,
+ "error": "stream ended before [DONE] (finish_reason=None); treat as failed",
+ "elapsed_s": 1800.5
+}

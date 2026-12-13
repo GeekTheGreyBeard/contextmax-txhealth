@@ -5,3 +5,7 @@ retr-s2-H-512k: streaming reasoning=0 answer=0
 retr-s2-H-512k: streaming reasoning=0 answer=0
 retr-s2-H-512k: streaming reasoning=0 answer=0
 retr-s2-H-512k: streaming reasoning=0 answer=0
+retr-s2-H-512k: streaming reasoning=0 answer=0
+retr-s2-H-512k: streaming reasoning=0 answer=0
+retr-s2-H-512k: streaming reasoning=1 answer=367
+retr-s2-H-512k {'prompt_tokens': 501683, 'completion_tokens': 46720, 'total_tokens': 548403, 'prompt_tokens_details': {'cached_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 37989}} 479522
