@@ -200,3 +200,12 @@ All token counts in this repo are **estimates** from `tiktoken` `cl100k_base`. S
 ## License
 
 MIT for code and original documentation (see [LICENSE](LICENSE)). The text under `corpus/` reproduces public government texts and stays subject to its sources' terms.
+
+### Demo video v5 (2026-12-13)
+[demo/demo-v5.mp4](demo/demo-v5.mp4) (about 6 min 56 s, 1920x1080, no audio) is rendered by `demo/make_video_v5.py`.
+It answers Rodney's review of v4: every slide is held after it finishes building (at least 4 s, about 1 s per 3.5 words,
+at least 10 s for tables), and the 3.5M-token corpus (83 sources, 3,498,210 tokens) is the only corpus shown. The scenes
+that replayed the first demo run on the earlier 58-source, 2.09M-token set (the run, comparison and Dec 10 results scenes)
+are replaced by a "One request" scene from the Dec 12 full-context inventory run on the 3.5M corpus, or dropped. The
+cross-walk findings shown come from the saved first-demo answer for the fictional AI-scribe plan; that run used the
+earlier 58-source set, and the slides do not state a corpus size.

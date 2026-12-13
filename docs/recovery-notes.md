@@ -46,3 +46,9 @@ recovered, how, and what is still missing, so every claim in the repo can be tra
 - Change-impact S1/S2 reruns done (`301300d`, `7f5d0d7`); inventory rerun `fb714c5`; checker condition c3 `4a41b5d`, `ba31fc4`, `5057a95` (app default).
 - Retrieval arms (H, A1) cannot be rerun (they needed the GPU ranking machine).
 - Every API call is logged in `runs/2026-12-12/calls.jsonl`.
+
+## 2026-12-13 demo video v5
+`demo/demo-v5.mp4` (`demo/make_video_v5.py`): slower pacing with reading holds; earlier-corpus scenes removed or replaced.
+Cause of the ~2M mentions in v4: v3/v4 reused the original demo scenes, which replayed the first demo run on the
+58-source, 2.09M-token set (saved stats: `samples/demo-output/*/full-context.stats.json`, 2,090,805 and 2,090,797 prompt
+tokens, 58 sources). All Dec 12 runs used the 83-source corpus (3,497,923 to 3,519,498 prompt tokens for full context).
