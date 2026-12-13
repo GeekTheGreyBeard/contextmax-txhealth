@@ -245,6 +245,24 @@ Checker detail (score / cross-policy control / citations verbatim / empty plan_q
 Inventory detail: citations verbatim in every arm; one H-128k clock from the proposed Security Rule labelled in_force.
 Disagreements found: full 3/3, H 32k/128k 2/3, H 512k 3/3, A1 32k/128k 2/3, A1 512k 3/3.
 
+How the arms are wired:
+
+```mermaid
+flowchart LR
+    C["Corpus<br/>83 federal + Texas sources<br/>~3.5M tokens"] --> F["Full context<br/>all 3.5M tokens, one request"]
+    C --> R["Retrieval<br/>chunks ranked by BGE-M3 + BM25 + RRF + reranker"]
+    R --> H["H: hybrid retrieval<br/>32k / 128k / 512k excerpts"]
+    R --> A["A1: H + Savant-planned queries<br/>32k / 128k / 512k excerpts"]
+    F --> M["SubQ Savant<br/>(only model that fits 3.5M)"]
+    H --> M2["SubQ Savant, GPT-6 Luna / 6.2 Sol,<br/>Grok 4.3 / 4.7 (same prompts)"]
+    A --> M2
+    M --> G["Graders + answer keys<br/>(written before the runs)<br/>quotes checked verbatim"]
+    M2 --> G
+    G --> K["Scores + cost per question"]
+```
+
+![Inventory recall by budget: full context 22; A1 9/17/21; H 2/6/17](img/inventory-recall.png)
+
 ### Read (plain words)
 - **Small budgets: full context wins clearly.** On the query-free inventory, H found 2 and 6 of 22 clocks at 32k and
   128k, A1 9 and 17, against 22 for full context. This repeats Dec 10.

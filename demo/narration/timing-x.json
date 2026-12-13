@@ -1,0 +1,52 @@
+{
+ "order": [
+  "title",
+  "problem",
+  "corpus",
+  "request",
+  "finding1",
+  "recall",
+  "cost",
+  "monthly",
+  "close"
+ ],
+ "scenes": [
+  {
+   "segment": "title",
+   "seconds": 11.167
+  },
+  {
+   "segment": "problem",
+   "seconds": 15.5
+  },
+  {
+   "segment": "corpus",
+   "seconds": 10.367
+  },
+  {
+   "segment": "request",
+   "seconds": 12.267
+  },
+  {
+   "segment": "finding1",
+   "seconds": 12.5
+  },
+  {
+   "segment": "recall",
+   "seconds": 19.8
+  },
+  {
+   "segment": "cost",
+   "seconds": 32.067
+  },
+  {
+   "segment": "monthly",
+   "seconds": 14.667
+  },
+  {
+   "segment": "close",
+   "seconds": 11.033
+  }
+ ],
+ "total_s": 139.37
+}

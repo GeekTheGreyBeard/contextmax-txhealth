@@ -140,6 +140,32 @@ are not like-for-like and not an improvement claim.
 
 **Cost (Dec 13):** only SubQ fits the 3.5M corpus. Cold full context costs about $0.38 a question at list price (warm cache: about $0.06); SubQ RAG at 512k costs $0.075. On the same retrieved prompts, measured live, GPT-6 Luna scored 84% vs Savant's 88% for $0.14; GPT-6.2 Sol at 512k scored 97% vs Savant full context's 85%, but for $2.94; Grok 4.3 scored 27-32% for $1.2. Cached vs. uncached, batch, long-context tiers, retries, index cost and monthly volume: `docs/cost-comparison.md`.
 
+#### Pipeline and results at a glance
+
+```mermaid
+flowchart LR
+    C["Corpus<br/>83 federal + Texas sources<br/>~3.5M tokens"] --> F["Full context<br/>all 3.5M tokens, one request"]
+    C --> R["Retrieval<br/>chunks ranked by BGE-M3 + BM25 + RRF + reranker"]
+    R --> H["H: hybrid retrieval<br/>32k / 128k / 512k excerpts"]
+    R --> A["A1: H + Savant-planned queries<br/>32k / 128k / 512k excerpts"]
+    F --> M["SubQ Savant<br/>(only model that fits 3.5M)"]
+    H --> M2["SubQ Savant, GPT-6 Luna / 6.2 Sol,<br/>Grok 4.3 / 4.7 (same prompts)"]
+    A --> M2
+    M --> G["Graders + answer keys<br/>(written before the runs)<br/>quotes checked verbatim"]
+    M2 --> G
+    G --> K["Scores + cost per question"]
+```
+
+![Inventory recall by retrieval budget: full context 22 of 22; A1 9/17/21; H 2/6/17](docs/img/inventory-recall.png)
+
+![Cost vs. score per question](docs/img/cost-vs-score.png)
+
+![Monthly cost by volume](docs/img/monthly-cost.png)
+
+Charts are drawn from committed results by `tools/charts/make_charts.py` (no model calls). SubQ costs are list price
+(the runs were free); OpenAI and xAI costs and scores were measured live on Dec 13; Anthropic is an estimate only.
+
+
 The app's checker mode defaults to c3. Details: `docs/checker-evaluation.md`, `docs/inventory-evaluation.md`,
 `docs/change-impact-evaluation.md`; raw outputs in `runs/2026-12-12/`.
 
@@ -212,9 +238,26 @@ are replaced by a "One request" scene from the Dec 12 full-context inventory run
 cross-walk findings shown come from the saved first-demo answer for the fictional AI-scribe plan; that run used the
 earlier 58-source set, and the slides do not state a corpus size.
 
-### X cut (2026-12-13)
-[demo/demo-x.mp4](demo/demo-x.mp4) (131 s, 1920x1080, H.264 High, yuv420p, no audio, about 2.4 MB), rendered by
-`demo/make_video_x.py`, is the cut for the X post. It uses only the Dec 12 runs on the 83-source, 3.5M-token corpus:
+### Narrated videos (2026-12-13, with voice-over)
+Rodney asked for voice-over so viewers read less. Both videos below are rendered by `demo/make_video_narrated.py`
+(`x` or `v6`): slides carry short headlines, numbers and charts, and a narrator carries the explanation. The narration is
+an ElevenLabs stock voice (Brian, `eleven_v4`; no clone of Rodney's voice exists), script in
+`demo/narration/script.json`, clips in `demo/narration/*.mp3`. Each slide lasts its clip plus a short pause; the audio is
+normalized to -16 LUFS and muxed as AAC (48 kHz stereo). Charts come from `tools/charts/make_charts.py` (no model calls).
+
+- **X cut:** [demo/demo-x.mp4](demo/demo-x.mp4), 2:19 (139.4 s), 1920x1080 H.264 + AAC. Dec 12 runs on the 83-source,
+  3.5M-token corpus only: title, the problem, the corpus, one full-context request (22/22 deadlines, quotes verified),
+  HIPAA 30 days vs Texas 15 business days, inventory recall chart, cost vs. score chart, monthly cost chart, close.
+- **Long demo v6:** [demo/demo-v6.mp4](demo/demo-v6.mp4), 4:18 (257.7 s). Adds the pipeline diagram, a second finding
+  (Texas Cyber Command 48 hours; parent access to a minor's EHR), the checker scores, the cold vs. cached chart and a
+  "when does full context win" summary.
+
+The earlier silent cuts stay as history: [demo/demo-v5.mp4](demo/demo-v5.mp4) (unchanged). The previous silent X cut
+(131 s) was replaced in place by the narrated one; it is still in git history.
+
+### X cut, first silent version (2026-12-13, superseded by the narrated cut above)
+The first `demo/demo-x.mp4` (131 s, 1920x1080, H.264 High, yuv420p, no audio, about 2.4 MB), rendered by
+`demo/make_video_x.py`, was the first cut for the X post (still in git history; the script is kept). It uses only the Dec 12 runs on the 83-source, 3.5M-token corpus:
 title, the problem, the corpus, one full-context request (the Dec 12 inventory run), one finding from that run's output
 (HIPAA 30 days vs Texas 15 business days for electronic records; both quotes checked verbatim at render time), the Dec 12
 full-context vs retrieval table, and the close. Same reading holds as v5. The long version [demo/demo-v5.mp4](demo/demo-v5.mp4)

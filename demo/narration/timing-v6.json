@@ -1,0 +1,77 @@
+{
+ "order": [
+  "title",
+  "problem",
+  "corpus",
+  "pipeline",
+  "request",
+  "finding1",
+  "finding2",
+  "recall",
+  "checker",
+  "cost",
+  "cached",
+  "monthly",
+  "takeaway",
+  "close"
+ ],
+ "scenes": [
+  {
+   "segment": "title",
+   "seconds": 11.167
+  },
+  {
+   "segment": "problem",
+   "seconds": 15.5
+  },
+  {
+   "segment": "corpus",
+   "seconds": 10.367
+  },
+  {
+   "segment": "pipeline",
+   "seconds": 27.1
+  },
+  {
+   "segment": "request",
+   "seconds": 12.267
+  },
+  {
+   "segment": "finding1",
+   "seconds": 12.5
+  },
+  {
+   "segment": "finding2",
+   "seconds": 19.567
+  },
+  {
+   "segment": "recall",
+   "seconds": 19.8
+  },
+  {
+   "segment": "checker",
+   "seconds": 21.633
+  },
+  {
+   "segment": "cost",
+   "seconds": 32.067
+  },
+  {
+   "segment": "cached",
+   "seconds": 26.833
+  },
+  {
+   "segment": "monthly",
+   "seconds": 14.667
+  },
+  {
+   "segment": "takeaway",
+   "seconds": 23.233
+  },
+  {
+   "segment": "close",
+   "seconds": 11.033
+  }
+ ],
+ "total_s": 257.73
+}

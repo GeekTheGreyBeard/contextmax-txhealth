@@ -1,0 +1,86 @@
+{
+ "title": {
+  "generation_id": "OqW8vb2K5Te40CZfhVMn",
+  "status": "completed",
+  "duration_secs": 9.92,
+  "credits": 68.0
+ },
+ "problem": {
+  "generation_id": "5LcW6kTlMTT0LNHo8BO3",
+  "status": "completed",
+  "duration_secs": 14.24,
+  "credits": 106.5
+ },
+ "corpus": {
+  "generation_id": "Zq4vFFyC2pp8GtqAhVTH",
+  "status": "completed",
+  "duration_secs": 9.12,
+  "credits": 72.5
+ },
+ "request": {
+  "generation_id": "Ck9LcIaVL0bxE4N2m7mN",
+  "status": "completed",
+  "duration_secs": 11.04,
+  "credits": 89.0
+ },
+ "finding1": {
+  "generation_id": "3hLjCj4bWoaqmKwjsIXd",
+  "status": "completed",
+  "duration_secs": 11.28,
+  "credits": 88.5
+ },
+ "recall": {
+  "generation_id": "1uiICmbDEPGXBGOREtZd",
+  "status": "completed",
+  "duration_secs": 18.56,
+  "credits": 146.5
+ },
+ "cost": {
+  "generation_id": "DlkLxYPAw0wbvu8kQUHO",
+  "status": "completed",
+  "duration_secs": 30.8,
+  "credits": 231.5
+ },
+ "monthly": {
+  "generation_id": "S024MNGpN4vB4SJ6jNIo",
+  "status": "completed",
+  "duration_secs": 13.44,
+  "credits": 112.5
+ },
+ "close": {
+  "generation_id": "9Iz71qEpwUmaieq5Apl0",
+  "status": "completed",
+  "duration_secs": 9.2,
+  "credits": 63.5
+ },
+ "pipeline": {
+  "generation_id": "Q93bj2vlBIKrWGvyIblF",
+  "status": "completed",
+  "duration_secs": 25.84,
+  "credits": 193.0
+ },
+ "finding2": {
+  "generation_id": "16wmLvNnEqoEmGbGJ8Is",
+  "status": "completed",
+  "duration_secs": 18.32,
+  "credits": 145.0
+ },
+ "checker": {
+  "generation_id": "A6bxXmL7WuBsttO93lqJ",
+  "status": "completed",
+  "duration_secs": 20.4,
+  "credits": 165.0
+ },
+ "cached": {
+  "generation_id": "i6BN7noXPhMOY8HdV9v2",
+  "status": "completed",
+  "duration_secs": 25.6,
+  "credits": 198.5
+ },
+ "takeaway": {
+  "generation_id": "XxSbkEFlxHISkL6hg7uR",
+  "status": "completed",
+  "duration_secs": 22.0,
+  "credits": 180.5
+ }
+}

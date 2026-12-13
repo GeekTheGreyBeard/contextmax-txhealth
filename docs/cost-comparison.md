@@ -36,6 +36,23 @@ COMPUTED = list price × token counts. Anthropic numbers are COMPUTED estimates 
 
 Live OpenAI and xAI results (same prompts, same graders) are in [cost-live.md](cost-live.md), with a summary [below](#live-results-measured).
 
+## Charts
+
+![Cost vs. score per question](img/cost-vs-score.png)
+
+Cold cost per question (log scale) against score. SubQ dots: list-price cost, Dec 12 measured score; the hollow dot is
+SubQ full context with the corpus cached. OpenAI/xAI dots: measured live Dec 13. Anthropic lines: cost estimate only, not tested.
+GPT-6.2 Sol scored highest (97%) at about 8x the cost of SubQ full context.
+
+![Cold vs. cached cost for the same inventory question](img/cold-vs-cached.png)
+
+Same inventory prompt sent twice. SubQ bars are COMPUTED from list prices (cache-read rate on the repeat); the others
+are MEASURED from the providers' cached-token counts.
+
+![Monthly cost by volume](img/monthly-cost.png)
+
+20 questions a month (clinic) vs. 500 (hospital), list prices, from `runs/2026-12-12/cost/scenarios.json`.
+
 ## Summary table (COMPUTED, cold, per question, averaged over the four tasks)
 
 Quality is SubQ Savant's MEASURED Dec 12 score (mean of score/key size over inventory, S1, S2 and checker c3). Other
