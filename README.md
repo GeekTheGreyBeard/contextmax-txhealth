@@ -138,6 +138,8 @@ are not like-for-like and not an improvement claim.
 
 **Retrieval rerun (Dec 12, Greydesk GPU):** with the same keys, hybrid retrieval found 2-6 of 22 inventory clocks at 32k-128k (Savant-planned A1: 9-17) vs 22 for full context; at 512k A1 found 21. Checkers written from a 512k retrieved slice scored 16.0 (H) and 15.5 (A1) vs 13.5 for full context, with higher control scores too. Full table and caveats: `docs/baseline-comparison.md`. Demo video: `demo/demo-v4.mp4`.
 
+**Cost (Dec 13):** only SubQ fits the 3.5M corpus. Cold full context costs about $0.38 a question at list price (warm cache: about $0.06); SubQ RAG at 512k costs $0.075. On the same retrieved prompts, measured live, GPT-6 Luna scored 84% vs Savant's 88% for $0.14, and Grok 4.3 scored 27-32% for $1.2. Cached vs. uncached, batch, long-context tiers, retries, index cost and monthly volume: `docs/cost-comparison.md`.
+
 The app's checker mode defaults to c3. Details: `docs/checker-evaluation.md`, `docs/inventory-evaluation.md`,
 `docs/change-impact-evaluation.md`; raw outputs in `runs/2026-12-12/`.
 

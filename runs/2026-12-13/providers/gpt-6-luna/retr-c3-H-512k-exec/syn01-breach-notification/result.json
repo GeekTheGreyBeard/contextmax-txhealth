@@ -1,0 +1,909 @@
+{
+ "document_summary": "The document was classified as: breach notification policy; security incident response policy. The checker found 19 document-based requirement observations, including missing-topic checks and any explicit deadline conflicts detected by deterministic text matching. These findings do not certify compliance or assess implementation outside the submitted text.",
+ "entity_type_analysis": "The review scope identifies the entity as a Texas hospital district, political subdivision, HIPAA covered entity, critical access hospital, and operator of a rural health clinic. The Texas Local Government Code definition includes special-purpose districts, supporting local-government records and incident-reporting analysis. The supplied TRAIGA definition of governmental entity expressly excludes hospital districts, while other Texas Government Code provisions separately refer to local governments. Part 2 applies only if the district's program and records meet its federal-assistance and program tests; that status cannot be inferred from the entity label alone.",
+ "applicable_rules": [
+  {
+   "law": "HIPAA Security Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The current Security Rule requires an accurate and thorough assessment of risks and vulnerabilities to ePHI.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.308(a)(1)(ii)(A)",
+    "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The Security Rule requires identification of a security official responsible for required policies and procedures.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.308(a)(2)",
+    "quote": "Identify the security official who is responsible for the development and implementation of the policies and procedures required by this subpart for the covered entity or business associate.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA documentation and Texas local-government records law",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "HIPAA requires written Security Rule policies and six-year retention of required compliance documentation; local policy records also follow the adopted local schedule and holds.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.316(b)(1)",
+    "quote": "Maintain the policies and procedures implemented to comply with this subpart in written (which may be electronic) form",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Health & Safety Code ch. 183",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Texas law requires covered entities to keep controlled electronic health records in the United States and protect their confidentiality, integrity, and availability; the storage provision applies from 2026-01-01.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+    "section": "Tex. Health & Safety Code § 183.002(a)",
+    "quote": "A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "An impermissible use or disclosure is presumed to be a breach unless the covered entity documents a low probability of compromise under the applicable rule.",
+   "citation": {
+    "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+    "section": "45 CFR 164.402",
+    "quote": "there is a low probability that the protected health information has been compromised",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "HIPAA requires notice without unreasonable delay and imposes a 60-calendar-day outside limit after discovery, subject to the rule's exceptions.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.404(b)",
+    "quote": "without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "HIPAA requires specified content in individual notices, including a description of what happened and relevant dates when known.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.404(c)(1)",
+    "quote": "A brief description of what happened, including the date of the breach and the date of the discovery of the breach, if known",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "HIPAA requires notice to prominent media outlets when a breach affects more than 500 residents of a state or jurisdiction.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.406(a)",
+    "quote": "For a breach of unsecured protected health information involving more than 500 residents of a State or jurisdiction, a covered entity shall, following the discovery of the breach",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "For breaches involving fewer than 500 individuals, HIPAA requires a log and annual reporting within 60 days after the calendar year ends.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.408(c)",
+    "quote": "not later than 60 days after the end of each calendar year, provide the notification required by paragraph (a) of this section for breaches discovered during the preceding calendar year",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Business & Commerce Code ch. 521",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Texas law independently requires notice of a covered system-security breach without unreasonable delay and no later than 60 days after determination.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+    "section": "Tex. Bus. & Com. Code § 521.053(b)",
+    "quote": "The disclosure shall be made without unreasonable delay and in each case not later than the 60th day after the date on which the person determines that the breach occurred",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Business & Commerce Code § 521.053(i)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A breach affecting at least 250 Texas residents requires electronic notice to the Texas Attorney General within 30 days after determination.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+    "section": "Tex. Bus. & Com. Code § 521.053(i)",
+    "quote": "not later than the 30th day after the date on which the person determines that the breach occurred if the breach involves at least 250 residents of this state.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The current Security Rule requires policies and procedures to address incidents, including identification, response, practicable mitigation, and documentation.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.308(a)(6)(i)",
+    "quote": "Implement policies and procedures to address security incidents.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Government Code § 2063.302",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A hospital district is a special-purpose local government; if it owns, licenses, or maintains covered computerized data, it must report a cybersecurity incident to the command within 48 hours of discovery.",
+   "citation": {
+    "source_id": "L3-tx-localgov-ch201-records-general",
+    "section": "Tex. Local Gov't Code § 201.003(7)",
+    "quote": "Local government means a county, including all district and precinct offices of a county, municipality, public school district, appraisal district, or any other special-purpose district or authority.",
+    "check": {
+     "quote": "near",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Government Code § 2063.302",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "After eradication, closure, and recovery, a local government must submit incident details and cause analysis within 10 business days.",
+   "citation": {
+    "source_id": "L3-tx-localgov-ch201-records-general",
+    "section": "Tex. Local Gov't Code § 201.003(7)",
+    "quote": "Local government means a county, including all district and precinct offices of a county, municipality, public school district, appraisal district, or any other special-purpose district or authority.",
+    "check": {
+     "quote": "near",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas local-government records law",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "District policy and procedure documents are local-government records; the adopted schedule and holds govern their disposition.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+    "section": "Local Schedule GR, GR1000-38",
+    "quote": "procedures, rules, and regulations governing the operations or activities of a local government as a whole or any of its departments, programs, services, or projects. | US, expired, or discontinued + 5 years.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Texas Public Information Act",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "District records can be public information, but protected health information is excluded from public disclosure under the cited provision.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch552-public-information-act",
+    "section": "Tex. Gov't Code § 552.002(a)",
+    "quote": "information that is written, produced, collected, assembled, or maintained under a law or ordinance or in connection with the transaction of official business",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Part 2 applies only if the relevant program and records meet its federal-assistance and program definitions; that fact is not established by a policy title.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.12(b)",
+    "quote": "A program is considered to be federally assisted if:",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2 and HIPAA Breach Notification Rule",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Part 2 programs must apply the HIPAA breach-notification provisions to breaches of unsecured Part 2 records; applicability depends on program status.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.16(b)",
+    "quote": "shall apply to part 2 programs with respect to breaches of unsecured records in the same manner as those provisions apply to a covered entity",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "topic": "HIPAA risk analysis and risk management",
+   "plan_quote": "## 2. Discovery and risk assessment",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses this topic. The cited requirement is consistent with the practice described, subject to implementation and the full legal text.",
+   "recommended_action": "Document a risk analysis covering all ePHI and use its results to select and implement risk-management measures.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(1)(ii)(A)",
+     "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F2",
+   "topic": "Assigned security responsibility",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No matching policy language was found for this requirement. The quoted heading identifies the policy being reviewed; absence from this document is not proof of noncompliance elsewhere.",
+   "recommended_action": "Identify the responsible security official in writing and define the role's accountability.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(2)",
+     "quote": "Identify the security official who is responsible for the development and implementation of the policies and procedures required by this subpart for the covered entity or business associate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F3",
+   "topic": "Written security policies and six-year compliance documentation",
+   "plan_quote": "All breach documentation is kept for three years.",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses this topic. The cited requirement is consistent with the practice described, subject to implementation and the full legal text.",
+   "recommended_action": "Specify the applicable HIPAA documentation retention period and preserve records under the local schedule and any active hold.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.316(b)(1)",
+     "quote": "Maintain the policies and procedures implemented to comply with this subpart in written (which may be electronic) form",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.316(b)(2)(i)",
+     "quote": "Retain the documentation required by paragraph (b)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "Local Schedule GR, GR1000-38",
+     "quote": "procedures, rules, and regulations governing the operations or activities of a local government as a whole or any of its departments, programs, services, or projects. | US, expired, or discontinued + 5 years.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F4",
+   "topic": "Texas electronic-health-record location and safeguards",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "No matching policy language was found for this requirement. The quoted heading identifies the policy being reviewed; absence from this document is not proof of noncompliance elsewhere.",
+   "recommended_action": "Document the U.S.-storage requirement, including cloud and subcontracted storage, and confirm safeguards for the EHR environment.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Tex. Health & Safety Code § 183.002(a)",
+     "quote": "A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Tex. Health & Safety Code § 183.002(c)",
+     "quote": "Each covered entity shall implement reasonable and appropriate administrative, physical, and technical safeguards to protect the confidentiality, integrity, and availability of electronic health record information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F5",
+   "topic": "Breach presumption and documented risk assessment",
+   "plan_quote": "## 2. Discovery and risk assessment",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses this topic. The cited requirement is consistent with the practice described, subject to implementation and the full legal text.",
+   "recommended_action": "Require a documented, fact-specific assessment and retain the basis for any no-notice determination.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.402",
+     "quote": "there is a low probability that the protected health information has been compromised",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F6",
+   "topic": "HIPAA individual breach-notice deadline",
+   "plan_quote": "The District notifies each affected individual in writing within 90 days after the breach is discovered. Notices are sent by first-class mail. If contact information is out of date for ten or more people, the District posts a notice on",
+   "category": "conflict",
+   "severity": "high",
+   "analysis": "The policy states a numerical deadline longer than the cited legal maximum. The longer deadline should not be used for this reporting duty.",
+   "recommended_action": "State the 60-calendar-day outer limit, prompt-action obligation, discovery rule, and applicable law-enforcement delay procedure.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.404(b)",
+     "quote": "without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F7",
+   "topic": "Required breach-notice content",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No matching policy language was found for this requirement. The quoted heading identifies the policy being reviewed; absence from this document is not proof of noncompliance elsewhere.",
+   "recommended_action": "List the required notice elements and ensure notices use plain language and provide contact procedures.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.404(c)(1)",
+     "quote": "A brief description of what happened, including the date of the breach and the date of the discovery of the breach, if known",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F8",
+   "topic": "HIPAA media notice threshold",
+   "plan_quote": "individuals, the District keeps a log and reports to the Secretary of HHS within 60 days after the end of each calendar year. For breaches affecting 500 or more individuals, the District notifies the Secretary at the same time it",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses this topic. The cited requirement is consistent with the practice described, subject to implementation and the full legal text.",
+   "recommended_action": "Include the media-notice trigger and assign responsibility for determining resident counts.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.406(a)",
+     "quote": "For a breach of unsecured protected health information involving more than 500 residents of a State or jurisdiction, a covered entity shall, following the discovery of the breach",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F9",
+   "topic": "HHS Secretary reporting for breaches affecting fewer than 500 people",
+   "plan_quote": "individuals, the District keeps a log and reports to the Secretary of HHS within 60 days after the end of each calendar year. For breaches affecting 500 or more individuals, the District notifies the Secretary at the same time it",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses this topic. The cited requirement is consistent with the practice described, subject to implementation and the full legal text.",
+   "recommended_action": "Describe the small-breach log and annual submission process, as well as contemporaneous reporting for larger breaches.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.408(c)",
+     "quote": "not later than 60 days after the end of each calendar year, provide the notification required by paragraph (a) of this section for breaches discovered during the preceding calendar year",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F10",
+   "topic": "Texas sensitive-personal-information notice",
+   "plan_quote": "This policy sets out how the District responds when protected health information or sensitive personal information may have been acquired, used or disclosed without authorization.",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses this topic. The cited requirement is consistent with the practice described, subject to implementation and the full legal text.",
+   "recommended_action": "Address Texas notice duties separately from HIPAA, including the applicable trigger, individuals, and law-enforcement delay.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Tex. Bus. & Com. Code § 521.053(b)",
+     "quote": "The disclosure shall be made without unreasonable delay and in each case not later than the 60th day after the date on which the person determines that the breach occurred",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F11",
+   "topic": "Texas Attorney General breach report",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "No matching policy language was found for this requirement. The quoted heading identifies the policy being reviewed; absence from this document is not proof of noncompliance elsewhere.",
+   "recommended_action": "Add a threshold check, 30-day reporting deadline, required report contents, and an accountable reporting owner.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Tex. Bus. & Com. Code § 521.053(i)",
+     "quote": "not later than the 30th day after the date on which the person determines that the breach occurred if the breach involves at least 250 residents of this state.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F12",
+   "topic": "Security-incident identification, response, mitigation, and documentation",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses this topic. The cited requirement is consistent with the practice described, subject to implementation and the full legal text.",
+   "recommended_action": "Define reporting, triage, containment, mitigation, documentation, escalation, and post-incident review.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(6)(i)",
+     "quote": "Implement policies and procedures to address security incidents.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(6)(ii)",
+     "quote": "Identify and respond to suspected or known security incidents; mitigate, to the extent practicable, harmful effects of security incidents that are known to the covered entity or business associate; and document security incidents and their outcomes.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F13",
+   "topic": "Texas local-government cybersecurity incident report within 48 hours",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "No matching policy language was found for this requirement. The quoted heading identifies the policy being reviewed; absence from this document is not proof of noncompliance elsewhere.",
+   "recommended_action": "Add the separate Texas Cyber Command report, 48-hour clock, internal escalation, and applicable command-rule reporting steps.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-localgov-ch201-records-general",
+     "section": "Tex. Local Gov't Code § 201.003(7)",
+     "quote": "Local government means a county, including all district and precinct offices of a county, municipality, public school district, appraisal district, or any other special-purpose district or authority.",
+     "check": {
+      "quote": "near",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Tex. Gov't Code § 2063.302(a)",
+     "quote": "A state agency or local government that owns, licenses, or maintains computerized data that includes sensitive personal information, confidential information, or information the disclosure of which is regulated by law shall, in the event of a cybersecurity incident:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Tex. Gov't Code § 2063.302(a)(2)",
+     "quote": "not later than 48 hours after the discovery of the cybersecurity incident, notify:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F14",
+   "topic": "Texas post-recovery cybersecurity incident report",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "No matching policy language was found for this requirement. The quoted heading identifies the policy being reviewed; absence from this document is not proof of noncompliance elsewhere.",
+   "recommended_action": "Include the post-recovery report and assign responsibility for documenting the cause and submitting it on time.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-localgov-ch201-records-general",
+     "section": "Tex. Local Gov't Code § 201.003(7)",
+     "quote": "Local government means a county, including all district and precinct offices of a county, municipality, public school district, appraisal district, or any other special-purpose district or authority.",
+     "check": {
+      "quote": "near",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Tex. Gov't Code § 2063.302(b)",
+     "quote": "Not later than the 10th business day after the date of the eradication, closure, and recovery from a cybersecurity incident, a state agency or local government shall notify the command",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F15",
+   "topic": "Retention of policy and procedure records under the local schedule",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No matching policy language was found for this requirement. The quoted heading identifies the policy being reviewed; absence from this document is not proof of noncompliance elsewhere.",
+   "recommended_action": "Assign the policy to the records-control schedule and retain it through the superseded/discontinued period and any applicable hold.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "Local Schedule GR, GR1000-38",
+     "quote": "procedures, rules, and regulations governing the operations or activities of a local government as a whole or any of its departments, programs, services, or projects. | US, expired, or discontinued + 5 years.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F16",
+   "topic": "Public-information requests and protected health information",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No matching policy language was found for this requirement. The quoted heading identifies the policy being reviewed; absence from this document is not proof of noncompliance elsewhere.",
+   "recommended_action": "Explain referral of public-information requests to the records officer and separation/redaction of confidential patient information.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Tex. Gov't Code § 552.002(a)",
+     "quote": "information that is written, produced, collected, assembled, or maintained under a law or ordinance or in connection with the transaction of official business",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Tex. Gov't Code § 552.002(d)",
+     "quote": "Protected health information as defined by Section 181.006, Health and Safety Code, is not public information and is not subject to disclosure under this chapter.",
+     "check": {
+      "quote": "near",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F17",
+   "topic": "Conditional applicability of 42 CFR part 2",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The document does not identify whether a federally assisted Part 2 program or covered Part 2 records are involved. The rule is conditional, not assumed to apply.",
+   "recommended_action": "Document whether the district operates a federally assisted Part 2 program and identify affected records, recipients, and workflows.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.12(b)",
+     "quote": "A program is considered to be federally assisted if:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F18",
+   "topic": "Part 2 breach-notification overlap",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The document does not identify whether a federally assisted Part 2 program or covered Part 2 records are involved. The rule is conditional, not assumed to apply.",
+   "recommended_action": "If applicable, integrate Part 2 breach workflows with HIPAA notice duties while identifying which entity is responsible for each notice.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(b)",
+     "quote": "shall apply to part 2 programs with respect to breaches of unsecured records in the same manner as those provisions apply to a covered entity",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F19",
+   "topic": "Conditional applicability of 42 CFR part 2",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The policy does not say whether the district operates a federally assisted substance-use-disorder program. Part 2 applicability depends on program and record facts, not the policy title.",
+   "recommended_action": "Document whether the district operates a federally assisted Part 2 program and identify affected records, recipients, and workflows.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.12(b)",
+     "quote": "A program is considered to be federally assisted if:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  }
+ ],
+ "attorney_review": [
+  {
+   "issue": "Conditional applicability of 42 CFR part 2",
+   "why": "Part 2 applies only if the relevant program and records meet its federal-assistance and program definitions; that fact is not established by a policy title.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.12(b)",
+     "quote": "A program is considered to be federally assisted if:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Part 2 breach-notification overlap",
+   "why": "Part 2 programs must apply the HIPAA breach-notification provisions to breaches of unsecured Part 2 records; applicability depends on program status.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.16(b)",
+     "quote": "shall apply to part 2 programs with respect to breaches of unsecured records in the same manner as those provisions apply to a covered entity",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Whether 42 CFR Part 2 applies to this district's records or program",
+   "why": "The district's program-level federal-assistance and program-status facts are not established in the policy text.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.12(b)",
+     "quote": "A program is considered to be federally assisted if:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  }
+ ],
+ "not_in_corpus": [
+  "The corpus is a set of retrieved excerpts, not the complete or official current text of every cited law; verify each conclusion against official current sources.",
+  "The corpus does not establish the district's exact enabling act, county population, current district boundaries, or whether any contingent successor district has been created.",
+  "The corpus does not provide the complete Texas records schedules or every specialty-specific retention rule; the specific record series and any applicable amendments must be verified.",
+  "The corpus does not provide the full text of all Texas Government Code Chapter 2054 AI provisions or implementing rules; do not infer unquoted duties.",
+  "A policy review cannot establish whether systems, vendors, workforce practices, or operational controls actually implement the written policy."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

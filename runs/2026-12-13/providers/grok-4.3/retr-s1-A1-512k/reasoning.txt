@@ -1,0 +1,15 @@
+I need to produce a JSON object for the scenario where the HIPAA Security Rule NPRM is adopted exactly as proposed.
+
+The JSON must contain real_status, spots, checker_patch, and disclaimer. The scenario is hypothetical. The NPRM affects security policies. The corpus contains synthetic policies for breach-notification, user-authentication, records-access-retention, and backup-contingency.
+
+The NPRM would require MFA and encryption. The user-authentication policy currently lacks these requirements. It also specifies 30-day termination and non-annual training. These provisions would need updating.
+
+The backup-contingency policy lacks the 72-hour restore requirement and testing frequency. The checker code cites the NPRM as proposed, which would change to in-force once adopted. Each spot must include where, target, location, change, tier, replacement, and citations. A unified diff is required for the checker patch.
+
+The real_status field will read "hypothetical adoption of NPRM". The user-authentication policy also needs to address shared login in the ED and workforce termination procedures. The backup-contingency policy must add 72-hour restore, annual testing, and patch management requirements.
+
+The checker code also marks proposed MFA and encryption controls as "prop_mfa". These will become final once the NPRM is adopted. Cross-references in other laws may need updating too.
+
+The real_status field will cite the NPRM as proposed only (90 FR 898). The user-authentication policy currently requires 8-character passwords valid for 180 days; these would need to be replaced with MFA. The termination deadline would change from 30 days to one hour under the proposal.
+
+The checker patch will strip the "proposed" label from the CITES dictionary entries for the prop_ keys and update their status to in_force. The build_applicable_rules function must also reflect this new status.

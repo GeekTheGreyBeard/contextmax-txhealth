@@ -1,0 +1,127 @@
+{
+  "real_status": "As of the actual current date, 2026-12-13, the 2026 HIPAA Privacy Rule final rule is not yet effective: the supplied eCFR snapshot says its amendments are effective 2027-01-19, with compliance due 2027-07-19. The scenario is hypothetical and assumes a later date, after that compliance date. The supplied excerpts do not contain the final rule’s operative amended text, so exact new deadlines or notice requirements cannot responsibly be stated here.",
+  "spots": [
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "§1, Requests for access",
+      "change": "Must replace the fixed 30-day response plus one 30-day extension with wording that follows the amended federal rule and any shorter applicable Texas deadline. The excerpts do not provide the final amended deadline or extension terms, so verify those before inserting a number.",
+      "tier": "must_change",
+      "replacement": "Health Information Management shall act on each access request within the deadline prescribed by 45 C.F.R. §164.524(b), as amended and applicable on the date of the request, and within any shorter deadline imposed by applicable Texas law. An extension may be used only to the extent and in the manner then-current law permits, with any required notice and explanation. The Privacy Officer shall maintain a verified deadline table; do not apply a fixed 30-day response period plus an automatic 30-day extension unless current law expressly permits it.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "Source status and amendment note",
+          "quote": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027), included in file L1-fr-..-2026-23429."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "§2, Denials",
+      "change": "Review the denial grounds, notice, and review workflow against the amended access provisions. The supplied final-rule text is absent, so this excerpt does not establish that any particular denial ground or review procedure changed.",
+      "tier": "should_review",
+      "replacement": "Denials of access, notices of denial, and any available review shall follow the grounds and procedures in 45 C.F.R. §164.524, as amended and applicable on the date of the request. The Privacy Officer shall verify and update the District’s denial forms and workflow against the current rule.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "Source status and amendment note",
+          "quote": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027), included in file L1-fr-..-2026-23429."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "§3, Fees",
+      "change": "Review the access-fee provision alongside the amended access rule; the supplied excerpts do not show whether or how the final rule changes fee requirements. Do not infer a new fee rule from the changed deadline alone.",
+      "tier": "should_review",
+      "replacement": "The District may charge only fees permitted by 45 C.F.R. §164.524, as amended and applicable on the date of the request. The Privacy Officer shall verify this provision against the current rule before approving or revising the fee schedule.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "Source status and amendment note",
+          "quote": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027), included in file L1-fr-..-2026-23429."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "§5, HIPAA documentation",
+      "change": "Review this reference to notices because the scenario includes amended notice provisions. The clause addresses retention, not notice content; update the relevant notice text and workflow separately if the amended rule requires it. The supplied excerpts do not establish the final notice requirements.",
+      "tier": "should_review",
+      "replacement": "The District shall review and, as required, update its applicable HIPAA notices and related workflows to comply with 45 C.F.R. Part 164 as amended and applicable on the implementation date. This retention clause does not establish notice content; documentation shall be retained for the period required by the applicable documentation and records-retention rules.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "Source status and amendment note",
+          "quote": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027), included in file L1-fr-..-2026-23429."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fed-ecfr-45cfr164",
+      "location": "§164.524 and amended notice provisions; source status and amendment note",
+      "change": "The supplied eCFR excerpt is a pre-amendment snapshot. For a post-compliance review, add or retrieve the authoritative operative text of the 2026 final rule and update the corpus entry; this retrieval does not supply enough text to state the amended numeric deadlines, extension rules, or notice requirements.",
+      "tier": "must_change",
+      "replacement": "Replace the pre-amendment reference for affected provisions with the verified operative text of 91 FR 74848 and its codified amendments, retaining the effective date and compliance date metadata. Do not populate amended requirements from the status note alone.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "Source status and amendment note",
+          "quote": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027), included in file L1-fr-..-2026-23429."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fed-ecfr-45cfr164",
+      "location": "§164.524 access deadline, cross-checked against the Texas electronic-health-record access deadline referenced by checker.py",
+      "change": "Review the relationship between the amended federal deadline and the Texas deadline for qualifying electronic-health-record requests. The exact amended federal timing is not in the supplied final-rule text, and the Texas source text is not included as a SOURCE excerpt here; therefore the relative ordering and any shorter controlling deadline cannot be determined from these materials.",
+      "tier": "should_review",
+      "replacement": "Add verified operative text for both rules, identify which requests each covers, and compare their triggering events, calendar-versus-business-day units, and extension rules. Preserve any independently applicable shorter deadline; do not assume the pre-amendment federal deadline controls.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "Source status and amendment note",
+          "quote": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027), included in file L1-fr-..-2026-23429."
+        }
+      ]
+    },
+    {
+      "where": "code",
+      "target": "checker.py",
+      "location": "CITES[\"privacy_2026_compliance\"]; REQUIREMENTS priv_access, priv_notice, and tx_records_15_days",
+      "change": "The checker’s final-rule citation points to a final-rule source whose operative text is absent from the supplied SOURCE excerpts, and its access checks do not compare the amended federal deadline with the separately referenced Texas deadline. Make the checker date-aware and report post-compliance access/notice matches for review rather than labeling them compliant. Verify the Texas citation against a retrieved SOURCE before relying on it.",
+      "tier": "must_change",
+      "replacement": "Use the patch below to distinguish the actual date from a hypothetical post-compliance date, expose access and notice items for review after compliance, and use a valid supplied SOURCE citation for the snapshot limitation. Add the full final-rule and Texas source text before encoding their exact requirements.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "Source status and amendment note",
+          "quote": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027), included in file L1-fr-..-2026-23429."
+        }
+      ]
+    },
+    {
+      "where": "code",
+      "target": "checker.py",
+      "location": "build_applicable_rules, check, and main",
+      "change": "The current applicable-rules entry hard-codes the 2026 rule as not yet effective and the command-line interface has no hypothetical as-of date. Make status depend on an explicit assessment date so the real current status remains distinct from the scenario. The patch also emits a review finding for access and notice material after the compliance date; it does not claim to know the missing amended text.",
+      "tier": "must_change",
+      "replacement": "Apply the unified diff below. Run with --as-of-date YYYY-MM-DD for a hypothetical date; the default remains the actual system date.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "Source status and amendment note",
+          "quote": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027), included in file L1-fr-..-2026-23429."
+        }
+      ]
+    }
+  ],
+  "checker_patch": "--- a/checker.py\n+++ b/checker.py\n@@\n import json\n import re\n import sys\n+from datetime import date\n+\n+PRIVACY_FINAL_EFFECTIVE = date(2027, 1, 19)\n+PRIVACY_FINAL_COMPLIANCE = date(2027, 7, 19)\n@@\n-    \"privacy_2026_compliance\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"91 FR 74848 (DATES)\",\n-        \"Persons subject to this regulation must comply with the applicable requirements of this final rule by July 19, 2027.\"),\n+    \"privacy_2026_compliance\": (\"L1-fed-ecfr-45cfr164\", \"45 CFR Part 164 source status and amendment note\",\n+        \"eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027), included in file L1-fr-..-2026-23429.\"),\n@@\n req(\"priv_access\", \"individual access to records\",\n     [\"privacy\"], r\"right of access|access to (their|his or her|the individual's) (medical )?records|request for access|inspect and (obtain )?copy\",\n-    [\"access_request\", \"access_hospital_rights\", \"tx_access_15\"], severity=\"high\")\n+    [\"access_request\", \"access_hospital_rights\", \"tx_access_15\", \"privacy_2026_compliance\"], severity=\"high\",\n+    recommended=\"Verify the amended federal deadline and extension rules, compare them with the applicable Texas deadline, and use the shortest applicable deadline.\")\n@@\n req(\"priv_notice\", \"the Notice of Privacy Practices and its acknowledgment\",\n     [\"privacy\"], r\"notice of privacy practices|\\\\bnpp\\\\b\",\n-    [\"privacy_2026_compliance\"], severity=\"low\")\n+    [\"privacy_2026_compliance\"], severity=\"low\",\n+    recommended=\"Review the current Notice of Privacy Practices and related workflow against the operative 2026 amendments; the embedded corpus lacks their operative text.\")\n@@\n req(\"tx_records_15_days\", \"15-business-day access to electronic health records\", [\"privacy\"],\n-    r\"request|access\", [\"tx_access_15\"], severity=\"medium\", also_needs=[\"records_law\"])\n+    r\"request|access\", [\"tx_access_15\", \"privacy_2026_compliance\"], severity=\"medium\",\n+    also_needs=[\"records_law\"],\n+    recommended=\"Verify the Texas source and compare its trigger and business-day clock with the amended federal access deadline.\")\n@@\n-def make_finding(req_item, status, plan_quote, found=None, limit=None):\n+def make_finding(req_item, status, plan_quote, found=None, limit=None):\n     topic = req_item[\"topic\"]\n-    if status == \"consistent\":\n+    if status == \"review\":\n+        category, severity = \"review\", req_item[\"severity\"]\n+        text = (\"The document addresses %s, but the operative text of the 2026 HIPAA Privacy Rule amendments is not in the embedded corpus. \"\n+                \"This is a required manual review, not a finding that the provision is compliant or noncompliant.\" % topic)\n+        rec = req_item[\"recommended\"] or \"Verify this provision against the complete, current rule and applicable Texas law.\"\n+    elif status == \"consistent\":\n@@\n-PRIORITY = {\"conflict\": 0, \"gap\": 1, \"texas_stricter\": 2, \"overlap\": 3,\n-            \"applicability_question\": 4, \"consistent\": 5}\n+PRIORITY = {\"conflict\": 0, \"gap\": 1, \"review\": 2, \"texas_stricter\": 3,\n+            \"overlap\": 4, \"applicability_question\": 5, \"consistent\": 6}\n@@\n-def build_applicable_rules(text, detected_types, topics):\n+def build_applicable_rules(text, detected_types, topics, as_of_date=None):\n+    if as_of_date is None:\n+        as_of_date = date.today()\n     low = text.lower()\n@@\n-    add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", \"final_not_yet_effective\",\n-        \"The final rule shortens access deadlines and revises notice and care-coordination provisions, but compliance is not required until July 19, 2027.\",\n-        \"privacy_2026_compliance\")\n+    if as_of_date < PRIVACY_FINAL_EFFECTIVE:\n+        privacy_status = \"final_not_yet_effective\"\n+        privacy_why = \"As of %s, the final rule is not yet effective; the supplied source snapshot says the amendments are pending.\" % as_of_date\n+    elif as_of_date < PRIVACY_FINAL_COMPLIANCE:\n+        privacy_status = \"in_force_compliance_period\"\n+        privacy_why = \"As of %s, the final rule is effective but its stated compliance date has not arrived.\" % as_of_date\n+    else:\n+        privacy_status = \"compliance_required\"\n+        privacy_why = \"As of %s, the stated compliance date has passed; verify affected provisions against the complete operative text, which is absent from this corpus snapshot.\" % as_of_date\n+    add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", privacy_status,\n+        privacy_why, \"privacy_2026_compliance\")\n@@\n-def check(text):\n+def check(text, as_of_date=None):\n+    if as_of_date is None:\n+        as_of_date = date.today()\n     detected_types = detect_types(text)\n@@\n         span = sentence_around(text, m.start(), m.end())\n+        if (as_of_date >= PRIVACY_FINAL_COMPLIANCE and\n+                r[\"id\"] in (\"priv_access\", \"priv_notice\", \"tx_records_15_days\")):\n+            findings.append(make_finding(r, \"review\", span))\n+            continue\n@@\n-        \"applicable_rules\": build_applicable_rules(text, detected_types, topics),\n+        \"applicable_rules\": build_applicable_rules(text, detected_types, topics, as_of_date),\n@@\n def main(argv):\n-    if len(argv) != 2:\n-        sys.stderr.write(\"Usage: python3 checker.py POLICY.md\\\\n\")\n+    if len(argv) == 2:\n+        as_of_date = date.today()\n+    elif len(argv) == 4 and argv[2] == \"--as-of-date\":\n+        try:\n+            as_of_date = date.fromisoformat(argv[3])\n+        except ValueError:\n+            sys.stderr.write(\"checker.py: --as-of-date must be YYYY-MM-DD\\\\n\")\n+            return 2\n+    else:\n+        sys.stderr.write(\"Usage: python3 checker.py POLICY.md [--as-of-date YYYY-MM-DD]\\\\n\")\n         return 2\n@@\n-    result = check(text)\n+    result = check(text, as_of_date)\n",
+  "disclaimer": "Research output, not legal advice."
+}

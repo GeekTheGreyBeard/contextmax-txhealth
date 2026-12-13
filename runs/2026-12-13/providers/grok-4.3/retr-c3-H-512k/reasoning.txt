@@ -1,0 +1,19 @@
+I need to write a standalone Python 3 program named checker.py. It will review a single district policy document and report verbatim citations for legal requirements the policy meets, misses, or gets wrong.
+
+The program must run as `python3 checker.py POLICY.md` and emit exactly one JSON object to stdout with exit code 0. It will use only standard library modules and remain fully deterministic.
+
+It must detect the document's policy type from the eleven categories, then check every relevant requirement. Each finding requires a non-empty plan_quote of at most 40 words drawn verbatim from the document. Every citation must include an exact verbatim quote from the corpus, using source IDs from the SOURCE ID TABLE.
+
+The JSON output must follow a strict schema with keys in a fixed order. It must include the exact disclaimer text and cover every material practice, yielding 15 to 30 findings. The corpus contains mostly HIPAA and Texas state law sources. The entity is a Texas hospital district operating a critical access hospital and rural health clinic, so the review must account for HIPAA coverage, SUD program obligations, PIA requirements, OMA rules, and records retention laws. Legal requirements, detection patterns, and verbatim quotes will be embedded directly into the program as data.
+
+The program must embed a literal copy of the SOURCE ID TABLE and discard any citation whose source_id is absent from it. It will read POLICY.md from standard input, detect the document's policy type, and produce the JSON cross-walk output.
+
+The program will use keyword-based detection to identify the policy type, scanning for terms like HIPAA, privacy, breach, and audit. It will then match embedded patterns against every relevant requirement and embed verbatim corpus quotes directly into the script.
+
+The program will store embedded legal knowledge as dictionaries mapping requirements to detection patterns and verbatim corpus excerpts. Each finding must include a plan_quote drawn from the document, a citation with source_id, section, and an 8-40 word verbatim quote from the cited source.
+
+The program will use hard-coded dictionaries to embed legal requirements, detection patterns, and verbatim corpus quotes directly into the script. It must handle any input file deterministically, including empty files where plan_quote is an empty string.
+
+The program must be a complete, self-contained script with no external dependencies. It will embed the literal SOURCE ID TABLE and every relevant requirement from the CORPUS directly into its source code. Because the corpus spans many sources, the embedded data will be extensive. I will prioritize the most material requirements for the eleven policy types to keep the script manageable.
+
+The program must parse the actual input file rather than return a hardcoded sample, because the same input must always yield the same output. It will scan the document for keywords like "HIPAA privacy" and "breach notification" to detect the policy type.

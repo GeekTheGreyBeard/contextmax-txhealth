@@ -1,0 +1,83 @@
+{
+ "checker": "/workspace/contextmax-txhealth/runs/2026-12-13/providers/gpt-6.2-sol/retr-c3-A1-128k/checker.py",
+ "code_sha256": "6e362638f18cbfd171fdec11fb16648a94033a8adb4698dd9bc513282f666061",
+ "static": {
+  "imports": [
+   "collections",
+   "dataclasses",
+   "json",
+   "re",
+   "sys"
+  ],
+  "forbidden_imports": [],
+  "open_calls": 0,
+  "lines": 306
+ },
+ "python": "3.13.5",
+ "docs": {
+  "syn01-breach-notification": {
+   "status": "bad_json",
+   "exit": 0,
+   "t": 0.04,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": ""
+  },
+  "syn02-user-authentication": {
+   "status": "bad_json",
+   "exit": 0,
+   "t": 0.03,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": ""
+  },
+  "syn03-records-access-retention": {
+   "status": "bad_json",
+   "exit": 0,
+   "t": 0.03,
+   "t2": 0.04,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": ""
+  },
+  "syn04-backup-contingency": {
+   "status": "bad_json",
+   "exit": 0,
+   "t": 0.03,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": ""
+  },
+  "null": {
+   "status": "bad_json",
+   "exit": 0,
+   "t": 0.03,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": ""
+  },
+  "fictional-hospital-district-ai-scribe-rollout-plan": {
+   "status": "bad_json",
+   "exit": 0,
+   "t": 0.03,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": ""
+  },
+  "fictional-hospital-district-records-access-telehealth-policy": {
+   "status": "bad_json",
+   "exit": 0,
+   "t": 0.04,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": ""
+  }
+ },
+ "all_ok": false
+}

@@ -1,0 +1,44 @@
+{
+ "name": "retr-s2-A1-512k",
+ "provider": "xai",
+ "model": "grok-4.3",
+ "started": "2026-12-13T07:21:10-0700",
+ "max_tokens": 120000,
+ "reasoning_effort": "high",
+ "retrieval": "A1",
+ "budget": 512000,
+ "test": "s2",
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 490844,
+  "completion_tokens": 3949,
+  "total_tokens": 496027,
+  "prompt_tokens_details": {
+   "text_tokens": 490844,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 128
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1234,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 12527562000
+ },
+ "timings": {
+  "total_s": 81.9,
+  "ttft_s": 46.0
+ },
+ "id": "4bd431b2-b96f-9b65-8bca-89395b631616",
+ "cached_tokens": 128,
+ "cache_write_tokens": 0,
+ "billed_output_tokens": 5183,
+ "repeat": false,
+ "cost_usd": 1.2528,
+ "cost_source": "list-price computation from API usage",
+ "cost_usd_billed": 1.2528
+}

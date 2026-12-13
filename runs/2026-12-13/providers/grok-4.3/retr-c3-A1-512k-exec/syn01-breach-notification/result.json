@@ -1,0 +1,50 @@
+{
+ "document_summary": "The document appears to be a 7. breach notification policy and 8. security incident response policy for a Texas hospital district operating a critical access hospital and rural health clinic.",
+ "entity_type_analysis": "Texas hospital district (political subdivision under Texas Health & Safety Code), HIPAA covered entity, subject to Public Information Act, Open Meetings Act, and local records law. May operate federally assisted SUD program.",
+ "applicable_rules": [
+  {
+   "law": "Texas Breach Notification (Tex. Bus. & Com. Code § 521.053)",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Texas hospital district subject to state breach notification for sensitive personal information.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+    "section": "Sec. 521.053(b)",
+    "quote": "A person who conducts business in this state and owns or licenses computerized data that includes sensitive personal information shall disclose any breach of system security, after discovering or receiving notification of the breach, to any individual whose sensitive personal information was, or is reasonably believed to have been, acquired by an unauthorized person.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Hospital District Laws (Health & Safety Code Ch. 281/282)",
+   "layer": "enabling_act",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Entity is a Texas hospital district.",
+   "citation": {
+    "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+    "section": "Sec. 281.046",
+    "quote": "Beginning on the date on which taxes are collected for the district, the district assumes full responsibility for furnishing medical and hospital care for indigent and needy persons residing in the district.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  }
+ ],
+ "findings": [],
+ "attorney_review": [
+  {
+   "issue": "Proposed rule provisions (e.g., from L1-fr-proposed-2024-30983)",
+   "why": "Do not treat as current law per instructions.",
+   "citations": []
+  }
+ ],
+ "not_in_corpus": [],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

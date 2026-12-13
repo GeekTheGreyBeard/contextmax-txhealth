@@ -1,0 +1,21 @@
+The user wants a JSON report for four synthetic policies under a hypothetical scenario where today is after the 2026 HIPAA Privacy Rule compliance date but before it becomes effective.
+
+The checker script is designed for a single policy, but the scenario requires evaluating all four synthetic policies together. The output will be one JSON object containing real_status and spots for each document.
+
+The 2026 Privacy Rule has a July 19, 2027 compliance date. The JSON must identify every spot that would need to change or be reviewed in the synthetic policies, the corpus law, and the checker code.
+
+The JSON schema requires real_status, spots, checker_patch, and disclaimer fields. I will now analyze the four synthetic policies against the corpus to identify specific gaps.
+
+Syn01 breach-notification policy contains several gaps. It sets 90-day notice periods instead of the required 60 days under 45 CFR 164.404(b). It omits Attorney General notification, media reporting for 500 or more affected individuals, and risk assessment details. Retention is three years rather than six.
+
+Syn02 user-authentication policy violates unique-user requirements by allowing shared ED logins. It mandates 180-day password changes and lacks multi-factor authentication. Termination procedures require 30 days instead of immediate action.
+
+Syn02 also lacks annual training and requires three-year reviews instead of annual ones.
+
+Syn03 sets 30-day access periods with a 30-day extension, but the 2026 rule mandates 15 days. Its five-year hospital retention conflicts with Texas state law, which requires ten years. It omits patient notice before record destruction.
+
+Syn04 stores backups in Canada, violating U.S. storage requirements. It lacks a 72-hour restore window, emergency mode, and testing procedures.
+
+The JSON will list replacement text for each identified gap. The 2026 Privacy Rule is treated as effective under the hypothetical scenario, while the scenario itself remains hypothetical.
+
+The spots array will contain one object per identified gap. The policies also omit Texas EHR requirements for AI disclosure and sex field handling.

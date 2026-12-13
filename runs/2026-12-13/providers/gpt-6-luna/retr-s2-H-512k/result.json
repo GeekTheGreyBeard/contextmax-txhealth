@@ -1,0 +1,377 @@
+{
+ "real_status": "As of 2026-12-13, the 2026 HIPAA Privacy Rule is final but not yet effective: its effective date is 2027-01-19 and its compliance date is 2027-07-19. The scenario’s post-compliance date is hypothetical; the changes below assume that hypothetical date and do not describe the rule as currently in force.",
+ "spots": [
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "§ 3, Notice to patients",
+   "change": "Must change the 90-day deadline: HIPAA requires notice without unreasonable delay and no later than 60 calendar days after discovery. Texas law also requires notice within 60 days after determining a breach, so procedures should track both triggers and use the earlier applicable deadline.",
+   "tier": "must_change",
+   "replacement": "The District will notify affected individuals without unreasonable delay and no later than 60 calendar days after discovery, as required by HIPAA. Where Texas Business & Commerce Code § 521.053 also applies, the District will provide notice without unreasonable delay and no later than the 60th day after determining that the breach occurred. For substitute notice affecting 10 or more individuals with insufficient or out-of-date contact information, the District will use a legally permitted notice method and provide the required toll-free number.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.404(b)",
+     "quote": "without unreasonable delay and in no case later than 60 calendar days after discovery of a breach."
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Tex. Bus. & Com. Code § 521.053(b)",
+     "quote": "The disclosure shall be made without unreasonable delay and in each case not later than the 60th day after the date on which the person determines that the breach occurred"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "§ 4, Notice to regulators",
+   "change": "Must change the categorical statement that no state agency is notified. Texas requires Attorney General notice for a breach involving at least 250 Texas residents; that deadline is distinct from HIPAA reporting to the Secretary.",
+   "tier": "must_change",
+   "replacement": "For breaches involving fewer than 500 individuals, the District will maintain the required log and notify the Secretary of HHS no later than 60 days after the end of the calendar year in which the breaches were discovered. For breaches involving 500 or more individuals, the District will notify the Secretary contemporaneously with individual notice. When a breach involving sensitive personal information affects at least 250 Texas residents, the District will also notify the Texas Attorney General as soon as practicable and no later than the 30th day after determining that the breach occurred. HIPAA reporting does not replace any applicable Texas notice.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Tex. Bus. & Com. Code § 521.053(i)",
+     "quote": "not later than the 30th day after the date on which the person determines that the breach occurred if the breach involves at least 250 residents of this state."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.408(c)",
+     "quote": "not later than 60 days after the end of each calendar year, provide the notification required by paragraph (a) of this section for breaches discovered during the preceding calendar year."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "§ 5, Media",
+   "change": "Must change the Texas-only geographic wording. HIPAA’s media-notice threshold concerns more than 500 residents of a State or jurisdiction, not only Texas residents.",
+   "tier": "must_change",
+   "replacement": "For a breach involving more than 500 residents of any State or jurisdiction, the District will notify prominent media outlets serving that State or jurisdiction, without unreasonable delay and no later than 60 calendar days after discovery.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.406(a)-(b)",
+     "quote": "For a breach of unsecured protected health information involving more than 500 residents of a State or jurisdiction, a covered entity shall, following the discovery of the breach"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "§ 6, Business associates",
+   "change": "Must change the 90-day breach-reporting period to the current 60-day outside limit, without unreasonable delay. Under the hypothetical 2026 Privacy Rule amendments, review the written business associate arrangement to specify who handles an individual’s access request, including a request to send an electronic copy to the individual’s designee.",
+   "tier": "must_change",
+   "replacement": "Business associates must notify the District of a breach of unsecured protected health information without unreasonable delay and no later than 60 calendar days after discovery. The written business associate contract or arrangement must also specify whether the business associate or the District will respond to an individual’s access request, including a request to transmit an electronic copy to the individual or the individual’s designee, as permitted by law.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.410(b)",
+     "quote": "a business associate shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Final regulatory text, 45 CFR 164.502(a)(4)(ii)",
+     "quote": "To the covered entity or, when specified in the written contract or other written arrangement with a business associate required by § 164.502(e)(2), to the individual or the individual's designee"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "§ 7, Cybersecurity incidents",
+   "change": "Must change the assertion that no outside reporting is required unless patient information is breached. Texas law separately requires local governments to notify the Texas Cyber Command within 48 hours of discovery of a covered cybersecurity incident and provide a follow-up report after recovery.",
+   "tier": "must_change",
+   "replacement": "The IT Director will coordinate incident response under the incident response plan. For a cybersecurity incident within the scope of Tex. Gov’t Code § 2063.302, the District will notify the Texas Cyber Command, including its chief, no later than 48 hours after discovery and will submit the required incident details and cause analysis no later than the 10th business day after eradication, closure, and recovery. These reports are separate from any HIPAA, Texas breach-notice, or other required reporting.",
+   "citations": [
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Tex. Gov’t Code § 2063.302(a)",
+     "quote": "A state agency or local government that owns, licenses, or maintains computerized data that includes sensitive personal information, confidential information, or information the disclosure of which is regulated by law shall, in the event of a cybersecurity incident:"
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Tex. Gov’t Code § 2063.302(a)(2)",
+     "quote": "not later than 48 hours after the discovery of the cybersecurity incident, notify: (A) the command, including the chief"
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Tex. Gov’t Code § 2063.302(b)",
+     "quote": "Not later than the 10th business day after the date of the eradication, closure, and recovery from a cybersecurity incident"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "§ 8, Records",
+   "change": "Must change the three-year retention period for HIPAA compliance documentation to six years. Retain any record longer if another applicable retention schedule or legal hold requires it.",
+   "tier": "must_change",
+   "replacement": "HIPAA policies, procedures, notices, authorizations, breach assessments, notification records, and other required compliance documentation will be retained for six years from creation or from the date last in effect, whichever is later. Records subject to a longer mandatory retention period or a litigation, claim, audit, public-information request, or other hold will be retained until that requirement or hold ends.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(j)(2)",
+     "quote": "A covered entity must retain the documentation required by paragraph (j)(1) of this section for six years from the date of its creation or the date when it last was in effect, whichever is later."
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, Introduction",
+     "quote": "A local government record may not be destroyed if any litigation, claim, negotiation, audit, public information request, administrative review, or other action involving the record is initiated prior to the destruction of the record"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§ 1, Requests for access",
+   "change": "Must change the 30-day response deadline under the hypothetical post-compliance rule to 15 calendar days, as soon as practicable. Preserve the one possible 30-calendar-day extension with its written-reason and completion-date requirements. Also remove barriers from verification, allow applicable requests to direct an electronic copy to a designee, and preserve the separate Texas 15-business-day EHR deadline; the federal calendar-day deadline is generally earlier.",
+   "tier": "must_change",
+   "replacement": "The District will act on an access request as soon as practicable and no later than 15 calendar days after receipt. The District may take one extension of no more than 30 calendar days only if, within the initial 15-day period, it gives the individual a written statement of the reasons for delay and the date by which it will complete its action. The District may require a written request only if it informs individuals of that requirement, and will not impose unreasonable verification measures when a less burdensome measure is practicable. When requested and required by law, the District will transmit an electronic copy to the person designated by the individual. For electronic health records covered by Texas Health & Safety Code § 181.102, staff will also track that statute’s 15-business-day deadline and meet the earlier applicable deadline.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Final regulatory text and preamble, 45 CFR 164.524(b)(2)",
+     "quote": "a covered entity provide access to individuals “as soon as practicable,” but no later than 15 calendar days after receipt of a request."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Final regulatory text and preamble, 45 CFR 164.524(b)(2)(ii)",
+     "quote": "with the possibility of one 30-calendar-day extension (rather than the proposed 15-day extension)"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Preamble, 45 CFR 164.524(b)(1)",
+     "quote": "it may not impose unreasonable measures that impede the individual from obtaining access when a measure that is less burdensome for the individual is practicable for the entity."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Final regulatory text, 45 CFR 164.502(a)(2)(ii)",
+     "quote": "To a person designated by the individual, when requested under, and required by, § 164.524."
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code § 181.102(a)",
+     "quote": "not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§ 3, Fees",
+   "change": "Must revise the blanket cost-based-fee statement to reflect the amended access-fee rules. The rule limits chargeable costs and prohibits fees for inspection and internet-based access to ePHI maintained by or for the covered entity.",
+   "tier": "must_change",
+   "replacement": "The District will not charge for inspection of protected health information or for an individual’s internet-based access to electronic protected health information maintained by or on behalf of the District. For other permitted copies or agreed summaries or explanations, any fee will be reasonable, cost-based, and limited to costs allowed by 45 CFR 164.524, including permitted copying labor, supplies for a non-electronic copy, postage for a mailed non-electronic copy, and agreed preparation of a summary or explanation.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Final regulatory text, 45 CFR 164.524(c)(4)(ii)",
+     "quote": "A covered entity may not impose a fee in either of the following circumstances:"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Final regulatory text, 45 CFR 164.524(c)(4)(ii)(B)",
+     "quote": "An individual accesses electronic protected health information maintained by or on behalf of the covered entity using an internet-based method, such as a personal health application."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Final regulatory text, 45 CFR 164.524(c)(4)(i)",
+     "quote": "the covered entity may impose a reasonable, cost-based fee, provided that the fee includes only the cost of the following:"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§ 4, Retention and destruction",
+   "change": "Must change the stated five-year and age-18 destruction rules for local public-hospital patient records. The retrieved Local Schedule HR assigns hospital patient records 10 years after last service or until the patient’s 21st birthday, whichever is later; apply any longer hold or other applicable rule.",
+   "tier": "must_change",
+   "replacement": "The District will retain hospital patient records for at least 10 years after the last date of service or until the patient’s 21st birthday, whichever is later, consistent with Local Schedule HR, HR4800-04. The District will not destroy a record while a litigation, claim, negotiation, audit, public-information request, administrative review, or other action involving that record remains unresolved.",
+   "citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, scope and Part 3, HR4800-04",
+     "quote": "including: public health districts, public hospitals, hospital districts, hospital authorities"
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, Part 3, HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, Introduction",
+     "quote": "A local government record may not be destroyed if any litigation, claim, negotiation, audit, public information request, administrative review, or other action involving the record is initiated"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§ 5, HIPAA documentation",
+   "change": "Must replace the three-year retention period with HIPAA’s six-year period. In the hypothetical post-compliance setting, review and revise the Notice of Privacy Practices to reflect the amended access rights and fee information.",
+   "tier": "must_change",
+   "replacement": "Privacy policies, notices, signed authorizations, and other HIPAA-required documentation will be retained for six years from creation or from the date last in effect, whichever is later. Before applying the hypothetical amended Privacy Rule, the District will revise and distribute its Notice of Privacy Practices as required, including the required description of access to copies and applicable fees.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.530(j)(2)",
+     "quote": "retain the documentation required by paragraph (j)(1) of this section for six years from the date of its creation or the date when it last was in effect, whichever is later."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Final regulatory text, 45 CFR 164.520(b)(1)(i)",
+     "quote": "HOW TO EXERCISE YOUR RIGHT TO GET COPIES OF YOUR RECORDS AT LIMITED COST OR, IN SOME CASES, FREE OF CHARGE."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn04-backup-contingency",
+   "location": "§ 1, Backups",
+   "change": "Must change the Toronto replication location if the replicated material is an electronic health record containing patient information under the District’s control. The Texas U.S.-storage requirement applies to storage on or after 2026-01-01, including cloud and third-party storage.",
+   "tier": "must_change",
+   "replacement": "The District will maintain backups of electronic health records containing patient information under its control only at facilities physically located in the United States or a U.S. territory. Before using a cloud, third-party, or subcontracted facility, the District will verify and document the physical storage location and require the vendor to maintain that location throughout the service.",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Tex. Health & Safety Code § 183.002(a)",
+     "quote": "A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States."
+    },
+    {
+     "source_id": "L2-tx-bill-sb1188-enrolled-electronic-health-records",
+     "section": "SB 1188, § 2(b)",
+     "quote": "Section 183.002, Health and Safety Code, as added by this Act, applies to the storage of an electronic health record on or after January 1, 2026"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "location": "45 CFR 164.524; 164.502; 164.520",
+   "change": "For the hypothetical, apply the final amendments after the assumed compliance date: access response timing and fees change; required disclosures include disclosure to an individual-designated person when applicable; and NPP content changes. These are final rule provisions, not current requirements as of 2026-12-13.",
+   "tier": "must_change",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "91 FR 74848, DATES",
+     "quote": "The final rule is effective on January 19, 2027."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "91 FR 74848, DATES",
+     "quote": "Persons subject to this regulation must comply with the applicable requirements of this final rule by July 19, 2027."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Final regulatory text, 45 CFR 164.502(a)(2)(ii)",
+     "quote": "To a person designated by the individual, when requested under, and required by, § 164.524."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "location": "45 CFR 164.532(e), business associate transition",
+   "change": "Review existing written business associate arrangements for eligibility for the limited transition period and calendar renewal dates. It is not a general extension of other compliance duties; under the hypothetical, the transition ends at the earlier specified date.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Final regulatory text, 45 CFR 164.532(e)(1)",
+     "quote": "the contract or other arrangement is not renewed or modified from January 19, 2027, until July 19, 2027."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Final regulatory text, 45 CFR 164.532(e)(2)",
+     "quote": "The date such contract or other arrangement is renewed or modified on or after July 19, 2027; or (ii) January 18, 2028."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L2-tx-hsc-ch181-medical-records-privacy",
+   "location": "§§ 181.001(3), 181.002(a), 181.102(a), 181.154(b)-(c)",
+   "change": "Review the interaction between the new federal 15-calendar-day access period and Texas’s separate 15-business-day EHR-access deadline; the deadlines are not interchangeable, and the federal deadline is generally earlier. Also review electronic-disclosure workflows: the Texas statute separately requires authorization for electronic disclosure unless a listed exception applies, while the new federal rule clarifies care-coordination and case-management scope. Do not assume the federal permission displaces a more protective Texas requirement.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code § 181.102(a)",
+     "quote": "not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code § 181.154(b)",
+     "quote": "a covered entity may not electronically disclose an individual's protected health information to any person without a separate authorization from the individual or the individual's legally authorized representative for each disclosure."
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code § 181.002(a)",
+     "quote": "this chapter does not affect the validity of another statute of this state that provides greater confidentiality for information made confidential by this chapter."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "91 FR 74848, Table of Contents",
+     "quote": "Amending the Definition of Health Care Operations To Clarify the Scope of Care Coordination and Case Management"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L3-tx-hsc-ch241-hospital-licensing",
+   "location": "§ 241.154(a)",
+   "change": "Review the hospital-specific access deadline against the new federal deadline. The retrieved Texas provision uses a 15th-day deadline for the specified written request; do not replace it with a 30-day period or assume the federal change removes the state requirement.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L3-tx-hsc-ch241-hospital-licensing",
+     "section": "Tex. Health & Safety Code § 241.154(a)",
+     "quote": "not later than the 15th day after the date the request and payment authorized under Subsection (b) are received"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L2-tx-hsc-ch611-mental-health-records",
+   "location": "§ 611.008(a)",
+   "change": "Review access workflows for records covered by this chapter. Its 15th-day response rule remains a separate state obligation and should be coordinated with, not treated as replaced by, the hypothetical 15-calendar-day HIPAA deadline.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch611-mental-health-records",
+     "section": "Tex. Health & Safety Code § 611.008(a)",
+     "quote": "not later than the 15th day after the date of receiving the request"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "CITES['access_request']; REQUIREMENTS['priv_access']; build_applicable_rules; max_days parsing",
+   "change": "The checker cites the old 30-day HIPAA access period and hard-codes the 2026 rule as not yet effective. Add a hypothetical-compliance option, update access citations and checks to the 15-calendar-day rule, distinguish calendar from business days, and check amended fees, designated-person access, and Texas cybersecurity-incident reporting.",
+   "tier": "must_change",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Final regulatory text and preamble, 45 CFR 164.524(b)(2)",
+     "quote": "a covered entity provide access to individuals “as soon as practicable,” but no later than 15 calendar days after receipt of a request."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Final regulatory text, 45 CFR 164.524(c)(4)(ii)",
+     "quote": "An individual accesses electronic protected health information maintained by or on behalf of the covered entity using an internet-based method, such as a personal health application."
+    }
+   ]
+  }
+ ],
+ "checker_patch": "--- a/checker.py\n+++ b/checker.py\n@@\n-    \"access_request\": (\"L1-fed-ecfr-45cfr164\", \"45 CFR 164.524(b)(2)(i)\",\n-        \"Except as provided in paragraph (b)(2)(ii) of this section, the covered entity must act on a request for access no later than 30 days after receipt of the request as follows.\"),\n+    \"access_request\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.524(b)(2)(i)\",\n+        \"a covered entity provide access to individuals “as soon as practicable,” but no later than 15 calendar days after receipt of a request.\"),\n+    \"access_verification\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.514(h)(2)(v)\",\n+        \"A covered entity may not impose unreasonable verification measures on an individual that would impede the individual from exercising a right under this part.\"),\n+    \"access_direct\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.502(a)(2)(ii)\",\n+        \"To a person designated by the individual, when requested under, and required by, § 164.524.\"),\n+    \"access_fee\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.524(c)(4)(ii)\",\n+        \"A covered entity may not impose a fee in either of the following circumstances:\"),\n@@\n     \"tx_local_breach\": (\"L3-tx-localgov-ch205-records-retention-local-govts\", \"Tex. Loc. Gov't Code \" + ESC + \"205.010(b)\",\n         \"A local government that owns, licenses, or maintains computerized data that includes sensitive personal information shall comply, in the event of a breach of system security, with the notification requirements of Section 521.053\"),\n+    \"tx_command_48\": (\"L2-tx-gov-ch2063-texas-cyber-command\", \"Tex. Gov't Code § 2063.302(a)(2)\",\n+        \"not later than 48 hours after the discovery of the cybersecurity incident, notify: (A) the command, including the chief\"),\n@@\n-req(\"priv_access\", \"individual access to records\",\n-    [\"privacy\"], r\"right of access|access to (their|his or her|the individual's) (medical )?records|request for access|inspect and (obtain )?copy\",\n-    [\"access_request\", \"access_hospital_rights\", \"tx_access_15\"], severity=\"high\")\n+req(\"priv_access\", \"individual access to records\",\n+    [\"privacy\"], r\"right of access|access to (their|his or her|the individual's) (medical )?records|request for access|request(?:s)? (?:a )?copies|inspect and (obtain )?copy\",\n+    [\"access_request\", \"access_hospital_rights\", \"tx_access_15\", \"access_verification\", \"access_direct\"],\n+    severity=\"high\", kind=\"max_days\", limit=15, keyword=\"access\",\n+    recommended=\"Act as soon as practicable and no later than 15 calendar days; document any permitted extension and honor any shorter applicable deadline.\")\n+req(\"priv_access_fees\", \"fees for access to protected health information\",\n+    [\"privacy\"], r\"fee|cost-based|charge\",\n+    [\"access_fee\"], severity=\"medium\", only_if_present=True)\n@@\n req(\"breach_ba\", \"business associate notification to the covered entity\",\n@@\n     [\"breach_notice_ba\"], severity=\"high\", kind=\"max_days\", limit=60, keyword=\"breach\")\n+req(\"breach_tx_command\", \"Texas Cyber Command notice after a cybersecurity incident\",\n+    [\"breach\", \"security_incident\"], r\"cybersecurity incident|cyber incident|48 hours\",\n+    [\"tx_command_48\"], severity=\"high\", kind=\"max_hours\", limit=48, keyword=\"incident\")\n@@\n-DAY_NUM = re.compile(r\"(\\d+)(?:st|nd|rd|th)?[\\s-]+(?:calendar\\s+|business\\s+|working\\s+)?days?\\b\", re.I)\n+DAY_NUM = re.compile(r\"(\\d+)(?:st|nd|rd|th)?[\\s-]+(?:(calendar|business|working)\\s+)?days?\\b\", re.I)\n@@\n def numbers(span, unit):\n     if unit == \"days\":\n-        pat = DAY_NUM\n+        return [int(n) for n, _kind in DAY_NUM.findall(span)]\n@@\n     return [int(n) for n in pat.findall(span)]\n+\n+\n+def calendar_day_numbers(span):\n+    \"\"\"Return only calendar or unqualified day counts; never treat business days as calendar days.\"\"\"\n+    return [int(n) for n, kind in DAY_NUM.findall(span)\n+            if not kind or kind.lower() == \"calendar\"]\n@@\n-    add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", \"final_not_yet_effective\",\n-        \"The final rule shortens access deadlines and revises notice and care-coordination provisions, but compliance is not required until July 19, 2027.\",\n+    add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\",\n+        \"in_force\" if privacy_rule_compliant else \"final_not_yet_effective\",\n+        (\"Scenario assumption: the compliance date has passed; apply the amended access, fee, and related provisions.\" if privacy_rule_compliant else\n+         \"The rule is final but, as of the real current date, is not yet effective; its compliance date is July 19, 2027.\"),\n         \"privacy_2026_compliance\")\n@@\n-def build_applicable_rules(text, detected_types, topics):\n+def build_applicable_rules(text, detected_types, topics, privacy_rule_compliant=False):\n@@\n-def check(text):\n+def check(text, privacy_rule_compliant=False):\n@@\n-            nums = numbers(span, \"days\")\n+            nums = calendar_day_numbers(span)\n@@\n-        \"applicable_rules\": build_applicable_rules(text, detected_types, topics),\n+        \"applicable_rules\": build_applicable_rules(text, detected_types, topics, privacy_rule_compliant),\n@@\n def main(argv):\n-    if len(argv) != 2:\n-        sys.stderr.write(\"Usage: python3 checker.py POLICY.md\\n\")\n+    if len(argv) not in (2, 3) or (len(argv) == 3 and argv[2] != \"--assume-2026-privacy-compliance\"):\n+        sys.stderr.write(\"Usage: python3 checker.py POLICY.md [--assume-2026-privacy-compliance]\\n\")\n         return 2\n@@\n-    result = check(text)\n+    result = check(text, privacy_rule_compliant=(len(argv) == 3))\n*** End Patch",
+ "disclaimer": "Research output, not legal advice."
+}

@@ -1,0 +1,40 @@
+{
+ "name": "retr-inv-H-32k",
+ "provider": "openai",
+ "model": "gpt-6-luna",
+ "started": "2026-12-13T07:17:15-0700",
+ "max_tokens": 120000,
+ "reasoning_effort": "high",
+ "retrieval": "H",
+ "budget": 32000,
+ "test": "inv",
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 30889,
+  "completion_tokens": 18117,
+  "total_tokens": 49006,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 30886,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 15076,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "timings": {
+  "total_s": 95.0,
+  "ttft_s": 83.8
+ },
+ "id": "chatcmpl-EuefzVMw3Hs3Pj7YzncDGH34CZ7Vx",
+ "cached_tokens": 0,
+ "cache_write_tokens": 30886,
+ "billed_output_tokens": 18117,
+ "repeat": false,
+ "cost_usd": 0.0129,
+ "cost_source": "list-price computation from API usage"
+}

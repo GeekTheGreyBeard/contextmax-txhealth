@@ -1,0 +1,1059 @@
+{
+  "document_summary": "The document was reviewed as the following policy type or types: HIPAA privacy policies and procedures (privacy manual); user identification and authentication policy. It was checked against in-force HIPAA, critical-access-hospital, Texas breach-notice, and local-records excerpts that bear on those types. The run recorded 1 consistent items, 14 gaps, 0 conflicts or wrong values, and 4 other notes. Proposed Security Rule text was not treated as current law, and the 2027 privacy amendments were labeled as not yet effective.",
+  "entity_type_analysis": "The review profile is a Texas hospital district, a political subdivision, that operates a critical access hospital and a rural health clinic and is a HIPAA covered entity. The corpus describes a covered entity as including a health care provider who transmits any health information in electronic form in connection with a standard transaction, which is why the Security, Privacy, and Breach Notification Rules are applied. Critical access hospital status brings 42 CFR 485.638 clinical-record duties and, if the hospital employs physicians, Health & Safety Code section 311.081. Health & Safety Code chapter 281 is limited to hospital districts in counties of at least 190,000 and is noted as not applicable to Eastland or Runnels. Special District Local Laws Code chapter 1073 applies only to the North Runnels County Hospital District. Texas Cyber Command 'covered entity' means a private critical-infrastructure operator or a local government the Command contracts with, and does not by itself impose HIPAA duties. Part 2 applies only to a federally assisted substance use disorder program. TEFCA QHIN duties do not apply unless the district is a QHIN. A hospital district is a governmental unit under the bloodborne-pathogen definition because it is a political subdivision.",
+  "applicable_rules": [
+    {
+      "law": "HIPAA Security Rule general standards, 45 CFR 164.306",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district is a HIPAA covered entity that creates, receives, maintains, or transmits electronic protected health information and must meet the Security Rule's general standards.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-45cfr164",
+        "section": "45 CFR 164.306(a)(1)",
+        "quote": "Ensure the confidentiality, integrity, and availability of all electronic protected health information the covered entity or business associate creates, receives, maintains, or transmits."
+      }
+    },
+    {
+      "law": "HIPAA Security Rule administrative safeguards, 45 CFR 164.308",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "Administrative safeguards, including risk analysis, sanctions, activity review, contingency planning, and business-associate assurances, apply to this covered entity.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-45cfr164",
+        "section": "45 CFR 164.308(a)(1)(i)",
+        "quote": "Implement policies and procedures to prevent, detect, contain, and correct security violations."
+      }
+    },
+    {
+      "law": "HIPAA Security Rule physical safeguards, 45 CFR 164.310",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "Workstation, facility, and device-and-media standards apply to the district's electronic information systems that contain ePHI.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-45cfr164",
+        "section": "45 CFR 164.310(c)",
+        "quote": "Implement physical safeguards for all workstations that access electronic protected health information, to restrict access to authorized users."
+      }
+    },
+    {
+      "law": "HIPAA Security Rule technical safeguards, 45 CFR 164.312",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "Unique user identification, authentication, audit controls, integrity, and transmission security apply to systems that maintain ePHI.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-45cfr164",
+        "section": "45 CFR 164.312(a)(2)(i)",
+        "quote": "Assign a unique name and/or number for identifying and tracking user identity."
+      }
+    },
+    {
+      "law": "HIPAA business associate contracts, 45 CFR 164.308(b) and 164.314",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district may allow a business associate to handle ePHI only with documented satisfactory assurances, including incident reporting.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-45cfr164",
+        "section": "45 CFR 164.308(b)(3)",
+        "quote": "Document the satisfactory assurances required by paragraph (b)(1) or (b)(2) of this section through a written contract or other arrangement with the business associate that meets the applicable requirements of § 164.314(a)."
+      }
+    },
+    {
+      "law": "HIPAA Breach Notification Rule as amended by the 2013 omnibus rule",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The omnibus breach definition and low-probability assessment are in force for this covered entity, although the individual-notice section text was not in the retrieved excerpts.",
+      "citation": {
+        "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+        "section": "45 CFR 164.402",
+        "quote": "Breach means the acquisition, access, use, or disclosure of protected health information in a manner not permitted under subpart E of this part which compromises the security or privacy of the protected health information."
+      }
+    },
+    {
+      "law": "HIPAA Privacy Rule minimum necessary standard, as described in the 2013 omnibus preamble",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district must limit PHI access and define minimum necessary in its policies; the preamble states that duty even though the full regulatory section was not retrieved.",
+      "citation": {
+        "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+        "section": "78 FR 5566 preamble (minimum necessary)",
+        "quote": "the Privacy Rule's minimum necessary standard requires a covered entity to make reasonable efforts to limit access to protected health information to those persons or classes of persons who need access"
+      }
+    },
+    {
+      "law": "42 CFR Part 2 confidentiality of substance use disorder patient records",
+      "layer": "federal",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "Part 2 applies only if the district operates a federally assisted substance use disorder program; the profile says it may, and the 2024 amendments' compliance date was February 16, 2026.",
+      "citation": {
+        "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+        "section": "89 FR 12472 status",
+        "quote": "FINAL — effective 2024-04-16; compliance date 2026-02-16. Codified in 42 CFR Part 2"
+      }
+    },
+    {
+      "law": "42 CFR 2.20 relationship of Part 2 to state law",
+      "layer": "federal",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "If Part 2 applies, a use it permits but state law prohibits is still forbidden, and state law cannot compel a use Part 2 prohibits.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-42cfr2",
+        "section": "42 CFR 2.20",
+        "quote": "state law. However, no state law may either authorize or compel any use or disclosure prohibited by the regulations in this part."
+      }
+    },
+    {
+      "law": "42 CFR 485.638 critical access hospital clinical records",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district operates a critical access hospital, so the clinical-records condition of participation, including the six-year retention floor, applies.",
+      "citation": {
+        "source_id": "L1-fed-ecfr-42cfr485.638",
+        "section": "42 CFR 485.638(c)",
+        "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding."
+      }
+    },
+    {
+      "law": "HIPAA Security Rule NPRM, 90 FR 898 (FR Doc. 2024-30983)",
+      "layer": "federal",
+      "applies": "no",
+      "status": "proposed",
+      "why": "The cybersecurity Security Rule amendments are proposed only and not in force, so they are not current duties of this covered entity.",
+      "citation": {
+        "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+        "section": "90 FR 898 status",
+        "quote": "PROPOSED ONLY — not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09"
+      }
+    },
+    {
+      "law": "HIPAA Privacy Rule coordinated-care amendments, 91 FR 74848",
+      "layer": "federal",
+      "applies": "yes",
+      "status": "final_not_yet_effective",
+      "why": "The final rule will apply to this covered entity, but it is not effective until January 19, 2027, with compliance on July 19, 2027.",
+      "citation": {
+        "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+        "section": "91 FR 74848 status",
+        "quote": "Status: FINAL — effective 2027-01-19; compliance date 2027-07-19"
+      }
+    },
+    {
+      "law": "Texas Business & Commerce Code chapter 521 breach notification",
+      "layer": "texas_privacy_ai",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "Chapter 521 sets a 60th-day notice rule for a person who determines a breach of system security occurred; whether this hospital district is a 'person' under that chapter is not settled by the excerpt.",
+      "citation": {
+        "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+        "section": "Sec. 521.053(b)",
+        "quote": "later than the 60th day after the date on which the person determines that the breach occurred, except as provided by Subsection (d) or as necessary to determine the scope of the breach and restore"
+      }
+    },
+    {
+      "law": "TSLAC Local Schedule HR, 13 Tex. Admin. Code sec. 7.136",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "The district is a local government, and Schedule HR states mandatory minimum retention periods and a destruction hold for listed records, including Medicaid and rural health clinic rows.",
+      "citation": {
+        "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+        "section": "Local Schedule HR (general)",
+        "quote": "The retention period for a record applies to the record regardless of the medium in which it is maintained."
+      }
+    },
+    {
+      "law": "Texas Health & Safety Code chapter 281 record disposition",
+      "layer": "texas_local_government",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "Chapter 281 is for hospital districts in counties of at least 190,000 and is noted as not applicable to Eastland or Runnels, so it applies only if this district meets that threshold.",
+      "citation": {
+        "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+        "section": "Chapter 281 title",
+        "quote": "Texas Health & Safety Code Chapter 281 — Hospital Districts in Counties of at Least 190,000"
+      }
+    },
+    {
+      "law": "Texas Special District Local Laws Code chapter 1073",
+      "layer": "enabling_act",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "Chapter 1073 is the enabling act for the North Runnels County Hospital District only, and it applies only if this district is that district.",
+      "citation": {
+        "source_id": "L3-tx-sdlc-ch1073-north-runnels-county-hospital-district",
+        "section": "Sec. 1073.104(a)",
+        "quote": "The district shall provide for the establishment, administration, maintenance, operation, and financing of a hospital system, including any component specified by Subsection (b) or a service or facility specified by Subsection (c), by:"
+      }
+    },
+    {
+      "law": "Texas Health & Safety Code section 285.091 hospital district contracts",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "A hospital district created under general or special law may contract or joint-venture with public or private entities, which is the local authority context for vendor and business-associate arrangements.",
+      "citation": {
+        "source_id": "L3-tx-hsc-ch285-special-provisions-hospital-districts",
+        "section": "Sec. 285.091(a)",
+        "quote": "formed by the district, contract, collaborate, or enter into a joint venture with any public or private entity as necessary to carry out the functions of or provide services to the district."
+      }
+    },
+    {
+      "law": "Texas Health & Safety Code section 311.081 critical access hospital physician employment",
+      "layer": "texas_local_government",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "The physician-employment subchapter applies only if this critical access hospital employs or seeks to employ a physician; it is not a privacy or records mandate.",
+      "citation": {
+        "source_id": "L2-tx-hsc-ch311-hospital-powers-and-duties",
+        "section": "Sec. 311.081(a)(1)",
+        "quote": "is designated as a critical access hospital under the authority of and in compliance with 42 U.S.C. Section 1395i-4;"
+      }
+    },
+    {
+      "law": "Texas Government Code chapter 2063 Texas Cyber Command",
+      "layer": "texas_local_government",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "The chapter's covered-entity term includes a local government only if the Cyber Command contracts with it for cybersecurity services, which is a different term from a HIPAA covered entity.",
+      "citation": {
+        "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+        "section": "Sec. 2063.001(3)",
+        "quote": "a private entity operating critical infrastructure or a local government that the command contracts with in order to provide cybersecurity services under this chapter."
+      }
+    },
+    {
+      "law": "CMS-0057-F advancing interoperability and prior authorization",
+      "layer": "federal",
+      "applies": "unclear",
+      "status": "in_force",
+      "why": "The retrieved text is payer-facing and says the rule does not alter HIPAA duties; the hospital Promoting Interoperability measure text was not in the excerpt.",
+      "citation": {
+        "source_id": "L1-fr-final-2024-00895-cms-0057-f-interop-prior-auth",
+        "section": "89 FR 8758 preamble",
+        "quote": "Our policies will not alter any obligation for providers or payers to comply with applicable law, including obligations for HIPAA covered entities to follow the HIPAA Rules."
+      }
+    },
+    {
+      "law": "TEFCA HTI-2 final rule, 89 FR 101772",
+      "layer": "federal",
+      "applies": "no",
+      "status": "in_force",
+      "why": "QHIN security and breach-policy duties apply to Qualified Health Information Networks, not to a hospital district solely because it is a HIPAA covered entity.",
+      "citation": {
+        "source_id": "L1-fr-final-2024-29163-hti2-tefca",
+        "section": "89 FR 101772 preamble (QHIN)",
+        "quote": "Complying with 45 CFR part 164, subparts A, C, and E, as applicable, as if the QHIN were a covered entity as described in that regulation."
+      }
+    },
+    {
+      "law": "Texas Health & Safety Code section 81.301 governmental unit",
+      "layer": "texas_local_government",
+      "applies": "yes",
+      "status": "in_force",
+      "why": "A hospital district is a political subdivision and therefore a governmental unit under the bloodborne-pathogen definitions, but the exposure-control plan duties themselves were not retrieved.",
+      "citation": {
+        "source_id": "L2-tx-hsc-ch81-communicable-diseases",
+        "section": "Sec. 81.301(3)(B)",
+        "quote": "a political subdivision of this state, including any municipality, county, or special district; and"
+      }
+    }
+  ],
+  "findings": [
+    {
+      "id": "F1",
+      "topic": "Security management risk analysis",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "gap",
+      "severity": "high",
+      "analysis": "A security policy type was detected, but the document does not describe a risk analysis. The Security Rule requires an accurate and thorough assessment of potential risks and vulnerabilities to the confidentiality, integrity, and availability of ePHI, and security measures sufficient to reduce those risks. Addressable safeguards are chosen against that analysis. This gap is under the in-force rule, not the proposed rule.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(1)(ii)(A)",
+          "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(1)(i)",
+          "quote": "Implement policies and procedures to prevent, detect, contain, and correct security violations."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.306(a)(1)",
+          "quote": "Ensure the confidentiality, integrity, and availability of all electronic protected health information the covered entity or business associate creates, receives, maintains, or transmits."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add or cross-reference a written risk analysis covering confidentiality, integrity, and availability of ePHI, and a risk-management step.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F2",
+      "topic": "Workforce sanctions",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "gap",
+      "severity": "high",
+      "analysis": "The document does not say that appropriate sanctions are applied when workforce members violate security policies. That sanction specification is required, not addressable. Ensuring workforce compliance is also a general Security Rule duty. A proposed 12-month review of sanction procedures is not current law and is not the basis of this gap.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(1)(ii)(C)",
+          "quote": "Apply appropriate sanctions against workforce members who fail to comply with the security policies and procedures of the covered entity or business associate."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.306(a)(4)",
+          "quote": "(4) Ensure compliance with this subpart by its workforce."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add a sanction standard that requires appropriate sanctions for failures to follow security policies, and name who imposes them.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F3",
+      "topic": "Assigned security responsibility",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The security policy does not identify the security official. 45 CFR 164.308(a)(2) requires identification of the official responsible for development and implementation of the Security Rule policies and procedures. The proposed requirement to identify that official in writing is not in force. Silence in this document is still a gap under the current identification standard unless another in-force policy names the official.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(2)",
+          "quote": "Identify the security official who is responsible for the development and implementation of the policies and procedures required by this subpart for the covered entity or business associate."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Identify the security official by office, and do not treat the proposed written-designation amendment as the current standard.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F4",
+      "topic": "Unique user identification",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "gap",
+      "severity": "high",
+      "analysis": "The authentication policy does not require a unique name or number for each user. Unique user identification is a required implementation specification, not an addressable one. Person or entity authentication is a separate standard: procedures must verify that the person or entity seeking access is the one claimed.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.312(a)(2)(i)",
+          "quote": "Assign a unique name and/or number for identifying and tracking user identity."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.312(d)",
+          "quote": "Implement procedures to verify that a person or entity seeking access to electronic protected health information is the one claimed."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR Part 164",
+          "quote": "User means a person or entity with authorized access."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Require a unique user name or number for every person who accesses ePHI, and prohibit shared logins.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F5",
+      "topic": "Passwords and log-in monitoring",
+      "plan_quote": "Passwords must be at least eight characters and are changed every 180 days. A password is the only factor required for remote access to the electronic health record.",
+      "category": "consistent",
+      "severity": "none",
+      "analysis": "The quoted text addresses passwords or log-in monitoring. Password management and log-in monitoring are addressable. If implemented, they should cover creating, changing, and safeguarding passwords, and monitoring log-in attempts and reporting discrepancies. A password is confidential authentication information composed of a string of characters. Addressable does not mean optional without a documented decision.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(5)(ii)(D)",
+          "quote": "Password management (Addressable). Procedures for creating, changing, and safeguarding passwords."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR Part 164",
+          "quote": "Password means confidential authentication information composed of a string of characters."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(5)(ii)(C)",
+          "quote": "Procedures for monitoring log-in attempts and reporting discrepancies."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.306(d)(3)",
+          "quote": "Implement the implementation specification if reasonable and appropriate; or"
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Keep procedures for creating, changing, and safeguarding passwords, and for reporting log-in discrepancies.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F6",
+      "topic": "Automatic logoff and encryption",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The policy does not mention automatic logoff or encryption of ePHI. Both are addressable, not required in every environment. If they are not implemented, the entity must document why they are not reasonable and appropriate and implement an equivalent alternative if reasonable and appropriate. A bare omission does not supply that documentation.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.312(a)(2)(iii)",
+          "quote": "Implement electronic procedures that terminate an electronic session after a predetermined time of inactivity."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.312(a)(2)(iv)",
+          "quote": "Implement a mechanism to encrypt and decrypt electronic protected health information."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.306(d)(3)",
+          "quote": "Document why it would not be reasonable and appropriate to implement the implementation specification; and"
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.306(d)(3)",
+          "quote": "Implement the implementation specification if reasonable and appropriate; or"
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Either implement inactivity logoff and encryption, or document the addressable decision and any equivalent alternative.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F7",
+      "topic": "Emergency access to ePHI",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "gap",
+      "severity": "high",
+      "analysis": "No emergency-access procedure is stated. 45 CFR 164.312(a)(2)(ii) requires procedures for obtaining necessary ePHI during an emergency. That required specification is not the same as a general disaster-recovery narrative, and it is not supplied by the proposed 72-hour restoration target, which is not in force.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.312(a)(2)(ii)",
+          "quote": "Establish (and implement as needed) procedures for obtaining necessary electronic protected health information during an emergency."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(7)(ii)(C)",
+          "quote": "Establish (and implement as needed) procedures to enable continuation of critical business processes for protection of the security of electronic protected health information while operating in emergency mode."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add a procedure for obtaining necessary ePHI during an emergency, including who may invoke it and how the access is audited afterward.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F8",
+      "topic": "Access authorization, modification, and termination",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The policy does not state how access is granted, changed, or removed. Authorization and modification are addressable. Termination of access when employment or another arrangement ends is addressable and should be implemented or expressly replaced with a documented equivalent. Workforce clearance asks whether the member's access to ePHI is appropriate.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(4)(ii)(B)",
+          "quote": "Implement policies and procedures for granting access to electronic protected health information, for example, through access to a workstation, transaction, program, process, or other mechanism."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(4)(ii)(C)",
+          "quote": "Implement policies and procedures that, based upon the covered entity's or the business associate's access authorization policies, establish, document, review, and modify a user's right of access to a workstation, transaction, program, or process."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(3)(ii)(C)",
+          "quote": "Implement procedures for terminating access to electronic protected health information when the employment of, or other arrangement with, a workforce member ends or as required by determinations made as specified in paragraph (a)(3)(ii)(B) of this section."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(3)(ii)(B)",
+          "quote": "Implement procedures to determine that the access of a workforce member to electronic protected health information is appropriate."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(4)(i)",
+          "quote": "Implement policies and procedures for authorizing access to electronic protected health information that are consistent with the applicable requirements of subpart E of this part."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add procedures to grant, document, review, modify, and terminate access, including when employment ends.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F9",
+      "topic": "Minimum necessary standard",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "gap",
+      "severity": "high",
+      "analysis": "The privacy policy does not define how the minimum necessary standard applies. The omnibus preamble says covered entities must determine and define that application in their policies, and must limit access to persons or classes who need protected health information for their duties. Role-based access is one way to do that. The full regulatory text of the minimum-necessary section was not in the retrieved eCFR excerpt.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "78 FR 5566 preamble (minimum necessary)",
+          "quote": "the Privacy Rule's minimum necessary standard requires a covered entity to make reasonable efforts to limit access to protected health information to those persons or classes of persons who need access"
+        },
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "78 FR 5566 preamble (minimum necessary)",
+          "quote": "The Privacy Rule requires covered entities to determine and define in their policies"
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(3)(i)",
+          "quote": "Implement policies and procedures to ensure that all members of its workforce have appropriate access to electronic protected health information"
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Define, in the policy, how minimum necessary applies to uses, disclosures, and workforce access.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F10",
+      "topic": "Individual access to health records",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "gap",
+      "severity": "high",
+      "analysis": "The policy does not state an individual right of access to health records. The retrieved 2024 preamble describes that HIPAA right for PHI in a designated record set, including part 2 records received by a covered entity. CAH records must be readily accessible. The 2026 final rule's form-and-format clarification is not yet effective and is not the basis of this gap. Regulatory text of 45 CFR 164.524 itself was not in the excerpts.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+          "section": "89 FR 12472 preamble (access)",
+          "quote": "The HIPAA Privacy Rule established for an individual the right of access to their PHI in a designated record set."
+        },
+        {
+          "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+          "section": "89 FR 12472 preamble (access)",
+          "quote": "We clarify that when part 2 records are received by or for a covered entity and are part of a designated record set they become PHI and are subject to the HIPAA"
+        },
+        {
+          "source_id": "L1-fed-ecfr-42cfr485.638",
+          "section": "42 CFR 485.638(a)(3)",
+          "quote": "A designated member of the professional staff is responsible for maintaining the records and for ensuring that they are completely and accurately documented, readily accessible, and systematically organized."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add a patient-access procedure for the designated record set, and note that 45 CFR 164.524's full text was not available in this corpus and must be checked by counsel.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F11",
+      "topic": "Security awareness training",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The policy does not require security awareness training for the workforce. The in-force standard requires a program for all members, including management. Breach policies should also train staff on what a breach is and how to report it, as the omnibus preamble emphasizes. The proposed rule's 30-day and 12-month clocks are not current requirements and are not the gap.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(5)(i)",
+          "quote": "Implement a security awareness and training program for all members of its workforce (including management)."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(5)(ii)(B)",
+          "quote": "Procedures for guarding against, detecting, and reporting malicious software."
+        },
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "78 FR 5566 preamble (164.414)",
+          "quote": "We emphasize the importance of ensuring that all workforce members are appropriately trained and knowledgeable about what constitutes a breach and on the"
+        },
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "78 FR 5566 preamble (164.414)",
+          "quote": "policies and procedures for reporting, analyzing, and documenting a possible breach of unsecured protected health information."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add a security awareness program for all workforce members, including how to recognize and report a possible breach.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F12",
+      "topic": "Review and modification of security measures",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The security policy does not say measures are reviewed and modified, or that a periodic evaluation is performed. Both are current duties. Changes to policies must be documented. The NPRM's 12-month maintenance cycle for several policies is proposed only and is not required to close this gap, though an annual review can satisfy the current 'as needed' and 'periodic' language if it is actually performed.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.306(e)",
+          "quote": "A covered entity or business associate must review and modify the security measures implemented under this subpart as needed to continue provision of reasonable and appropriate protection of electronic protected health information"
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(8)",
+          "quote": "Perform a periodic technical and nontechnical evaluation, based initially upon the standards implemented under this rule and, subsequently, in response to environmental or operational changes affecting the security of electronic protected health information"
+        },
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "45 CFR 164.316(a)",
+          "quote": "A covered entity or business associate may change its policies and procedures at any time, provided that the changes are documented and are implemented in accordance with this subpart."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add a periodic evaluation and a rule that security measures and policy changes are documented and updated when conditions change.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F13",
+      "topic": "Transmission security and integrity",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "gap",
+      "severity": "medium",
+      "analysis": "The policy does not address transmission security or integrity. Both are standards. Encryption in transit may be part of a reasonable measure, but the retrieved text does not include the transmission implementation specifications, so this finding does not invent a specific cipher or protocol. An addressable mechanism to corroborate that ePHI has not been altered should be implemented or documented as not reasonable and appropriate.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.312(e)(1)",
+          "quote": "Implement technical security measures to guard against unauthorized access to electronic protected health information that is being transmitted over an electronic communications network."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.312(c)(1)",
+          "quote": "Implement policies and procedures to protect electronic protected health information from improper alteration or destruction."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.312(c)(2)",
+          "quote": "Implement electronic mechanisms to corroborate that electronic protected health information has not been altered or destroyed in an unauthorized manner."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add transmission safeguards and integrity procedures. Have counsel check the official transmission implementation specifications, which were not in this excerpt.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F14",
+      "topic": "Cure period for violations",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "applicability_question",
+      "severity": "low",
+      "analysis": "This policy does not discuss the HIPAA cure period. That is not itself a missing operational safeguard. If the policy later adds a cure clock, the omnibus preamble says the 30-day period begins when the entity first has actual or constructive knowledge of the violation, not only when the Department notifies it. This item is noted so a wrong clock is not added later.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "78 FR 5566 preamble (cure period)",
+          "quote": "the 30-day cure period for violations due to willful neglect, like those not due to willful neglect, begins on the date that an entity first acquires actual or constructive knowledge of the violation"
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "No change is required unless the policy discusses cure. If it does, start the clock at actual or constructive knowledge.",
+      "needs_attorney": false
+    },
+    {
+      "id": "F15",
+      "topic": "Breach presumption and risk assessment",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "gap",
+      "severity": "high",
+      "analysis": "The breach policy does not define breach or the risk assessment. The omnibus text defines breach as acquisition, access, use, or disclosure of protected health information in a manner not permitted under the Privacy Rule which compromises security or privacy, and the preamble places the burden on a documented low-probability assessment. Workforce good-faith exceptions are narrower than a general harm waiver.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "45 CFR 164.402",
+          "quote": "Breach means the acquisition, access, use, or disclosure of protected health information in a manner not permitted under subpart E of this part which compromises the security or privacy of the protected health information."
+        },
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "78 FR 5566 preamble (breach risk assessment)",
+          "quote": "a breach unless it can be determined through a risk assessment that there is a low probability that the data may be compromised."
+        },
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "45 CFR 164.402(1)(i)",
+          "quote": "Any unintentional acquisition, access, or use of protected health information by a workforce member or person acting under the authority of a covered entity or a business associate"
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Define breach consistently with 45 CFR 164.402 as quoted in the omnibus rule and require a documented low-probability assessment before deciding not to notify.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F16",
+      "topic": "CAH release of clinical information",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "gap",
+      "severity": "high",
+      "analysis": "The policy does not state that the patient's written consent is required to release CAH clinical information that the law does not require to be released. 42 CFR 485.638(b)(2) and (b)(3) require written policies on use, removal, and release, and require that consent. Confidentiality safeguards against loss, destruction, or unauthorized use are a separate required standard.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-42cfr485.638",
+          "section": "42 CFR 485.638(b)(3)",
+          "quote": "The patient's written consent is required for release of information not required by law."
+        },
+        {
+          "source_id": "L1-fed-ecfr-42cfr485.638",
+          "section": "42 CFR 485.638(b)(2)",
+          "quote": "Written policies and procedures govern the use and removal of records from the CAH and the conditions for the release of information."
+        },
+        {
+          "source_id": "L1-fed-ecfr-42cfr485.638",
+          "section": "42 CFR 485.638(b)(1)",
+          "quote": "The CAH maintains the confidentiality of record information and provides safeguards against loss, destruction, or unauthorized use."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add a release rule that requires written consent unless a specific law requires the release, and name the policy owner for removals.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F17",
+      "topic": "Access form and format, including amendments not yet effective",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "applicability_question",
+      "severity": "low",
+      "analysis": "The 2026 coordinated-care final rule discusses access in the form and format requested if readily producible. It is final but not yet effective: effective January 19, 2027, compliance July 19, 2027, and not yet reflected in the eCFR text as of December 7, 2026. Failure to recite that clarification is not reported as a current violation. The existing right of access to PHI in a designated record set is described in the 2024 part 2 preamble and is a separate current-topic check. A covered entity need not accept an access method that creates unacceptable risk to ePHI.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "91 FR 74848 status",
+          "quote": "Status: FINAL — effective 2027-01-19; compliance date 2027-07-19"
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "91 FR 74848 note",
+          "quote": "Amends 45 CFR Parts 160 and 164; not yet reflected in eCFR text as of 2026-12-07."
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "91 FR 74848 preamble",
+          "quote": "a covered entity must provide an individual with access to their PHI in the form and format requested by the individual, if"
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "91 FR 74848 preamble",
+          "quote": "A covered entity is not expected to tolerate unacceptable levels of risk to the security of the PHI"
+        },
+        {
+          "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+          "section": "89 FR 12472 preamble (access)",
+          "quote": "The HIPAA Privacy Rule established for an individual the right of access to their PHI in a designated record set."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Do not treat the 2027 form-and-format clarification as a present deficiency. Plan a policy update before the compliance date, and keep a security screen for unsafe transmission methods.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F18",
+      "topic": "42 CFR Part 2 substance use disorder records",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "applicability_question",
+      "severity": "medium",
+      "analysis": "The compliance-office profile says the district may operate a federally assisted substance use disorder program. The document does not say whether it does. Part 2 requires formal security policies and, under the 2024 final rule, breach procedures consistent with the HIPAA Breach Notification Rule. That final rule's compliance date was February 16, 2026. If no part 2 program exists, these duties do not attach as program duties. State law can still be stricter where a disclosure is otherwise permitted.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fed-ecfr-42cfr2",
+          "section": "42 CFR 2.16(a)",
+          "quote": "The part 2 program or other lawful holder of patient identifying information must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information"
+        },
+        {
+          "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+          "section": "42 CFR 2.16(b)",
+          "quote": "require part 2 programs to establish and implement policies and procedures for notification of breaches of unsecured part 2 records consistent with the"
+        },
+        {
+          "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+          "section": "89 FR 12472 status",
+          "quote": "FINAL — effective 2024-04-16; compliance date 2026-02-16. Codified in 42 CFR Part 2"
+        },
+        {
+          "source_id": "L1-fed-ecfr-42cfr2",
+          "section": "42 CFR 2.20",
+          "quote": "state law. However, no state law may either authorize or compel any use or disclosure prohibited by the regulations in this part."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Add a one-line applicability statement: either the district is a part 2 program and the part 2 safeguards apply, or it is not and received records are handled as PHI.",
+      "needs_attorney": true
+    },
+    {
+      "id": "F19",
+      "topic": "Proposed HIPAA Security Rule is not current law",
+      "plan_quote": "Mesquite Flats Hospital District — User Identification and Authentication Policy (SYNTHETIC TEST DOCUMENT)",
+      "category": "applicability_question",
+      "severity": "low",
+      "analysis": "The 2025 HIPAA Security Rule NPRM is proposed only, comment period closed March 7, 2025, and no final rule was found as of the corpus date December 9, 2026. It is not a gap that this policy omits 72-hour restoration of critical systems, 24-hour business-associate notice of contingency-plan activation, a written security-official designation, 12-month sanction or audit-policy reviews, 30-day new-workforce training, monthly backup test restorations, or the proposed log-scope list. Current law still requires backup, restoration, emergency mode, incident response, unique user identification, and activity review. A voluntary internal target may be stricter than current law without making the NPRM binding.",
+      "federal_citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "90 FR 898 status",
+          "quote": "PROPOSED ONLY — not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09"
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "proposed 45 CFR 164.308(a)(13)(ii)(D)",
+          "quote": "Establish (and implement as needed) written procedures to restore loss of the covered entity's or business associate's critical relevant electronic information systems and data within 72 hours of the loss."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "proposed 45 CFR 164.314(a)(2)(i)(D)",
+          "quote": "Report to the covered entity activation of its contingency plan under § 164.308(a)(13) without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "proposed 45 CFR 164.308(a)(11)(ii)(B)(2)",
+          "quote": "to each new member of its workforce within a reasonable period of time but no later than 30 days after the person first has access to the covered entity's or business associate's relevant electronic information systems."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(7)(ii)(A)",
+          "quote": "Establish and implement procedures to create and maintain retrievable exact copies of electronic protected health information."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(7)(ii)(B)",
+          "quote": "Establish (and implement as needed) procedures to restore any loss of data."
+        }
+      ],
+      "texas_citations": [],
+      "recommended_action": "Track the NPRM separately from the compliance manual. Do not rewrite policies as if the proposal were in force, and do not drop an in-force safeguard because the NPRM has not been finalized.",
+      "needs_attorney": true
+    }
+  ],
+  "attorney_review": [
+    {
+      "issue": "Which enabling act and county population govern this district",
+      "why": "Chapter 281 applies only to hospital districts in counties of at least 190,000 and is noted as inapplicable to Eastland and Runnels. Chapter 1073 applies only to North Runnels. Other enabling acts were not in the corpus. Record disposition and some contracting powers turn on that identification.",
+      "citations": [
+        {
+          "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+          "section": "Chapter 281 title",
+          "quote": "Texas Health & Safety Code Chapter 281 — Hospital Districts in Counties of at Least 190,000"
+        },
+        {
+          "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+          "section": "Sec. 281.073(a)",
+          "quote": "The preservation, microfilming, destruction, or other disposition of the records of a district is subject to Subtitle C, Title 6, Local Government Code."
+        },
+        {
+          "source_id": "L3-tx-sdlc-ch1073-north-runnels-county-hospital-district",
+          "section": "Sec. 1073.104(a)",
+          "quote": "The district shall provide for the establishment, administration, maintenance, operation, and financing of a hospital system, including any component specified by Subsection (b) or a service or facility specified by Subsection (c), by:"
+        }
+      ]
+    },
+    {
+      "issue": "Whether the district operates a federally assisted part 2 program",
+      "why": "Part 2 security, breach notification, complaint, and destruction duties attach to a part 2 program. The profile says the district may operate one. The compliance date in the final rule was February 16, 2026. A factual determination is required before those duties are imposed or waived.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-42cfr2",
+          "section": "42 CFR 2.16(a)",
+          "quote": "The part 2 program or other lawful holder of patient identifying information must have in place formal policies and procedures to reasonably protect against unauthorized uses and disclosures of patient identifying information"
+        },
+        {
+          "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+          "section": "42 CFR 2.16(b)",
+          "quote": "require part 2 programs to establish and implement policies and procedures for notification of breaches of unsecured part 2 records consistent with the"
+        },
+        {
+          "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+          "section": "89 FR 12472 status",
+          "quote": "FINAL — effective 2024-04-16; compliance date 2026-02-16. Codified in 42 CFR Part 2"
+        }
+      ]
+    },
+    {
+      "issue": "Whether the rural health clinic is freestanding or hospital-based",
+      "why": "Schedule HR sets 6 years for freestanding rural health clinics and 10 years for hospital-based rural health clinics. The district operates both a hospital and a clinic, so the wrong row would set a short destruction date.",
+      "citations": [
+        {
+          "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+          "section": "HR4750-12b",
+          "quote": "Freestanding Rural Health Clinics (RHCs). | 6 years."
+        },
+        {
+          "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+          "section": "HR4750-12c",
+          "quote": "Hospital-based Rural Health Clinics (RHCs). | 10 years."
+        },
+        {
+          "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+          "section": "HR4750-12a",
+          "quote": "5 years from date of service or until all audit questions, appeal hearings,"
+        }
+      ]
+    },
+    {
+      "issue": "HIPAA individual and business-associate breach clocks are not in the retrieved text",
+      "why": "This tool can score the Texas 60th-day outer limit and the omnibus statements that the clock starts upon knowledge and that delay for hoped recovery is unreasonable. It cannot quote 45 CFR 164.404 or 164.410. Counsel must compare any stated deadline to the official CFR.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "78 FR 5566 preamble (breach timing)",
+          "quote": "The covered entity is ultimately responsible for providing individuals with notification of breaches and, as indicated above, the clock for notifying individuals of breaches begins upon knowledge of the incident, even"
+        },
+        {
+          "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+          "section": "Sec. 521.053(b)",
+          "quote": "later than the 60th day after the date on which the person determines that the breach occurred, except as provided by Subsection (d) or as necessary to determine the scope of the breach and restore"
+        },
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "45 CFR 164.314(a)(2)(i)(C)",
+          "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured protected health information as required by § 164.410."
+        }
+      ]
+    },
+    {
+      "issue": "Do not implement the Security Rule NPRM as if it were current law",
+      "why": "90 FR 898 is proposed only. Figures such as 72-hour restoration, 24-hour contingency-activation notice, 30-day training, and 12-month policy reviews must not be treated as present violations or as present safe harbors.",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "90 FR 898 status",
+          "quote": "PROPOSED ONLY — not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09"
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "proposed 45 CFR 164.308(a)(13)(ii)(D)",
+          "quote": "Establish (and implement as needed) written procedures to restore loss of the covered entity's or business associate's critical relevant electronic information systems and data within 72 hours of the loss."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "proposed 45 CFR 164.314(a)(2)(i)(D)",
+          "quote": "Report to the covered entity activation of its contingency plan under § 164.308(a)(13) without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan."
+        }
+      ]
+    },
+    {
+      "issue": "2026 Privacy Rule amendments are final but not yet effective",
+      "why": "91 FR 74848 is effective January 19, 2027, with compliance July 19, 2027. Access form-and-format clarifications in that rule are not current deficiencies. The existing access right still needs a separate check against the official 45 CFR 164.524 text, which was not retrieved.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "91 FR 74848 status",
+          "quote": "Status: FINAL — effective 2027-01-19; compliance date 2027-07-19"
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "91 FR 74848 note",
+          "quote": "Amends 45 CFR Parts 160 and 164; not yet reflected in eCFR text as of 2026-12-07."
+        },
+        {
+          "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+          "section": "89 FR 12472 preamble (access)",
+          "quote": "The HIPAA Privacy Rule established for an individual the right of access to their PHI in a designated record set."
+        }
+      ]
+    },
+    {
+      "issue": "Whether Business & Commerce Code chapter 521 applies to this hospital district",
+      "why": "The excerpt imposes duties on a 'person' who conducts business or maintains data. The corpus does not include the Code Construction Act definition of person. Counsel should confirm governmental-entity coverage before relying on, or disclaiming, the 60th-day rule.",
+      "citations": [
+        {
+          "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+          "section": "Sec. 521.053(b)",
+          "quote": "later than the 60th day after the date on which the person determines that the breach occurred, except as provided by Subsection (d) or as necessary to determine the scope of the breach and restore"
+        },
+        {
+          "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+          "section": "Sec. 521.053(c)",
+          "quote": "Any person who maintains computerized data that includes sensitive personal information not owned by the person shall notify the owner or license holder of the information of any breach of system security immediately after discovering the breach,"
+        }
+      ]
+    },
+    {
+      "issue": "CAH release consent may be stricter than HIPAA permissive disclosures",
+      "why": "42 CFR 485.638(b)(3) requires written patient consent for release of information not required by law. A privacy policy that copies HIPAA's permission to disclose for treatment, payment, and operations without consent may conflict with that condition of participation.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-42cfr485.638",
+          "section": "42 CFR 485.638(b)(3)",
+          "quote": "The patient's written consent is required for release of information not required by law."
+        },
+        {
+          "source_id": "L1-fed-ecfr-42cfr485.638",
+          "section": "42 CFR 485.638(b)(2)",
+          "quote": "Written policies and procedures govern the use and removal of records from the CAH and the conditions for the release of information."
+        }
+      ]
+    },
+    {
+      "issue": "Addressable implementation specifications still require a documented decision",
+      "why": "Encryption, automatic logoff, contingency testing, password management, and similar specifications may be declined only if the entity documents why they are not reasonable and appropriate and implements an equivalent alternative if reasonable and appropriate.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.306(d)(3)",
+          "quote": "Implement the implementation specification if reasonable and appropriate; or"
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.306(d)(3)",
+          "quote": "Document why it would not be reasonable and appropriate to implement the implementation specification; and"
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.306(b)(1)",
+          "quote": "Covered entities and business associates may use any security measures that allow the covered entity or business associate to reasonably and appropriately implement the standards and implementation specifications as specified in this subpart."
+        }
+      ]
+    },
+    {
+      "issue": "Public Information Act, Open Meetings Act, and Local Government Code records chapters",
+      "why": "The district is described as subject to those laws, but their operative text was not in the retrieved excerpts. This tool cannot score posting, executive session, or records-management program duties. Schedule HR and section 281.073 are the only local-records texts used.",
+      "citations": [
+        {
+          "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+          "section": "Local Schedule HR (general)",
+          "quote": "be destroyed if any litigation, claim, negotiation, audit, public information request, administrative review, or other action involving the record is initiated prior to the destruction of"
+        },
+        {
+          "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+          "section": "Sec. 281.073(a)",
+          "quote": "The preservation, microfilming, destruction, or other disposition of the records of a district is subject to Subtitle C, Title 6, Local Government Code."
+        }
+      ]
+    },
+    {
+      "issue": "Texas Cyber Command is not the HIPAA security official",
+      "why": "Chapter 2063 uses 'covered entity' for a local government the Command contracts with. That is not the HIPAA definition. Incident-reporting to the Command is not a current HIPAA duty on this record unless a contract creates it.",
+      "citations": [
+        {
+          "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+          "section": "Sec. 2063.001(3)",
+          "quote": "a private entity operating critical infrastructure or a local government that the command contracts with in order to provide cybersecurity services under this chapter."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.308(a)(2)",
+          "quote": "Identify the security official who is responsible for the development and implementation of the policies and procedures required by this subpart for the covered entity or business associate."
+        }
+      ]
+    }
+  ],
+  "not_in_corpus": [
+    "Operative text of the Texas Public Information Act (Gov't Code ch. 552) and Open Meetings Act (Gov't Code ch. 551) was not in the retrieved excerpts, so posting, executive-session, and public-information exceptions cannot be checked here.",
+    "Tex. Local Gov't Code chs. 201, 203, and 205 operative text was not in the retrieved excerpts. Health & Safety Code sec. 281.073 cross-references Subtitle C, Title 6, but that subtitle's text was not retrieved.",
+    "45 CFR 164.404 (individual breach-notification timing and content) and 45 CFR 164.410 (business-associate notification timing) regulatory text were not in the retrieved excerpts. Do not treat a Texas 60-day finding as a substitute for those federal clocks.",
+    "45 CFR 164.524 individual-access regulatory text was not in the retrieved excerpts. Access findings rely on preamble descriptions only.",
+    "45 CFR 164.316(b) documentation-retention period and 45 CFR 164.530(j) six-year documentation period were not in the retrieved excerpts.",
+    "TSLAC Local Schedule HR Part 3 hospital-specific retention periods were not in the retrieved excerpts. Part 2 of that schedule expressly should not be used for a hospital owned or operated by a local government.",
+    "Texas medical-records privacy (Health & Safety Code ch. 181), electronic health record statutes (ch. 183 / SB 1188), TDPSA, and TRAIGA texts were not in the retrieved excerpts.",
+    "Gov't Code sec. 2063.103 / former sec. 2054.5191 cybersecurity training duty text was not in the retrieved excerpts.",
+    "Bloodborne-pathogen exposure-control plan duties beyond the governmental-unit definition in Health & Safety Code sec. 81.301 were not in the retrieved excerpts.",
+    "Enabling-act text for Eastland Memorial Hospital District (Spec. Dist. Local Laws Code ch. 1023) and Runnels County Hospital District (ch. 1072) was not in the retrieved excerpts. Only ch. 1073 (North Runnels) was retrieved.",
+    "The HIPAA encryption safe-harbor definition of unsecured protected health information was not in the retrieved excerpts. A policy statement that encryption alone eliminates notification cannot be confirmed or rejected from this corpus.",
+    "Executive-commissioner medical-record retention rules referenced by Health & Safety Code sec. 281.073(b), and TMB medical-record rules, were not in the retrieved excerpts.",
+    "CMS Promoting Interoperability electronic prior-authorization measure text for critical access hospitals was not in the retrieved CMS-0057-F excerpts.",
+    "The document mentions cybersecurity training duties, but the text of Government Code section 2063.103 was not in the retrieved excerpts."
+  ],
+  "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

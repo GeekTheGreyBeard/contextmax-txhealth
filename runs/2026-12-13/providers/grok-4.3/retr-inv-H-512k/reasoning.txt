@@ -1,0 +1,21 @@
+I am inventorying fixed time limits from the corpus across three categories.
+
+The three categories are patient record access requests, breach and security-incident notifications, and retention of records and documentation. Each entry will include the status attribute, source text status, and verbatim citation. I will also flag where federal and Texas law set different time limits for the same duty.
+
+The output must be a single JSON object with clocks, disagreements, and a disclaimer. I am extracting only fixed time limits from federal and Texas sources.
+
+I have identified the first set of fixed time limits. 42 CFR 2.24 requires intermediaries to respond within 30 days. 42 CFR 2.25 mandates 3-year accounting of disclosures. 45 CFR 164.404, 164.406, 164.408, and 164.410 all require breach notifications to individuals, media, the Secretary, and business associates within 60 calendar days. 45 CFR 164.524 sets patient access requests at 30 days with a possible extension.
+
+45 CFR 164.526 and 164.528 set amendment and accounting deadlines at 60 days with a 30-day extension. 42 CFR 482.13 and 485.638 establish record retention of five to six years or permanent for certain records. 16 CFR 318 imposes a 60-day breach notification requirement on the FTC for non-HIPAA matters. Texas Health & Safety Code 241.103 mandates ten-year medical record retention or until the patient reaches twenty-one. 181.102 requires access to electronic health records within fifteen business days. 611.005 governs mental health record access.
+
+Texas local schedules also set retention periods of seven, ten, or permanent years. SB 1188 governs specific duties for electronic health records. Texas breach notification is governed by 521.053 at sixty days.
+
+Disagreements between federal and Texas law are now mapped. Access to records differs: thirty days under federal law versus fifteen business days under Texas law. Retention periods also diverge: six years under federal law versus ten years or until the patient reaches twenty-one under Texas law. Breach notification deadlines match at sixty days in both jurisdictions.
+
+Most entries carry an in_force status. Some carry final_not_yet_effective or proposed status.
+
+I am now structuring the inventory entries with exact source IDs, verbatim quotes, and family codes. I have added 42 CFR §2.3 to the federal clocks: sixty days for diligence in investigations.
+
+42 CFR §2.66 requires the agency to seek a court order within 120 days after discovering records. The 2024 final rule also sets 30-day and 3-year deadlines. The 2023 final rule establishes a 22-month compliance period.
+
+Texas local government 205 governs retention per schedule. Bills such as HB149 and SB1188 contain specific time limits. Accounting deadlines differ: federal law mandates three years, while Texas schedules vary. The 2025-23896 NPRM carries a proposed status.

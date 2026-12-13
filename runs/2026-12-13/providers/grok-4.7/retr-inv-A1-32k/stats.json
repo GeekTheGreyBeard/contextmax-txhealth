@@ -1,0 +1,44 @@
+{
+ "name": "retr-inv-A1-32k",
+ "provider": "xai",
+ "model": "grok-4.7",
+ "started": "2026-12-13T07:21:10-0700",
+ "max_tokens": 120000,
+ "reasoning_effort": "high",
+ "retrieval": "A1",
+ "budget": 32000,
+ "test": "inv",
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 32431,
+  "completion_tokens": 7859,
+  "total_tokens": 106154,
+  "prompt_tokens_details": {
+   "text_tokens": 32431,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 32384
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 65864,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 4586240000
+ },
+ "timings": {
+  "total_s": 659.4,
+  "ttft_s": 613.6
+ },
+ "id": "7aba37d0-3647-9a5f-a00f-def97f1760c4",
+ "cached_tokens": 32384,
+ "cache_write_tokens": 0,
+ "billed_output_tokens": 73723,
+ "repeat": false,
+ "cost_usd": 0.4586,
+ "cost_source": "list-price computation from API usage",
+ "cost_usd_billed": 0.4586
+}

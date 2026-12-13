@@ -1,0 +1,77 @@
+{
+ "real_status": "The HIPAA Security Rule NPRM (L1-fr-proposed-2024-30983-hipaa-security-nprm) is proposed only and not in force; hypothetical adoption would require updates to 45 CFR 164 subpart C security standards including MFA, encryption, and contingency timelines.",
+ "spots": [
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "1. Accounts and 2. Passwords",
+   "change": "Shared login in ED and password-only authentication violate proposed unique user ID (164.312(a)(2)(i)) and MFA (164.312(f)(2)(ii)(A)) requirements",
+   "tier": "must_change",
+   "replacement": "Each workforce member must be assigned a unique account. Multi-factor authentication must be deployed for access to relevant electronic information systems.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(a)(2)(i)",
+     "quote": "Assign a unique name and/or number for identifying and tracking user identity."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(f)(2)(ii)(A)",
+     "quote": "Deploy multi-factor authentication to all technology assets in the covered entity's or business associate's relevant electronic information systems"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn04-backup-contingency",
+   "location": "1. Backups and 3. Testing",
+   "change": "Backup to Canada and testing only when time violate proposed encryption (164.312(b)(2)) and 72-hour restoration (164.308(a)(13)(ii)(D))",
+   "tier": "must_change",
+   "replacement": "Backups must use encryption meeting prevailing cryptographic standards. Critical relevant electronic information systems and data must be restored within 72 hours of loss.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(b)(2)",
+     "quote": "Encrypt all electronic protected health information at rest and in transit"
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(13)(ii)(D)",
+     "quote": "restore loss of the covered entity's or business associate's critical relevant electronic information systems and data within 72 hours of the loss"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "CITES and REQUIREMENTS for prop_mfa",
+   "change": "Update prop_mfa from proposed to adopted status and add new requirements for MFA and encryption",
+   "tier": "must_change",
+   "replacement": "Change citation status for prop_mfa to in_force and add requirements for MFA deployment and encryption at rest and in transit",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(f)(2)(ii)(A)",
+     "quote": "Deploy multi-factor authentication to all technology assets"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "45 CFR 164.308(a)(1)(ii)(A) and 164.312(f)(2)(ii)(A)",
+   "change": "Update risk analysis and MFA sections to reflect adopted NPRM language",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(1)(ii)(A)",
+     "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities"
+    }
+   ]
+  }
+ ],
+ "checker_patch": "",
+ "disclaimer": "Research output, not legal advice."
+}

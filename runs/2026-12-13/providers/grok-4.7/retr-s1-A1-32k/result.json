@@ -1,0 +1,692 @@
+{
+ "real_status": "The HIPAA Security Rule cybersecurity NPRM (90 FR 898, FR Doc. 2024-30983, published 2025-01-06) is proposed only. The comment period closed 2025-03-07, and no final rule was found as of 2026-12-09. It is not in force and must not be treated as binding. Scenario S1 is hypothetical only: the spots below assume that NPRM text is adopted exactly as proposed. That adoption has not occurred. The NPRM does not amend the Breach Notification Rule clocks in 45 CFR 164.404, 164.406, 164.408, or 164.410, and it does not change Texas medical-record retention periods or the Chapter 183 U.S.-storage duty.",
+ "spots": [
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "section 1",
+   "change": "Hypothetical only; today the NPRM is not in force. If adopted exactly as proposed, unique identification expands from each user to each user and technology asset, and ordinary user identities must be separated from administrative and other increased-privilege identities. The shared emergency-department triage login would fail that adopted text. It already fails the in-force required unique-user specification; this scenario broadens, rather than creates, that conflict. Emergency access would have to be a written, individually attributable procedure, not a shared account.",
+   "tier": "must_change",
+   "replacement": "Each workforce member receives a unique network account. Each technology asset that accesses electronic protected health information is assigned a unique identifier. Shared logins are not used, including on the emergency department triage workstations. Identities used for administrative or other increased access privileges are separate from ordinary user identities. Emergency access uses a written, individually attributable procedure rather than a shared account.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(a)(2)(i)",
+     "quote": "Assign a unique name, number, and/or other identifier for tracking each user and technology asset in the covered entity or business associate's relevant electronic information systems."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(a)(2)(ii)",
+     "quote": "Separate user identities from identities used for administrative and other increased access privileges."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(i)",
+     "quote": "Assign a unique name and/or number for identifying and tracking user identity."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "section 2",
+   "change": "Hypothetical only. If the NPRM is adopted as proposed, password-only remote access to the electronic health record conflicts with the proposed authentication-management specification, which requires written procedures to verify users and technology assets, including MFA technical controls, and with the proposed login-attempt control that disables or suspends access after a predetermined number of failures. The 180-day password-change interval is not reset by any retrieved NPRM text. Transmission encryption for remote sessions is a separate adopted encryption duty and should be stated here or in the backup policy, not left implicit.",
+   "tier": "must_change",
+   "replacement": "Access to the electronic health record, including remote access, requires multi-factor authentication under written procedures that verify the identity of the user and of the technology asset before access. After a predetermined number of unsuccessful authentication attempts, access of that user or technology asset is disabled or suspended. Where a password is one factor, it is at least eight characters and is changed at least every 180 days. Remote sessions that transmit electronic protected health information are encrypted in transit.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(10)(ii)(C)",
+     "quote": "establish and implement written policies and procedures for verifying the identities of users and technology assets before accessing the regulated entity's relevant electronic information systems, including written policies and procedures for implementing MFA technical controls."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(a)(2)(v)",
+     "quote": "Deploy technical controls that disable or suspend the access of a user or technology asset to relevant electronic information systems after a reasonable and appropriate predetermined number of unsuccessful authentication attempts."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(5)(ii)(D)",
+     "quote": "Password management (Addressable). Procedures for creating, changing, and safeguarding passwords."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "section 3",
+   "change": "Hypothetical only. In-force automatic logoff is addressable. The proposed technical-safeguards text drops that label and requires deployment of controls that end a session after a predetermined inactivity period; leaving sessions logged in for the whole shift would not meet that text. The same adoption adds network segmentation so relevant systems limit ePHI access to authorized workstations. Whether 45 CFR 164.306(d) would still allow an addressable opt-out is not settled by the retrieved NPRM excerpt, which does not reprint an amendment repealing 164.306(d); the shown proposed specification is nonetheless drafted as a deploy duty, with 'reasonable and appropriate' modifying the timeout, not whether a control exists.",
+   "tier": "must_change",
+   "replacement": "Technical controls terminate an electronic session after a predetermined period of inactivity that is reasonable and appropriate. Workstations are not left logged in for an entire shift. Relevant electronic information systems are segmented so that access to electronic protected health information is limited to authorized workstations.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(a)(2)(iv)",
+     "quote": "Deploy technical controls that terminate an electronic session after a predetermined time of inactivity that is reasonable and appropriate."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(10)(ii)(E)",
+     "quote": "establish and implement written policies and procedures that ensure that its relevant electronic information systems are segmented to limit access to ePHI to authorized workstations."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(iii)",
+     "quote": "Automatic logoff (Addressable). Implement electronic procedures that terminate an electronic session after a predetermined time of inactivity."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "section 5",
+   "change": "Should be reviewed, not rewritten from this excerpt. The NPRM discusses moving security awareness training from 45 CFR 164.308(a)(5)(i) to proposed 45 CFR 164.308(a)(11)(i), but the retrieved text does not include the proposed training frequency. The policy's 'during their first year,' 'no annual cybersecurity training,' and 'Texas privacy law is not required because HIPAA is the stricter law' cannot be cleared or condemned as an NPRM adoption issue on this record. The Texas 90-day training duty is a separate in-force statute and is not created or flipped by this scenario.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(5)(i)",
+     "quote": "Implement a security awareness and training program for all members of its workforce (including management)."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Discussion of 45 CFR 164.308(a)(5)(i) and proposed 164.308(a)(11)(i)",
+     "quote": "Section 164.308(a)(5)(i) contains the standard for security awareness and training."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(11)(i) preamble",
+     "quote": "A covered entity's workforce is its frontline not only in patient care and patient service, but also in safeguarding the privacy and security of PHI."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "section 6",
+   "change": "Hypothetical only. In-force maintenance is 'as needed,' with no numeric ceiling. Multiple proposed implementation specifications replace that open interval, for the standards they cover, with review at least once every 12 months, and several use 'once every 12 months or in response to environmental or operational changes, whichever is more frequent.' A three-year review cycle would be longer than that adopted floor. This is a deadline-relation flip from an unbounded 'as needed' interval to a 12-month maximum for those written procedures.",
+   "tier": "must_change",
+   "replacement": "This policy and the written authentication, access-control, and segmentation procedures it requires are reviewed and tested at least once every 12 months, and after an environmental or operational change if sooner, and are modified as reasonable and appropriate.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(10)(ii)(F)",
+     "quote": "require a regulated entity to review the written policies and procedures required by this standard at least once every 12 months and to modify them as reasonable and appropriate."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.310 maintenance",
+     "quote": "Review and test written policies and procedures at least once every 12 months, and modify as reasonable and appropriate."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(e)",
+     "quote": "A covered entity or business associate must review and modify the security measures implemented under this subpart as needed to continue provision of reasonable and appropriate protection of electronic protected health information"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn04-backup-contingency",
+   "location": "section 1",
+   "change": "Hypothetical only. Nightly copies are not enough under the proposed backup and encryption text. Adoption would require retrievable exact copies, real-time monitoring and alerting on backup failures, a record of success, failure, and error conditions, and encryption of ePHI at rest and in transit meeting prevailing cryptographic standards, with only the stated asset-cannot-support exception plus a written migration plan. The Toronto replication sentence is not an NPRM issue. U.S. storage under Texas Health and Safety Code chapter 183 is a separate in-force duty and is not created or waived by this scenario; the replacement keeps the location sentence so this exercise does not silently relocate the backup.",
+   "tier": "must_change",
+   "replacement": "The electronic health record and the clinic practice-management database are backed up nightly as retrievable exact copies. Backup copies are replicated to the cloud vendor's data center in Toronto, Canada, for resilience. Technical controls monitor backup failures and error conditions in real time, alert designated workforce members, and record success, failure, and error conditions. Electronic protected health information in those backups is encrypted at rest and in transit using encryption that meets prevailing cryptographic standards. An exception applies only to the information directly affected, and only if the District documents that the technology asset cannot support that encryption and implements a written plan to migrate to a technology asset that can, within a reasonable and appropriate period. This backup sentence does not waive any separate U.S.-storage duty.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(b)(1)-(2)",
+     "quote": "Encrypt all electronic protected health information at rest and in transit, except to the extent that an exception at paragraph (b)(3) of this section applies."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312 backup monitoring",
+     "quote": "Deploy technical controls that, in real-time, monitor, and alert workforce members about, any failures and error conditions of the backups"
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(iv)",
+     "quote": "Encryption and decryption (Addressable). Implement a mechanism to encrypt and decrypt electronic protected health information."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn04-backup-contingency",
+   "location": "section 2",
+   "change": "Should be reviewed, not rewritten to a 72-hour restore duty on this record. The checker encodes a proposed 45 CFR 164.308(a)(13)(ii)(D) 72-hour critical-system restoration sentence, but that sentence is not in the retrieved NPRM excerpt, so it cannot be cited or imposed from the corpus provided here. The in-force disaster-recovery specification still requires procedures to restore lost data. If counsel confirms the 72-hour sentence in the full NPRM, this section would then have to state a 72-hour restoration commitment for critical systems. Do not treat the checker's string as verified adopted text.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(B)",
+     "quote": "Establish (and implement as needed) procedures to restore any loss of data."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.314(a)(2)(i)(D)",
+     "quote": "Report to the covered entity activation of its contingency plan under § 164.308(a)(13) without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn04-backup-contingency",
+   "location": "section 3",
+   "change": "Hypothetical only. In-force contingency testing is addressable and only 'periodic,' with no interval. The proposed backup text would require documented restoration of a representative ePHI sample at least monthly, and review and testing of information-system backup controls at least once every six months or after an environmental or operational change, whichever is more frequent. 'Whenever IT has time' meets neither interval. That is a deadline flip from an unbounded addressable test to fixed maximum intervals.",
+   "tier": "must_change",
+   "replacement": "At least monthly, the District restores a representative sample of backed-up electronic protected health information and documents the results. Technical controls that back up relevant electronic information systems are reviewed and tested at least once every six months, or after an environmental or operational change, whichever is more frequent, and are modified as reasonable and appropriate.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312 backup testing",
+     "quote": "Restore a representative sample of electronic protected health information backed up as required by paragraph (i)(2)(i) of this section, and document the results of such test restorations at least monthly."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(j)",
+     "quote": "review and test the effectiveness of such technical controls at least once every six months or in response to environmental or operational changes, whichever is more frequent"
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(D)",
+     "quote": "Testing and revision procedures (Addressable). Implement procedures for periodic testing and revision of contingency plans."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn04-backup-contingency",
+   "location": "section 4",
+   "change": "Hypothetical only. 'Handled informally by department managers' conflicts with the in-force required emergency-mode specification and with the proposed emergency-access text, which requires written and technical procedures. Adoption would also make business-associate activation of a contingency plan a 24-hour report to the covered entity under proposed 45 CFR 164.314(a)(2)(i)(D), cited to proposed 45 CFR 164.308(a)(13). That 24-hour duty is not a breach-notification clock and is not limited to cases in which patient information is already known to have been breached. The reporting sentence belongs in the breach policy; this section must stop treating emergency mode as informal and must point to that report.",
+   "tier": "must_change",
+   "replacement": "Written procedures, not informal department practice, govern emergency-mode operation so critical processes that protect electronic protected health information can continue during an emergency. Emergency access procedures are written and technical. A business associate's duty to report contingency-plan activation within 24 hours is stated in the breach notification policy and must be in the business associate agreement.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(C)",
+     "quote": "Establish (and implement as needed) procedures to enable continuation of critical business processes for protection of the security of electronic protected health information while operating in emergency mode."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(a)(2)(iii)",
+     "quote": "Establish (and implement as needed) written and technical procedures for obtaining necessary electronic protected health information during an emergency."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.314(a)(2)(i)(D)",
+     "quote": "Report to the covered entity activation of its contingency plan under § 164.308(a)(13) without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "section 6",
+   "change": "Hypothetical only. The NPRM does not flip the business-associate breach clock: proposed 45 CFR 164.314(a)(2)(i)(C) still points breach reporting at 45 CFR 164.410. It adds a separate duty to report contingency-plan activation without unreasonable delay and no later than 24 hours after activation. The policy's 90-day breach clause is a pre-existing conflict with the in-force breach rule, not a relation this scenario flips, and this replacement does not use the NPRM to rewrite that clock. The replacement points breach timing at 164.410 and adds the new 24-hour clause so the two clocks are not collapsed. The business associate agreement cross-reference also moves: the contract hook in the proposed text is 45 CFR 164.308(b)(2), not 164.308(b)(3) or (b)(4).",
+   "tier": "must_change",
+   "replacement": "Business associates must report a breach of unsecured protected health information to the District as required by 45 CFR 164.410. Separately, a business associate must report activation of its contingency plan to the District without unreasonable delay and in no case later than 24 hours after activation. The business associate agreement must require that 24-hour report. The 24-hour report is not a substitute for breach notification and is due even if the District has not determined that protected health information was breached.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.314(a)(2)(i)(D)",
+     "quote": "Report to the covered entity activation of its contingency plan under § 164.308(a)(13) without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.314(a)(2)(i)(C)",
+     "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured electronic protected health information as required by § 164.410."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.314(a)(2)(i)(C)",
+     "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured protected health information as required by § 164.410."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "section 7",
+   "change": "Hypothetical only. 'No outside reporting is required unless patient information is breached' would erase the adopted 24-hour contingency-plan activation report, which is not a breach determination. It would also sit poorly beside the in-force duty to identify, respond to, mitigate, and document security incidents. Individual, Secretary, and media breach notices are not retimed by this NPRM. Ransomware that causes a business associate to activate its contingency plan would trigger the 24-hour inbound report even before a breach of patient information is established.",
+   "tier": "must_change",
+   "replacement": "Ransomware and other cybersecurity incidents are handled by the IT Director under the written incident response plan. Suspected or known security incidents are identified, mitigated to the extent practicable, and documented. A business associate's activation of its contingency plan must be reported to the District within 24 hours even when it is not yet known whether patient information was breached. Breach notifications to individuals, the Secretary, and the media are made under the other sections of this policy when unsecured protected health information is breached.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.314(a)(2)(i)(D)",
+     "quote": "Report to the covered entity activation of its contingency plan under § 164.308(a)(13) without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(6)(ii)",
+     "quote": "Identify and respond to suspected or known security incidents; mitigate, to the extent practicable, harmful effects of security incidents that are known to the covered entity or business associate; and document security incidents and their outcomes."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "section 4",
+   "change": "Hypothetical only, and only for destruction method, not retention period. The proposed technology-asset standard would require written sanitization procedures so ePHI cannot be recovered, based on current sanitization standards, and review of those procedures at least every 12 months or after an environmental or operational change, whichever is more frequent. The in-force media re-use spec requires removal before re-use but does not use the 'cannot be recovered' formula. The five-year and age-18 destruction dates, and the no-notice sentence, are not NPRM issues. They remain a separate in-force Texas records problem (Local Schedule HR patient-record minimum is longer). The replacement deliberately preserves those sentences so this scenario does not silently 'fix' them.",
+   "tier": "must_change",
+   "replacement": "Hospital medical records are destroyed five years after the patient's last visit. For patients treated as minors, records are destroyed when the patient turns 18. The District does not give patients any notice about when their records may be destroyed. Electronic media that maintained electronic protected health information are sanitized under written procedures, based on current standards, so the information cannot be recovered before disposal or reuse. Those written procedures are reviewed and tested at least once every 12 months, or after an environmental or operational change, whichever is more frequent, and modified as reasonable and appropriate.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.310(d)(2)(ii)",
+     "quote": "written procedures for removal of electronic protected health information from electronic media such that the electronic protected health information cannot be recovered"
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.310(d)(2)(iii)",
+     "quote": "Review and test the written policies and procedures required by paragraphs (d)(2)(i) and (ii) of this section at least once every 12 months or in response to environmental or operational changes, whichever is more frequent"
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.310(d)(2)(ii)",
+     "quote": "Media re-use (Required). Implement procedures for removal of electronic protected health information from electronic media before the media are made available for re-use."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "45 CFR 164.312(a)(2) and 164.312(e)(2)(ii)",
+   "change": "If the NPRM were adopted exactly as proposed, this operative eCFR text would be superseded at these paragraphs. Encryption and decryption would leave addressable 164.312(a)(2)(iv), and transmission encryption would leave addressable 164.312(e)(2)(ii); both would be replaced by a duty to encrypt all ePHI at rest and in transit, with listed exceptions rather than an addressable equivalent-alternative path. Paragraph (a)(2) would be renumbered: (i) unique identification would cover users and technology assets; (ii) would become separation of administrative identities, so a cite to (a)(2)(ii) as emergency access would point at the wrong spec; (iii) would be written and technical emergency access; (iv) would become automatic logoff, so a cite to (a)(2)(iv) as encryption would point at logoff. New specs would add login-attempt suspension, network segmentation, data controls, and at-least-every-12-months maintenance testing. The retrieved NPRM does not show a repeal of 164.306(d), so whether an addressable escape survives beside 'encrypt all' must still be reviewed; the shown proposed text is not written as addressable.",
+   "tier": "must_change",
+   "replacement": "Technical safeguards must include: a unique identifier for each user and technology asset; separation of administrative and other increased-privilege identities; written and technical emergency access procedures; technical controls that terminate a session after a predetermined time of inactivity; suspension of access after a predetermined number of unsuccessful authentication attempts; reasonable and appropriate network segmentation; and encryption of all electronic protected health information at rest and in transit except to the extent a documented exception at 45 CFR 164.312(b)(3) applies. Do not retain the addressable labels on encryption or automatic logoff.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312 introductory text",
+     "quote": "Each covered entity or business associate must, in accordance with §§ 164.306 and 164.316, implement all of the following technical safeguards, including technical controls"
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(b)(2)",
+     "quote": "Encrypt all electronic protected health information at rest and in transit, except to the extent that an exception at paragraph (b)(3) of this section applies."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(e)(2)(ii)",
+     "quote": "Encryption (Addressable). Implement a mechanism to encrypt electronic protected health information whenever deemed appropriate."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "45 CFR 164.308(a)(1)(ii)(A), (a)(5), and (a)(7)",
+   "change": "If adopted exactly as proposed, risk analysis would no longer sit only at 164.308(a)(1). The NPRM places it at proposed 164.308(a)(2), including a technology-asset inventory, network map, threat and vulnerability identification, and likelihood and impact determinations. Security awareness training is discussed as moving from 164.308(a)(5) to proposed 164.308(a)(11); password management, now addressable at 164.308(a)(5)(ii)(D), is overtaken for authentication by proposed 164.308(a)(10)(ii)(C) MFA procedures. Contingency-plan activation is cited at proposed 164.308(a)(13), so the in-force contingency standard at 164.308(a)(7) cannot keep that number without a conforming edit. The retrieved excerpt does not include the full proposed text of 164.308(a)(13), including any 72-hour restore spec. Addressable 'periodic' testing at 164.308(a)(7)(ii)(D) would no longer be the strictest testing duty once monthly and six-month backup tests in proposed 164.312 apply.",
+   "tier": "must_change",
+   "replacement": "Move the risk-analysis standard to 45 CFR 164.308(a)(2) and require a technology-asset inventory and network map, identification of reasonably anticipated threats, and assessment of likelihood and impact. Require written authentication procedures, including multi-factor authentication, at 45 CFR 164.308(a)(10). Renumber the contingency-plan standard so business-associate reporting can cite 45 CFR 164.308(a)(13). Do not leave password-only authentication or addressable-only contingency testing as the operative specifications.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(1)(ii)(A)",
+     "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(2)(ii)(A)(2)",
+     "quote": "Identify all reasonably anticipated threats to the confidentiality, integrity, and availability of ePHI that it creates, receives, maintains, or transmits."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(2)(ii)(A)(1)",
+     "quote": "Review the technology asset inventory and the network map to identify where ePHI may be created, received, maintained, or transmitted within its information systems."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "45 CFR 164.306(b), (d), and (e)",
+   "change": "Should be reviewed because the retrieved NPRM does not show amendatory text repealing the flexibility factors, the addressable implementation-specification path, or 'as needed' maintenance. The relation still flips for the specifications the NPRM rewrites: encryption is drafted as 'encrypt all' with a narrow exception, not as addressable under 164.306(d)(3); several maintenance specs set a 12-month maximum instead of unbounded 'as needed' under 164.306(e); and proposed 164.312 says those technical safeguards must be implemented 'in accordance with' 164.306, which could be read either to preserve or to cabin 164.306(b) cost flexibility. Do not treat repeal of 164.306(d) as established. Do not keep citing 164.306(d)(3) as the compliance path for encryption if 164.312(b) is adopted as shown.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(d)(3)",
+     "quote": "When a standard adopted in § 164.308, § 164.310, § 164.312, § 164.314, or § 164.316 includes addressable implementation specifications, a covered entity or business associate must—"
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(b)(2)",
+     "quote": "In deciding which security measures to use, a covered entity or business associate must take into account the following factors:"
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(b)(1)",
+     "quote": "Deploy technical controls to encrypt and decrypt electronic protected health information using encryption that meets prevailing cryptographic standards."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "45 CFR 164.310(d)",
+   "change": "If adopted exactly as proposed, device-and-media controls would become technology-asset controls. Disposal and re-use would have to be written procedures based on current standards, and media sanitization would require removal such that ePHI cannot be recovered, not merely removal before re-use. Those procedures would have to be reviewed and tested at least every 12 months or on environmental or operational change, whichever is more frequent. The in-force disposal and media re-use specs are already required; the flip is the sanitization standard and the new fixed review interval, not the existence of a disposal duty.",
+   "tier": "must_change",
+   "replacement": "Technology asset controls: written policies govern receipt, removal, and movement of technology assets that maintain electronic protected health information. Disposal and media sanitization procedures must make electronic protected health information unrecoverable, based on current standards, before reuse or final disposition. Review and test those procedures at least once every 12 months or after an environmental or operational change, whichever is more frequent.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.310(d)(1)",
+     "quote": "Implement policies and procedures that govern the receipt and removal of hardware and electronic media that contain electronic protected health information into and out of a facility, and the movement of these items within the facility."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.310(d)(1)",
+     "quote": "Establish and implement written policies and procedures that govern the receipt and removal of technology assets that maintain electronic protected health information into and out of a facility, and the movement of these assets within the facility."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.310(d)(2)(ii)",
+     "quote": "written procedures for removal of electronic protected health information from electronic media such that the electronic protected health information cannot be recovered"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "45 CFR 164.314(a)",
+   "change": "If adopted exactly as proposed, the business-associate contract cross-references flip and would point at the wrong paragraph if left unchanged. Operative eCFR 164.314(a)(1) requires the contract 'required by § 164.308(b)(3)'; proposed text requires the contract 'required by § 164.308(b)(2).' Operative 164.314(a)(2)(i)(B) requires subcontractor assurances 'in accordance with § 164.308(b)(2)'; proposed text uses § 164.308(b)(1)(ii). Operative 164.314(a)(2)(iii) still cites § 164.308(b)(4); the retrieved proposed text does not reprint (a)(2)(iii), so that cite must be reviewed against the same renumbering. A new (a)(2)(i)(D) would require contingency-plan activation reporting within 24 hours. Paragraph (a)(2)(i)(C) would say 'unsecured electronic protected health information' while still incorporating 164.410; that wording change must not be read to drop non-electronic breach reporting required by subpart D. The 24-hour clock does not replace the 164.410 breach clock.",
+   "tier": "must_change",
+   "replacement": "The contract or other arrangement required by § 164.308(b)(2) must meet § 164.314(a)(2). The business associate must comply with this subpart; bind subcontractors in accordance with § 164.308(b)(1)(ii); report security incidents, including breaches of unsecured electronic protected health information as required by § 164.410; and report activation of its contingency plan under § 164.308(a)(13) without unreasonable delay and in no case later than 24 hours after activation. Review the subcontractor paragraph that now cites § 164.308(b)(4) and conform it to the adopted numbering. Do not treat the 24-hour clause as amending § 164.410.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.314(a)(1)",
+     "quote": "The contract or other arrangement required by § 164.308(b)(3) must meet the requirements of paragraph (a)(2)(i), (a)(2)(ii), or (a)(2)(iii) of this section, as applicable."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.314(a)(1)",
+     "quote": "The contract or other arrangement required by § 164.308(b)(2) must meet the requirements of paragraph (a)(2)(i), (ii), or (iii) of this section, as applicable."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.314(a)(2)(iii)",
+     "quote": "The requirements of paragraphs (a)(2)(i) and (a)(2)(ii) of this section apply to the contract or other arrangement between a business associate and a subcontractor required by § 164.308(b)(4)"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "45 CFR 164.314(b)(2)(iv) and proposed (b)(2)(v)",
+   "change": "Should be reviewed even though this hospital district is not a group health plan. If the NPRM were adopted exactly as proposed, 164.314(b)(2)(iv) would be renamed 'Security incident awareness,' and a new (b)(2)(v) would require plan documents to make the plan sponsor report contingency-plan activation to the group health plan without unreasonable delay and no later than 24 hours after activation. That is the same 24-hour relation as the business-associate clause, applied to plan sponsors. No district policy text implements 164.314(b); the corpus provision itself would change. The retrieved text also says plan sponsors would implement the same administrative, physical, and technical safeguards as regulated entities.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.314(b)(2)(iv)",
+     "quote": "the Department proposes to rename the implementation specification at 45 CFR 164.314(b)(2)(iv) as “Security incident awareness.”"
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.314(b)(2)(v)",
+     "quote": "require plan documents to include a provision requiring a plan sponsor to report to the group health plan without unreasonable delay, but no later than 24 hours after activation of its contingency plan."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "45 CFR 164.402 (unsecured protected health information)",
+   "change": "Should be reviewed; do not amend 164.402 from this NPRM. The breach safe harbor still depends on a technology or methodology specified by the Secretary under section 13402(h)(2) of Public Law 111-5, not on the Security Rule's addressable encryption spec. The proposed encryption standard uses 'prevailing cryptographic standards' and a migration exception. If that phrase is not the same as the Secretary's breach-guidance methodology, required Security Rule encryption might still leave PHI 'unsecured' for breach notification, or the reverse. The relation between the security duty and the breach trigger must be checked before any policy treats encryption as a breach safe harbor. The NPRM does not, on the retrieved text, amend the four-factor breach presumption or the 60-day individual notice period.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.402",
+     "quote": "Unsecured protected health information means protected health information that is not rendered unusable, unreadable, or indecipherable to unauthorized persons through the use of a technology or methodology specified by the Secretary"
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(b)(1)",
+     "quote": "Deploy technical controls to encrypt and decrypt electronic protected health information using encryption that meets prevailing cryptographic standards."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-42cfr495",
+   "location": "Security risk analysis measures citing 45 CFR 164.308(a)(1), 164.312(a)(2)(iv), and 164.306(d)(3)",
+   "change": "Must change the cross-references if the NPRM is adopted exactly as proposed. These Promoting Interoperability and meaningful-use measures tell providers to conduct a risk analysis under 45 CFR 164.308(a)(1) and to address encryption under 45 CFR 164.312(a)(2)(iv) and 45 CFR 164.306(d)(3). After the proposed renumbering, 164.312(a)(2)(iv) would be automatic logoff, not encryption, and risk analysis would be at proposed 164.308(a)(2). The 164.306(d)(3) cite is the addressable escape (implement, or document why not and use an equivalent alternative). That relation flips for encryption if the adopted text is 'encrypt all' unless a 164.312(b)(3) exception is documented: a cost-based addressable waiver would no longer be the encryption compliance path. The same broken cite pair appears in the eligible-professional measure, the eligible-hospital and CAH measure, the 2015-2018 EP and hospital measures, the 2017-2018 hospital measure, the Stage 3 hospital measure, the 2019-and-subsequent EP and hospital measures, and the later hospital scoring measure at paragraph (e)(4)(iii).",
+   "tier": "must_change",
+   "replacement": "Conduct or review a security risk analysis in accordance with 45 CFR 164.308(a)(2), including encryption of electronic protected health information at rest and in transit under 45 CFR 164.312(b), except to the extent a documented exception in 45 CFR 164.312(b)(3) applies. Do not cite 45 CFR 164.312(a)(2)(iv) for encryption and do not cite 45 CFR 164.306(d)(3) as the encryption compliance path.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr495",
+     "section": "42 CFR 495 security risk analysis measure",
+     "quote": "Conduct or review a security risk analysis in accordance with the requirements under 45 CFR 164.308(a)(1)"
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr495",
+     "section": "42 CFR 495 encryption cross-reference",
+     "quote": "in accordance with requirements under 45 CFR 164.312(a)(2)(iv) and 45 CFR 164.306(d)(3)"
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(a)(2)(iv)",
+     "quote": "Deploy technical controls that terminate an electronic session after a predetermined time of inactivity that is reasonable and appropriate."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+   "location": "45 CFR 164.314(a)(1) as printed in the 2013 omnibus rule",
+   "change": "Should be reviewed as historical text, not rewritten. The 2013 final rule prints the business-associate contract as required by § 164.308(b)(4). The current eCFR excerpt prints § 164.308(b)(3) in 164.314(a)(1) and § 164.308(b)(4) in 164.314(a)(2)(iii). The proposed text prints § 164.308(b)(2) for the contract and § 164.308(b)(1)(ii) for subcontractors. Anyone using the 2013 Federal Register as the security-rule baseline would follow a cross-reference that adoption would supersede a second time. The 2013 preamble's 60-day breach discussion is not flipped by this NPRM.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.314(a)(1) (2013 regulatory text)",
+     "quote": "The contract or other arrangement required by § 164.308(b)(4) must meet the requirements of paragraph (a)(2)(i), (a)(2)(ii), or (a)(2)(iii) of this section, as applicable."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.314(a)(2)(i)(B)",
+     "quote": "In accordance with § 164.308(b)(1)(ii), ensure that any subcontractors that create, receive, maintain, or transmit electronic protected health information on behalf of the business associate agree to comply with the applicable requirements of this subpart"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "location": "45 CFR 164.532(e)",
+   "change": "Should be reviewed for a deadline-relation clash; do not assume the privacy-rule dates are the security-rule dates. The 2026 privacy rule, which is final but not yet effective, deems a pre-November 19, 2026 business-associate contract compliant with 45 CFR 164.308(b) and 164.314(a) until the earlier of renewal or modification on or after July 19, 2027, or January 18, 2028, if the contract met 164.314(a) as in effect on November 19, 2026. If the security NPRM were adopted and added 164.314(a)(2)(i)(D)'s 24-hour contingency-plan clause, a contract inside that deemed-compliance window would no longer satisfy the whole of 164.314(a). The retrieved NPRM states no effective date or compliance date, so it is not established that the security amendments would take effect inside that window. The privacy-rule transition text itself need not be rewritten unless a later security final rule coordinates with it.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.532(e)(1)",
+     "quote": "is deemed to be in compliance with the documentation and contract requirements of §§ 164.308(b), 164.314(a), 164.502(e), and 164.504(e), with respect to a particular business associate relationship"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.532(e)(2)",
+     "quote": "A prior contract or other arrangement that meets the qualification requirements in paragraph (e) of this section shall be deemed compliant until the earlier of:"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.532(e)(2)(i)",
+     "quote": "The date such contract or other arrangement is renewed or modified on or after July 19, 2027; or"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2024-02544-part2-sud-records",
+   "location": "42 CFR 2.16 and preamble on HIPAA Security Rule",
+   "change": "Should be reviewed if the district operates a federally assisted part 2 program. Part 2 already applies HIPAA breach provisions to breaches of unsecured part 2 records in the same manner as to a covered entity, and the preamble states that HIPAA Security Rule storage and security requirements may apply to part 2 programs that are also covered entities. Adoption of the security NPRM would raise the security duties of those covered-entity part 2 programs (encryption, MFA, backup testing, 24-hour contingency-plan notice) without any amendatory text in part 2 itself. Part 2's own encryption-at-rest rule for discontinued programs is already specific and is not flipped. No part 2 regulatory sentence has to be rewritten solely because the security NPRM is adopted.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+     "section": "42 CFR 2.16(b)",
+     "quote": "shall apply to part 2 programs with respect to breaches of unsecured records in the same manner as those provisions apply to a covered entity"
+    },
+    {
+     "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+     "section": "Preamble response on retention and security",
+     "quote": "HIPAA Security Rule requirements for proper storage and security of records also may apply to records maintained by part 2 programs that also are covered entities."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+   "location": "Local Schedule GR, GR5825-01b",
+   "change": "Should be reviewed; the schedule text would not be amended by a federal security final rule, but the retention relation for newly required security records would. GR5825-01b keeps system-security monitoring records, including threat and risk assessments and incident investigations, only as administratively valuable. The proposed rule would require documented monthly restore tests, 12-month policy reviews, encryption-exception files, and contingency-plan activation reports. Those are security compliance records. The retrieved eCFR excerpt of 45 CFR 164.316 is truncated, so this corpus does not show whether the six-year security-documentation period changes. Until that text is confirmed, do not shorten the new records to AV, and do not treat GR5825-01b as the ceiling.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "Local Schedule GR, GR5825-01b",
+     "quote": "Records documenting incidents and investigations involving unauthorized attempted entry, probes and/or attacks on information systems or networks."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312",
+     "quote": "Each covered entity or business associate must, in accordance with §§ 164.306 and 164.316, implement all of the following technical safeguards, including technical controls"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "build_applicable_rules, Security Rule strengthening entry",
+   "change": "Under the hypothetical, the entry that labels 90 FR 898 as status 'proposed' and says no final rule has issued would be false and would have to say the adopted NPRM text is in force. Real status: that warning is correct today. The entry bundles multi-factor authentication, encryption, and 72-hour restoration. The 72-hour sentence is not in the retrieved NPRM excerpt; if the status flips, the why-text must not present that sentence as verified from this corpus. Cross-reference remaps for 164.312(a)(2)(iv), 164.308(a)(1), and 164.306(d)(3) belong in the same why-text so the checker does not keep describing addressable encryption as the current path.",
+   "tier": "must_change",
+   "replacement": "Set this applicable-rule status to in_force only in the hypothetical branch. State that multi-factor authentication, encryption at rest and in transit, 24-hour contingency-plan activation reporting, and the backup-test frequencies in the NPRM excerpts are requirements, and that old cites to 45 CFR 164.312(a)(2)(iv), 164.308(a)(1), and 164.306(d)(3) must be remapped. Do not assert a 72-hour duty as corpus-verified.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Source status",
+     "quote": "PROPOSED ONLY — not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09"
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(b)(2)",
+     "quote": "Encrypt all electronic protected health information at rest and in transit, except to the extent that an exception at paragraph (b)(3) of this section applies."
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "check, attorney_review block for L1-fr-proposed-2024-30983-hipaa-security-nprm",
+   "change": "Under the hypothetical, the attorney flag that says MFA, encryption, and 72-hour restoration 'are not law' and may be adopted only as best practice would be the wrong instruction. Real status: that flag is the correct warning today. The hypothetical branch should tell counsel the specifications are requirements and that pre-adoption addressable settings are not enough, and should separately flag that the checker's 72-hour quote was not in the retrieved excerpt.",
+   "tier": "must_change",
+   "replacement": "Replace the 'not law' attorney issue with a scenario note that the NPRM specifications encoded in the checker are treated as requirements, that policies must not remain on addressable encryption, shift-long sessions, or password-only access, and that proposed 45 CFR 164.308(a)(13)(ii)(D) must be confirmed before a 72-hour finding is enforced.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Source status",
+     "quote": "PROPOSED ONLY — not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "CITES unique_user, emergency_access, auto_logoff, encryption_sec, password_mgmt, prop_mfa, prop_encrypt, prop_restore_72h",
+   "change": "These pins would be wrong if the NPRM text were the operative rule. encryption_sec cites 45 CFR 164.312(a)(2)(iv) and the addressable encrypt-and-decrypt sentence; after adoption that paragraph is automatic logoff and encryption is 164.312(b)(2). auto_logoff cites 164.312(a)(2)(iii); the proposed logoff spec is 164.312(a)(2)(iv) and is not labeled addressable. emergency_access cites 164.312(a)(2)(ii); proposed (a)(2)(ii) is separation of administrative identities, and emergency access moves to (a)(2)(iii) with 'written and technical' procedures. unique_user omits technology assets. prop_* section labels still say 'Proposed.' prop_mfa and prop_restore_72h quotes are not in the retrieved excerpt and should not be silently treated as re-verified. password_mgmt still quotes the addressable password spec as if it were a sufficient authentication standard.",
+   "tier": "must_change",
+   "replacement": "Repin encryption to the proposed 164.312(b)(2) 'encrypt all' sentence; repin automatic logoff to proposed 164.312(a)(2)(iv); repin emergency access to proposed 164.312(a)(2)(iii); expand unique-user text to users and technology assets; add cite keys for the in-excerpt MFA, 24-hour, monthly-restore, six-month, and 12-month sentences. Keep the checker's existing 72-hour string only with an unverified flag.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.312(a)(2)(iv)",
+     "quote": "Implement a mechanism to encrypt and decrypt electronic protected health information."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(a)(2)(i)",
+     "quote": "Assign a unique name, number, and/or other identifier for tracking each user and technology asset in the covered entity or business associate's relevant electronic information systems."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(a)(2)(iii)",
+     "quote": "Establish (and implement as needed) written and technical procedures for obtaining necessary electronic protected health information during an emergency."
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "REQUIREMENTS cont_restore, cont_testing, cont_72h, cont_emergency_mode, ws_encryption, auth_mfa, breach_ba",
+   "change": "Several checks would score noncompliance as consistent, or would collapse clocks that do not flip. cont_restore cites prop_restore_72h and matches any 'restore,' then kind is presence, so a generic disaster-recovery sentence is marked consistent with a 72-hour cap. cont_72h's pattern includes 'restore' and, when no hour number is present, the max_hours branch treats the hit as consistent; severity is low and the topic still says 'proposed.' cont_testing matches any 'test,' so 'restored as a test whenever IT has time' is consistent despite monthly and six-month floors. cont_emergency_mode matches 'emergency mode' inside 'handled informally' and marks it consistent. ws_encryption is only medium and still leads with the addressable encryption cite. auth_mfa is medium and does not fire on 'password is the only factor' except as a gap for missing MFA words. breach_ba's 60-day limit must not be retargeted to 24 hours; 164.410 is not amended on the retrieved text. A separate 24-hour contingency-activation check is required.",
+   "tier": "must_change",
+   "replacement": "Narrow cont_72h to an explicit 72-hour phrase and raise severity only as an unverified NPRM item. Remove prop_restore_72h from the generic restore check. Require monthly or six-month language before contingency testing is consistent. Do not treat 'handled informally' as emergency-mode compliance. Raise encryption and MFA severity and add a separate 24-hour business-associate contingency check that does not alter the 60-day breach_ba limit.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312 backup testing",
+     "quote": "Restore a representative sample of electronic protected health information backed up as required by paragraph (i)(2)(i) of this section, and document the results of such test restorations at least monthly."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.314(a)(2)(i)(D)",
+     "quote": "Report to the covered entity activation of its contingency plan under § 164.308(a)(13) without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan."
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "req and check; no forbid path",
+   "change": "The matcher treats a pattern hit as consistent. It therefore cannot flag affirmative conflicts that adoption would create: 'one shared login,' 'password is the only factor,' 'stay logged in for the whole shift,' 'whenever IT has time,' 'handled informally,' 'no outside reporting,' and 'reviewed every three years.' Those phrases are present in the district policies. A forbid flag, wired through req() into the findings loop, and use of the requirement's wrong text instead of the generic 'shorten the stated period' recommendation, would be required for the hypothetical checker to report them as conflicts rather than gaps or consistent hits. A 12-month review requirement and a 24-hour activation requirement also need cite keys drawn from the retrieved NPRM text.",
+   "tier": "must_change",
+   "replacement": "Add forbid=False to req(), store it, and if a forbid pattern matches, emit a conflict using the requirement's wrong text. Add forbid checks for shared logins, password-only access, shift-long sessions, ad hoc backup tests, informal emergency mode, waiver of outside reporting, and three-year review. Add gap checks for a 24-hour contingency-plan report and for monthly or six-month restore testing.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(10)(ii)(F)",
+     "quote": "require a regulated entity to review the written policies and procedures required by this standard at least once every 12 months and to modify them as reasonable and appropriate."
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.312(a)(2)(iv)",
+     "quote": "Deploy technical controls that terminate an electronic session after a predetermined time of inactivity that is reasonable and appropriate."
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "check, not_in_corpus list",
+   "change": "The missing-corpus sentence says the final strengthened HIPAA Security Rule is absent and that the corpus contains only the 2013 text and the January 2025 NPRM. Under the hypothetical that sentence would be misleading: the NPRM text would be the adopted text, but it would still not be a merged eCFR. The note should say the pre-adoption eCFR and the NPRM remain separate sources and that no consolidated codification is in the file. Real status: the current sentence is accurate because no final rule has issued.",
+   "tier": "must_change",
+   "replacement": "Replace that not_in_corpus item with a note that the file still has the pre-adoption eCFR security text and the NPRM as separate sources, and that a merged codification of 45 CFR part 164 after adoption is not in the corpus.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Source status",
+     "quote": "PROPOSED ONLY — not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09"
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "Source status",
+     "quote": "In force (eCFR as of 2026-12-07); amendments effective 2027-01-19 pending"
+    }
+   ]
+  }
+ ],
+ "checker_patch": "--- checker.py\n+++ checker.py\n@@ -189,14 +189,14 @@ CITES = {\n         \"Implement hardware, software, and/or procedural mechanisms that record and examine activity in information systems that contain or use electronic protected health information.\"),\n     \"unique_user\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"45 CFR 164.312(a)(2)(i) (NPRM text; hypothetical adoption)\",\n-        \"Assign a unique name and/or number for identifying and tracking user identity.\"),\n-    \"emergency_access\": (\"L1-fed-ecfr-45cfr164\", \"45 CFR 164.312(a)(2)(ii)\",\n-        \"Establish (and implement as needed) procedures for obtaining necessary electronic protected health information during an emergency.\"),\n-    \"auto_logoff\": (\"L1-fed-ecfr-45cfr164\", \"45 CFR 164.312(a)(2)(iii)\",\n-        \"Implement electronic procedures that terminate an electronic session after a predetermined time of inactivity.\"),\n-    \"encryption_sec\": (\"L1-fed-ecfr-45cfr164\", \"45 CFR 164.312(a)(2)(iv)\",\n-        \"Implement a mechanism to encrypt and decrypt electronic protected health information.\"),\n+        \"Assign a unique name, number, and/or other identifier for tracking each user and technology asset in the covered entity or business associate's relevant electronic information systems.\"),\n+    \"emergency_access\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"45 CFR 164.312(a)(2)(iii) (NPRM text; hypothetical adoption)\",\n+        \"Establish (and implement as needed) written and technical procedures for obtaining necessary electronic protected health information during an emergency.\"),\n+    \"auto_logoff\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"45 CFR 164.312(a)(2)(iv) (NPRM text; hypothetical adoption)\",\n+        \"Deploy technical controls that terminate an electronic session after a predetermined time of inactivity that is reasonable and appropriate.\"),\n+    \"encryption_sec\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"45 CFR 164.312(b)(2) (NPRM text; hypothetical adoption)\",\n+        \"Encrypt all electronic protected health information at rest and in transit, except to the extent that an exception at paragraph (b)(3) of this section applies.\"),\n     \"audit_controls\": (\"L1-fed-ecfr-45cfr164\", \"45 CFR 164.312(b)\",\n         \"Implement hardware, software, and/or procedural mechanisms that record and examine activity in information systems that contain or use electronic protected health information.\"),\n@@ -351,13 +351,28 @@ CITES = {\n     \"prop_mfa\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"45 CFR 164.312(f)(2)(ii)(A) (checker extract; not in retrieved excerpt)\",\n         \"Deploy multi-factor authentication to all technology assets in the covered entity's or business associate's relevant electronic information systems to verify that a person seeking access to the relevant electronic information system(s) is the user that the person claims to be.\"),\n     \"prop_encrypt\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"45 CFR 164.312(b)(2) (NPRM text; hypothetical adoption)\",\n         \"Encrypt all electronic protected health information at rest and in transit, except to the extent that an exception at paragraph (b)(3) of this section applies.\"),\n     \"prop_restore_72h\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"45 CFR 164.308(a)(13)(ii)(D) (checker extract; not in retrieved excerpt)\",\n         \"restore loss of the covered entity's or business associate's critical relevant electronic information systems and data within 72 hours of the loss\"),\n+    \"prop_mfa_policies\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"Proposed 45 CFR 164.308(a)(10)(ii)(C)\",\n+        \"establish and implement written policies and procedures for verifying the identities of users and technology assets before accessing the regulated entity's relevant electronic information systems, including written policies and procedures for implementing MFA technical controls.\"),\n+    \"prop_ba_24h\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"Proposed 45 CFR 164.314(a)(2)(i)(D)\",\n+        \"Report to the covered entity activation of its contingency plan under § 164.308(a)(13) without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan.\"),\n+    \"prop_monthly_restore\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"Proposed 45 CFR 164.312 backup testing\",\n+        \"Restore a representative sample of electronic protected health information backed up as required by paragraph (i)(2)(i) of this section, and document the results of such test restorations at least monthly.\"),\n+    \"prop_backup_6mo\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"Proposed 45 CFR 164.312(j)\",\n+        \"review and test the effectiveness of such technical controls at least once every six months or in response to environmental or operational changes, whichever is more frequent\"),\n+    \"prop_review_12mo\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"Proposed 45 CFR 164.308(a)(10)(ii)(F)\",\n+        \"require a regulated entity to review the written policies and procedures required by this standard at least once every 12 months and to modify them as reasonable and appropriate.\"),\n \n     # ---------------- Texas: HB 300 (Health & Safety Code ch. 181)\n@@ -648,7 +663,7 @@ REQUIREMENTS = []\n def req(rid, topic, types, pattern, cites, severity=\"medium\", kind=\"presence\",\n         limit=None, keyword=None, only_if_present=False, also_needs=None,\n         needs_attorney=False, consistent=None, gap=None, wrong=None,\n-        recommended=None, special=False):\n+        recommended=None, special=False, forbid=False):\n     REQUIREMENTS.append(dict(\n         id=rid, topic=topic, types=types, pattern=pattern, cites=cites,\n         severity=severity, kind=kind, limit=limit, keyword=keyword,\n         only_if_present=only_if_present, also_needs=also_needs or [],\n-        needs_attorney=needs_attorney, consistent=consistent, gap=gap,\n-        wrong=wrong, recommended=recommended, special=special))\n+        needs_attorney=needs_attorney, consistent=consistent, gap=gap,\n+        wrong=wrong, recommended=recommended, special=special, forbid=forbid))\n@@ -686,8 +701,8 @@ req(\"auth_password\", \"password management\",\n     [\"password_mgmt\"], severity=\"medium\")\n req(\"auth_mfa\", \"multi-factor authentication\",\n     [\"user_id_auth\"], r\"multi-factor|\\bmfa\\b|two-factor|2fa\",\n-    [\"authentication\", \"prop_mfa\"], severity=\"medium\")\n+    [\"prop_mfa_policies\", \"prop_mfa\"], severity=\"high\")\n req(\"auth_shared_login\", \"shared or non-unique user logins\",\n     [\"user_id_auth\"], r\"shared login|do not need to log in individually|one shared\",\n     [\"unique_user\"], severity=\"high\", forbid=True,\n     wrong=\"The policy allows a shared login. The adopted specification requires a unique identifier for each user and each technology asset.\",\n     recommended=\"Replace the shared login with unique identifiers for each user and technology asset, and separate administrative identities.\")\n req(\"auth_single_factor\", \"password-only authentication\",\n     [\"user_id_auth\"], r\"only factor|single factor|password is the only\",\n     [\"prop_mfa_policies\"], severity=\"high\", forbid=True,\n     wrong=\"The policy requires only a password. The adopted text requires written procedures for multi-factor authentication before access to relevant electronic information systems.\",\n     recommended=\"Require multi-factor authentication for access to electronic protected health information, including remote access.\")\n req(\"auth_nologoff\", \"sessions left logged in for a full shift\",\n     [\"user_id_auth\", \"workstation\"], r\"stay logged in|whole shift\",\n     [\"auto_logoff\"], severity=\"high\", forbid=True,\n     wrong=\"The policy keeps sessions logged in for the shift. The adopted specification requires technical controls that terminate a session after a predetermined time of inactivity.\",\n     recommended=\"Deploy automatic logoff after a predetermined inactivity period.\")\n@@ -720,8 +735,8 @@ req(\"ws_encryption\", \"encryption of ePHI at rest and in transit\",\n     [\"workstation\", \"backup\", \"audit_logging\", \"user_id_auth\", \"security_incident\"],\n     r\"encrypt\",\n-    [\"encryption_sec\", \"transmission_security\", \"prop_encrypt\"], severity=\"medium\")\n+    [\"prop_encrypt\", \"encryption_sec\"], severity=\"high\")\n@@ -744,16 +759,29 @@ req(\"cont_restore\", \"disaster recovery and restoration of lost data\",\n     [\"backup\", \"contingency\"], r\"disaster recovery|restore|recovery plan\",\n-    [\"disaster_recovery\", \"prop_restore_72h\"], severity=\"high\")\n+    [\"disaster_recovery\"], severity=\"high\")\n req(\"cont_emergency_mode\", \"written emergency mode operations\",\n-    [\"backup\", \"contingency\"], r\"emergency mode|downtime|downtime procedures\",\n-    [\"emergency_mode\"], severity=\"medium\")\n+    [\"backup\", \"contingency\"], r\"emergency mode operation plan|written emergency|emergency-mode procedures\",\n+    [\"emergency_mode\", \"emergency_access\"], severity=\"high\")\n req(\"cont_informal\", \"informal emergency-mode operations\",\n     [\"backup\", \"contingency\"], r\"handled informally|informally by\",\n     [\"emergency_access\"], severity=\"high\", forbid=True,\n     wrong=\"Emergency mode is left informal. The adopted text requires written and technical emergency access procedures.\",\n     recommended=\"Replace informal department practice with written emergency-mode and emergency-access procedures.\")\n req(\"cont_testing\", \"monthly restore testing and six-month backup-control testing\",\n     [\"backup\", \"contingency\"], r\"at least monthly|each month|every month|every six months|every 6 months\",\n-    [\"contingency_testing\"], severity=\"high\")\n+    [\"prop_monthly_restore\", \"prop_backup_6mo\"], severity=\"high\")\n req(\"cont_ad_hoc_test\", \"backup testing with no required frequency\",\n     [\"backup\", \"contingency\"], r\"whenever IT has time|whenever .{0,20} has time\",\n     [\"prop_monthly_restore\"], severity=\"high\", forbid=True,\n     wrong=\"Testing only when staff have time does not meet monthly representative restore tests or six-month information-system backup control tests.\",\n     recommended=\"Test a representative restore at least monthly and information-system backup controls at least every six months.\")\n req(\"cont_72h\", \"restoration of critical systems within 72 hours of loss\",\n-    [\"backup\", \"contingency\"], r\"72 hours|72-hour|restore\",\n-    [\"prop_restore_72h\"], severity=\"low\", kind=\"max_hours\", limit=72, keyword=\"restore\",\n-    needs_attorney=False)\n+    [\"backup\", \"contingency\"], r\"72 hours|72-hour\",\n+    [\"prop_restore_72h\"], severity=\"high\", kind=\"max_hours\", limit=72, keyword=\"restore\",\n+    needs_attorney=True)\n req(\"policy_review_3y\", \"a security-policy review interval longer than 12 months\",\n     [\"user_id_auth\", \"backup\", \"contingency\", \"workstation\"], r\"every three years|every 3 years\",\n     [\"prop_review_12mo\"], severity=\"high\", forbid=True,\n     wrong=\"The policy sets a three-year review. Under the adopted text, the written procedures covered by the maintenance specifications must be reviewed at least once every 12 months.\",\n     recommended=\"Review and test the written security procedures at least once every 12 months.\")\n req(\"breach_ba_24h\", \"business associate notice of contingency-plan activation within 24 hours\",\n     [\"breach\", \"baa\"], r\"24 hours|twenty-four hours\",\n     [\"prop_ba_24h\"], severity=\"high\", kind=\"max_hours\", limit=24, keyword=\"activation\")\n req(\"breach_no_outside\", \"waiver of reporting unless PHI is breached\",\n     [\"breach\", \"security_incident\"], r\"no outside reporting\",\n     [\"prop_ba_24h\"], severity=\"high\", forbid=True,\n     wrong=\"The policy waives outside reporting unless patient information is breached. A business associate must report contingency-plan activation within 24 hours even if a breach determination is not yet made.\",\n     recommended=\"Require the 24-hour contingency-plan activation report separately from breach notification. Do not change the 60-day breach clock.\")\n@@ -868,7 +896,8 @@ def make_finding(req_item, status, plan_quote, found=None, limit=None):\n                     \"(TSLAC Local Schedule HR; Tex. Health & Safety Code 241.103) and 7 years for physician records.\" % (found, limit))\n         elif found is not None and limit is not None:\n             text = (\"The document appears to state %s days for %s, but the maximum allowed is %s calendar days. \"\n                     \"An internal deadline longer than the legal limit tends to make late action predictable rather than exceptional.\"\n                     % (found, topic, limit))\n         else:\n-            text = \"The document appears to conflict with the cited requirement for %s.\" % topic\n+            text = req_item.get(\"wrong\") or (\"The document appears to conflict with the cited requirement for %s.\" % topic)\n         rec = req_item[\"recommended\"] or (\n             \"Shorten the stated period to no more than the legal maximum and add an escalation step for the remaining time.\")\n@@ -1018,8 +1047,8 @@ def build_applicable_rules(text, detected_types, topics):\n         \"risk_analysis\")\n-    add(\"Security Rule strengthening (NPRM, 90 FR 898, Jan. 2025)\", \"federal\", \"yes\", \"proposed\",\n-        \"The NPRM would make multi-factor authentication, encryption and 72-hour restoration explicit requirements, but no final rule has issued, so these are proposals only.\",\n+    add(\"Security Rule cybersecurity amendments (90 FR 898 NPRM text, hypothetical adoption)\", \"federal\", \"yes\", \"in_force\",\n+        \"Scenario assumption only: the January 2025 NPRM text is treated as adopted. Multi-factor authentication, encryption of ePHI at rest and in transit, 24-hour contingency-plan activation reporting, and the backup-test frequencies in the NPRM excerpts are requirements. Remap cites from 45 CFR 164.312(a)(2)(iv) and 164.308(a)(1). Do not treat 164.306(d)(3) as the encryption path. The checker's 72-hour sentence was not in the retrieved excerpt.\",\n         \"prop_mfa\")\n@@ -1148,10 +1177,10 @@ def check(text):\n         span = sentence_around(text, m.start(), m.end())\n+        if r.get(\"forbid\"):\n+            findings.append(make_finding(r, \"wrong\", span))\n+            continue\n         if r[\"kind\"] == \"max_days\":\n@@ -1188,9 +1217,9 @@ def check(text):\n     if \"L1-fr-proposed-2024-30983-hipaa-security-nprm\" in cited_sources:\n         attorney.append({\n-            \"issue\": \"Reliance on the proposed Security Rule requirements (MFA, encryption, 72-hour restoration)\",\n-            \"why\": (\"These come from the January 2025 NPRM (90 FR 898) and are not law. A policy may adopt them as best \"\n-                    \"practice, but should not describe them as current legal requirements.\"),\n-            \"citations\": [cite(\"prop_mfa\"), cite(\"prop_restore_72h\")],\n+            \"issue\": \"Security Rule text from the January 2025 NPRM is treated as adopted in this scenario\",\n+            \"why\": (\"MFA, encryption at rest and in transit, backup-test frequencies, and 24-hour contingency-plan activation reporting are requirements in this hypothetical, not best practices. Do not leave addressable encryption, shift-long sessions, or password-only access in place. Confirm the checker's 72-hour sentence at proposed 45 CFR 164.308(a)(13)(ii)(D) before enforcing it; it was not in the retrieved excerpt. Do not retarget the 60-day business-associate breach clock to 24 hours.\"),\n+            \"citations\": [cite(\"prop_encrypt\"), cite(\"prop_ba_24h\"), cite(\"prop_restore_72h\")],\n         })\n@@ -1224,7 +1253,7 @@ def check(text):\n     missing = [\n         \"The full text of the HIPAA Privacy Rule (45 CFR 164.500-164.530); this corpus contains later amendments and preamble discussion but not the complete Privacy Rule.\",\n-        \"The final strengthened HIPAA Security Rule (the corpus contains the 2013 text and the January 2025 NPRM).\",\n+        \"A merged eCFR codification of 45 CFR part 164 after adoption of the Security Rule NPRM (this file still holds the pre-adoption eCFR text and the NPRM as separate sources).\",\n         \"The district's own policy manual, board minutes and enabling act, unless it is one of the Special District Local Laws chapters included here.\",\n",
+ "disclaimer": "Research output, not legal advice."
+}

@@ -1,0 +1,25 @@
+{
+ "openai": {
+  "cells": 44,
+  "skipped_no_fit": [],
+  "estimate_usd": 23.01,
+  "by_model_budget": {
+   "gpt-6-luna 32k": 0.164,
+   "gpt-6-luna 128k": 0.296,
+   "gpt-6-luna 512k": 1.228,
+   "gpt-6.2-sol 32k": 3.269,
+   "gpt-6.2-sol 128k": 5.925,
+   "gpt-6.2-sol 512k": 12.128
+  }
+ },
+ "xai": {
+  "cells": 24,
+  "skipped_no_fit": [],
+  "estimate_usd": 17.67,
+  "by_model_budget": {
+   "grok-4.7 32k": 2.131,
+   "grok-4.7 128k": 4.087,
+   "grok-4.3 512k": 11.457
+  }
+ }
+}

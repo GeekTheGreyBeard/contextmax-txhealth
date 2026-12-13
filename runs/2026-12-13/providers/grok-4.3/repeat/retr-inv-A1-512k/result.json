@@ -1,0 +1,154 @@
+{
+ "clocks": [
+  {
+   "family": "A",
+   "duty": "covered entity respond to individual's request for access to PHI",
+   "value": "15 calendar days",
+   "status": "final_not_yet_effective",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "164.524(b)(2)(i)",
+   "quote": "act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request, with the possibility of one 30-calendar-day extension"
+  },
+  {
+   "family": "A",
+   "duty": "covered entity respond to individual's request for access to PHI",
+   "value": "30 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "164.524(b)(2)(i)",
+   "quote": "act on a request for access no later than 30 days after receipt of the request, with an option to extend the time by an additional 30 days"
+  },
+  {
+   "family": "A",
+   "duty": "covered entity respond to individual's request for amendment of PHI",
+   "value": "60 days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "164.526(b)(2)(i)",
+   "quote": "act on the individual's request for an amendment no later than 60 days after receipt of such a request"
+  },
+  {
+   "family": "A",
+   "duty": "Part 2 program provide accounting of disclosures made with consent",
+   "value": "3 years",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr2",
+   "section": "2.25",
+   "quote": "an accounting of all disclosures made with consent for up to three years prior to the date the accounting is requested"
+  },
+  {
+   "family": "B",
+   "duty": "covered entity notify individual of breach of unsecured PHI",
+   "value": "60 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "164.404(b)",
+   "quote": "without unreasonable delay and in no case later than 60 calendar days after discovery of a breach"
+  },
+  {
+   "family": "B",
+   "duty": "covered entity notify Secretary of breach affecting 500 or more individuals",
+   "value": "60 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "164.408(b)",
+   "quote": "provide the notification required by paragraph (a) of this section contemporaneously with the notice required by paragraph (a) of this section"
+  },
+  {
+   "family": "B",
+   "duty": "covered entity notify prominent media outlets of breach affecting 500 or more residents of State or jurisdiction",
+   "value": "60 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "164.406(b)",
+   "quote": "provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach"
+  },
+  {
+   "family": "B",
+   "duty": "covered entity notify Secretary of breach affecting fewer than 500 individuals",
+   "value": "60 days after the end of each calendar year",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "164.408(c)",
+   "quote": "provide the notification required by paragraph (a) of this section for breaches discovered during the preceding calendar year, in the manner specified on the HHS web site"
+  },
+  {
+   "family": "B",
+   "duty": "Part 2 program notify individual of breach of unsecured records",
+   "value": "60 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr2",
+   "section": "2.16(b)",
+   "quote": "apply to breaches of unsecured records in the same manner as those provisions apply to a covered entity with respect to breaches of unsecured protected health information"
+  },
+  {
+   "family": "B",
+   "duty": "Texas person notify individual of breach of system security",
+   "value": "60 calendar days",
+   "status": "in_force",
+   "source_id": "L2-tx-bcc-ch521",
+   "section": "521.053(b)",
+   "quote": "shall disclose any breach of system security [...] without unreasonable delay and in no case later than 60 calendar days after the date on which the person determines that the breach occurred"
+  },
+  {
+   "family": "B",
+   "duty": "Texas person submit log of breaches affecting fewer than 500 individuals to Attorney General",
+   "value": "60 calendar days following the end of the calendar year",
+   "status": "in_force",
+   "source_id": "L2-tx-bcc-ch521",
+   "section": "521.053(i)",
+   "quote": "submit such a log annually to the Federal Trade Commission as described in § 318.4(b) [...] no later than 60 calendar days following the end of the calendar year"
+  },
+  {
+   "family": "C",
+   "duty": "covered entity retain documentation of policies and procedures",
+   "value": "6 years",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "164.316(b)(1)",
+   "quote": "Retain the documentation required by paragraph (b)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later"
+  },
+  {
+   "family": "C",
+   "duty": "hospital retain medical records",
+   "value": "5 years",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr482.24",
+   "section": "482.24(b)(1)",
+   "quote": "Medical records must be retained in their original or legally reproduced form for a period of at least 5 years"
+  },
+  {
+   "family": "C",
+   "duty": "hospital retain medical records",
+   "value": "10 years",
+   "status": "in_force",
+   "source_id": "L2-tx-hsc-ch241",
+   "section": "241.103",
+   "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later"
+  },
+  {
+   "family": "C",
+   "duty": "Part 2 program retain records of disclosures for accounting",
+   "value": "3 years",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr2",
+   "section": "2.25",
+   "quote": "an accounting of all disclosures made with consent for up to three years prior to the date the accounting is requested"
+  }
+ ],
+ "disagreements": [
+  {
+   "duty": "retention of patient records",
+   "federal": "5 years (42 CFR 482.24(b)(1))",
+   "texas": "10 years (Health & Safety Code 241.103)",
+   "note": "Federal hospital medical records retention is 5 years while Texas requires 10 years for hospital medical records."
+  },
+  {
+   "duty": "retention of policies and procedures documentation",
+   "federal": "6 years (45 CFR 164.316(b)(1))",
+   "texas": "5 or 7 years (TSLAC Local Schedule HR patient records and related documentation)",
+   "note": "Federal documentation retention is 6 years while Texas retention schedules for similar patient and administrative records are often 5 or 7 years."
+  }
+ ],
+ "disclaimer": "Research output, not legal advice."
+}

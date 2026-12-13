@@ -1,0 +1,63 @@
+{
+ "verification": {
+  "citations": {
+   "exact": 106,
+   "near": 0,
+   "absent": 4,
+   "bad_source": 0,
+   "section_mismatch": 0,
+   "total": 110
+  },
+  "plan_quotes_not_verbatim": 0,
+  "problems": [
+   {
+    "where": "finding F20",
+    "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+    "section": "45 CFR 164.314(a)(2)(i)(C)",
+    "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured electronic protected health information as required by \u00a7 164.410.",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.82,
+     "section_found": true
+    }
+   },
+   {
+    "where": "finding F21",
+    "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+    "section": "45 CFR 164.314(a)(2)(i)(C)",
+    "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured electronic protected health information as required by \u00a7 164.410.",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.82,
+     "section_found": true
+    }
+   },
+   {
+    "where": "finding F24",
+    "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+    "section": "45 CFR 164.314(a)(2)(i)(C)",
+    "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured electronic protected health information as required by \u00a7 164.410.",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.82,
+     "section_found": true
+    }
+   },
+   {
+    "where": "attorney_review: Separate federal and Texas breach triggers and recipients",
+    "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+    "section": "45 CFR 164.314(a)(2)(i)(C)",
+    "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured electronic protected health information as required by \u00a7 164.410.",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.82,
+     "section_found": true
+    }
+   }
+  ]
+ },
+ "timings": {
+  "total_s": 0.13
+ },
+ "usage": {}
+}

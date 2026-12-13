@@ -1,0 +1,50 @@
+{
+ "document_summary": "The document appears to be a 9. data backup policy and 10. contingency planning (disaster recovery / emergency mode) policy for a Texas hospital district operating a critical access hospital and rural health clinic.",
+ "entity_type_analysis": "Texas hospital district (political subdivision under Texas Health & Safety Code), HIPAA covered entity, subject to Public Information Act, Open Meetings Act, and local records law. May operate federally assisted SUD program.",
+ "applicable_rules": [
+  {
+   "law": "HIPAA Security and Privacy Rules (45 CFR Part 164)",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Entity is a HIPAA covered entity operating critical access hospital and rural health clinic.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR Part 164",
+    "quote": "The provisions of this part are adopted pursuant to the Secretary's authority to prescribe standards, requirements, and implementation specifications under part C of title XI of the Act, section 264 of Public Law 104-191, and sections 13400-13424 of Public Law 111-5.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Texas Hospital District Laws (Health & Safety Code Ch. 281/282)",
+   "layer": "enabling_act",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Entity is a Texas hospital district.",
+   "citation": {
+    "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+    "section": "Sec. 281.046",
+    "quote": "Beginning on the date on which taxes are collected for the district, the district assumes full responsibility for furnishing medical and hospital care for indigent and needy persons residing in the district.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  }
+ ],
+ "findings": [],
+ "attorney_review": [
+  {
+   "issue": "Proposed rule provisions (e.g., from L1-fr-proposed-2024-30983)",
+   "why": "Do not treat as current law per instructions.",
+   "citations": []
+  }
+ ],
+ "not_in_corpus": [],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

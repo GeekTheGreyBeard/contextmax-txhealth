@@ -1,0 +1,127 @@
+{
+ "real_status": "2026 HIPAA Privacy Rule is final (91 FR 74848) with compliance date 2027-07-19; rule is final but not yet effective, so policies must be reviewed and updated before the compliance date to avoid future noncompliance; no change to checker.py needed",
+ "spots": [
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "Section 1 (Requests for access)",
+   "change": "update 30-day response (with 30-day extension) to 'as soon as practicable, but no later than 15 calendar days after receipt of the request, with the possibility of one 30-calendar-day extension' and add clarification that shorter federal/state timelines are deemed practicable",
+   "tier": "must_change",
+   "replacement": "A covered entity must respond to an individual's request for access as soon as practicable, but no later than 15 calendar days after receipt of the request, with the possibility of one 30-calendar-day extension provided that the covered entity provides the individual with a written statement of the reasons for the delay and the date by which the covered entity will complete its action on the request within the initial 15-calendar-day period. Where another federal or state law requires a covered entity to provide an individual with access to the PHI requested in less than 15 calendar days, that shorter time period is deemed practicable.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "the covered entity must act on a request for access no later than 30 days after receipt of the request as follows"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "Section 3 (Notice to patients)",
+   "change": "update 90-day individual notice to 'without unreasonable delay and in no case later than 60 calendar days after discovery of a breach'",
+   "tier": "must_change",
+   "replacement": "The District notifies each affected individual in writing without unreasonable delay and in no case later than 60 calendar days after discovery of a breach. Notices are sent by first-class mail. If contact information is out of date for ten or more people, the District posts a notice on its website.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.404(b)",
+     "quote": "a covered entity shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "Section 4 (Notice to regulators)",
+   "change": "retain 60-day HHS log reporting but add explicit 30-day Texas AG notification for breaches affecting 250+ residents",
+   "tier": "must_change",
+   "replacement": "For breaches affecting fewer than 500 individuals, the District keeps a log and reports to the Secretary of HHS within 60 days after the end of each calendar year. The District notifies the Texas attorney general within 30 days after determining that a breach affecting 250 or more residents occurred.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Tex. Bus. & Com. Code §521.053(i)",
+     "quote": "notify the attorney general of that breach as soon as practicable and not later than the 30th day after the date on which the person determines that the breach occurred"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "Section 4 (Retention and destruction)",
+   "change": "align hospital record retention with TSLAC Local Schedule HR (10 years) rather than 5-year federal minimum; add patient notice of destruction policy",
+   "tier": "must_change",
+   "replacement": "Hospital medical records are retained for 10 years after the patient's last visit (or until the patient reaches age 21 if treated as a minor). The District provides notice to patients about record retention and destruction policies in its Notice of Privacy Practices.",
+   "citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "Section 5 (Training)",
+   "change": "add annual cybersecurity training requirement and clarify that Texas privacy law training is required in addition to HIPAA",
+   "tier": "must_change",
+   "replacement": "New employees receive HIPAA privacy and security training during their first 90 days. All employees complete annual cybersecurity training. Training on Texas privacy law (ch. 181) is required in addition to HIPAA because Texas imposes additional training obligations.",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code §181.101(b)",
+     "quote": "An employee of a covered entity must complete training described by Subsection (a) not later than the 90th day after the date the employee is hired by the covered entity"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn04-backup-contingency",
+   "location": "Section 3 (Testing)",
+   "change": "require periodic testing of contingency plans at least annually and document results",
+   "tier": "must_change",
+   "replacement": "Backups are restored and contingency plans are tested at least annually; results are documented.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(7)(ii)(D)",
+     "quote": "Implement procedures for periodic testing and revision of contingency plans"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "location": "45 CFR 164.524(b)(2)(i) and (ii)",
+   "change": "update timeliness language in corpus citation to match finalized 15-calendar-day requirement with 30-calendar-day extension",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(b)(2)(i)",
+     "quote": "the covered entity must act on a request for access no later than 30 days after receipt of the request as follows"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "location": "45 CFR 164.404(b)",
+   "change": "update breach notice timeliness citation to 60 calendar days",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.404(b)",
+     "quote": "a covered entity shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach"
+    }
+   ]
+  }
+ ],
+ "checker_patch": "",
+ "disclaimer": "Research output, not legal advice."
+}

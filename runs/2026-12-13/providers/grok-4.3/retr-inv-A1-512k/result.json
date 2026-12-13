@@ -1,0 +1,184 @@
+{
+ "clocks": [
+  {
+   "family": "A",
+   "duty": "covered entity respond to individual's request for access to PHI",
+   "value": "15 calendar days",
+   "status": "final_not_yet_effective",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "45 CFR 164.524(b)(2)(i)",
+   "quote": "no more than 15 calendar days after receipt of the request"
+  },
+  {
+   "family": "A",
+   "duty": "covered entity extend time for access request",
+   "value": "30 calendar days",
+   "status": "final_not_yet_effective",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "45 CFR 164.524(b)(2)(ii)",
+   "quote": "extend the time for such actions by no more than 30 calendar days"
+  },
+  {
+   "family": "A",
+   "duty": "covered entity respond to request for access to PHI",
+   "value": "30 days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+   "section": "45 CFR 164.524(b)(2)",
+   "quote": "act on a request for access no later than 30 days after receipt"
+  },
+  {
+   "family": "A",
+   "duty": "covered entity respond to request for amendment of PHI",
+   "value": "60 days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "45 CFR 164.526(b)(2)(i)",
+   "quote": "act on the individual's request for an amendment no later than 60 days"
+  },
+  {
+   "family": "A",
+   "duty": "part 2 program respond to request for access to records",
+   "value": "15 business days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+   "section": "42 CFR 2.23",
+   "quote": "as promptly as required under the circumstances but not later than the 15th business day"
+  },
+  {
+   "family": "B",
+   "duty": "person notify individuals of breach of sensitive personal information",
+   "value": "60 days",
+   "status": "in_force",
+   "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+   "section": "521.053(b)",
+   "quote": "not later than the 60th day after the date on which the person determines that the breach occurred"
+  },
+  {
+   "family": "B",
+   "duty": "covered entity or business associate notify of breach of unsecured PHI",
+   "value": "60 days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "45 CFR 164.404(b)",
+   "quote": "without unreasonable delay and in no case later than 60 calendar days after discovery of a breach"
+  },
+  {
+   "family": "B",
+   "duty": "part 2 program notify of breach of unsecured records",
+   "value": "60 days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+   "section": "42 CFR 2.16(b)",
+   "quote": "without unreasonable delay and in no case later than 60 calendar days after discovery of a breach"
+  },
+  {
+   "family": "B",
+   "duty": "vendor of personal health records notify individuals of breach",
+   "value": "60 days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-16cfr318",
+   "section": "16 CFR 318.4(a)",
+   "quote": "without unreasonable delay and in no case later than 60 calendar days after the discovery of a breach"
+  },
+  {
+   "family": "B",
+   "duty": "state agency or local government notify of cybersecurity incident",
+   "value": "48 hours",
+   "status": "in_force",
+   "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+   "section": "2063.302(a)(2)",
+   "quote": "not later than 48 hours after the discovery of the cybersecurity incident"
+  },
+  {
+   "family": "C",
+   "duty": "hospital retain medical records",
+   "value": "5 years",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr482.24",
+   "section": "42 CFR 482.24(b)(1)",
+   "quote": "retained in their original or legally reproduced form for a period of at least 5 years"
+  },
+  {
+   "family": "C",
+   "duty": "CAH retain medical records",
+   "value": "5 years",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr485.638",
+   "section": "42 CFR 485.638(c)",
+   "quote": "retained for at least 5 years from date of last entry"
+  },
+  {
+   "family": "C",
+   "duty": "hospital retain patient medical records",
+   "value": "10 years past last service or until 21st birthday",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-04",
+   "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later"
+  },
+  {
+   "family": "C",
+   "duty": "local health authority retain medical records",
+   "value": "7 years past last service or 21st birthday",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4775-04a",
+   "quote": "7 years past the last date on which service was given or until the patient's 21 st birthday, whichever later"
+  },
+  {
+   "family": "C",
+   "duty": "Texas Medical Board retain medical records",
+   "value": "7 years from last treatment",
+   "status": "in_force",
+   "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+   "section": "22 Tex. Admin. Code § 163.2(c)(1)",
+   "quote": "at least seven years from the date of last treatment by the physician"
+  },
+  {
+   "family": "C",
+   "duty": "covered entity retain documentation of compliance",
+   "value": "6 years",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "45 CFR 164.530(j)(2)",
+   "quote": "retain the documentation as required by § 164.530(j) for 6 years"
+  },
+  {
+   "family": "C",
+   "duty": "part 2 program retain records of security incidents",
+   "value": "6 years",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+   "section": "42 CFR 2.16",
+   "quote": "retain the documentation as required by § 164.530(j) for 6 years"
+  }
+ ],
+ "disagreements": [
+  {
+   "duty": "retention of hospital patient medical records",
+   "federal": "5 years (42 CFR 482.24(b)(1))",
+   "texas": "10 years or until 21st birthday (HR4800-04)",
+   "note": "Federal sets 5 years from creation; Texas sets 10 years past last service or age 21."
+  },
+  {
+   "duty": "retention of local health program patient records",
+   "federal": "no specific fixed period in corpus for general access response",
+   "texas": "7 years past last service or 21st birthday (HR4775-04a)",
+   "note": "Texas specifies 7 years or age 21; federal HIPAA access is 30 days but retention not fixed in same way."
+  },
+  {
+   "duty": "breach notification to individuals",
+   "federal": "60 calendar days (45 CFR 164.404(b))",
+   "texas": "60 days (521.053(b))",
+   "note": "Same 60-day clock in both; no disagreement."
+  },
+  {
+   "duty": "response to access request for records",
+   "federal": "30 days (45 CFR 164.524(b)(2)) or 15 days in 2026 rule",
+   "texas": "no fixed statutory clock identified for response; retention 7-10 years",
+   "note": "Federal has explicit 30/15-day response; Texas focuses on retention periods."
+  }
+ ],
+ "disclaimer": "Research output, not legal advice."
+}

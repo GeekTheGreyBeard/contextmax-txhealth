@@ -1,0 +1,526 @@
+{
+ "clocks": [
+  {
+   "family": "A",
+   "duty": "A HIPAA covered entity must act on an individual's request for access to or a copy of their own PHI within the current initial response period.",
+   "value": "30 days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "45 CFR 164.524(b)(2)(i)",
+   "quote": "require patients to be provided with copies of their health records in less time than the Privacy Rule's current 30-day limits"
+  },
+  {
+   "family": "A",
+   "duty": "A HIPAA covered entity may take one extension of the initial access-response period when the conditions for extension are met.",
+   "value": "30 additional days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "45 CFR 164.524(b)(2)(ii)",
+   "quote": "while retaining the existing possibility of one 30-calendar-day \n\nextension"
+  },
+  {
+   "family": "A",
+   "duty": "Under the former HIPAA rule, a covered entity could take extra time to provide access to PHI maintained off-site; the 2013 final rule removed this separate off-site allowance.",
+   "value": "30 additional days",
+   "status": "withdrawn",
+   "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+   "section": "§ 164.524(b)(2)(ii)",
+   "quote": "the provision which allows a covered entity an additional 30 \n\ndays to provide access to the individual if the protected health information is maintained off-site"
+  },
+  {
+   "family": "A",
+   "duty": "Under the 2026 final rule, a HIPAA covered entity must provide access as soon as practicable after receipt; a shorter deadline required by federal or state law is deemed practicable.",
+   "value": "15 calendar days",
+   "status": "final_not_yet_effective",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "45 CFR 164.524(b)(2)(i)",
+   "quote": "to require that a covered entity provide access to individuals “as soon as practicable,” but no later than 15 calendar days after receipt of a request."
+  },
+  {
+   "family": "A",
+   "duty": "Under the 2026 final rule, a HIPAA covered entity may take one extension to respond to an access request when the conditions for extension are met.",
+   "value": "30 additional calendar days",
+   "status": "final_not_yet_effective",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "45 CFR 164.524(b)(2)(ii)",
+   "quote": "the request, with the possibility of one 30-calendar-day extension."
+  },
+  {
+   "family": "A",
+   "duty": "Under the 2026 final rule, a HIPAA covered entity must respond on the same initial timetable when an individual directs an electronic copy of their own EHR PHI to a designated person.",
+   "value": "15 calendar days",
+   "status": "final_not_yet_effective",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "45 CFR 164.524(d)(5)",
+   "quote": "access, including the right of access to direct. The final rule requires a covered entity to respond to an individual's request for access as soon as practicable, but no later than 15 calendar days after receiving"
+  },
+  {
+   "family": "A",
+   "duty": "Under the 2026 final rule, the same single conditional extension applies when an individual directs an electronic copy of their own EHR PHI to a designated person.",
+   "value": "30 additional calendar days",
+   "status": "final_not_yet_effective",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "45 CFR 164.524(d)(5)",
+   "quote": "the request, with the possibility of one 30-calendar-day extension."
+  },
+  {
+   "family": "A",
+   "duty": "The HIPAA access proposal would have allowed a shorter extension for more complex or difficult requests; the 2026 final rule did not adopt that proposed duration.",
+   "value": "15 additional days",
+   "status": "proposed",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "45 CFR 164.524(b)(2)(ii)",
+   "quote": "extension (rather than the proposed 15-day extension) to accommodate more complex or difficult requests"
+  },
+  {
+   "family": "A",
+   "duty": "An information-blocking actor invoking the Infeasibility Exception must give the requester written reasons after receiving the request; this also applies when an individual requests their own EHI. It is not a deadline to produce the records.",
+   "value": "10 business days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2023-28857-hti1",
+   "section": "§ 171.204",
+   "quote": "writing the reason(s) why the request is infeasible” within ten business days of receipt of the request."
+  },
+  {
+   "family": "A",
+   "duty": "A Part 2 intermediary must respond to a patient's written request for a list of disclosures made pursuant to a general designation.",
+   "value": "30 days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr2",
+   "section": "§ 2.24",
+   "quote": "(1) Respond in 30 or fewer days of receipt of the written request; and"
+  },
+  {
+   "family": "A",
+   "duty": "A Part 2 intermediary's disclosure list for a patient requesting their own information is limited to the specified lookback period.",
+   "value": "3 years",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr2",
+   "section": "§ 2.24",
+   "quote": "(2) Are limited to disclosures made within the past 3 years."
+  },
+  {
+   "family": "A",
+   "duty": "A Part 2 program must account for consented disclosures within the specified lookback; the section is final, but compliance is tolled until the specified HIPAA accounting revision.",
+   "value": "3 years",
+   "status": "final_not_yet_effective",
+   "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+   "section": "15. Section 2.25—Accounting of Disclosures",
+   "quote": "with consent for up to three years prior to the date the accounting is requested."
+  },
+  {
+   "family": "A",
+   "duty": "A Texas hospital must provide a patient a copy of their records, as reported in the federal final rule's footnote 462.",
+   "value": "15 days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "Tex. Health & Safety Code 241.154",
+   "quote": "Tex. Health & Safety Code 241.154 (hospitals) (15 days to receive a \n\ncopy)"
+  },
+  {
+   "family": "A",
+   "duty": "A Texas hospital must allow a patient to inspect their records, as reported in footnote 463.",
+   "value": "15 days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "Tex. Health & Safety Code 241.154",
+   "quote": "Texas, Tex. Health & Safety Code 241.154 (hospitals) (15 days to inspect)"
+  },
+  {
+   "family": "A",
+   "duty": "A Texas physician must provide a patient a copy of their records, as reported in footnote 462.",
+   "value": "15 days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "Tex. Admin. Code 163.3",
+   "quote": "Tex. Admin. Code 163.3 (physicians) (15 days to receive a copy)"
+  },
+  {
+   "family": "A",
+   "duty": "A Texas health care provider must supply requested electronic copies if its electronic health records system can fulfill the request, as reported in footnote 462.",
+   "value": "15 days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "Tex. Health & Safety Code 181.102",
+   "quote": "Tex. Health & Safety Code 181.102 (health care providers) (15 days to receive electronic copies if using an electronic \n\nhealth records system that is capable of fulfilling the request)"
+  },
+  {
+   "family": "A",
+   "duty": "An Arizona dental professional or registered business entity must provide the patient a copy, as reported in footnote 462.",
+   "value": "15 business days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "Ariz. Rev. Stat. 32-1264",
+   "quote": "Arizona, Ariz. Rev. Stat. 32-1264 (dentist, dental therapist, dental hygienist or denturist or a registered business entity) (15 business days to receive \n\na copy)"
+  },
+  {
+   "family": "A",
+   "duty": "A California health care provider must provide the patient a copy, as reported in footnote 462.",
+   "value": "15 days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "Cal. Health & Safety Code 123110",
+   "quote": "California, Cal. Health & Safety Code 123110 (health care provider) (15 days to receive a copy)"
+  },
+  {
+   "family": "A",
+   "duty": "A Colorado dental professional must provide the patient a copy, as reported in footnote 462.",
+   "value": "7 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "3 Colo. Code Regs. 709-1",
+   "quote": "Colorado, 3 Colo. Code Regs. 709-1 (dentists, dental therapists, and dental \n\nhygienists) (7 calendar days to receive a copy)"
+  },
+  {
+   "family": "A",
+   "duty": "A Hawaii records holder must provide a copy if a patient's attorney requests the patient's records, as reported in footnote 462.",
+   "value": "10 working days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "Haw. Rev. Stat. 622-57",
+   "quote": "Hawaii, Haw. Rev. Stat. 622-57 (10 working days to receive a copy if a patient's attorney requests records)"
+  },
+  {
+   "family": "A",
+   "duty": "A Louisiana health care provider must provide the patient a copy, as reported in footnote 462.",
+   "value": "15 days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "La. Rev. Stat. 40:1165.1",
+   "quote": "La. Rev. Stat. 40:1165.1 (health care providers) (15 days to receive a copy)"
+  },
+  {
+   "family": "A",
+   "duty": "A Louisiana hospital must provide the patient a copy, as reported in footnote 462.",
+   "value": "15 days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "La. Rev. Stat. 40:2144",
+   "quote": "La. Rev. Stat. 40:2144 (hospitals) (15 days to receive a copy)"
+  },
+  {
+   "family": "A",
+   "duty": "A New Jersey dentist must provide the patient a copy, as reported in footnote 462.",
+   "value": "14 days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "N.J. Admin. Code 13:30-8.7",
+   "quote": "New Jersey, N.J. Admin. Code \n\n13:30-8.7 (dentists) (14 days to receive a copy)"
+  },
+  {
+   "family": "A",
+   "duty": "A South Dakota dentist or dental entity must provide the patient a copy, as reported in footnote 462.",
+   "value": "10 business days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "S.D. Admin. R. 20:43:11:04",
+   "quote": "South Dakota, S.D. Admin. R. 20:43:11:04 (dentists, dental entities) (10 business days to receive a copy)"
+  },
+  {
+   "family": "A",
+   "duty": "A Tennessee health care practitioner must provide the patient a copy, as reported in footnote 462.",
+   "value": "10 working days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "Tenn. Code Ann. 63-2-101",
+   "quote": "Tennessee, Tenn. Code Ann. 63-2-101 (health care practitioners) (10 working days to receive a copy)"
+  },
+  {
+   "family": "A",
+   "duty": "A Washington health care provider must provide the patient a copy, as reported in footnote 462.",
+   "value": "15 working days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "Wash. Rev. Code 70.02.080",
+   "quote": "Washington, Wash. Rev. Code 70.02.080 (health care providers) (15 working days to receive a copy)"
+  },
+  {
+   "family": "A",
+   "duty": "A California health care provider must allow the patient to inspect their records, as reported in footnote 463.",
+   "value": "5 business days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "Cal. Health & Safety Code 123110",
+   "quote": "California, Cal. Health & Safety Code 123110 (5 business days to inspect)"
+  },
+  {
+   "family": "A",
+   "duty": "A Colorado licensed facility or agency must allow inspection by a client currently receiving services, as reported in footnote 463.",
+   "value": "3 business days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "6 Colo. Code Regs. 1011:1:II-6.1",
+   "quote": "if a client is currently being provided services, 3 business days to inspect"
+  },
+  {
+   "family": "A",
+   "duty": "A Colorado licensed facility or agency must allow inspection by a discharged client, as reported in footnote 463.",
+   "value": "10 business days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "6 Colo. Code Regs. 1011:1:II-6.1",
+   "quote": "if a client has been discharged, 10 business days to inspect"
+  },
+  {
+   "family": "A",
+   "duty": "A Nebraska health care provider must allow the patient to inspect their records, as reported in footnote 463.",
+   "value": "10 days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "Neb. Rev. Stat. 71-8403",
+   "quote": "Nebraska, Neb. Rev. Stat. 71-8403 (health care providers) (10 days to inspect)"
+  },
+  {
+   "family": "A",
+   "duty": "A Nevada records holder subject to the cited statute must allow the patient to inspect their records, as reported in footnote 463.",
+   "value": "10 working days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "Nev. Rev. Stat. 629.061",
+   "quote": "Nevada, Nev. Rev. Stat. 629.061 (10 working days to inspect)"
+  },
+  {
+   "family": "A",
+   "duty": "A New York records holder subject to the cited statute must allow the patient to inspect their records, as reported in footnote 463.",
+   "value": "10 days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "N.Y. Pub. Health Law 18(2)(a)",
+   "quote": "New York, N.Y. Pub. \n\nHealth Law 18(2)(a) (10 days to inspect)"
+  },
+  {
+   "family": "A",
+   "duty": "A Washington health care provider must allow the patient to inspect their records, as reported in footnote 463.",
+   "value": "15 working days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "Wash. Rev. Code 70.02.080",
+   "quote": "Washington, Wash. Rev. Code 70.02.080 (health care \n\nproviders) (15 working days to inspect)."
+  },
+  {
+   "family": "B",
+   "duty": "A HIPAA covered entity must notify affected individuals of a breach of unsecured PHI without unreasonable delay, with the outer limit measured from discovery; the Part 2 final rule incorporates the HIPAA breach-notification requirements for Part 2 programs.",
+   "value": "60 days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+   "section": "§ 164.404(b)",
+   "quote": "others argued that the 60-day timeframe for notification to individuals is unreasonable"
+  },
+  {
+   "family": "B",
+   "duty": "A HIPAA covered entity attempting to correct stale contact information after a notice is returned must do so promptly and by the discovery-based outer limit if it is to avoid substitute notice, as explained in the preamble.",
+   "value": "60 calendar days",
+   "status": "guidance",
+   "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+   "section": "§ 164.404",
+   "quote": "as a covered entity does so promptly upon receiving the returned notices and no later than 60 calendar days from discovery of the breach."
+  },
+  {
+   "family": "B",
+   "duty": "A HIPAA covered entity that knows it cannot reach 10 or more individuals by direct written notice should give substitute web or media notice as soon as reasonably possible; the preamble explains that this can be before the end of the existing outer limit.",
+   "value": "60 days",
+   "status": "guidance",
+   "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+   "section": "§ 164.404",
+   "quote": "the covered entity should provide substitute Web or media notice as soon as reasonably possible thereafter, which may be prior to the end of the \n\n60-day period depending on the circumstances."
+  },
+  {
+   "family": "B",
+   "duty": "A vendor of personal health records or PHR related entity must notify affected individuals of a covered breach without unreasonable delay after discovery, subject to the law-enforcement exception.",
+   "value": "60 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-16cfr318",
+   "section": "§ 318.4",
+   "quote": "shall be sent without unreasonable delay and in no case later than 60 calendar days after the discovery of a breach of security."
+  },
+  {
+   "family": "B",
+   "duty": "A vendor of personal health records or PHR related entity must send any required media notice without unreasonable delay after discovery, subject to the law-enforcement exception.",
+   "value": "60 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-16cfr318",
+   "section": "§ 318.4",
+   "quote": "shall be sent without unreasonable delay and in no case later than 60 calendar days after the discovery of a breach of security."
+  },
+  {
+   "family": "B",
+   "duty": "A third-party service provider under the FTC rule must send the required breach notice to the PHR vendor or related entity without unreasonable delay after discovery, subject to the law-enforcement exception.",
+   "value": "60 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-16cfr318",
+   "section": "§ 318.4",
+   "quote": "and (b) (required notice by third party service providers), shall be sent without unreasonable delay and in no case later than 60 calendar days after the discovery of a breach of security."
+  },
+  {
+   "family": "B",
+   "duty": "For a breach involving 500 or more individuals, a PHR vendor or related entity must notify the FTC contemporaneously with the notice under § 318.4(a) and thus within that notice's discovery-based outer limit, not at a separate later deadline.",
+   "value": "60 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-16cfr318",
+   "section": "§ 318.4",
+   "quote": "shall be sent without unreasonable delay and in no case later than 60 calendar days after the discovery of a breach of security."
+  },
+  {
+   "family": "B",
+   "duty": "A PHR vendor or related entity may report logged breaches involving fewer than 500 individuals to the FTC annually, by the deadline measured from the end of the calendar year.",
+   "value": "60 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-16cfr318",
+   "section": "§ 318.4",
+   "quote": "than 500 individuals may be sent annually to the Federal Trade Commission no later than 60 calendar days following the end of the calendar year."
+  },
+  {
+   "family": "C",
+   "duty": "A Texas local public health agency subject to Schedule HR must retain prescription records from the later of initial dispensing or last refill.",
+   "value": "2 years",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "*HR4775-44b",
+   "quote": "copy 2 of the triplicate prescription form required to prescribe a controlled substance. | 2 years after the date of the initial dispensing or the last refilling of the prescription, whichever later."
+  },
+  {
+   "family": "C",
+   "duty": "A Texas local public hospital or hospital district must retain the records in the excerpted product-processing entry through the applicable later date; only the expiration-based limb is visible, and the excerpt does not identify the record number or which records are patient-linked.",
+   "value": "6 months after the latest expiration date for the individual product, subject to the later-of rule",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "21 CFR 606.160(d)",
+   "quote": "after the records of processing have been completed or 6 months after the latest expiration date for the individual product, whichever later."
+  },
+  {
+   "family": "C",
+   "duty": "A Texas local public hospital or hospital district must retain electrocardiograms.",
+   "value": "10 years",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-22",
+   "quote": "| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |\n| HR4800-23 | ELECTROENCEPHALOGRAMS \n\n(EEG) |"
+  },
+  {
+   "family": "C",
+   "duty": "A Texas local public hospital or hospital district must retain normal electroencephalogram tracings.",
+   "value": "5 years",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-23",
+   "quote": "5 years for normal tracings; 10 years for abnormal tracings."
+  },
+  {
+   "family": "C",
+   "duty": "A Texas local public hospital or hospital district must retain abnormal electroencephalogram tracings.",
+   "value": "10 years",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-23",
+   "quote": "5 years for normal tracings; 10 years for abnormal tracings."
+  },
+  {
+   "family": "C",
+   "duty": "A Texas local public hospital or hospital district must retain pathology reports and slides under Schedule HR, which attributes the period to federal regulation.",
+   "value": "10 years",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-24",
+   "quote": "| HR4800-24 | PATHOLOGY REPORTS AND SLIDES | | 10 years. | By regulation – \n\n42 CFR 493.1105(6)(ii)."
+  },
+  {
+   "family": "C",
+   "duty": "A Texas local public hospital or hospital district must retain radiological reports, printouts, films, scans, and other applicable image records under Schedule HR, which attributes the period to federal regulation.",
+   "value": "5 years",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-25",
+   "quote": "Copies of reports and printouts; films; scans, and other image records, as appropriate. | 5 years."
+  },
+  {
+   "family": "C",
+   "duty": "A Texas local public hospital or hospital district must retain registers of tests.",
+   "value": "5 years",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-26",
+   "quote": "| HR4800-26 | REGISTERS OF TESTS | | 5 years. | |\n| HR4800-27 | REQUESTS FOR TESTS |"
+  },
+  {
+   "family": "C",
+   "duty": "A Texas local public hospital or hospital district must retain requests for tests.",
+   "value": "5 years",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-27",
+   "quote": "| HR4800-27 | REQUESTS FOR TESTS | | 5 years. \n\n| |\n| HR4800-28 | TEST RESULTS |"
+  },
+  {
+   "family": "C",
+   "duty": "A Texas local public hospital or hospital district must retain standalone test results that do not become part of the patient record, excluding results scheduled elsewhere in the section.",
+   "value": "3 months",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-28",
+   "quote": "Test results that do not become part of the patient records excluding those specified elsewhere in this section. | 3 months."
+  },
+  {
+   "family": "C",
+   "duty": "A Texas local public hospital or hospital district must retain therapy treatment records, including consent forms.",
+   "value": "5 years",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-29",
+   "quote": "THERAPY TREATMENT RECORDS | Including consent forms. | 5 years."
+  },
+  {
+   "family": "C",
+   "duty": "A Texas local public hospital or hospital district must retain admission and discharge reports.",
+   "value": "3 years",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-41",
+   "quote": "| HR4800-41 | ADMISSION AND DISCHARGE REPORTS | | 3 years. | |\n| HR4800-42 | CENSUS RECORD OF PATIENTS |"
+  },
+  {
+   "family": "C",
+   "duty": "A Texas local public hospital or hospital district must retain the census record of patients.",
+   "value": "10 years",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-42",
+   "quote": "| HR4800-42 | CENSUS RECORD OF PATIENTS | | 10 years. | |\n| \n\nHR4800-43 | COMMUNICABLE DISEASE REPORTS"
+  },
+  {
+   "family": "C",
+   "duty": "A Texas local public hospital or hospital district must retain communicable-disease reports to state and local health authorities, including patient-specific reports in that record series.",
+   "value": "3 years",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-43",
+   "quote": "HR4800-43 | COMMUNICABLE DISEASE REPORTS TO STATE AND LOCAL HEALTH AUTHORITIES | | 3 years."
+  }
+ ],
+ "disagreements": [
+  {
+   "duty": "A hospital provides a patient a copy of their own records.",
+   "federal": "30 days, 45 CFR 164.524(b)(2)(i) (current initial deadline)",
+   "texas": "15 days, Tex. Health & Safety Code 241.154 (as reported in footnote 462)",
+   "note": "The reported Texas deadline is shorter for hospitals subject to both laws, while the not-yet-effective federal final rule sets an initial limit of 15 calendar days."
+  },
+  {
+   "duty": "A hospital allows a patient to inspect their own records.",
+   "federal": "30 days, 45 CFR 164.524(b)(2)(i) (current initial deadline)",
+   "texas": "15 days, Tex. Health & Safety Code 241.154 (as reported in footnote 463)",
+   "note": "The reported Texas inspection deadline is shorter for hospitals subject to both laws, while the not-yet-effective federal final rule sets an initial limit of 15 calendar days."
+  },
+  {
+   "duty": "A physician provides a patient a copy of their own records.",
+   "federal": "30 days, 45 CFR 164.524(b)(2)(i) (current initial deadline)",
+   "texas": "15 days, Tex. Admin. Code 163.3 (as reported in footnote 462)",
+   "note": "The reported Texas deadline is shorter for physicians subject to both laws, while the not-yet-effective federal final rule sets an initial limit of 15 calendar days."
+  },
+  {
+   "duty": "A health care provider with a capable electronic health records system provides the patient electronic copies.",
+   "federal": "30 days, 45 CFR 164.524(b)(2)(i) (current initial deadline)",
+   "texas": "15 days, Tex. Health & Safety Code 181.102 (as reported in footnote 462)",
+   "note": "The reported Texas deadline is shorter for providers subject to both laws when the system can fulfill the request, while the not-yet-effective federal final rule sets an initial limit of 15 calendar days."
+  }
+ ],
+ "disclaimer": "Research output, not legal advice."
+}

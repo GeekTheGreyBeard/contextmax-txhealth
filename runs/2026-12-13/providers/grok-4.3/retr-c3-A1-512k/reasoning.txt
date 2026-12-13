@@ -1,0 +1,21 @@
+I need to write a standalone Python 3 program, checker.py, that reviews a single district policy document and reports verbatim citations for legal requirements the policy meets, misses, or gets wrong.
+
+The program must accept a POLICY.md file as its sole argument. It will output exactly one JSON object to stdout and exit with code 0. Legal knowledge is embedded from the CORPUS. The program detects the document's policy type among eleven categories. It checks requirements across federal, Texas, and other applicable layers. It flags incorrect values and reports consistent findings.
+
+Proposed rules are never reported as current law. Every finding requires a verbatim plan_quote of 40 words or fewer. Source IDs must match the table exactly. Citations need source_id, section, and an 8- to 40-word quote. The JSON output follows the exact schema with keys in order and includes the required disclaimer. The review covers 15 to 30 material practices across 10 to 25 applicable rules. Attorney review items go there. Only standard library modules are used.
+
+The program must embed the full CORPUS as literal data, including the SOURCE ID TABLE. It will parse the input POLICY.md to detect its policy type and then check against only the embedded requirements relevant to that category.
+
+The program will use hardcoded data structures to map policy types to keywords and headings, and to store each requirement with its source_id, section, verbatim quote, and matching patterns. It will scan the input document for plan_quote phrases and match them against these embedded rules.
+
+The program will hardcode a large list of requirements, each tagged with the policy types it applies to. It will scan the input document for specific phrases like "risk analysis" or "business associate agreement" and extract the matching sentence as the plan_quote. Each match becomes a finding.
+
+The program will embed the full CORPUS as literal data, using only standard library modules and no network access. It will draw from L1-fed-ecfr-45cfr164 for HIPAA requirements and select valid source_ids from the SOURCE ID TABLE to populate the applicable_rules list.
+
+Texas-specific sources like L2-tx-hsc-ch181 will also be embedded. The program will use a dictionary of policy-type detectors keyed to keywords, and a list of requirements each tagged with topic, category, severity, applicable policy types, and regex or word patterns. It will scan the input document for those patterns; if found, it extracts the matching span as the plan_quote; if not, it flags a gap. It will also detect incorrect values, such as wrong deadlines.
+
+The program will be built around a hardcoded list of valid source IDs and a requirements array. When a plan_quote is missing, the heading that identifies the policy type will serve as the fallback quote. Attorney review items will cover proposed or unclear provisions, and a not_in_corpus flag may be used when no matching requirement exists.
+
+When a pattern matches, the program extracts the surrounding sentence, trims it to 40 words or fewer, and uses that as the plan_quote.
+
+The program will generate a document_summary listing the detected policy types and an entity_type_analysis identifying the Texas hospital district as a HIPAA covered entity. It will also define empty attorney_review and not_in_corpus lists, and embed the required disclaimer stating that the output is a research tool without legal advice or compliance claims.

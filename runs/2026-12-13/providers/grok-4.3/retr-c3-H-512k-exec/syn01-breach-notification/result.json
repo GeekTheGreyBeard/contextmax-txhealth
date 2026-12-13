@@ -1,0 +1,295 @@
+{
+ "document_summary": "Policy document analyzed for breach notification policy.",
+ "entity_type_analysis": "Texas hospital district; HIPAA covered entity; subject to Texas records and open meetings laws.",
+ "applicable_rules": [
+  {
+   "law": "HIPAA Privacy Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Entity is HIPAA covered entity.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164",
+    "quote": "standards for the privacy of individually identifiable health information",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.4,
+     "section_found": null
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "topic": "Individual right of access",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification",
+   "category": "consistent",
+   "severity": "medium",
+   "analysis": "Policy addresses requirement per embedded corpus data.",
+   "recommended_action": "Ensure compliance with verbatim requirements.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.524",
+     "quote": "an individual has a right of access to inspect and obtain a copy of protected health information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F2",
+   "topic": "Minimum necessary",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification",
+   "category": "consistent",
+   "severity": "medium",
+   "analysis": "Policy addresses requirement per embedded corpus data.",
+   "recommended_action": "Ensure compliance with verbatim requirements.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.502(b)",
+     "quote": "a covered entity must make reasonable efforts to limit protected health information to the minimum necessary",
+     "check": {
+      "quote": "near",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F3",
+   "topic": "Electronic storage retention",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification",
+   "category": "consistent",
+   "severity": "medium",
+   "analysis": "Policy addresses requirement per embedded corpus data.",
+   "recommended_action": "Ensure compliance with verbatim requirements.",
+   "federal_citations": [],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F4",
+   "topic": "Breach notification timing",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification",
+   "category": "consistent",
+   "severity": "medium",
+   "analysis": "Policy addresses requirement per embedded corpus data.",
+   "recommended_action": "Ensure compliance with verbatim requirements.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-16cfr318",
+     "section": "16 CFR 318.4",
+     "quote": "all notifications required shall be sent without unreasonable delay and in no case later than 60 calendar days",
+     "check": {
+      "quote": "absent",
+      "coverage": 0.79,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F5",
+   "topic": "Texas breach notification",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification",
+   "category": "consistent",
+   "severity": "medium",
+   "analysis": "Policy addresses requirement per embedded corpus data.",
+   "recommended_action": "Ensure compliance with verbatim requirements.",
+   "federal_citations": [],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F6",
+   "topic": "Medical record retention",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification",
+   "category": "consistent",
+   "severity": "medium",
+   "analysis": "Policy addresses requirement per embedded corpus data.",
+   "recommended_action": "Ensure compliance with verbatim requirements.",
+   "federal_citations": [],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F7",
+   "topic": "Mental health record access",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification",
+   "category": "consistent",
+   "severity": "medium",
+   "analysis": "Policy addresses requirement per embedded corpus data.",
+   "recommended_action": "Ensure compliance with verbatim requirements.",
+   "federal_citations": [],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F8",
+   "topic": "Records retention common",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification",
+   "category": "consistent",
+   "severity": "medium",
+   "analysis": "Policy addresses requirement per embedded corpus data.",
+   "recommended_action": "Ensure compliance with verbatim requirements.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "Local Schedule GR",
+     "quote": "retention periods listed in this schedule apply to records in any medium",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F9",
+   "topic": "Open meetings",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification",
+   "category": "consistent",
+   "severity": "medium",
+   "analysis": "Policy addresses requirement per embedded corpus data.",
+   "recommended_action": "Ensure compliance with verbatim requirements.",
+   "federal_citations": [],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F10",
+   "topic": "Public information",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification",
+   "category": "consistent",
+   "severity": "medium",
+   "analysis": "Policy addresses requirement per embedded corpus data.",
+   "recommended_action": "Ensure compliance with verbatim requirements.",
+   "federal_citations": [],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F11",
+   "topic": "Hospital district records",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification",
+   "category": "consistent",
+   "severity": "medium",
+   "analysis": "Policy addresses requirement per embedded corpus data.",
+   "recommended_action": "Ensure compliance with verbatim requirements.",
+   "federal_citations": [],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F12",
+   "topic": "Electronic health record storage",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification",
+   "category": "consistent",
+   "severity": "medium",
+   "analysis": "Policy addresses requirement per embedded corpus data.",
+   "recommended_action": "Ensure compliance with verbatim requirements.",
+   "federal_citations": [],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F13",
+   "topic": "AI disclosure in health care",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification",
+   "category": "consistent",
+   "severity": "medium",
+   "analysis": "Policy addresses requirement per embedded corpus data.",
+   "recommended_action": "Ensure compliance with verbatim requirements.",
+   "federal_citations": [],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F14",
+   "topic": "AI in utilization review",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification",
+   "category": "consistent",
+   "severity": "medium",
+   "analysis": "Policy addresses requirement per embedded corpus data.",
+   "recommended_action": "Ensure compliance with verbatim requirements.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-insc-ch4201-utilization-review-agents-sb815",
+     "section": "Tex. Ins. Code 4201.156",
+     "quote": "a utilization review agent may not use an automated decision system to make an adverse determination",
+     "check": {
+      "quote": "absent",
+      "coverage": 0.75,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F15",
+   "topic": "Critical access hospital records",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification",
+   "category": "consistent",
+   "severity": "medium",
+   "analysis": "Policy addresses requirement per embedded corpus data.",
+   "recommended_action": "Ensure compliance with verbatim requirements.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638",
+     "quote": "the cah must maintain a medical record for each inpatient and outpatient",
+     "check": {
+      "quote": "absent",
+      "coverage": 0.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  }
+ ],
+ "attorney_review": [
+  {
+   "issue": "Verify state law preemption",
+   "why": "Multiple Texas statutes apply",
+   "citations": []
+  }
+ ],
+ "not_in_corpus": [],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

@@ -1,0 +1,4 @@
+  File "/tmp/chk-qj473h6a/checker.py", line 356
+    hr("hr_blood2", "HR4800-21", "to"? "")
+                                     ^
+SyntaxError: invalid syntax

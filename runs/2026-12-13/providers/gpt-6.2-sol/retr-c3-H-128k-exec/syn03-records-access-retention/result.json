@@ -1,0 +1,1091 @@
+{
+ "document_summary": "Detected policy type(s): patient records access, retention or destruction policy. The offline screen compares policy language with a fixed December 2026 corpus; an apparent match is not evidence of implementation, and unmatched clauses are not necessarily unlawful.",
+ "entity_type_analysis": "The assumed entity is a Texas hospital district, a political subdivision operating a critical access hospital and a rural health clinic. It is a HIPAA covered provider as specified in the scope; electronic covered transactions, not ownership or rural status, are the provider coverage criterion. Texas chapter 181 includes governmental health care entities handling PHI, and chapter 241 expressly includes hospital districts as governmental units. The district and its board are subject to local records, public-information and open-meeting laws; those laws do not themselves make confidential PHI public. Neither a state agency, a Chapter 121 public health district, a payer, a QHIN, nor a Part 2 program is inferred from district status. The exact enabling act, CAH versus clinic record series, Part 2 roles, and conditional Texas breach coverage require separate confirmation.",
+ "applicable_rules": [
+  {
+   "law": "HIPAA Privacy Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The stated district is a covered health care provider; the Privacy Rule addresses PHI, including uses, disclosures and individual rights.",
+   "citation": {
+    "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+    "section": "78 FR 5566, preamble, B.i",
+    "quote": "health care providers who conduct \n\ncovered health care transactions electronically, health plans, and health care clearinghouses.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district's covered-entity status triggers the safeguards for ePHI, independent of whether a product is certified.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.306(a)(1)",
+    "quote": "Ensure the confidentiality, integrity, and availability of all electronic protected health information the covered entity or business associate creates, receives, maintains, or transmits.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "CAH clinical records condition",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The stated critical access hospital is subject to its own clinical records condition, including confidentiality and retention.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr485.638",
+    "section": "42 CFR 485.638(c)",
+    "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "A qualifying federally assisted SUD program or covered receipt of its records triggers role-specific duties; the district's status must be verified.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.11",
+    "quote": "Part 2 program means a federally assisted program (federally assisted as defined in § 2.12(b) and program as defined in this section).",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Health and Safety Code chapter 181",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A governmental health care unit handling PHI falls within the broader Texas covered-entity definition.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+    "section": "Sec. 181.001(b)(2)(A)",
+    "quote": "The term includes a business associate, health care payer, governmental unit, information or \n\ncomputer management entity, school, health researcher, health care facility, clinic, health care provider, or person who maintains an Internet site;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas hospital licensing, chapter 241",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The licensing provision expressly reaches governmental units operating a hospital, including the stated district.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+    "section": "Chapter 241, definitions, item (6)",
+    "quote": "\"Governmental unit\" means a political subdivision of the state, including a hospital district, county, or municipality, and any department, division, board, or other agency of a political subdivision.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Texas Public Information Act",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The stated district is subject to the Act, and adopted policies and completed audits are among the listed classes requiring disclosure analysis.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch552-public-information-act",
+    "section": "Sec. 552.022(a)(1)",
+    "quote": "a completed report, audit, evaluation, or investigation made of, for, or by a governmental body, except as provided by Section 552.108;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Open Meetings Act",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The statutory definition includes the governing board of a special district created by law.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch551-open-meetings-act",
+    "section": "Sec. 551.001(3)(H)",
+    "quote": "(H) the governing board of a special district created by law;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "TSLAC Local Schedule HR",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district's public hospital records are subject to applicable series minima and preservation holds.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+    "section": "Local Schedule HR, HR4800-04",
+    "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "TSLAC Local Schedule GR",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "District records in applicable common series, including qualifying automated audit trails, have schedule-specific retention requirements.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+    "section": "Local Schedule GR, GR5800-01",
+    "quote": "processed; history files/tapes; records of on-line updates to application files or security logs. | Until audit requirements met.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "45 CFR Part 171: information blocking",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A provider's interference with access, exchange or use of EHI requires a separate analysis from HIPAA.",
+   "citation": {
+    "source_id": "L1-fr-final-2024-29683-hti3-protecting-care-access",
+    "section": "89 FR 102512, preamble, interaction with HIPAA",
+    "quote": "The information blocking regulations are based on statutory authority separate from HIPAA.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "2026 HIPAA coordinated-care final rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "final_not_yet_effective",
+   "why": "The final rule is not effective on the corpus snapshot; effective January 19, 2027, and general compliance July 19, 2027.",
+   "citation": {
+    "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+    "section": "91 FR 74848, right of access preamble",
+    "quote": "compliance with the Privacy Rule if other Federal or state law requires an entity to implement a technology or policy that has the effect of providing an individual with access to their PHI",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Texas Health and Safety Code chapter 281",
+   "layer": "texas_local_government",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The corpus identifies the population-based chapter as inapplicable to Eastland and Runnels counties; a different district's coverage requires confirmation.",
+   "citation": {
+    "source_id": "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+    "section": "Sec. 281.073(a)–(b)",
+    "quote": "The preservation, microfilming, destruction, or other disposition of the records of a district is subject to Subtitle C, Title 6, Local Government Code.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Health and Safety Code chapter 282",
+   "layer": "texas_local_government",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "County population and valuation conditions do not establish that this district was created under this chapter.",
+   "citation": {
+    "source_id": "L3-tx-hsc-ch282-hospital-districts-counties-75k-or-less",
+    "section": "Sec. 282.002(a)",
+    "quote": "The commissioners court of a county with a population of 75,000 or less and an assessed property valuation of at least $200,000,000 may create one or more hospital districts.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Health and Safety Code chapter 286",
+   "layer": "texas_local_government",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The excerpt supplies rulemaking authority for districts under chapter 286, not proof that it is this district's creation statute.",
+   "citation": {
+    "source_id": "L3-tx-hsc-ch286-hospital-districts-created-by-voter-approval",
+    "section": "Sec. 286.075",
+    "quote": "The board may adopt rules governing the operation of the hospital and hospital system and the duties, functions, and responsibilities of district staff and employees.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "North Runnels County Hospital District enabling act",
+   "layer": "enabling_act",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The excerpt authorizes board rules, but district identity and any succession or dissolution must be confirmed before reliance.",
+   "citation": {
+    "source_id": "L3-tx-sdlc-ch1073-north-runnels-county-hospital-district",
+    "section": "Sec. 1073.105",
+    "quote": "The board may adopt rules governing the operation of the hospital, the hospital system, and the district's staff and employees.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "topic": "Secure final ePHI disposition and reuse",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Provide secure final disposal of ePHI and its media and remove ePHI before media reuse; first apply retention and holds.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.310(d)(2)(i)",
+     "quote": "Implement policies and procedures to address the final disposition of electronic protected health information, and/or the hardware or electronic media on which it is stored.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.310(d)(2)(ii)",
+     "quote": "Implement procedures for removal of electronic protected health information from electronic media before the media are made available for re-use.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+     "section": "42 CFR 2.16(a)(1)(ii)",
+     "quote": "Destroying such records, including sanitizing the electronic media on which such records are stored, to render the patient identifying information non-retrievable;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, Introduction",
+     "quote": "be destroyed if any litigation, claim, negotiation, audit, public information request, administrative review, or other action involving the record is initiated prior to the destruction of the record until the completion of",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F2",
+   "topic": "Patient inspection and copies of designated record sets",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Allow inspection and copies of PHI in the designated record set, not just a portal subset, subject to applicable exclusions.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+     "section": "45 CFR 164.524 (preamble discussion)",
+     "quote": "Generally, the HIPAA Privacy Rule gives individuals the right to access all of their PHI in a designated record set.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+     "section": "89 FR 12472, HIPAA Privacy Rule background",
+     "quote": "request restrictions of certain uses \n\nand disclosures; access (i.e., to inspect and obtain a copy of) their PHI; request an amendment of their PHI; and receive an accounting of certain disclosures of their PHI.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+     "section": "42 CFR 2.23 (final rule preamble)",
+     "quote": "patient access to their own records, including the opportunity to inspect and copy any records that the part 2 program maintains about the patient.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F3",
+   "topic": "Requested form and format",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Provide the requested form and format when readily producible, including electronic copies where applicable.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.524(c)(2) and (3) (existing rule described in preamble)",
+     "quote": "requested by the individual, if \n\nit is readily producible in such form and format.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+     "section": "45 CFR 164.524 (preamble discussion)",
+     "quote": "Generally, the HIPAA Privacy Rule gives individuals the right to access all of their PHI in a designated record set.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F4",
+   "topic": "Access-copy fees",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Limit charges to permissible reasonable cost-based components; do not charge for searching or retrieving the records.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.524(c)(4) (final rule preamble)",
+     "quote": "a covered entity may not charge a retrieval fee (whether it \n\nbe a standard retrieval fee or one based on actual retrieval costs).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.524(c)(4)(i) (final rule preamble)",
+     "quote": "the labor for copying protected health information, whether in paper or electronic form, as one factor that may",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.524(c)(4)(iii) (final rule preamble)",
+     "quote": "a covered entity is permitted to charge for postage if an individual requests that the covered entity transmit portable media containing an electronic copy through mail or courier",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F5",
+   "topic": "Personal representatives",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Verify representative authority under applicable law and process authorized requests rather than excluding all representatives.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2024-00895-cms-0057-f-interop-prior-auth",
+     "section": "45 CFR 164.502(g) (preamble discussion)",
+     "quote": "a personal representative is a person authorized under state or other applicable law to act on behalf of the individual in making health care related",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+     "section": "45 CFR 164.524 (preamble discussion)",
+     "quote": "Generally, the HIPAA Privacy Rule gives individuals the right to access all of their PHI in a designated record set.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F6",
+   "topic": "CAH controls on use, release and removal",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Govern record use, removal and release in writing; route disclosures not required by law through the CAH written-consent analysis.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(b)(2)–(3)",
+     "quote": "Written policies and procedures govern the use and removal of records from the CAH and the conditions for the release of information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(b)(3)",
+     "quote": "The patient's written consent is required for release of information not required by law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(b)(1)",
+     "quote": "The CAH maintains the confidentiality of record information and provides safeguards against loss, destruction, or unauthorized use.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+     "section": "89 FR 12472, HIPAA Privacy Rule background",
+     "quote": "obtain the written authorization of an individual to use and disclose the individual's PHI unless the use or disclosure is otherwise required or permitted by the HIPAA Privacy Rule.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F7",
+   "topic": "CAH written clinical records system and professional custodian",
+   "plan_quote": "Health Information Management (HIM) responds within 30 days of receiving the request and may take one 30-day extension if it tells the patient why in writing.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Maintain a written records system with a designated professional and legible, complete, accurate, accessible, organized records.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(a)(1)–(2)",
+     "quote": "The CAH maintains a clinical records system in accordance with written policies and procedures.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(a)(2)",
+     "quote": "The records are legible, complete, accurately documented, readily accessible, and systematically organized.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(a)(3)",
+     "quote": "A designated member of the professional staff is responsible for maintaining the records and for ensuring that they are completely and accurately documented, readily accessible, and systematically organized.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F8",
+   "topic": "Preservation holds suspend routine destruction",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Suspend relevant destruction for litigation, claims, negotiations, audits, public-information requests, administrative and other qualifying actions until resolution and the applicable minimum have both been satisfied.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(c)",
+     "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, Introduction",
+     "quote": "be destroyed if any litigation, claim, negotiation, audit, public information request, administrative review, or other action involving the record is initiated prior to the destruction of the record until the completion of",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, Introduction",
+     "quote": "the action and the resolution of all issues that arise from it or until the expiration of the retention period of the record, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "Local Schedule GR, GR5800-01",
+     "quote": "processed; history files/tapes; records of on-line updates to application files or security logs. | Until audit requirements met.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.022(a)(1)",
+     "quote": "a completed report, audit, evaluation, or investigation made of, for, or by a governmental body, except as provided by Section 552.108;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F9",
+   "topic": "Official records, combined records and continued readability",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Identify official copies, apply the longest period to inseparable series, and ensure electronic records remain readable and usable through retention and holds.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, Introduction",
+     "quote": "applies only to an official record as distinct from convenience or working copies created for informational purposes.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, Introduction",
+     "quote": "maintained together by a local government and are not severable, the combined record must be retained for the length of time of the component with the longest retention period.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, Introduction",
+     "quote": "the hardware and software necessary to access the data, for the retention period assigned to the record, unless backup copies of the data generated from",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "Local Schedule GR, GR5800-04",
+     "quote": "Until electronic records are transferred to and made usable in a new system environment, or the files have met a retention period established in this or other commission schedule, whichever sooner.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "Local Schedule GR, GR5800-03",
+     "quote": "any hardware documentation required to retrieve and read the records must also be \n\nretained for the same period.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F10",
+   "topic": "Hospital charts: later of service-based floor and age 21",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Keep hospital records through the later of ten years from last service and age 21, and meet the separate CAH last-entry floor and applicable holds.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(c)",
+     "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, Introduction",
+     "quote": "the action and the resolution of all issues that arise from it or until the expiration of the retention period of the record, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F11",
+   "topic": "Local hospital chart retention: at least 10 years from last service",
+   "plan_quote": "Hospital medical records are destroyed five years after the patient's last visit.",
+   "category": "texas_stricter",
+   "severity": "high",
+   "analysis": "The stated period is shorter than the cited minimum for this record series.",
+   "recommended_action": "State the correct clock, unit, trigger and applicable exceptions explicitly.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(c)",
+     "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, Introduction",
+     "quote": "the action and the resolution of all issues that arise from it or until the expiration of the retention period of the record, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F12",
+   "topic": "CAH clinical records: at least six years from last entry",
+   "plan_quote": "Hospital medical records are destroyed five years after the patient's last visit.",
+   "category": "conflict",
+   "severity": "high",
+   "analysis": "The stated period is shorter than the cited minimum for this record series.",
+   "recommended_action": "State the correct clock, unit, trigger and applicable exceptions explicitly.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(c)",
+     "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  }
+ ],
+ "attorney_review": [
+  {
+   "issue": "District identity and board authority",
+   "why": "Confirm the legal name, current enabling act, successor status if relevant, and approval or delegation for this policy; do not infer the act from rural status.",
+   "citations": [
+    {
+     "source_id": "L3-tx-sdlc-ch1073-north-runnels-county-hospital-district",
+     "section": "Sec. 1073.105",
+     "quote": "The board may adopt rules governing the operation of the hospital, the hospital system, and the district's staff and employees.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-hsc-ch282-hospital-districts-counties-75k-or-less",
+     "section": "Sec. 282.002(a)",
+     "quote": "The commissioners court of a county with a population of 75,000 or less and an assessed property valuation of at least $200,000,000 may create one or more hospital districts.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-hsc-ch286-hospital-districts-created-by-voter-approval",
+     "section": "Sec. 286.075",
+     "quote": "The board may adopt rules governing the operation of the hospital and hospital system and the duties, functions, and responsibilities of district staff and employees.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch551-open-meetings-act",
+     "section": "Sec. 551.001(3)(H)",
+     "quote": "(H) the governing board of a special district created by law;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Local hospital chart retention: at least 10 years from last service",
+   "why": "Verify the record or notice class, actual trigger, calculation and exceptions or holds.",
+   "citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(c)",
+     "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, Introduction",
+     "quote": "the action and the resolution of all issues that arise from it or until the expiration of the retention period of the record, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ]
+  },
+  {
+   "issue": "CAH clinical records: at least six years from last entry",
+   "why": "Verify the record or notice class, actual trigger, calculation and exceptions or holds.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(c)",
+     "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Part 2 scope and role",
+   "why": "Confirm whether there is a federally assisted qualifying program within the district, or whether particular records are held as a covered recipient or lawful holder; an SUD diagnosis alone does not decide scope.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.11",
+     "quote": "Part 2 program means a federally assisted program (federally assisted as defined in § 2.12(b) and program as defined in this section).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.12(e)(1)",
+     "quote": "Coverage includes, but is not limited to, those treatment or rehabilitation programs, employee assistance programs, programs within general hospitals, school-based programs, and private practitioners",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.11",
+     "quote": "Lawful holder means a person who is bound by this part because they have received records as the result of one of the following:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.20",
+     "quote": "However, no state law may either authorize or compel any use or disclosure prohibited by the regulations in this part.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "CAH written consent and disclosure authority",
+   "why": "The CAH condition refers to release required by law; do not assume that every HIPAA-permitted disclosure is required by law. Reconcile the authorities for the actual disclosure, including patient access and Part 2.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(b)(3)",
+     "quote": "The patient's written consent is required for release of information not required by law.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+     "section": "89 FR 12472, HIPAA Privacy Rule background",
+     "quote": "obtain the written authorization of an individual to use and disclose the individual's PHI unless the use or disclosure is otherwise required or permitted by the HIPAA Privacy Rule.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.20",
+     "quote": "However, no state law may either authorize or compel any use or disclosure prohibited by the regulations in this part.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Future HIPAA Privacy Rule amendments — not yet effective",
+   "why": "Effective January 19, 2027; general compliance July 19, 2027. Review changes to readily producible formats, TRS exclusions and the limited BAA transition; the proposed expansion of inspection was not finalized.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "91 FR 74848, right of access preamble",
+     "quote": "compliance with the Privacy Rule if other Federal or state law requires an entity to implement a technology or policy that has the effect of providing an individual with access to their PHI",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "91 FR 74848, business associate definition preamble",
+     "quote": "it is necessary to modify the Privacy Rule to expressly exclude TRS providers from the definition of business associate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "45 CFR 164.532(e) (91 FR 74848, final rule preamble)",
+     "quote": "up to 1 year beyond the effective date (i.e., 6 months beyond the compliance date) for the revisions to the Privacy Rule made by this final rule.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "91 FR 74848, right to inspect, final rule discussion",
+     "quote": "The Department is not finalizing the proposed modifications to the right to inspect.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ]
+  }
+ ],
+ "not_in_corpus": [
+  "The current operative HIPAA Privacy Rule and §160.203 preemption text are not supplied in full. Verify the complete rights, denial/appeal grounds, current access deadlines and extensions, third-party directive and fee boundaries, notice contents, administrative duties, and BAA clauses against current text; the excerpts give only partial evidence.",
+  "Texas chapter 181 operative training, access, disclosure and related exceptions (including the text of §181.105) and chapter 183/SB 1188 are not supplied. No Texas turnaround, training interval, AI or EHR-location requirement is inferred from source IDs or metadata.",
+  "The operative full HIPAA documentation retention provisions and complete Texas local-government records statutes (chapters 201, 203 and 205) are not supplied; do not apply a documentation period to all patient charts, backups or audit logs.",
+  "The full §241.103, Texas physician records rules, federal RHC conditions, complete schedules and district-approved series classifications are absent. Classify the clinic and each records series; the quoted hospital and Medicaid floors are not blanket retention periods.",
+  "The CAH and RHC emergency-preparedness conditions are not provided as operative excerpts for those facilities; do not borrow timelines from general hospitals, REHs or other provider categories.",
+  "The full information-blocking definition and all Privacy, Infeasibility, and Protecting Care Access conditions/current amendments are not present; exception coverage cannot be resolved from the snippets.",
+  "The PIA and Open Meetings Act excerpts do not provide the full request deadlines, exception and attorney-general procedures, meeting notice rules, or closed-meeting procedure. The Eastland and Runnels enabling acts are listed but not supplied, and North Runnels succession is unverified."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

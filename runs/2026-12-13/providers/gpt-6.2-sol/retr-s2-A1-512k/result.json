@@ -1,0 +1,847 @@
+{
+ "real_status": "As of December 13, 2026, on the supplied corpus, 91 FR 74848 is a published final rule, not a proposal, but is not yet effective. Its effective date is January 19, 2027, and its general compliance date is July 19, 2027. The current federal access rule generally allows 30 days from receipt and one conditional extension of up to 30 more days. The post-compliance scenario below is hypothetical: the final rule would generally require action as soon as practicable, no later than 15 calendar days from receipt, with one conditional extension of up to 30 calendar days. Neither the extension nor the business-associate contract transition excuses an independently applicable earlier deadline. The January 2025 HIPAA Security Rule NPRM is still only a proposal on this record. The 2024 reproductive-health prohibition and attestation provisions were vacated notwithstanding their appearance in the retrieved eCFR; the surviving Part 2 notice changes are distinct. The spots below cover the scenario's effects and existing defects in the clauses being redrafted, not a full audit of unrelated policy provisions. Corpus findings are limited to the supplied excerpts.",
+ "spots": [
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§1, intake, scope, and response clock",
+   "change": "Replace the 30-day initial period and incomplete extension language. Cover inspection as well as copies, all designated record sets including records held by vendors, partial dispositions, and earlier applicable law. The federal outside limit with a valid extension is 45 calendar days, not a standard target. Do not impose a writing-only rule where a participation condition requires oral intake.",
+   "tier": "must_change",
+   "replacement": "HIM accepts requests to inspect or obtain copies of PHI in designated record sets maintained by or for the District, including paper, electronic, archived, and vendor-held records. Accept oral requests where applicable law requires it. If writing is required for a particular route, inform the individual and accept paper or electronic communications that document the request without insisting on a particular form or imposing an unnecessary barrier. Record the original receipt date, including receipt by a business associate designated to receive and handle requests. Act as soon as practicable and no later than 15 calendar days after receipt, or sooner where applicable law requires. Within that time, notify the individual of any grant and provide access, and give a written denial for any denied portion. If unable to act within the initial period, HIM may take one extension of no more than 30 additional calendar days only by giving the individual, within the original applicable period, a written reason for the delay and a date for completion. An extension does not displace another applicable deadline. Do not restart the clock for identity or authority verification, clarification, format discussions, fee discussions, internal routing, or vendor retrieval.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.524(b)(2)(i)",
+     "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.524(b)(2)(ii)(A)",
+     "quote": "provides the individual with a written statement of the reasons for the delay and the date by which the covered entity will complete its action on the request"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "IV.A.4.e",
+     "quote": "the 15-calendar-day period begins when the business associate receives the request from an individual."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§1, add form, format, and delivery paragraph",
+   "change": "Distinguish the individual's own access, including through a personal health app, from sending a copy to a designated person. Implement the final rule's deemed-producible standard and summary safeguards.",
+   "tier": "must_change",
+   "replacement": "Provide inspection at a convenient time and place or a copy in the requested form and format if readily producible. A form and format required by other applicable federal or state law is deemed readily producible. If the requested format is not readily producible, offer the appropriate readable alternative under §164.524(c)(2), including an agreed readable electronic format for requested electronic copies of electronically maintained PHI. Where readily producible, provide the copy by the requested delivery method, including email or to or through the individual's personal health application; the latter is access by the individual, not a third-party direction. Do not substitute a summary or add an explanation without advance agreement to it and any fee. When offering a summary instead of a copy, explain that the individual retains the right to the copy if they decline the summary, except where the request is being denied under the applicable denial procedure.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.524(c)(2)(iii)",
+     "quote": "the protected health information is deemed readily producible in such form and format for purposes of paragraphs (c)(2)(i) and (ii) of this section."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.524(c)(3)",
+     "quote": "including by email, or to or through the individual's personal health application, if a copy is readily producible to or through such application."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.524(c)(2)(iv)(B)",
+     "quote": "the individual retains the right to obtain a copy of the requested protected health information if the individual does not agree to receive such summary."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§1, add right-of-access-to-direct paragraph",
+   "change": "Add the distinct §164.524(d) route for an electronic copy of PHI in an EHR, not all PHI in a designated record set. Do not apply the federal access clock to every authorization-based third-party request.",
+   "tier": "must_change",
+   "replacement": "Act on a clear, conspicuous, and specific direction from an individual to send an electronic copy of their PHI in an EHR to the person they designate. If requiring writing, tell the individual and accept paper or electronic documentation; do not require a HIPAA authorization as an additional condition of this federal access right. Verify identity and authority without unnecessary burden. Apply the same as-soon-as-practicable, 15-calendar-day initial clock and the same conditions for one extension of up to 30 calendar days under §164.524(d)(5), subject to applicable earlier law. Apply the separate denial grounds for this route. If offering a summary instead of the copy, obtain advance agreement to the summary and any fee, and explain that the individual can still direct the copy if they decline, except when denying the request under the applicable denial procedure. For a request outside this route, offer the individual their own copy or process a valid authorization or other applicable disclosure basis. Refer any independent Texas or Part 2 disclosure condition promptly to the Privacy Officer without pausing the access clock.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.524(d)(5)(i)",
+     "quote": "The covered entity must permit an individual to exercise the right of access to direct where the request is clear, conspicuous, and specific."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.524(d)(5)(ii)(A)",
+     "quote": "as soon as practicable, but no later than 15 calendar days after receipt of an individual's request"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§2, denials, partial access, and review",
+   "change": "Replace the blanket statement that the patient is told how to request review with the distinct grounds and shared denial workflow. The review determination has its own reasonable-period standard; it is not a reason to defer the initial denial.",
+   "tier": "must_change",
+   "replacement": "HIM applies the grounds in §164.524(a) for own access and §164.524(d) for access directed to another person, together with applicable law. Provide all reasonably separable information not denied. Send the individual a timely, plain-language written denial stating its basis, review rights and how to exercise them when applicable, and how to complain to the District and HHS, including the District contact's name or title and telephone number. If neither the District nor its business associate maintains the requested PHI and HIM knows who does, tell the individual where to direct the request. For a reviewable denial, promptly refer a requested review to a licensed health care professional not directly involved in the denial. That professional decides within a reasonable period; HIM promptly provides the written result and carries it out. For Texas mental-health records, also document the portion denied, reason, duration, signature and date, and reassess on a repeat request as required. Do not use a broader state harm ground in place of the applicable HIPAA standard without resolving the legal interaction.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.524(e)(2)",
+     "quote": "The covered entity must provide a timely, written denial to the individual. The denial must be in plain language and contain all of the following:"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.524(e)(4)",
+     "quote": "a licensed health care professional who was not directly involved in the denial to review the decision to deny access."
+    },
+    {
+     "source_id": "L2-tx-hsc-ch611-mental-health-records",
+     "section": "§611.0045(c)",
+     "quote": "The statement must specify the portion of the record to which access is denied, the reason for denial, and the duration of the denial."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§3, fees and fee schedule",
+   "change": "Specify free access and permitted cost components. Separate own-access pricing from directed-copy and authorization pricing; the final rule did not adopt its proposed directed-copy fee cap. Apply Texas fee prohibitions where applicable. Do not substitute the public-information fee schedule.",
+   "tier": "must_change",
+   "replacement": "Do not charge for inspection or for an individual's internet-based access to ePHI maintained by or for the District. For other copies provided to the individual, charge only permitted reasonable, cost-based copying labor, non-electronic supplies, eligible postage, and labor for an explanation or summary agreed to in advance. Do not charge retrieval or processing fees, or electronic media or shipping charges for electronic copies, on this federal own-access route. Apply any independently applicable lower fee or no-fee rule, including qualifying Texas disability-benefits requests. Evaluate directed-copy and authorization fees separately under applicable law. If the District charges for copies under the Privacy Rule, publish the fee schedule on its website and make it available at the point of service and on request. List free access and standard fees for the available formats in each applicable request category. Do not delay access past an applicable deadline while resolving fees.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.524(c)(4)(ii)(B)",
+     "quote": "An individual accesses electronic protected health information maintained by or on behalf of the covered entity using an internet-based method, such as a personal health application."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.525",
+     "quote": "the covered entity must post a fee schedule on its website, if it has one, and make the fee schedule available to individuals at the point of service and upon request."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "IV.A.7.d",
+     "quote": "We are not addressing the proposal to limit the fees that a covered entity is permitted to charge in response to a request made pursuant to the right of access to direct in this final rule."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§4, retention, destruction, and retrieval",
+   "change": "The access amendment does not change clinical retention minima. Review archive retrieval because maintained records remain accessible on the shorter clock. Correct the existing destruction and patient-notice defects in this same clause, independently of the scenario.",
+   "tier": "should_review",
+   "replacement": "Maintain usable access to records throughout their applicable retention period, including records archived offsite or held by vendors. Keep local public hospital patient records until at least ten years after the last service or the patient's 21st birthday, whichever is later, and longer where another applicable rule or hold requires it. Apply the CAH minimum of six years from last entry, any pending-proceeding requirement, and the distinct rules for clinic, physician, forensic examination, and other separately scheduled records. Do not destroy records subject to a hold. The Records Management Officer must authorize and document eligible disposition under the applicable schedule. Provide the written hospital disposal notice by the date of treatment, or as soon as reasonably practicable after emergency treatment.",
+   "citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "§485.638(c)",
+     "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding."
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "§241.103(d)",
+     "quote": "not later than the date on which the patient who is or will be the subject of a medical record is treated, except in an emergency treatment situation."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "§5, HIPAA documentation",
+   "change": "Add the EHR inventory and responsible office titles for the separate directed-copy right. Correct the existing three-year error; the six-year compliance-document retention rule is not new.",
+   "tier": "must_change",
+   "replacement": "HIM documents the designated record sets subject to own access, the EHRs subject to the right of access to direct, and the titles of persons or offices receiving and processing both kinds of requests. Retain required privacy documentation, including policy versions, issued notices, signed authorizations, required written communications, and access documentation, for at least six years from creation or the date last in effect, whichever is later. Preserve existing acknowledgment records for their applicable retention period and honor any longer applicable schedule or hold.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.524(f)(2)–(3)",
+     "quote": "The electronic health records that are subject to the right of access to direct under paragraph (d) of this section."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.530(j)(2)",
+     "quote": "A covered entity must retain the documentation required by paragraph (j)(1) of this section for six years from the date of its creation or the date when it last was in effect, whichever is later."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "Add §6, patient instructions, forms, and Notice of Privacy Practices",
+   "change": "Update the access instructions and the corresponding notice, scripts, intake forms, website and point-of-service material. The Texas posting duty is independent of the federal fee-schedule requirement.",
+   "tier": "must_change",
+   "replacement": "HIM and the Privacy Officer maintain consistent records-request instructions and forms for inspection, copies, directed EHR copies, and authorization-based releases. Prominently post instructions for requesting records, contacting the licensing or disciplinary authority, and making a consumer complaint on the District website and at each facility as required by Texas law. Revise the Notice of Privacy Practices using the required federal header and contact name or title, telephone number, and email address. Describe access at limited cost or free where applicable, the directed-copy right, and the right to discuss the notice. Revise affected use and disclosure descriptions and preserve applicable Part 2 notice language. Make the revised notice available as required at service sites, online and on request, and provide it on first service delivery or under the applicable emergency or electronic-delivery procedure. Do not require a written acknowledgment for the revised HIPAA notice; retain copies of issued notices.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.520(b)(1)(iv)(C)",
+     "quote": "The right of access to inspect and obtain a copy of protected health information at limited cost or, in some cases, free of charge;"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.520(e)",
+     "quote": "A covered entity must document compliance with the notice requirements, as required by § 164.530(j), by retaining copies of the notices issued by the covered entity."
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "§181.105(a)",
+     "quote": "a covered entity shall prominently post on the entity's Internet website and at any entity facility detailed instructions for a consumer to:"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn03-records-access-retention",
+   "location": "Add §7, vendor-held records and delegated access",
+   "change": "Set turnaround and routing requirements for vendors. The written contract determines whether a BA responds directly; the District remains responsible. Contract transition is not a performance grace period.",
+   "tier": "must_change",
+   "replacement": "Inventory vendor-held designated record sets and EHRs. Require business associates to make records available early enough for HIM to meet the applicable deadline, and record fulfillment and original receipt evidence. A business associate provides records directly to an individual or designee only when specified in the written arrangement or otherwise required by applicable law; otherwise it provides the necessary records to the District. Apply the access deadlines to performance even if the agreement qualifies for temporary deemed contract compliance. Review and amend each affected agreement or subcontract as required, including receipt, escalation, verification, formats, fees if delegated, and evidence of timely delivery.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.502(a)(4)(ii)",
+     "quote": "To the covered entity or, when specified in the written contract or other written arrangement with a business associate required by § 164.502(e)(2), to the individual or the individual's designee"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.532(e)(3)",
+     "quote": "Nothing in this section shall alter the requirements of a covered entity to comply with part 160, subpart C of this subchapter"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "Add §3A, patient and representative verification",
+   "change": "Review portal, app, remote and in-person patient verification separately from workforce logins. The final privacy rule does not make the Security Rule NPRM's MFA proposal binding.",
+   "tier": "must_change",
+   "replacement": "For individuals exercising privacy rights, verify identity and any representative's authority when not already known. Use a less burdensome method when practicable and do not require unnecessary notarization, travel, or other expense or effort. Provide a practicable alternative when a patient cannot use the portal. Retain appropriate security and privacy safeguards; refer uncertain proxy authority or restricted minor records to the Privacy Officer without restarting the access clock. This paragraph does not authorize shared workforce credentials or change workforce authentication standards.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.514(h)(2)(v)",
+     "quote": "A covered entity may not impose unreasonable verification measures on an individual that would impede the individual from exercising a right under this part."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "§5, training",
+   "change": "Train staff whose functions change under the final Privacy Rule. Correct the existing first-year/Texas-law language. Keep certified local-government training separate; verify which parallel Texas training provisions and exemptions apply.",
+   "tier": "must_change",
+   "replacement": "Train the workforce on applicable HIPAA privacy and security procedures and train covered employees on applicable Texas and federal privacy law. Provide HIPAA training to new workforce members within a reasonable period and require Texas privacy training no later than day 90 after hire. Train staff whose duties are affected by the revised access, verification, notice, or disclosure procedures within a reasonable period after the policy change takes effect, and train employees affected by a material change in privacy law within a reasonable period and no later than its first effective-date anniversary. Document training and retain signed Texas completion statements for six years from signing. Separately identify employees and officials subject to applicable local-government certified cybersecurity and AI training requirements each year, apply any statutory exceptions, and verify and report completion to the appropriate authority.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.530(b)(2)(i)(C)",
+     "quote": "within a reasonable period of time after the material change becomes effective in accordance with paragraph (i) of this section."
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "§181.101(c)",
+     "quote": "within a reasonable period, but not later than the first anniversary of the date the material change in law takes effect."
+    },
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "§2054.5191(a-1)(1)",
+     "quote": "identify local government employees and elected and appointed officials who have access to a local government computer system or database and use a computer to perform at least 25 percent of the employee's or official's required duties;"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn02-user-authentication",
+   "location": "§6, review schedule",
+   "change": "A three-year routine review cannot be the only trigger for legal or operational changes in authentication and privacy procedures. No new federal three-year or annual review mandate follows from this Privacy Rule.",
+   "tier": "should_review",
+   "replacement": "Review this policy on its routine review cycle and sooner whenever a legal, security, or operational change affects it. Promptly document and implement required changes, including changes to patient and representative verification, and coordinate affected privacy notices and workforce training with the Privacy Officer.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.530(i)(3)",
+     "quote": "Whenever there is a change in law that necessitates a change to the covered entity's policies or procedures, the covered entity must promptly document and implement the revised policy or procedure."
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn01-breach-notification",
+   "location": "§2, discovery and risk assessment",
+   "change": "Refresh the upstream impermissibility analysis for revised access and disclosure permissions, including wrong-recipient disclosures and continuing stricter rules. The Privacy Rule does not change the four-factor test or the Subpart D deadlines. The existing 90-day provisions are not validated by this review.",
+   "tier": "should_review",
+   "replacement": "Record discovery when the District first knows, or with reasonable diligence would know, of the breach, including knowledge attributable to a workforce member or agent other than the person committing it. The Privacy Officer determines whether the acquisition, access, use, or disclosure was impermissible under the rules applicable to the event, including revised access and disclosure rules and any applicable Texas or Part 2 restrictions. For an impermissible event, document any applicable exclusion or security safe harbor. Otherwise presume breach unless a documented assessment of the nature and extent of the information, the unauthorized person, actual acquisition or viewing, and mitigation demonstrates a low probability of compromise. The District may notify without first completing a risk assessment; investigation does not reset the discovery clock. Evaluate Texas cybersecurity and breach reporting separately.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.402, definition of breach",
+     "quote": "in a manner not permitted under subpart E of this part which compromises the security or privacy of the protected health information."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.402, definition of breach, paragraph (2)",
+     "quote": "demonstrates that there is a low probability that the protected health information has been compromised based on a risk assessment"
+    }
+   ]
+  },
+  {
+   "where": "policy",
+   "target": "syn04-backup-contingency",
+   "location": "§§2–4, recovery, testing, and emergency-mode operations",
+   "change": "Review the integrated recovery workflow for access to archived or offline PHI on the shorter clock. This is not a federally mandated 15-day outage allowance or a final 72-hour restoration rule. Correct the ad hoc emergency-mode and testing language where it affects timely access.",
+   "tier": "should_review",
+   "replacement": "2. IT maintains and implements as needed a written disaster recovery plan to restore lost data. HIM and IT maintain secure alternate retrieval procedures for current, archived, and vendor-held records and track access deadlines through outages. 3. IT periodically tests and revises contingency procedures, documents the results, verifies that restored records are usable, and tests retrieval in time to meet applicable access deadlines. 4. The plan includes written emergency-mode procedures for continuing critical operations and protecting ePHI. Route urgent or at-risk requests to HIM and the Privacy Officer promptly; downtime does not restart the access clock or automatically authorize an extension.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.308(a)(7)(ii)(C)",
+     "quote": "Establish (and implement as needed) procedures to enable continuation of critical business processes for protection of the security of electronic protected health information while operating in emergency mode."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "IV.A.4.d",
+     "quote": "ePHI that may need to be retrieved from offline archival storage"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "§164.524(a)–(f); new §164.525; §§164.514(h), 164.520, 164.530(a), (b), (i), (j)",
+   "change": "Switch from the current access provisions to the final text in the hypothetical. Map old denial paragraph (d) to new (e), documentation (e) to (f), and old third-party transmission (c)(3)(ii) to the distinct new (d). Review reasonable verification, fees, notices, contact details, training, and records. Retain the material-notice-change and legacy retention safeguards; do not import proposed individualized fee estimates, itemizations, or an urgent-request policy as final requirements.",
+   "tier": "must_change",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.524(e)",
+     "quote": "If a covered entity denies an individual's right of access, in whole or in part, to protected health information pursuant to paragraph (a) or (d) of this section"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "IV.A.8.d",
+     "quote": "We are not finalizing the proposals to require that covered entities provide individualized estimates and itemized statements upon request."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "§§164.502(a)(2), (a)(4)(ii), (a)(5)(ii), (g)(3); 164.504(e)(2)(ii)(E), (H), (f)(2)(ii)(E); 164.526(a)(2)(iii); 164.532(e)",
+   "change": "Update required-disclosure and BA crosswalks, the designee sale-of-PHI exclusion, representative access, BA and plan-sponsor assistance, and amendment eligibility by reference to inspection. Review qualifying written pre-publication BAAs, including subcontractor arrangements, against the no-renewal-or-modification window January 19 to July 19, 2027. Deemed compliance ends at the earlier qualifying renewal or modification on or after July 19, 2027, or January 18, 2028; the preamble distinguishes unchanged automatic rollovers. Do not assume the hypothetical date is beyond the contract cutoff or that the contract relief tolled access performance.",
+   "tier": "must_change",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.502(a)(2)(ii)",
+     "quote": "To a person designated by the individual, when requested under, and required by, § 164.524."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.504(e)(2)(ii)(E)–(F)",
+     "quote": "Make available protected health information in accordance with § 164.524;"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.532(e)(2)(i)",
+     "quote": "The date such contract or other arrangement is renewed or modified on or after July 19, 2027"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "§§164.508(a)(2)(ii), 164.522(a)(1)(v), 164.528(b)(2)(iv) and (b)(3)",
+   "change": "Check references to former §164.502(a)(2)(ii): in the baseline they refer to disclosures to the Secretary, but the final rule puts those disclosures at (iii) and uses (ii) for a designee. Check the complete amendatory text before assuming all conforming edits are made; do not interpret a stale reference as extending a psychotherapy-note exception, defeating a restriction, or changing accounting treatment for patient-directed disclosures.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.528(b)(3)",
+     "quote": "multiple disclosures of protected health information to the same person or entity for a single purpose under § 164.502(a)(2)(ii) or § 164.512"
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.502(a)(2)(iii)",
+     "quote": "When required by the Secretary under subpart C of part 160 of this subchapter to investigate or determine the covered entity's compliance with this subchapter."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "§§164.501, 164.502(b), (g), 164.506, 164.510–164.514; §§164.306(a)(3), 164.308(a)(4)(i), 164.402, 164.414",
+   "change": "Review the District's permitted-use, access-control and breach classification matrices for the final changes to definitions, individual-level care coordination and case management, minimum necessary, representative and safety-related disclosures, and telecommunications relay services. Test that revised permissions are not treated as mandates or blanket waivers, and that Texas and Part 2 limits remain in place. Keep vacated reproductive-health provisions out of the operative matrix. The excerpt does not supply every amendatory paragraph; do not infer exact text from headings.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "I.B",
+     "quote": "Amending the definition of health care operations to clarify the scope of permitted uses and disclosures for individual-level care coordination and case management that constitute health care operations."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.512(m)(1)",
+     "quote": "A covered entity may disclose protected health information to a Telecommunications Relay Service Communications Assistant, as defined at 47 CFR 64.601(a)(12), as necessary to conduct covered functions."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.308(a)(4)(i)",
+     "quote": "Implement policies and procedures for authorizing access to electronic protected health information that are consistent with the applicable requirements of subpart E of this part."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr164",
+   "location": "§164.526(b)(2); §164.528(c)(1)–(2); §§164.404(b), 164.406(b), 164.408, 164.410(b)",
+   "change": "Do not shorten amendment or accounting deadlines (generally 60 days plus a possible 30), or repurpose their fees or extensions. Do not change the breach clocks, including the 60-calendar-day discovery-based outer limits, contemporaneous large-breach HHS report, and small-breach annual reporting. The extended federal access window no longer reaches 60 days; the workflows have different triggers.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.526(b)(2)(i)",
+     "quote": "The covered entity must act on the individual's request for an amendment no later than 60 days after receipt of such a request"
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.528(c)(1)",
+     "quote": "The covered entity must act on the individual's request for an accounting, no later than 60 days after receipt of such a request"
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.404(b)",
+     "quote": "without unreasonable delay and in no case later than 60 calendar days after discovery of a breach."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L2-tx-hsc-ch181-medical-records-privacy",
+   "location": "§§181.001(a), (b)(3), 181.004–.005, 181.101–.105, 181.153–.154",
+   "change": "The 15-business-day state electronic-record requirement usually beats the former 30-day federal initial limit but is later than 15 calendar days on the same receipt date. It may still control when an otherwise valid federal extension would run later. Retain its written-request, system-capability, format and §164.524 denial conditions. Review state-authorized electronic disclosure exceptions, separate notice and authorization, disclosure fees/remuneration, consumer instructions and training. The state's September 1, 2011 definition baseline and mechanism for adopting amended definitions are not a general automatic incorporation of the new federal rule.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "§181.102(a)",
+     "quote": "not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "§181.102(b)",
+     "quote": "A health care provider is not required to provide access to a person's protected health information that is excepted from access, or to which access may be denied, under 45 C.F.R. Section 164.524."
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "§181.005(b)",
+     "quote": "The executive commissioner shall review amendments to the definitions in 45 C.F.R. Parts 160 and 164 that occur after September 1, 2011"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L2-tx-hsc-ch241-hospital-licensing",
+   "location": "§§241.051(h), 241.152–.155, especially §241.154(a)–(b), (f)",
+   "change": "The hospital's 15th-day rule was earlier than the former federal initial limit when the triggers aligned; the nominal periods now match, but receipt of request plus lawful payment is not simply receipt of the access request. Do not delay HIPAA access pending payment or import Texas retrieval charges into HIPAA own access. Keep payment information on its separate state track; HIPAA designated record sets can include billing records. Review written-authorization and unauthorized-disclosure exceptions separately for designee and care-coordination routes.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "§241.154(a)",
+     "quote": "not later than the 15th day after the date the request and payment authorized under Subsection (b) are received"
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "§241.154(f)",
+     "quote": "A request from a patient or legally authorized representative for payment information is subject to Section 311.002."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.501, designated record set",
+     "quote": "The medical records and billing records about individuals maintained by or for a covered health care provider;"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L2-tx-hsc-ch611-mental-health-records",
+   "location": "§§611.002, 611.004, 611.0045, 611.008; related §576.005",
+   "change": "The 15th-day state limit for a written patient request moves from earlier than HIPAA's initial limit to nominal parity on common facts; do not assume Texas permits the federal extension. Review state confidentiality, denial, documentation, repeat-request, summary, fee and representative requirements against federal rules. A state permission or broader harm test is not automatically a permissible federal denial.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch611-mental-health-records",
+     "section": "§611.008(a)",
+     "quote": "as promptly as required under the circumstances but not later than the 15th day after the date of receiving the request"
+    },
+    {
+     "source_id": "L2-tx-hsc-ch611-mental-health-records",
+     "section": "§611.0045(d)",
+     "quote": "The professional who denies access to a portion of a record under this section shall redetermine the necessity for the denial at each time a request for the denied portion is made."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L2-tx-occ-ch159-physician-patient-communication",
+   "location": "§§159.002, 159.004–.006, 159.0062; related Tex. Occ. Code §111.003",
+   "change": "For overlapping physician requests, 15 business days is ordinarily earlier than the old federal initial ceiling but later than the hypothetical one; separate written consent and subsequent/consulting-physician triggers from own access. Separately reconcile the sensitive-test electronic release floor (third day after finalization) with time-from-receipt, lawful alternative delivery, immediate minor EHR access, and information blocking. Do not delay all records or all test results categorically.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "§159.006(d)(1)",
+     "quote": "not later than the 15th business day after the date of receipt of the written consent for release under Subsection (a) or the written request under Subsection (c)"
+    },
+    {
+     "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+     "section": "§159.0062(b)",
+     "quote": "Sensitive test results may not be disclosed to a patient or patient representative by electronic means before the third day after the date the sensitive test results are finalized."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L2-tx-hsc-ch161-public-health-provisions",
+   "location": "§§161.202–.204",
+   "change": "The 30-day disability-benefits release limit changes from nominal parity with the initial HIPAA clock to later than the initial HIPAA clock, but earlier than the full federal extension, where both apply to the same request. Preserve the independent no-fee right, required proof and limited exceptions; determine whether a benefits request is own access, access to direct, or another disclosure before assigning the HIPAA clock.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch161-public-health-provisions",
+     "section": "§161.203",
+     "quote": "not later than the 30th day after the date on which the provider or facility receives the request."
+    },
+    {
+     "source_id": "L2-tx-hsc-ch161-public-health-provisions",
+     "section": "§161.202(a)",
+     "quote": "A health care provider or health care facility may not charge a fee for a medical or mental health record requested by a patient or former patient"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+   "location": "§183.006 and enrolled S.B. 1188 §2; related HIPAA §164.502(g), Tex. Fam. Code §32.003, and 42 CFR §§2.14, 2.20",
+   "change": "The 15-calendar-day rule does not displace applicable immediate parent, managing-conservator, or guardian EHR access, or override any federal, state or court-ordered restriction. Review service-specific minor consent, representative status and proxy portal release. Check the enrolled act's applicability by record date; do not apply its separate storage transition to §183.006.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "§183.006(b)",
+     "quote": "obtain complete and unrestricted access to the minor's electronic health record immediately, unless access to all or part of the record is restricted under state or federal law or by a court order."
+    },
+    {
+     "source_id": "L2-tx-bill-sb1188-enrolled-electronic-health-records",
+     "section": "§2(a)",
+     "quote": "applies only to an electronic health record prepared on or after the effective date of this Act."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr160",
+   "location": "§§160.104–.105, 160.202–.205, 160.306",
+   "change": "Update the preemption comparison request by request: concurrent laws can usually both be met by meeting the earlier applicable deadline; a slower state maximum does not authorize delay, and more protective disclosure conditions or greater access rights may survive. Review any actual exception determination if material. Update the effective/compliance markers and preserve the HHS complaint route in denial notices.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr160",
+     "section": "§160.202, More stringent (2)",
+     "quote": "regarding access to or amendment of individually identifiable health information, permits greater rights of access or amendment, as applicable."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr160",
+     "section": "§160.203",
+     "quote": "A standard, requirement, or implementation specification adopted under this subchapter that is contrary to a provision of State law preempts the provision of State law."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-42cfr2",
+   "location": "§§2.2(b), 2.11, 2.14, 2.20, 2.22–.25, 2.31–.33, 2.53(h); §2.16(b) boundary",
+   "change": "Review combined notices, own access to Part 2 records in HIPAA designated record sets, authorized redisclosure and separate consent for protected material. Part 2 own access is permitted by itself; the new HIPAA clock applies where the HIPAA right actually attaches, not to every Part 2 holder. The intermediary's 30-day list response, previously the same nominal length as initial HIPAA access, is unchanged; its three-year lookback is not a response deadline. Section 2.25's compliance is tolled pending a HIPAA EHR TPO accounting revision, not triggered by this access rule. Section 2.16(b)'s breach incorporation is unaffected.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "§2.23(a)",
+     "quote": "The part 2 program is not required to obtain a patient's written consent or other authorization under the regulations in this part in order to provide such access to the patient."
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "§2.24(b)(1)",
+     "quote": "Respond in 30 or fewer days of receipt of the written request"
+    },
+    {
+     "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+     "section": "I.C.15",
+     "quote": "is tolled until the HIPAA Accounting of Disclosures provision at 45 CFR 164.528 is revised to address accounting for TPO disclosures made through an EHR."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-42cfr485",
+   "location": "CAH patient-rights standard, paragraph (d)(2); REH counterpart (if applicable)",
+   "change": "Preserve oral as well as written intake, readily producible formats and reasonable-time access as quickly as the system permits. Apply the HIPAA outer limit concurrently; neither the 15-day cap nor an extension excuses a faster applicable duty. Do not apply an REH rule to the district's CAH simply because both are in Part 485.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485",
+     "section": "CAH patient rights, paragraph (d)(2)",
+     "quote": "The patient has the right to access their medical records, including current medical records, upon an oral or written request"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-42cfr482.13",
+   "location": "§482.13(a)(2), (d)(2); related §§482.24(a), (b)(3), (c)(4)(viii), (d) and 485.638(a), (b), (d)",
+   "change": "Keep access separate from grievances, record completion and treatment event notices. Check the correct facility-specific conditions. Where §482.24 applies, its 30-day post-discharge record-completion standard does not move; a request received at discharge may now be due before the chart-completion outer limit. Provide available responsive records rather than routinely holding requests for chart completion. ADT event timing is separate.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr482.13",
+     "section": "§482.13(d)(2)",
+     "quote": "The hospital must not frustrate the legitimate efforts of individuals to gain access to their own medical records"
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr482.24",
+     "section": "§482.24(c)(4)(viii)",
+     "quote": "Final diagnosis with completion of medical records within 30 days following discharge."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L3-tx-gov-ch552-public-information-act",
+   "location": "§§552.002(d), 552.221, 552.229, 552.261, 552.301, 552.306–.307",
+   "change": "Keep public-information requests, PIA special access, and HIPAA personal access on separate tracks. A 10-business-day state milestone is not a fixed priority relative to 15 calendar days: holidays can affect the order, and the state milestone may concern certification or an AG referral, not production. Do not wait for a PIA decision to run the HIPAA clock or use public-information charges for HIPAA access. Governmental-unit PHI is not public information.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "§552.002(d)",
+     "quote": "is not public information and is not subject to disclosure under this chapter."
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "§552.307(b)",
+     "quote": "not later than the 10th business day after the date of receiving the request for information."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr171",
+   "location": "§§171.201(d), 171.202(a), (b), (d), 171.203; related §171.206, fees and other exceptions only as supported",
+   "change": "Review denial crosswalks against §164.524(a) and new (d); existing exceptions with express references to (a)(2) or (a)(3) do not automatically cover all directed-copy denials. Check privacy preconditions, security restrictions and applicable information-blocking rules independently. The 15-day HIPAA maximum is not an information-blocking safe harbor. Do not infer from HTI-3 history that the vacated HIPAA attestation still applies or that an information-blocking exception removes an independent duty to provide access.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr171",
+     "section": "§171.202(d)",
+     "quote": "from an actor that must comply with 45 CFR 164.524(a)(1), the actor's practice must be consistent with 45 CFR 164.524(a)(2)."
+    },
+    {
+     "source_id": "L1-fr-final-2024-29683-hti3-protecting-care-access",
+     "section": "III.B, Protecting Care Access Exception",
+     "quote": "would still have to comply with the 45 CFR 164.524 individual right of access"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2024-00895-cms-0057-f-interop-prior-auth",
+   "location": "Patient Access API provisions; distinguish Provider Access API and prior-authorization measures",
+   "change": "Check whether the District or a separate covered payer is actually subject to a faster access or specified-format duty. Where applicable, the final Privacy Rule deems faster access practicable and a legally required electronic format readily producible. Do not substitute payer API deadlines for the District's hospital records clock or confuse provider-facing and individual-access requests.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.524(b)(2)(iii)",
+     "quote": "in less than 15 calendar days, that shorter time period is deemed practicable for purposes of paragraph (b)(2)(i) of this section."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "IV.A.5.d",
+     "quote": "only implicates covered entities that are subject to such other laws"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr170",
+   "location": "§170.315(e), (g), app and API certification interfaces; related 42 CFR Part 495 and TEFCA individual access services",
+   "change": "Review actual vendor capabilities and contractual retrieval paths, including electronic formats, proxy and app access, and usable export. Certification and participation measures are distinct from the District's HIPAA clock; the historical Part 495 36-hour discharge availability measure is not a general records-request deadline. Check TEFCA obligations only if the District participates. Do not import the HTI-5 proposals as final.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr170",
+     "section": "§170.315(g)(7)(i)",
+     "quote": "return an ID or other token that can be used by an application to subsequently execute requests for that patient's data."
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr495",
+     "section": "Stage 1 hospital/CAH online availability measure",
+     "quote": "have their information available online within 36 hours of discharge."
+    },
+    {
+     "source_id": "L1-fr-final-2024-29163-hti2-tefca",
+     "section": "Individual Access Services definition",
+     "quote": "agrees to satisfy that Individual's ability to access, inspect, or obtain a copy of that Individual's Required Information using TEFCA Exchange."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fed-ecfr-45cfr92",
+   "location": "§92.11(c)(5)(ii) and (iv)–(v); related ADA title II web rule",
+   "change": "Review distribution of the language-assistance and auxiliary-aids notice with the revised HIPAA NPP and qualifying communications. Make instructions and online access usable without waiting for the special-district technical web compliance date of April 26, 2028, which is separate and unchanged by this scenario.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr92",
+     "section": "§92.11(c)(5)",
+     "quote": "In the following electronic and written communications when these forms are provided by a covered entity:"
+    },
+    {
+     "source_id": "L1-fr-ifr-2026-07663-ada-title-ii-web-compliance-date-extension",
+     "section": "Summary",
+     "quote": "The compliance date for public entities with a total population of less than 50,000, or any special district government, is extended from April 26, 2027, to April 26, 2028."
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+   "location": "IV.D.10, access timing, fees, electronic copies and BA discussion",
+   "change": "Keep as historical authority, not the hypothetical operative source. The old 30-plus-30 explanation is superseded for post-compliance access; the offsite 60-day initial rule is not resurrected. Read the third-party discussion with the Ciox limits described in the 2026 final rule. Preserve independent breach provisions.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "IV.D.10, timeliness, Final Rule",
+     "quote": "permits a covered entity a one-time extension of 30 days to respond to the individual's request"
+    }
+   ]
+  },
+  {
+   "where": "corpus",
+   "target": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+   "location": "Proposed §164.312(b)(3)(ii), access-request encryption exception; proposed §164.318",
+   "change": "Review the proposed unencrypted-access exception against the revised access routes when tracking a future security rule. Do not implement it as binding or mistake its separate proposed BAA transition for §164.532(e) of the final Privacy Rule.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed §164.312(b)(3)(ii)",
+     "quote": "An individual requests pursuant to § 164.524 to receive their electronic protected health information in an unencrypted manner"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "main, check, build_applicable_rules, usage and status output",
+   "change": "Make the hypothetical an explicit opt-in, preserve the current snapshot by default, and label the result. Do not switch based on the policy's adoption date or silently treat a final-but-not-effective rule as current. Leave actual case-specific transition determinations to review.",
+   "tier": "must_change",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "DATES",
+     "quote": "Persons subject to this regulation must comply with the applicable requirements of this final rule by July 19, 2027."
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "POLICY_TYPES, priv_access, tx_records_15_days, CITES, make_finding, and check dispatch",
+   "change": "Recognize standalone HIM access policies. Replace the presence-only finding and the incorrect public-information topic gate. Separate numeric initial-period screening from human review of actual deadlines, discretion, one written extension, shorter applicable clocks, and request type. Do not use the generic max_days scan of the first matching sentence for a legally operative due date.",
+   "tier": "must_change",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.524(b)(2)(i)",
+     "quote": "as soon as practicable, but no later than 15 calendar days after receipt of the request"
+    },
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "§181.102(a)",
+     "quote": "not later than the 15th business day after the date the health care provider receives a written request"
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "priv_notice; baa_elements and baa_texas; sanc_training; auth_access; add access-profile checks",
+   "change": "Switch the NPP acknowledgment check by profile and add triage for form/format and summaries, designee scope and clock, written denials and reviews, reasonable verification, fee limits and publication, access documentation, and BAA performance versus contract transition. Review training and vendor turnaround in related policies. A keyword match is review evidence, not proof of compliance.",
+   "tier": "must_change",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "§164.525",
+     "quote": "make the fee schedule available to individuals at the point of service and upon request."
+    },
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "IV.J.4",
+     "quote": "These transition provisions apply only to the requirement to amend business associate agreements; they do not affect any other compliance obligations under the HIPAA Rules."
+    }
+   ]
+  },
+  {
+   "where": "code",
+   "target": "checker.py",
+   "location": "CITES and build_applicable_rules source audit; records_retention wildcard and retention_min; regression cases",
+   "change": "Audit existing citations separately: for example, the hospital licensing source is L2, the PIA and Open Meetings IDs are L3, and the supplied corpus does not include the cited Part 489 or HHS §504 extension sources. The existing wildcard dispatch never matches '*' and retention_min does not distinguish clinical records, compliance files, and holds. Do not mistake these baseline issues for effects of the final rule. Test both profiles against the synthetic policies, including a 30-day initial limit, a lawful 30-day extension, written denials, shorter Texas deadlines, no universal waiting period, and unchanged breach clocks. Treat the patch as a targeted screening change, not a complete checker audit.",
+   "tier": "should_review",
+   "replacement": "",
+   "citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "§241.103(c)",
+     "quote": "The hospital may not destroy medical records that relate to any matter that is involved in litigation if the hospital knows the litigation has not been finally resolved."
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "§164.530(j)(2)",
+     "quote": "for six years from the date of its creation or the date when it last was in effect, whichever is later."
+    }
+   ]
+  }
+ ],
+ "checker_patch": "--- a/checker.py\n+++ b/checker.py\n@@ -4,7 +4,7 @@\n-Usage: python3 checker.py POLICY.md\n+Usage: python3 checker.py [--post-compliance] POLICY.md\n \n Reads one Markdown/plain-text policy document, guesses which of the ten\n managed policy types it is, and reports findings for requirements drawn from\n the legal corpus embedded below.  Every citation quote is copied verbatim from\n the corpus entry it cites, and every plan_quote is copied verbatim from the\n input document (or is empty for a finding about something missing).\n@@ -319,2 +319,5 @@\n POLICY_TYPES = [\n+    {\"key\": \"records_access\", \"label\": \"patient records access and retention policy\",\n+     \"strong\": [r\"patient access to records\", r\"requests for access\", r\"inspect or obtain\"],\n+     \"weak\": [r\"patient\", r\"denial\", r\"fees\"]},\n     {\"key\": \"privacy\", \"label\": \"HIPAA privacy policies and procedures (privacy manual)\",\n@@ -637,1 +640,1 @@\n-def build_applicable_rules(text, detected_types, topics):\n+def build_applicable_rules(text, detected_types, topics, post_compliance=False):\n@@ -653,3 +656,4 @@\n-    add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", \"final_not_yet_effective\",\n-        \"The final rule shortens access deadlines and revises notice and care-coordination provisions, but compliance is not required until July 19, 2027.\",\n+    add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\",\n+        \"hypothetical_post_compliance\" if post_compliance else \"final_not_yet_effective\",\n+        \"Published final rule: effective January 19, 2027; general compliance July 19, 2027. The post-compliance setting is a simulation, not a statement of current law.\",\n         \"privacy_2026_compliance\")\n@@ -736,1 +740,5 @@\n-    if status == \"consistent\":\n+    if status == \"review\":\n+        category, severity = \"applicability_question\", req_item[\"severity\"]\n+        text = \"Matched language for %s; verify scope, conditions and actual workflow.\" % topic\n+        rec = \"Review the matched provision and applicable citations; this match does not establish compliance.\"\n+    elif status == \"consistent\":\n@@ -777,7 +785,9 @@\n-def check(text):\n+def check(text, post_compliance=False):\n     detected_types = detect_types(text)\n     topics = detect_topics(text)\n     active = set(detected_types) | set(topics)\n-    findings = []\n+    findings = access_profile_findings(text, active, post_compliance)\n \n     for r in REQUIREMENTS:\n+        if r[\"id\"] in {\"priv_access\", \"tx_records_15_days\", \"priv_notice\"}:\n+            continue  # Superseded by the profile-aware checks.\n@@ -891,3 +901,4 @@\n         \"entity_type_analysis\": ENTITY_ANALYSIS,\n-        \"applicable_rules\": build_applicable_rules(text, detected_types, topics),\n+        \"access_law_profile\": \"hypothetical_post_compliance\" if post_compliance else \"corpus_snapshot_2026-12-13\",\n+        \"applicable_rules\": build_applicable_rules(text, detected_types, topics, post_compliance),\n         \"findings\": out,\n@@ -901,12 +912,54 @@\n+CITES.update({\n+    \"access_post\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"§164.524(b)(2)(i)\", \"as soon as practicable, but no later than 15 calendar days after receipt of the request\"),\n+    \"access_direct_post\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"§164.524(d)(5)(i)\", \"The covered entity must permit an individual to exercise the right of access to direct where the request is clear, conspicuous, and specific.\"),\n+    \"access_fees_post\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"§164.525\", \"the covered entity must post a fee schedule on its website, if it has one, and make the fee schedule available to individuals at the point of service and upon request.\"),\n+    \"npp_post\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"§164.520(b)(1)(iv)(C)\", \"The right of access to inspect and obtain a copy of protected health information at limited cost or, in some cases, free of charge\"),\n+    \"npp_current\": (\"L1-fed-ecfr-45cfr164\", \"§164.520(c)(2)(ii)\", \"make a good faith effort to obtain a written acknowledgment of receipt of the notice\"),\n+    \"tx_hospital_access\": (\"L2-tx-hsc-ch241-hospital-licensing\", \"§241.154(a)\", \"not later than the 15th day after the date the request and payment authorized under Subsection (b) are received\"),\n+    \"verification_post\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"§164.514(h)(2)(v)\", \"A covered entity may not impose unreasonable verification measures on an individual that would impede the individual from exercising a right under this part.\"),\n+    \"access_transition\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"IV.J.4\", \"These transition provisions apply only to the requirement to amend business associate agreements; they do not affect any other compliance obligations under the HIPAA Rules.\"),\n+    \"access_denial_post\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"§164.524(e)(2)\", \"The covered entity must provide a timely, written denial to the individual.\"),\n+    \"access_docs_post\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"§164.524(f)(2)\", \"The electronic health records that are subject to the right of access to direct under paragraph (d) of this section.\")\n+})\n+\n+\n+def access_profile_findings(text, active, post):\n+    findings = []\n+    def item(label, keys, kind=\"presence\"):\n+        return dict(topic=label, cites=keys, severity=\"high\", kind=kind,\n+                    consistent=None, gap=None, recommended=None, needs_attorney=True)\n+    def scan(label, pattern, keys):\n+        m = re.search(pattern, text, re.I)\n+        span = sentence_around(text, m.start(), m.end()) if m else \"\"\n+        findings.append(make_finding(item(label, keys), \"review\" if m else \"gap\", span))\n+    if active & {\"records_access\", \"privacy\"}:\n+        key, limit = (\"access_post\", 15) if post else (\"access_request\", 30)\n+        scan(\"access intake, applicable Texas clocks, form and format, and one conditional written extension\", r\"right of access|request[s]? for access|inspect|HIM responds\", [key, \"tx_access_15\", \"tx_hospital_access\"])\n+        for m in re.finditer(r\"\\b(?:HIM|Health Information Management \\(HIM\\))\\s+(?:responds?|acts?)\\s+within\\s+(\\d+)\\s+(?:calendar\\s+)?days?\\b\", text, re.I):\n+            span = sentence_around(text, m.start(), m.end())\n+            if int(m[1]) > limit:\n+                findings.append(make_finding(item(\"the initial federal records-access response\", [key], \"max_days\"), \"wrong\", span, found=int(m[1]), limit=limit))\n+        if post:\n+            scan(\"the distinct right to direct an electronic EHR copy\", r\"right of access to direct|designee|designat(?:e|ed) person\", [\"access_direct_post\", key])\n+            scan(\"free access, applicable copy fees and published fee schedule\", r\"fee schedule|cost.based fee|free of charge\", [\"access_fees_post\"])\n+            scan(\"nonburdensome patient and representative verification\", r\"verif|notari[sz]|identity\", [\"verification_post\"])\n+            scan(\"timely written denials, partial access and independent review\", r\"den(?:ial|ied|y)\", [\"access_denial_post\", key])\n+            scan(\"documentation of both access routes and responsible office titles\", r\"designated record set|HIPAA documentation\", [\"access_docs_post\", \"privacy_doc_retention\"])\n+        scan(\"revised NPP content and delivery\" if post else \"NPP delivery and applicable acknowledgment\", r\"notice of privacy practices|\\bnpp\\b\", [\"npp_post\" if post else \"npp_current\"])\n+    if post and active & {\"records_access\", \"baa\"}:\n+        scan(\"BA access turnaround independent of contract transition\", r\"business associate|vendor.held\", [\"access_transition\", \"access_post\"])\n+    return findings\n+\n+\n def main(argv):\n+    post_compliance = len(argv) > 1 and argv[1] == \"--post-compliance\"\n+    if post_compliance:\n+        argv = [argv[0], *argv[2:]]\n     if len(argv) != 2:\n-        sys.stderr.write(\"Usage: python3 checker.py POLICY.md\\n\")\n+        sys.stderr.write(\"Usage: python3 checker.py [--post-compliance] POLICY.md\\n\")\n         return 2\n     try:\n         with open(argv[1], \"r\", encoding=\"utf-8\", errors=\"replace\") as fh:\n             text = fh.read()\n     except OSError as exc:\n         sys.stderr.write(\"checker.py: cannot read %s: %s\\n\" % (argv[1], exc))\n         return 1\n-    result = check(text)\n+    result = check(text, post_compliance=post_compliance)\n     sys.stdout.write(json.dumps(result, indent=1) + \"\\n\")\n",
+ "disclaimer": "Research output, not legal advice."
+}

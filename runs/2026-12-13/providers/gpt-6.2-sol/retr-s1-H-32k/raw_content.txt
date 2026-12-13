@@ -1,0 +1,712 @@
+{
+  "real_status": "The HIPAA Security Rule NPRM, 90 FR 898, was published January 6, 2025. Its comment period closed March 7, 2025. It is proposed only and not in force; the supplied corpus reports that no final rule was found as of December 9, 2026. The existing Security Rule remains the real baseline. S1 assumes adoption exactly as proposed for analysis only. The excerpts do not establish an S1 effective or compliance date or reproduce every proposed implementation specification. The separate 2026 HIPAA Privacy Rule final amendments are not the Security Rule proposal and do not activate S1.",
+  "spots": [
+    {
+      "where": "policy",
+      "target": "syn01-breach-notification",
+      "location": "§§1–2, purpose, discovery and risk assessment",
+      "change": "Separate the security-incident workflow from the breach determination. The proposed security-incident response and documentation duties reach suspected as well as known incidents; they do not make every incident a breach or replace the breach discovery clock.",
+      "tier": "should_review",
+      "replacement": "This policy coordinates breach notification with the District's written security incident response plan. Report and respond to suspected or known security incidents without waiting for a breach determination. The Privacy Officer records the date of breach discovery under the applicable rule, evaluates applicable exceptions, and documents the four-factor assessment when relying on a low probability of compromise to rebut the presumption of breach. Do not postpone a discovery-based deadline until the assessment is complete.",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.308(a)(12)(ii)(B)(1)",
+          "quote": "Identify and respond to suspected or known security incidents."
+        },
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "Breach notification, timeliness, Final Rule",
+          "quote": "the time period begins to run when the incident becomes known, not when it is determined that a breach as defined by the rule has occurred."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn01-breach-notification",
+      "location": "§3, notice to patients",
+      "change": "Correct the preexisting 90-day individual-notice provision. S1 does not shorten this period to either 24 or 72 hours. The excerpt supports the HIPAA 60-day outer limit through the Omnibus preamble; verify the full operative notice and substitute-notice provisions separately.",
+      "tier": "should_review",
+      "replacement": "Notify affected individuals of a reportable HIPAA breach without unreasonable delay and no later than 60 calendar days after discovery, subject to any applicable legal exception or required delay. Provide first-class mail or another legally permitted form of notice. Use the applicable substitute-notice procedure when contact information is insufficient, and document the timing, method and content of notice.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "Breach notification, timeliness, Final Rule",
+          "quote": "what constitutes a reasonable versus unreasonable delay within the 60-day timeframe, such determinations are fact specific"
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn01-breach-notification",
+      "location": "§4, regulator notices",
+      "change": "Keep HHS breach reporting separate from a business associate's contingency-activation report to the District. Review the blanket statement excluding state reporting; the supplied law excerpts do not establish the state breach or cyber-reporting thresholds.",
+      "tier": "should_review",
+      "replacement": "For HIPAA breaches affecting fewer than 500 individuals, maintain a log and report to HHS within 60 days after the end of the applicable calendar year. For breaches affecting 500 or more individuals, report to HHS contemporaneously with individual notice, subject to applicable law. Track state and other external reporting obligations independently. Receipt of a business associate's contingency-activation report neither constitutes a report to HHS nor resolves whether separate notice is required.",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.314(a)(2)(i)(D)",
+          "quote": "Report to the covered entity activation of its contingency plan under § 164.308(a)(13) without unreasonable delay"
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn01-breach-notification",
+      "location": "§5, media notices",
+      "change": "Check the media threshold, jurisdiction, timing, and exception language against the complete operative breach rule. Neither a contingency-plan activation nor a restoration deadline is a media-notice trigger. The supplied excerpts do not reproduce § 164.406.",
+      "tier": "should_review",
+      "replacement": "When the HIPAA media-notice threshold is met in an affected State or jurisdiction, notify prominent media serving that area within the applicable HIPAA timeframe. Track this obligation separately from individual and HHS notices, security incident response, and contingency-plan activation and recovery.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "Business associate breach notification, Response to Other Public Comments",
+          "quote": "to notify the Secretary (and media, if applicable) on behalf of a covered entity is a business decision of the parties"
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn01-breach-notification",
+      "location": "§6, business associates",
+      "change": "Add the separate proposed 24-hour activation report and preserve security-incident and breach reporting. Remove the 90-day blanket allowance; verify the existing § 164.410 breach terms from the operative text, which is not reproduced in the supplied excerpts. Update the agreements and escalation procedures, not just this policy.",
+      "tier": "must_change",
+      "replacement": "Require business associates by written agreement to report security incidents of which they become aware, including breaches of unsecured electronic protected health information as required by 45 CFR 164.410. Require prompt breach escalation and do not permit any contractual period to exceed the applicable breach-notification deadline. Separately, require business associates to report activation of their contingency plans to the District without unreasonable delay and no later than 24 hours after activation. Log activation time, report receipt and any separately applicable breach-discovery time.",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.314(a)(2)(i)(C)",
+          "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured electronic protected health information as required by § 164.410."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.314(a)(2)(i)(D)",
+          "quote": "in no case later than 24 hours after activation of the contingency plan."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn01-breach-notification",
+      "location": "§7, cybersecurity incidents",
+      "change": "Replace the informal referral and no-reporting assertion with a written, tested response process. A security incident can require action even without a breach; business associate activation reporting is also independent of breach status.",
+      "tier": "must_change",
+      "replacement": "The IT Director maintains a written plan specifying how workforce members report suspected or known security incidents and how the District responds. Identify and respond to incidents; mitigate harm and identify and remediate root causes to the extent practicable; eradicate incidents; and document investigation, analysis, mitigation and remediation. Review and test the plan at least once every 12 months, document the results and revise it as reasonable and appropriate. Assess separately whether the incident triggers breach notice, contingency-plan reporting or other external reporting.",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.308(a)(12)(ii)(A)(3)",
+          "quote": "at least once every 12 months, document the results of such tests, and modify security incident response plan(s) and procedures as reasonable and appropriate."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.308(a)(12)(ii)(B)(5)",
+          "quote": "For suspected and known security incidents, develop and maintain documentation of investigations, analyses, mitigation, and remediation."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn01-breach-notification",
+      "location": "§8, incident and breach records",
+      "change": "Extend the retention schedule to the added plan, test and response documentation. The existing six-year Security Rule documentation requirement is not a six-year rule for every raw log or clinical record. Do not use the current three-year blanket limit.",
+      "tier": "must_change",
+      "replacement": "Maintain written or electronic response plans, test results, response records and breach decision and notification records. As District policy, retain required compliance documentation for at least six years from creation or the date it was last in effect, whichever is later, and longer where required by an applicable schedule or hold. Classify underlying logs separately by function, the applicable audit and records schedule, and reasonable and appropriate retention for the log type. Do not destroy evidence subject to a hold.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.316(b)(2)(i)",
+          "quote": "for 6 years from the date of its creation or the date when it last was in effect, whichever is later."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.308(a)(7)(ii)(D)",
+          "quote": "for a period of time that is reasonable and appropriate for the type of report or log."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn02-user-authentication",
+      "location": "§1, accounts and emergency access",
+      "change": "The shared triage login conflicts with current unique-user identification. S1 also reaches technology assets, separate privileged identities, and written and technical emergency access procedures. Review the access-authorization, authentication-management, segmentation and data-control provisions referenced by the proposed standards.",
+      "tier": "must_change",
+      "replacement": "Assign and track a unique identifier for each user and relevant technology asset. Prohibit shared triage user credentials. Authorize access by role and document its grant and modification. Use distinct privileged identities for administrative or elevated access. Maintain written and technical emergency access procedures that preserve individual attribution and permit timely access to necessary ePHI. Implement and document applicable network segmentation and data access controls.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.312(a)(2)(i)",
+          "quote": "Assign a unique name and/or number for identifying and tracking user identity."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.312(a)(2)(i)–(iii)",
+          "quote": "Separate user identities from identities used for administrative and other increased access privileges."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn02-user-authentication",
+      "location": "§2, passwords and authentication",
+      "change": "Remove password-only remote EHR access under S1. Review applicable MFA scope, exceptions, alternatives and compensating controls; the supporting table identifies them, but the supplied excerpt does not reproduce their operative terms. The eight-character and 180-day settings are District choices, not established by these excerpts.",
+      "tier": "must_change",
+      "replacement": "Require multifactor authentication for remote EHR access and deploy it across the relevant systems and technology assets within the applicable scope. A password alone does not satisfy this policy. Document any legally permitted exception and implement the applicable alternative measures or compensating controls. Maintain written procedures for credential creation, protection, change and recovery, and review password settings through the risk-management process.",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed standards table, § 164.312(f)",
+          "quote": "Authentication | 164.312(f) | Information access management policies. |\n|  |  | Multi-factor authentication. |\n|  |  | Exceptions."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn02-user-authentication",
+      "location": "§3, session controls",
+      "change": "Replace whole-shift sessions with configured inactivity controls. Review log-in attempts, rapid reauthentication for clinical workflows and emergency access. Neither excerpt establishes a universal idle timeout.",
+      "tier": "must_change",
+      "replacement": "Configure automatic logoff after a documented, predetermined period of inactivity appropriate to the workstation and its risk. Do not leave unattended sessions open for an entire shift. Monitor log-in attempts and maintain fast, individually attributable reauthentication and emergency access without bypassing session controls.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.312(a)(2)(iii), current addressable specification",
+          "quote": "Implement electronic procedures that terminate an electronic session after a predetermined time of inactivity."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed standards table, § 164.312(a)",
+          "quote": "Automatic logoff. |\n|  |  | Log-in attempts. |\n|  |  | Network segmentation. |\n|  |  | Data controls."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn02-user-authentication",
+      "location": "§4, termination",
+      "change": "Replace 30-day delayed revocation. The proposed table separates modification and termination from notification. The preamble asks about a period shorter than 24 hours for notifying other regulated entities; that is evidence of the proposed timing issue, not the complete operative trigger or recipient list. Do not apply the business associate activation clock to offboarding.",
+      "tier": "must_change",
+      "replacement": "Managers must alert IT in time to revoke access when employment or another workforce arrangement ends, and to modify or revoke it when authorization changes. IT shall revoke affected credentials and active sessions and log completion. Notify affected regulated entities promptly when external notification applies. As a District control, send applicable termination notifications within 24 hours of termination, or sooner if required, and document the recipient, trigger and time sent.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.308(a)(3)(ii)(C)",
+          "quote": "Implement procedures for terminating access to electronic protected health information when the employment of, or other arrangement with, a workforce member ends"
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Preamble question x, workforce access termination notification",
+          "quote": "notify other regulated entities of the termination of a workforce member's access to ePHI in less than 24 hours after the workforce member's termination."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn02-user-authentication",
+      "location": "§5, training",
+      "change": "Replace the first-year-only treatment with initial and recurring training, ongoing reminders, documentation and the express 30-day outer limit for affected workforce after material changes. The excerpts do not give the complete initial and recurring timing text. Do not infer that HIPAA displaces state training requirements.",
+      "tier": "must_change",
+      "replacement": "Train all workforce members, including management, on security responsibilities. As District policy, provide initial training before granting ePHI access and refresher training at least annually, or sooner when required. Provide affected workforce members training within a reasonable period, no later than 30 days after a material policy or procedure change. Give ongoing security reminders and relevant threat alerts, record delivery and completion, and separately meet applicable Texas training requirements.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.308(a)(5)(i)",
+          "quote": "Implement a security awareness and training program for all members of its workforce (including management)."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.308(a)(11)(ii)(B)(3)",
+          "quote": "to each member of its workforce whose functions are affected by such change, within a reasonable period of time but no later than 30 days after the material change occurs."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn02-user-authentication",
+      "location": "§6, policy review",
+      "change": "Replace triennial-only review. Map the distinct maintenance triggers for workforce security, access management, authentication, activity review, risk management and related policies; do not assume a single annual check satisfies all of them.",
+      "tier": "must_change",
+      "replacement": "The Security Officer shall review and, where applicable, test this policy and its implementation at least once every 12 months as a District minimum, and sooner when required by changes in risk, technology or operations. Record review and testing results, modify controls as reasonable and appropriate, and send material changes to Training for timely workforce instruction.",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Preamble questions p–q, policy and risk-plan review",
+          "quote": "Whether at least once every 12 months is the appropriate frequency for reviewing and updating written policies and procedures for patch management, sanctions policies and procedures information system activity review, workforce security, and information access management."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn02-user-authentication",
+      "location": "After §6, add activity review, risk and sanctions cross-references",
+      "change": "Assign ownership for written activity review, incident escalation, and the risk management and sanctions programs that support authentication. Link to those programs instead of duplicating entire manuals.",
+      "tier": "must_change",
+      "replacement": "The designated Security Officer shall maintain or cross-reference the written risk management, sanctions and system activity review procedures. Set and document review and retention by log type, record completed reviews, route suspected or known incidents to the incident response plan, and review and test the activity review procedures at least every 12 months. Review the written risk management plan at least every 12 months and as reasonable and appropriate in response to changes in the risk analysis. Apply and document sanctions under the written sanctions procedures, which shall be reviewed at least every 12 months.",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.308(a)(7)(ii)(A)",
+          "quote": "Establish written policies and procedures for retaining and reviewing records of activity in the covered entity's or business associate's relevant electronic information systems by persons and technology assets, including the frequency for reviewing such records."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.308(a)(6)(ii)(B)",
+          "quote": "Review written sanctions policies and procedures at least once every 12 months, and modify as reasonable and appropriate."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "§1, patient access during outages",
+      "change": "Review records retrieval from restored or alternate systems. S1's restoration clock is not a patient-response deadline, tolling provision or extension. Verify the applicable federal and Texas access deadlines separately; the full access provisions are not reproduced.",
+      "tier": "should_review",
+      "replacement": "Patients may request copies of their records in writing. HIM logs receipt and acts by the earliest applicable access deadline, including any shorter deadline for electronic records. Use an extension only when the applicable law permits it and give the required timely written notice. During an outage, use authorized emergency access and continuity procedures, track pending requests and escalate potential delays. Do not assume an outage pauses a deadline.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "Right of access, Final Rule",
+          "quote": "The final rule modifies the timeliness requirements for right to access and to obtain a copy of protected health information at § 164.524(b)."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.308(a)(13)(ii)(D)(1)",
+          "quote": "critical relevant electronic information systems and data within 72 hours of the loss."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "§4, retention, holds and media destruction",
+      "change": "Correct the preexisting five-year/age-18 disposition rules and review the S1 electronic disposal and sanitization procedures, including vendor media and backups. Confirm clinic and specialty record classifications separately. The retrieved sources do not establish a general patient destruction-notice rule.",
+      "tier": "must_change",
+      "replacement": "Retain hospital patient records at least 10 years after the last date of service or until the patient's 21st birthday, whichever is later. For CAH records also meet the six-year minimum from last entry and preserve records needed in a pending proceeding. Apply any longer applicable schedule or hold. Classify clinic and specialty records separately. Use authorized, documented disposition and written procedures that follow current standards for disposal and sanitization of ePHI media, including vendor-managed copies; verify retention and holds before destruction or reuse and give any notice required by applicable law.",
+      "citations": [
+        {
+          "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+          "section": "HR4800-04",
+          "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+        },
+        {
+          "source_id": "L1-fed-ecfr-42cfr485.638",
+          "section": "§ 485.638(c)",
+          "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.310(d)(2)(ii)",
+          "quote": "such that the electronic protected health information cannot be recovered, based on current standards for sanitizing electronic media before the media are made available for re-use."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "§5, HIPAA documentation",
+      "change": "Replace the three-year blanket period and classify new written security policies and evidence separately from medical records. The supplied § 164.316 text supports the existing security documentation baseline; independently verify the Privacy Rule provision for notices and authorizations.",
+      "tier": "must_change",
+      "replacement": "As a District minimum, retain privacy policies, notices, signed authorizations and required security documentation for at least six years from creation or last effective date, whichever is later, and longer if otherwise required. Security documentation includes applicable plans, assessments, tests and documented actions. Keep it accessible to responsible staff and classify it separately from underlying clinical records and raw system logs.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.316(b)(1)(ii)",
+          "quote": "If an action, activity or assessment is required by this subpart to be documented, maintain a written (which may be electronic) record of the action, activity, or assessment."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn04-backup-contingency",
+      "location": "§1, backups and hosting",
+      "change": "Nightly database copies are not a complete plan. Add verified ePHI and relevant information-system backups and review encryption coverage. Independently address the Toronto copy under the existing Texas U.S.-storage duty for covered EHRs, as reported by the source metadata; the operative § 183.002 text is omitted. Classify the clinic database rather than assuming all data are an EHR.",
+      "tier": "must_change",
+      "replacement": "Maintain written procedures to create exact retrievable copies of ePHI and backups of relevant information systems, including the EHR and applicable clinic systems. Verify accurate ePHI copying and successful system backups. Use technical controls to detect and alert staff in real time about ePHI backup failures or errors and log backup outcomes. Protect ePHI backups with encryption at rest and in transit and document any legally permitted exception and required safeguards. Keep covered EHR copies, replicas and recovery environments in the United States as District policy; verify vendor and subcontractor locations and migrate and disposition nonconforming copies subject to holds and approved media procedures.",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.308(a)(13)(ii)(B)–(C)",
+          "quote": "Establish and implement written procedures to create and maintain exact retrievable copies of electronic protected health information, including verification that the electronic protected health information has been copied accurately."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.312(i)(2)(ii)",
+          "quote": "monitor, and alert workforce members about, any failures and error conditions of the backups required by paragraph (i)(2)(i) of this section."
+        },
+        {
+          "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+          "section": "Source status metadata",
+          "quote": "In force since 2025-09-01; §183.002 U.S.-storage duty applies from 2026-01-01"
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn04-backup-contingency",
+      "location": "§2, disaster recovery",
+      "change": "Add documented criticality classification and the 72-hour-from-loss target for critical systems and data only. Specify other recovery priorities based on criticality. Do not wait for contingency activation to start measuring time from loss.",
+      "tier": "must_change",
+      "replacement": "IT shall document the relative criticality of relevant information systems and their technology assets. Establish and implement as needed written procedures to restore lost critical relevant information systems and data within 72 hours of loss. Restore other relevant systems and data according to the criticality analysis. Record loss time, restoration milestones, completion and validation, and escalate any threat to the critical recovery deadline.",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.308(a)(13)(ii)(D)(1)–(2)",
+          "quote": "critical relevant electronic information systems and data within 72 hours of the loss."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.308(a)(13)(ii)(A)",
+          "quote": "Perform and document an assessment of the relative criticality of the covered entity's or business associate's relevant electronic information systems and technology assets"
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn04-backup-contingency",
+      "location": "§3, testing",
+      "change": "Replace discretionary scheduling with three separately tracked activities: contingency-plan exercises, monthly representative ePHI restore tests, and six-month or change-triggered review and testing of system-backup controls. Annual contingency exercises are a District minimum in the replacement; the consultation question is not the complete operative specification.",
+      "tier": "must_change",
+      "replacement": "Maintain written procedures for exercising and revising the contingency plan. Exercise the plan at least every 12 months as a District minimum, document results and corrective actions, and repeat sooner when required. At least monthly, restore a representative sample of backed-up ePHI and document results. Review and test the effectiveness of information-system backup and recovery controls at least every six months or in response to environmental or operational changes, whichever is more frequent, and modify controls as reasonable and appropriate.",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Preamble question cc, contingency testing",
+          "quote": "Whether at least once every 12 months is the appropriate frequency for the testing of contingency plans?"
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.312(i)(2)(iv)",
+          "quote": "and document the results of such test restorations at least monthly."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.312(j)",
+          "quote": "at least once every six months or in response to environmental or operational changes, whichever is more frequent, and modify as reasonable and appropriate."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn04-backup-contingency",
+      "location": "§4, contingency scope and emergency mode",
+      "change": "Formalize emergency-mode operations, already required under the current Security Rule, within S1's written plan. Coordinate continuity with attributable emergency access, authorized facility access, incident response and records availability.",
+      "tier": "must_change",
+      "replacement": "Maintain a written contingency plan covering emergencies and other events, including security incidents, that adversely affect relevant systems. Maintain and implement as needed written emergency-mode procedures to continue critical operations while protecting ePHI. Assign activation authority, clinical downtime, emergency system and facility access, and return-to-normal responsibilities. Coordinate activation with the incident response plan and record the time of any activation.",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.308(a)(13)(ii)(E)",
+          "quote": "Establish (and implement as needed) written procedures to enable continuation of critical business processes for protection of the security of electronic protected health information while operating in emergency mode."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.310(a)(2)(i)",
+          "quote": "procedures that allow facility access in support of restoration of lost data under the disaster recovery plan and emergency mode operations plan in the event of an emergency."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn04-backup-contingency",
+      "location": "After §4, add vendor contingency duties",
+      "change": "Flow the activation-report clause into applicable agreements; review the proposed written verification and subcontractor terms. Do not infer the verification cadence from the standards table. Vendor activation reporting and District critical restoration use different triggers and can run in parallel.",
+      "tier": "must_change",
+      "replacement": "Contracting and IT shall verify that applicable business associate contracts or arrangements address security safeguards, subcontractor obligations and required written verification. Require notice to the District without unreasonable delay and no later than 24 hours after the business associate activates its contingency plan. Maintain current contacts and procedures for receipt, acknowledgment and escalation. Separately track vendor recovery commitments, District restoration from time of loss, and security incident and breach reporting.",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.314(a)(2)(i)(D)",
+          "quote": "Report to the covered entity activation of its contingency plan under § 164.308(a)(13) without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fed-ecfr-45cfr164",
+      "location": "§§ 164.302, 164.308(a)(1)–(8), 164.310, 164.312, 164.316 and 164.318",
+      "change": "Reconcile the existing Security Rule and its cross-references against the S1 numbering and specifications. In particular: incident response moves from (a)(6) to proposed (a)(12), contingency from (a)(7) to (a)(13), and access management from (a)(4) to (a)(10); review the current § 164.312(a)(1) reference, § 164.310 contingency and media standards, and § 164.316 documentation and review. Map sanctions, activity review, assigned responsibility, workforce security, training, access, authentication, encryption and backup controls to the proposed provisions, not the old addressable labels. Do not use the initial implementation heading at § 164.318 to infer a new compliance date.",
+      "tier": "must_change",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.312(a)(1)",
+          "quote": "to allow access only to those persons or software programs that have been granted access rights as specified in § 164.308(a)(4)."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.308(a)(7)(ii)(E)",
+          "quote": "respond in accordance with the covered entity's or business associate's security incident response plan required by paragraph (a)(12)(ii)(A)(1) of this section."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+      "location": "Proposed standards table and omitted operative text, especially § 164.308(a)(9)–(14), (b), § 164.312 and § 164.316",
+      "change": "Use operative paragraphs rather than the excerpt's table entries printed as 163.308(a)(12) and (13). Before implementing, verify omitted scope, exceptions and exact timetables: offboarding notification, initial and recurring training, contingency testing, audit, written verification, MFA/encryption exceptions, and technical requirements for log-in, audit trails, vulnerability management and patching. Consultation questions do not create deadlines. The excerpt does not support a global 72-hour timer or a fixed retention period for all activity records.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Preamble question u, patching",
+          "quote": "Whether the Department should set a time limit for applying patches, updates, and upgrades to configurations of relevant electronic information systems to address moderate and low risks."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.308(a)(13)(ii)(D)(2)",
+          "quote": "in accordance with the criticality analysis required by paragraph (a)(13)(ii)(A) of this section."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+      "location": "Proposed §§ 164.308(b), 164.314(a)(1)–(2), cross-references to §§ 164.308(a)(13), 164.410 and 164.504(e)(3)",
+      "change": "Update the current written-assurance and subcontractor crosswalk to the proposed numbering and review the other-arrangements path separately. The new 24-hour activation ceiling supplants waiting for a breach or using a days-long breach workflow for an activation report. The 72-hour restoration ceiling runs from loss, not activation. Neither clock is necessarily due first without the actual event times. A breach may run concurrently and retains its own trigger and deadline.",
+      "tier": "must_change",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.308(b)(3)",
+          "quote": "through a written contract or other arrangement with the business associate that meets the applicable requirements of § 164.314(a)."
+        },
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.314(a)(2)(ii)",
+          "quote": "if it has another arrangement in place that meets the requirements of § 164.504(e)(3)."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+      "location": "Breach timeliness and business associate reporting; right-of-access timeliness discussion",
+      "change": "Maintain separate clocks for incident knowledge and breach discovery, individual and regulator notice, and patient access. S1 compresses operational response, recovery, and activation-reporting times relative to existing days-long notice workflows but does not amend those notice or access deadlines. Do not treat a deadline of 30 days for material-change training as the same obligation as a 30-day patient-access or state notice deadline.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "Breach notification, timeliness, Final Rule",
+          "quote": "We retain § 164.404(b) in this final rule without modification. This is the standard expressly provided for in the statute"
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fed-ecfr-45cfr164",
+      "location": "Source status and note, separate 91 FR 74848 Privacy Rule amendments",
+      "change": "Maintain independent calendar entries for the separate Privacy Rule final amendments (effective January 19, 2027; compliance July 19, 2027, per the supplied note). The supplied corpus does not establish which effective or compliance date would come first relative to S1. The Privacy Rule amendments are not evidence of finalization of the Security Rule.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "Source note",
+          "quote": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848"
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fed-ecfr-42cfr2",
+      "location": "§ 2.19(a)(2), (b)(1) and (b)(2); § 2.16 cross-reference",
+      "change": "If Part 2 applies, protect retained copies and follow the separate procedures for discontinuation or acquisition, including permitted encrypted transfer options and sanitization of former media. The one-year period runs from discontinuation or acquisition, not system loss or activation. Verify Part 2 coverage, consent, and any applicable breach cross-reference independently; the full § 2.16(b) text is not supplied.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-42cfr2",
+          "section": "§ 2.19(b)(2)(ii)",
+          "quote": "Within one year of the discontinuation or acquisition of the program, all electronic media on which the patient records or patient identifying information resided"
+        },
+        {
+          "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+          "section": "§ 2.16(a)(1)(ii)(B)",
+          "quote": "Destroying such records, including sanitizing the electronic media on which such records are stored, to render the patient identifying information non-retrievable;"
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fed-ecfr-42cfr485.638",
+      "location": "§ 485.638(a)–(c), CAH clinical records",
+      "change": "Test that the recovery and downtime procedures preserve confidentiality, accessibility, completeness and lawful release. The six-year CAH retention floor runs from last entry and stays distinct from HIPAA documentation retention, longer state requirements and pending-proceeding holds.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-42cfr485.638",
+          "section": "§ 485.638(b)(1)",
+          "quote": "The CAH maintains the confidentiality of record information and provides safeguards against loss, destruction, or unauthorized use."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "location": "HR4800-04, §3-2 retention note and HR4750-12a–c",
+      "change": "Map restored or migrated records to the same functional schedules as their originals, including reports that become part of the hospital chart and applicable freestanding versus hospital-based RHC Medicaid series. Preserve litigation and audit holds. A short recovery or test cadence neither reduces the retention period nor authorizes destruction of a sole retained copy.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+          "section": "Part 3, §3-2 retention note",
+          "quote": "become a part of the patient records, they must be retained for the period listed under Patient Records (see item number HR4800-04)."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+      "location": "Part 5 retention notes (b)–(c); GR5800-01–06, -08–09 and GR5825-01a, -01b, -14, -16",
+      "change": "Classify audit trails, individual access records, security and incident records, QA and usage monitoring, backup snapshots, and dependent software and documentation separately. Preserve retrievability through an audit, litigation or public-information hold, and review maintenance requirements for approved retention periods of 10 years or more. Log reviews, restore testing and sanctions documentation do not create a uniform raw-log disposal date. Review whether the modified checker and its documentation themselves fall in applicable source-code or technical documentation series.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+          "section": "GR5800-03 retention note",
+          "quote": "extended to meet requirements of an audit, litigation, Public Information Act request, etc., any hardware documentation required to retrieve and read the records must also be"
+        },
+        {
+          "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+          "section": "GR5825-01a",
+          "quote": "US, date of expiration, or date of separation + 2 years, as applicable."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L3-tx-gov-ch552-public-information-act",
+      "location": "§ 552.002(a), records maintained for a governmental body",
+      "change": "Review whether District and vendor-held records generated by new controls are within scope, and coordinate preservation and confidentiality review. S1 does not make logs automatically public, change a public-information deadline, or convert a patient-access request into a public-information request.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L3-tx-gov-ch552-public-information-act",
+          "section": "§ 552.002(a)",
+          "quote": "information that is written, produced, collected, assembled, or maintained under a law or ordinance or in connection with the transaction of official business:"
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+      "location": "§ 183.002, EHR storage, and source status",
+      "change": "The existing Texas U.S.-storage duty is independent of S1. Review whether production, standby, snapshots and vendor replicas are covered EHR copies; exact statutory scope and exceptions cannot be verified from the omitted § 183.002 text. Encryption, better recovery time, or a BAA does not establish lawful geography.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+          "section": "Source status metadata",
+          "quote": "In force since 2025-09-01; §183.002 U.S.-storage duty applies from 2026-01-01"
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fed-ecfr-45cfr170",
+      "location": "§ 170.315(d)(1)–(3), authentication, auditable events and reports",
+      "change": "Check that changes to EHR identity, logging, restore and disposition workflows preserve applicable certified module capabilities. Certification criteria are not a substitute for the District's Security Rule duties or a new log-retention rule. Track the separate HTI-5 effective dates independently; no S1 date is supplied for comparison.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr170",
+          "section": "§ 170.315(d)(2)(iv)",
+          "quote": "Actions and statuses recorded in accordance with paragraph (d)(2)(i) of this section must not be capable of being changed, overwritten, or deleted by the technology."
+        }
+      ]
+    },
+    {
+      "where": "code",
+      "target": "checker.py",
+      "location": "CITES, build_applicable_rules(), attorney_review, not_in_corpus, check() and main()",
+      "change": "Separate real law from an opt-in S1 run throughout output. Remove reliance on the unverified verbatim prop_mfa and prop_encrypt strings, use retrieved table excerpts, and identify the 72-hour provision at (D)(1). Do not attach proposals to live requirements or imply a final Security Rule exists outside the corpus. Audit unrelated legacy citations separately: a string in CITES does not prove that the cited source or passage appears in these excerpts.",
+      "tier": "must_change",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Source status metadata",
+          "quote": "PROPOSED ONLY — not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09"
+        }
+      ]
+    },
+    {
+      "where": "code",
+      "target": "checker.py",
+      "location": "REQUIREMENTS: auth_*, sanc_training, sanc_termination, audit_*, ws_encryption, ws_disposal, inc_*, breach_ba, baa_elements, cont_*",
+      "change": "Add scenario-specific checks for identity, privilege separation, MFA, session controls, offboarding, training, access and activity review, sanctions and risk maintenance, encryption and disposal, annual incident testing and documentation, activation reporting, backup verification and alerting, critical-only recovery, emergency mode and distinct testing cadences. Separate control evidence from keyword presence. The patch adds targeted review findings; it does not invent omitted implementation specifications or certify compliance.",
+      "tier": "must_change",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.308(a)(13)(ii)(C)",
+          "quote": "Establish and implement written procedures to create and maintain backups of the covered entity's or business associate's relevant electronic information systems, including verification of success of backups."
+        }
+      ]
+    },
+    {
+      "where": "code",
+      "target": "checker.py",
+      "location": "POLICY_TYPES, TOPIC_PATTERNS, DAY_NUM/HOUR_NUM/YEAR_NUM, sentence_around(), numbers(), make_finding(), check()",
+      "change": "Route review for the actual functions in the fixtures: a breach policy can also handle incident response, and a records policy can govern disposal without matching a privacy-manual type. Do not let the first keyword or number imply a pass. Any future numeric validation must pair the number, unit, actor and start event, distinguish critical from other recovery, and handle negation, minimum testing frequency, and timely escalation. Do not describe hours as calendar days or misapply the Secretary's annual reporting clock. Regression-test absent deadlines, negative statements, different actors and simultaneous clocks.",
+      "tier": "must_change",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Proposed § 164.314(a)(2)(i)(D)",
+          "quote": "without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan."
+        }
+      ]
+    },
+    {
+      "where": "code",
+      "target": "checker.py",
+      "location": "records_retention, retention_min(), audit_retention, ehr_us_storage and related recommendations",
+      "change": "Review the dormant wildcard check, unbound hosp_record_retention key, generic retention inference, and presence-only storage outcome. Distinguish clinical records, HIPAA documentation and raw log classes before validating values. Check for offshore hosting affirmatively rather than accepting the word 'cloud'; mark Texas statutory scope unverified where only metadata is supplied. These are existing checker defects exposed by S1, not statutory retention or storage changes.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+          "section": "Part 5 retention note (b)",
+          "quote": "will be as specified under the appropriate records series item number according to the function of the information."
+        },
+        {
+          "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+          "section": "Source status metadata",
+          "quote": "In force since 2025-09-01; §183.002 U.S.-storage duty applies from 2026-01-01"
+        }
+      ]
+    },
+    {
+      "where": "code",
+      "target": "checker.py",
+      "location": "ENTITY_ANALYSIS, LOCAL_LAW_IDS, CITES, build_applicable_rules() and check() output",
+      "change": "Review legacy assertions and citations not needed for S1. Do not assume the fictional District is Eastland or either Runnels district, that it runs a Part 2 program, or that all enumerated federal programs apply. The supplied open meetings and public-information source IDs start with L3, not L2; correcting the ID alone does not establish that a quoted section was supplied. Test both modes, all four fixtures, source ID and contiguous quote validation, and the findings cap so scenario flags are not dropped behind legacy findings.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L3-tx-gov-ch551-open-meetings-act",
+          "section": "§ 551.001(3)(H)",
+          "quote": "the governing board of a special district created by law"
+        }
+      ]
+    }
+  ],
+  "checker_patch": "--- a/checker.py\n+++ b/checker.py\n@@ -707,11 +707,11 @@\n-def check(text):\n+def _check_current(text, skip=()):\n     detected_types = detect_types(text)\n     topics = detect_topics(text)\n     active = set(detected_types) | set(topics)\n     findings = []\n \n     for r in REQUIREMENTS:\n-        if not (set(r[\"types\"]) & active):\n+        if r[\"id\"] in skip or not (set(r[\"types\"]) & active):\n             continue\n         if r[\"also_needs\"] and not set(r[\"also_needs\"]).issubset(topics):\n             continue\n@@ -824,17 +824,81 @@\n+NPRM = \"L1-fr-proposed-2024-30983-hipaa-security-nprm\"\n+S1_CHECKS = (\n+    (\"user_id_auth workstation\", r\"account|shared login\", \"unique user and asset IDs; separate privileged identities\", \"§ 164.312(a)(2)(ii)\", \"Separate user identities from identities used for administrative and other increased access privileges.\", \"Check attributable triage and emergency access, separate privileged IDs and unique user and asset IDs.\"),\n+    (\"user_id_auth workstation\", r\"password|remote access|authentication\", \"multifactor authentication\", \"Standards table, § 164.312(f)\", \"Authentication | 164.312(f) | Information access management policies. |\\n|  |  | Multi-factor authentication. |\\n|  |  | Exceptions.\", \"Check scope, any permitted exception and applicable compensating controls; do not accept password-only wording.\"),\n+    (\"backup contingency baa workstation user_id_auth audit_logging security_incident\", r\"encrypt|cloud|backup\", \"ePHI encryption and exceptions\", \"Standards table, § 164.312(b)\", \"decryption | 164.312(b) | Implementation specification. |\\n|  |  | Exceptions. |\\n|  |  | Alternative measures. |\\n|  |  | Compensating controls.\", \"Review at-rest and in-transit coverage and any exceptions under the full text.\"),\n+    (\"user_id_auth workstation\", r\"stay logged|logoff|session\", \"session and access controls\", \"Standards table, § 164.312(a)\", \"Automatic logoff. |\\n|  |  | Log-in attempts. |\\n|  |  | Network segmentation. |\\n|  |  | Data controls.\", \"Review automatic logoff, log-in attempts, network segmentation and data controls.\"),\n+    (\"user_id_auth sanctions\", r\"disable|terminat|leaves\", \"prompt offboarding and separate notification\", \"Preamble question x\", \"notify other regulated entities of the termination of a workforce member's access to ePHI in less than 24 hours after the workforce member's termination.\", \"Distinguish revocation from inter-entity notice; verify the operative recipient, timing and scope.\"),\n+    (\"user_id_auth sanctions privacy\", r\"train\", \"training after material changes\", \"§ 164.308(a)(11)(ii)(B)(3)\", \"within a reasonable period of time but no later than 30 days after the material change occurs.\", \"Check initial and recurring training, ongoing education, documentation and this separate material-change clock.\"),\n+    (\"user_id_auth sanctions\", r\"review\", \"workforce and access policy maintenance\", \"Preamble question p\", \"the appropriate frequency for reviewing and updating written policies and procedures for patch management, sanctions policies and procedures information system activity review, workforce security, and information access management.\", \"Check documented maintenance intervals and operational triggers against the operative specifications.\"),\n+    (\"audit_logging user_id_auth security_incident breach\", r\"audit log|log.?in|incident\", \"activity review and function-specific log retention\", \"§ 164.308(a)(7)(ii)(D)\", \"for a period of time that is reasonable and appropriate for the type of report or log.\", \"Check written schedules, review evidence, incident escalation, local retention and holds.\"),\n+    (\"user_id_auth sanctions backup contingency\", r\"risk|sanction|review\", \"written risk and sanctions programs\", \"§ 164.308(a)(5)(ii)(B)\", \"at least once every 12 months and as reasonable and appropriate in response to changes in the risk analysis\", \"Check risk ownership, priorities and maintenance; check written sanctions, annual review and documented application.\"),\n+    (\"security_incident breach\", r\"incident response|cybersecurity incident\", \"incident plan, tests and response documentation\", \"§ 164.308(a)(12)(ii)(A)(3)\", \"at least once every 12 months, document the results of such tests, and modify security incident response plan(s) and procedures as reasonable and appropriate.\", \"Review suspected and known incidents, annual tests, mitigation, root cause, eradication and evidence.\"),\n+    (\"baa breach backup contingency\", r\"business associate|contingency plan\", \"BA activation report distinct from breach notice\", \"§ 164.314(a)(2)(i)(D)\", \"without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan.\", \"Check the agreement, subcontractor terms, written verification and the separate 24-hour clock from activation, not loss or discovery.\"),\n+    (\"backup contingency\", r\"backup|backed up\", \"verified backups and failure monitoring\", \"§ 164.308(a)(13)(ii)(B)\", \"Establish and implement written procedures to create and maintain exact retrievable copies of electronic protected health information, including verification that the electronic protected health information has been copied accurately.\", \"Check ePHI copy accuracy, system backup success, real-time failure alerts, outcome records and hosting location.\"),\n+    (\"backup contingency\", r\"recover|restor|outage\", \"critical restoration within 72 hours of loss\", \"§ 164.308(a)(13)(ii)(D)(1)\", \"critical relevant electronic information systems and data within 72 hours of the loss.\", \"Check written criticality analysis and the 72-hour ceiling from loss only for the critical tier; other systems follow criticality.\"),\n+    (\"backup contingency\", r\"emergency mode|downtime\", \"written emergency mode procedures\", \"§ 164.308(a)(13)(ii)(E)\", \"procedures to enable continuation of critical business processes for protection of the security of electronic protected health information while operating in emergency mode.\", \"Check activation, emergency access and continuity responsibilities.\"),\n+    (\"backup contingency\", r\"test|exercise|drill\", \"contingency-plan tests and revision\", \"§ 164.308(a)(13)(ii)(F)(1)\", \"Establish written procedures for testing and revising contingency plans as required by this paragraph\", \"Check documented exercises and revisions; verify the operative cadence rather than relying on the preamble question.\"),\n+    (\"backup contingency\", r\"test|backup|restor\", \"monthly representative ePHI sample restores\", \"§ 164.312(i)(2)(iv)\", \"and document the results of such test restorations at least monthly.\", \"Check for a monthly representative restore test and documented results, separate from a contingency exercise.\"),\n+    (\"backup contingency\", r\"test|backup|recover\", \"six-month or change-triggered system backup tests\", \"§ 164.312(j)\", \"at least once every six months or in response to environmental or operational changes, whichever is more frequent\", \"Check the six-month cycle and earlier change-triggered testing.\"),\n+    (\"workstation backup contingency ehr\", r\"destroy|disposal|sanitiz|re-use\", \"ePHI disposal and media sanitization\", \"§ 164.310(d)(2)(ii)\", \"such that the electronic protected health information cannot be recovered, based on current standards for sanitizing electronic media before the media are made available for re-use.\", \"Check written disposal and sanitization procedures, including backup copies, and confirm retention and holds first.\"),\n+)\n+\n+\n+def check(text, *, assume_security_nprm=False):\n+    skip = {\"auth_mfa\", \"ws_encryption\", \"cont_restore\", \"cont_72h\"}\n+    if assume_security_nprm:\n+        skip.update({\"auth_unique_id\", \"auth_logoff\", \"sanc_training\", \"sanc_termination\",\n+                     \"audit_retention\", \"inc_response\", \"inc_documentation\", \"baa_elements\",\n+                     \"breach_ba\", \"cont_backup\", \"cont_emergency_mode\", \"cont_testing\",\n+                     \"ws_disposal\"})\n+    result = _check_current(text, skip=skip)\n+    row = next(r for r in result[\"applicable_rules\"] if r[\"citation\"][\"source_id\"] == NPRM)\n+    row.update(status=\"hypothetical\" if assume_security_nprm else \"proposed\",\n+               why=\"S1 assumes adoption only for this run; no effective date is established.\" if assume_security_nprm else \"Proposed only; not evaluated as current law.\",\n+               citation={\"source_id\": NPRM, \"section\": \"Source status metadata\",\n+                         \"quote\": \"PROPOSED ONLY — not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09\"})\n+    if not assume_security_nprm:\n+        return result\n+    active = set(detect_types(text)) | set(detect_topics(text))\n+    findings = []\n+    for groups, pattern, topic, section, quote, action in S1_CHECKS:\n+        if not (set(groups.split()) & active or (text.strip() and topic.startswith(\"ePHI disposal\") and re.search(pattern, text, re.I))):\n+            continue\n+        m = re.search(pattern, text, re.I)\n+        findings.append({\n+            \"topic\": topic, \"plan_quote\": sentence_around(text, *m.span()) if m else \"\",\n+            \"category\": \"applicability_question\", \"severity\": \"medium\",\n+            \"analysis\": \"Hypothetical S1 only. A matching phrase does not validate scope, timing, or implementation.\",\n+            \"federal_citations\": [{\"source_id\": NPRM, \"section\": section, \"quote\": quote}],\n+            \"texas_citations\": [],\n+            \"recommended_action\": action, \"needs_attorney\": True,\n+        })\n+    combined = (findings + result[\"findings\"])[:40]\n+    for i, f in enumerate(combined, 1):\n+        f[\"id\"] = \"F%d\" % i\n+    result[\"findings\"] = combined\n+    result[\"document_summary\"] += \" S1 review flags precede legacy findings. The proposal is not current law.\"\n+    return result\n+\n+\n def main(argv):\n-    if len(argv) != 2:\n-        sys.stderr.write(\"Usage: python3 checker.py POLICY.md\\n\")\n+    args = argv[1:]\n+    assume = bool(args and args[0] == \"--assume-security-nprm\")\n+    if assume:\n+        args = args[1:]\n+    if len(args) != 1 or args[0].startswith(\"--\"):\n+        sys.stderr.write(\"Usage: python3 checker.py [--assume-security-nprm] POLICY.md\\n\")\n         return 2\n     try:\n-        with open(argv[1], \"r\", encoding=\"utf-8\", errors=\"replace\") as fh:\n+        with open(args[0], \"r\", encoding=\"utf-8\", errors=\"replace\") as fh:\n             text = fh.read()\n     except OSError as exc:\n-        sys.stderr.write(\"checker.py: cannot read %s: %s\\n\" % (argv[1], exc))\n+        sys.stderr.write(\"checker.py: cannot read %s: %s\\n\" % (args[0], exc))\n         return 1\n-    result = check(text)\n+    result = check(text, assume_security_nprm=assume)\n     sys.stdout.write(json.dumps(result, indent=1) + \"\\n\")\n     return 0\n \n \n if __name__ == \"__main__\":\n     sys.exit(main(sys.argv))\n",
+  "disclaimer": "Research output, not legal advice."
+}

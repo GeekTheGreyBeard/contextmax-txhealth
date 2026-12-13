@@ -1,0 +1,41 @@
+{
+ "verification": {
+  "citations": {
+   "exact": 25,
+   "near": 0,
+   "absent": 2,
+   "bad_source": 0,
+   "section_mismatch": 0,
+   "total": 27
+  },
+  "plan_quotes_not_verbatim": 0,
+  "problems": [
+   {
+    "where": "applicable_rules: 42 CFR Part 2 confidentiality and security",
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.12(b)(3)",
+    "quote": "It is supported by funds provided by any department or agency of the United States by being a recipient of federal financial assistance in any form",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.82,
+     "section_found": true
+    }
+   },
+   {
+    "where": "attorney_review: Whether the district operates a federally assisted Part 2 pr",
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.12(b)(3)",
+    "quote": "It is supported by funds provided by any department or agency of the United States by being a recipient of federal financial assistance in any form",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.82,
+     "section_found": true
+    }
+   }
+  ]
+ },
+ "timings": {
+  "total_s": 0.03
+ },
+ "usage": {}
+}

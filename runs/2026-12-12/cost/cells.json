@@ -1,0 +1,687 @@
+{
+ "prices": {
+  "subq-savant-1.4": {
+   "provider": "SubQ",
+   "in": 0.1,
+   "cached": 0.01,
+   "out": 0.5,
+   "max_input": 4194304,
+   "long_threshold": null,
+   "src": "https://subq.ai/pricing",
+   "notes": "Page also says 'Free until December 13'. Reasoning tokens bill as output (third-party reviews; SubQ page lists one rate card)."
+  },
+  "gpt-6.3-astra": {
+   "provider": "OpenAI",
+   "in": 8.0,
+   "cached": 0.4,
+   "out": 40.0,
+   "long_threshold": 272000,
+   "long_in": 16.0,
+   "long_out": 60.0,
+   "max_input": 922000,
+   "src": "https://developers.openai.com/api/docs/pricing ; https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+   "notes": "Flagship. Max input taken as 922k like gpt-6.2-sol (model page lists the long-context rule; window 1.05M per third-party listings)."
+  },
+  "gpt-6.2-sol": {
+   "provider": "OpenAI",
+   "in": 2.0,
+   "cached": 0.1,
+   "out": 10.0,
+   "long_threshold": 272000,
+   "long_in": 4.0,
+   "long_out": 15.0,
+   "max_input": 922000,
+   "src": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+   "notes": "Everyday model; 922,000 max input, 128,000 max output (model page)."
+  },
+  "gpt-6-luna": {
+   "provider": "OpenAI",
+   "in": 0.1,
+   "cached": 0.01,
+   "out": 0.5,
+   "long_threshold": 272000,
+   "long_in": 0.2,
+   "long_out": 0.75,
+   "max_input": 922000,
+   "src": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+   "notes": "Cheapest tier. Model page gives prices and the >272k rule, not the window; ~1.05M per third-party listings, 922k assumed."
+  },
+  "claude-opus-5-5": {
+   "provider": "Anthropic",
+   "in": 4.0,
+   "cached": 0.2,
+   "out": 20.0,
+   "long_threshold": null,
+   "max_input": 1000000,
+   "token_factor": 1.3,
+   "src": "https://platform.claude.com/docs/en/about-claude/pricing ; https://platform.claude.com/docs/en/models/opus-5-5/overview",
+   "notes": "1M window billed flat. Newer tokenizer gives ~30% more tokens for the same text (pricing page), applied as x1.3 to input. ESTIMATE ONLY: no account, no live test."
+  },
+  "claude-sonnet-5-5": {
+   "provider": "Anthropic",
+   "in": 2.0,
+   "cached": 0.1,
+   "out": 10.0,
+   "long_threshold": null,
+   "max_input": 1000000,
+   "token_factor": 1.3,
+   "src": "https://platform.claude.com/docs/en/about-claude/pricing",
+   "notes": "As Opus. ESTIMATE ONLY."
+  },
+  "grok-4.7": {
+   "provider": "SpaceXSI (xAI)",
+   "in": 2.0,
+   "cached": 0.5,
+   "out": 6.0,
+   "long_threshold": 200000,
+   "long_in": 4.0,
+   "long_out": 12.0,
+   "max_input": 500000,
+   "src": "https://x.ai/docs/developers/pricing ; https://x.ai/docs/developers/models",
+   "notes": "Flagship, 500k window (prompt + output)."
+  },
+  "grok-4.3": {
+   "provider": "SpaceXSI (xAI)",
+   "in": 1.25,
+   "cached": 0.2,
+   "out": 2.5,
+   "long_threshold": 200000,
+   "long_in": 2.5,
+   "long_out": 5.0,
+   "max_input": 1000000,
+   "src": "https://x.ai/docs/developers/pricing",
+   "notes": "Cheaper, 1M window."
+  }
+ },
+ "cells": [
+  {
+   "test": "inv",
+   "arm": "Full",
+   "runs": [
+    "inventory-full"
+   ],
+   "score": "22/22",
+   "prompt_tokens": 3497923,
+   "completion_tokens": 28118,
+   "main_prompt_tokens": 3497923,
+   "cost": {
+    "subq-savant-1.4": 0.3639,
+    "gpt-6.3-astra": null,
+    "gpt-6.2-sol": null,
+    "gpt-6-luna": null,
+    "claude-opus-5-5": null,
+    "claude-sonnet-5-5": null,
+    "grok-4.7": null,
+    "grok-4.3": null
+   }
+  },
+  {
+   "test": "inv",
+   "arm": "H 32k",
+   "runs": [
+    "retr-inv-H-32k"
+   ],
+   "score": "2/22",
+   "prompt_tokens": 31178,
+   "completion_tokens": 25488,
+   "main_prompt_tokens": 31178,
+   "cost": {
+    "subq-savant-1.4": 0.0159,
+    "gpt-6.3-astra": 1.2689,
+    "gpt-6.2-sol": 0.3172,
+    "gpt-6-luna": 0.0159,
+    "claude-opus-5-5": 0.6719,
+    "claude-sonnet-5-5": 0.3359,
+    "grok-4.7": 0.2153,
+    "grok-4.3": 0.1027
+   }
+  },
+  {
+   "test": "inv",
+   "arm": "H 128k",
+   "runs": [
+    "retr-inv-H-128k"
+   ],
+   "score": "6/22",
+   "prompt_tokens": 121580,
+   "completion_tokens": 18487,
+   "main_prompt_tokens": 121580,
+   "cost": {
+    "subq-savant-1.4": 0.0214,
+    "gpt-6.3-astra": 1.7121,
+    "gpt-6.2-sol": 0.428,
+    "gpt-6-luna": 0.0214,
+    "claude-opus-5-5": 1.002,
+    "claude-sonnet-5-5": 0.501,
+    "grok-4.7": 0.3541,
+    "grok-4.3": 0.1982
+   }
+  },
+  {
+   "test": "inv",
+   "arm": "H 512k",
+   "runs": [
+    "retr-inv-H-512k"
+   ],
+   "score": "17/22",
+   "prompt_tokens": 481246,
+   "completion_tokens": 21494,
+   "main_prompt_tokens": 481246,
+   "cost": {
+    "subq-savant-1.4": 0.0589,
+    "gpt-6.3-astra": 8.9896,
+    "gpt-6.2-sol": 2.2474,
+    "gpt-6-luna": 0.1124,
+    "claude-opus-5-5": 2.9324,
+    "claude-sonnet-5-5": 1.4662,
+    "grok-4.7": null,
+    "grok-4.3": 1.3106
+   }
+  },
+  {
+   "test": "inv",
+   "arm": "A1 32k",
+   "runs": [
+    "retr-inv-A1-32k",
+    "retr-plan-inv"
+   ],
+   "score": "9/22",
+   "prompt_tokens": 38720,
+   "completion_tokens": 22935,
+   "main_prompt_tokens": 31274,
+   "cost": {
+    "subq-savant-1.4": 0.0154,
+    "gpt-6.3-astra": 1.2272,
+    "gpt-6.2-sol": 0.3067,
+    "gpt-6-luna": 0.0154,
+    "claude-opus-5-5": 0.66,
+    "claude-sonnet-5-5": 0.33,
+    "grok-4.7": 0.215,
+    "grok-4.3": 0.1057
+   }
+  },
+  {
+   "test": "inv",
+   "arm": "A1 128k",
+   "runs": [
+    "retr-inv-A1-128k",
+    "retr-plan-inv"
+   ],
+   "score": "17/22",
+   "prompt_tokens": 128860,
+   "completion_tokens": 22934,
+   "main_prompt_tokens": 121414,
+   "cost": {
+    "subq-savant-1.4": 0.0244,
+    "gpt-6.3-astra": 1.9483,
+    "gpt-6.2-sol": 0.487,
+    "gpt-6-luna": 0.0244,
+    "claude-opus-5-5": 1.1287,
+    "claude-sonnet-5-5": 0.5644,
+    "grok-4.7": 0.3953,
+    "grok-4.3": 0.2184
+   }
+  },
+  {
+   "test": "inv",
+   "arm": "A1 512k",
+   "runs": [
+    "retr-inv-A1-512k",
+    "retr-plan-inv"
+   ],
+   "score": "21/22",
+   "prompt_tokens": 487025,
+   "completion_tokens": 24528,
+   "main_prompt_tokens": 479579,
+   "cost": {
+    "subq-savant-1.4": 0.061,
+    "gpt-6.3-astra": 9.0668,
+    "gpt-6.2-sol": 2.2667,
+    "gpt-6-luna": 0.1133,
+    "claude-opus-5-5": 3.0231,
+    "claude-sonnet-5-5": 1.5115,
+    "grok-4.7": null,
+    "grok-4.3": 1.3137
+   }
+  },
+  {
+   "test": "s1",
+   "arm": "Full",
+   "runs": [
+    "impact-S1-full"
+   ],
+   "score": "7/8",
+   "prompt_tokens": 3519489,
+   "completion_tokens": 42903,
+   "main_prompt_tokens": 3519489,
+   "cost": {
+    "subq-savant-1.4": 0.3734,
+    "gpt-6.3-astra": null,
+    "gpt-6.2-sol": null,
+    "gpt-6-luna": null,
+    "claude-opus-5-5": null,
+    "claude-sonnet-5-5": null,
+    "grok-4.7": null,
+    "grok-4.3": null
+   }
+  },
+  {
+   "test": "s1",
+   "arm": "H 32k",
+   "runs": [
+    "retr-s1-H-32k"
+   ],
+   "score": "6/8",
+   "prompt_tokens": 52869,
+   "completion_tokens": 26630,
+   "main_prompt_tokens": 52869,
+   "cost": {
+    "subq-savant-1.4": 0.0186,
+    "gpt-6.3-astra": 1.4882,
+    "gpt-6.2-sol": 0.372,
+    "gpt-6-luna": 0.0186,
+    "claude-opus-5-5": 0.8075,
+    "claude-sonnet-5-5": 0.4038,
+    "grok-4.7": 0.2655,
+    "grok-4.3": 0.1327
+   }
+  },
+  {
+   "test": "s1",
+   "arm": "H 128k",
+   "runs": [
+    "retr-s1-H-128k"
+   ],
+   "score": "7/8",
+   "prompt_tokens": 143298,
+   "completion_tokens": 33752,
+   "main_prompt_tokens": 143298,
+   "cost": {
+    "subq-savant-1.4": 0.0312,
+    "gpt-6.3-astra": 2.4965,
+    "gpt-6.2-sol": 0.6241,
+    "gpt-6-luna": 0.0312,
+    "claude-opus-5-5": 1.4202,
+    "claude-sonnet-5-5": 0.7101,
+    "grok-4.7": 0.4891,
+    "grok-4.3": 0.2635
+   }
+  },
+  {
+   "test": "s1",
+   "arm": "H 512k",
+   "runs": [
+    "retr-s1-H-512k"
+   ],
+   "score": "7/8",
+   "prompt_tokens": 501558,
+   "completion_tokens": 24299,
+   "main_prompt_tokens": 501558,
+   "cost": {
+    "subq-savant-1.4": 0.0623,
+    "gpt-6.3-astra": 9.4829,
+    "gpt-6.2-sol": 2.3707,
+    "gpt-6-luna": 0.1185,
+    "claude-opus-5-5": 3.0941,
+    "claude-sonnet-5-5": 1.547,
+    "grok-4.7": null,
+    "grok-4.3": 1.3754
+   }
+  },
+  {
+   "test": "s1",
+   "arm": "A1 32k",
+   "runs": [
+    "retr-s1-A1-32k",
+    "retr-plan-s1"
+   ],
+   "score": "6/8",
+   "prompt_tokens": 81284,
+   "completion_tokens": 43370,
+   "main_prompt_tokens": 52416,
+   "cost": {
+    "subq-savant-1.4": 0.0298,
+    "gpt-6.3-astra": 2.3851,
+    "gpt-6.2-sol": 0.5962,
+    "gpt-6-luna": 0.0298,
+    "claude-opus-5-5": 1.2901,
+    "claude-sonnet-5-5": 0.645,
+    "grok-4.7": 0.4227,
+    "grok-4.3": 0.21
+   }
+  },
+  {
+   "test": "s1",
+   "arm": "A1 128k",
+   "runs": [
+    "retr-s1-A1-128k",
+    "retr-plan-s1"
+   ],
+   "score": "7/8",
+   "prompt_tokens": 171747,
+   "completion_tokens": 46834,
+   "main_prompt_tokens": 142879,
+   "cost": {
+    "subq-savant-1.4": 0.0406,
+    "gpt-6.3-astra": 3.2473,
+    "gpt-6.2-sol": 0.8118,
+    "gpt-6-luna": 0.0406,
+    "claude-opus-5-5": 1.8298,
+    "claude-sonnet-5-5": 0.9148,
+    "grok-4.7": 0.6244,
+    "grok-4.3": 0.3317
+   }
+  },
+  {
+   "test": "s1",
+   "arm": "A1 512k",
+   "runs": [
+    "retr-s1-A1-512k",
+    "retr-plan-s1"
+   ],
+   "score": "7/8",
+   "prompt_tokens": 530184,
+   "completion_tokens": 34137,
+   "main_prompt_tokens": 501316,
+   "cost": {
+    "subq-savant-1.4": 0.0701,
+    "gpt-6.3-astra": 10.1598,
+    "gpt-6.2-sol": 2.5399,
+    "gpt-6-luna": 0.127,
+    "claude-opus-5-5": 3.4397,
+    "claude-sonnet-5-5": 1.7198,
+    "grok-4.7": null,
+    "grok-4.3": 1.4425
+   }
+  },
+  {
+   "test": "s2",
+   "arm": "Full",
+   "runs": [
+    "impact-S2-full"
+   ],
+   "score": "4/5",
+   "prompt_tokens": 3519498,
+   "completion_tokens": 42651,
+   "main_prompt_tokens": 3519498,
+   "cost": {
+    "subq-savant-1.4": 0.3733,
+    "gpt-6.3-astra": null,
+    "gpt-6.2-sol": null,
+    "gpt-6-luna": null,
+    "claude-opus-5-5": null,
+    "claude-sonnet-5-5": null,
+    "grok-4.7": null,
+    "grok-4.3": null
+   }
+  },
+  {
+   "test": "s2",
+   "arm": "H 32k",
+   "runs": [
+    "retr-s2-H-32k"
+   ],
+   "score": "3/5",
+   "prompt_tokens": 52878,
+   "completion_tokens": 17295,
+   "main_prompt_tokens": 52878,
+   "cost": {
+    "subq-savant-1.4": 0.0139,
+    "gpt-6.3-astra": 1.1148,
+    "gpt-6.2-sol": 0.2787,
+    "gpt-6-luna": 0.0139,
+    "claude-opus-5-5": 0.6209,
+    "claude-sonnet-5-5": 0.3104,
+    "grok-4.7": 0.2095,
+    "grok-4.3": 0.1093
+   }
+  },
+  {
+   "test": "s2",
+   "arm": "H 128k",
+   "runs": [
+    "retr-s2-H-128k"
+   ],
+   "score": "2/5",
+   "prompt_tokens": 143348,
+   "completion_tokens": 23319,
+   "main_prompt_tokens": 143348,
+   "cost": {
+    "subq-savant-1.4": 0.026,
+    "gpt-6.3-astra": 2.0795,
+    "gpt-6.2-sol": 0.5199,
+    "gpt-6-luna": 0.026,
+    "claude-opus-5-5": 1.2118,
+    "claude-sonnet-5-5": 0.6059,
+    "grok-4.7": 0.4266,
+    "grok-4.3": 0.2375
+   }
+  },
+  {
+   "test": "s2",
+   "arm": "H 512k",
+   "runs": [
+    "retr-s2-H-512k"
+   ],
+   "score": "4/5",
+   "prompt_tokens": 501683,
+   "completion_tokens": 46720,
+   "main_prompt_tokens": 501683,
+   "cost": {
+    "subq-savant-1.4": 0.0735,
+    "gpt-6.3-astra": 10.8301,
+    "gpt-6.2-sol": 2.7075,
+    "gpt-6-luna": 0.1354,
+    "claude-opus-5-5": 3.5432,
+    "claude-sonnet-5-5": 1.7716,
+    "grok-4.7": null,
+    "grok-4.3": 1.4878
+   }
+  },
+  {
+   "test": "s2",
+   "arm": "A1 32k",
+   "runs": [
+    "retr-s2-A1-32k",
+    "retr-plan-s2"
+   ],
+   "score": "3/5",
+   "prompt_tokens": 81539,
+   "completion_tokens": 31028,
+   "main_prompt_tokens": 52662,
+   "cost": {
+    "subq-savant-1.4": 0.0237,
+    "gpt-6.3-astra": 1.8934,
+    "gpt-6.2-sol": 0.4734,
+    "gpt-6-luna": 0.0237,
+    "claude-opus-5-5": 1.0446,
+    "claude-sonnet-5-5": 0.5223,
+    "grok-4.7": 0.3492,
+    "grok-4.3": 0.1795
+   }
+  },
+  {
+   "test": "s2",
+   "arm": "A1 128k",
+   "runs": [
+    "retr-s2-A1-128k",
+    "retr-plan-s2"
+   ],
+   "score": "4/5",
+   "prompt_tokens": 171751,
+   "completion_tokens": 32020,
+   "main_prompt_tokens": 142874,
+   "cost": {
+    "subq-savant-1.4": 0.0332,
+    "gpt-6.3-astra": 2.6548,
+    "gpt-6.2-sol": 0.6637,
+    "gpt-6-luna": 0.0332,
+    "claude-opus-5-5": 1.5335,
+    "claude-sonnet-5-5": 0.7668,
+    "grok-4.7": 0.5356,
+    "grok-4.3": 0.2948
+   }
+  },
+  {
+   "test": "s2",
+   "arm": "A1 512k",
+   "runs": [
+    "retr-s2-A1-512k",
+    "retr-plan-s2"
+   ],
+   "score": "4/5",
+   "prompt_tokens": 530412,
+   "completion_tokens": 37737,
+   "main_prompt_tokens": 501535,
+   "cost": {
+    "subq-savant-1.4": 0.0719,
+    "gpt-6.3-astra": 10.284,
+    "gpt-6.2-sol": 2.571,
+    "gpt-6-luna": 0.1286,
+    "claude-opus-5-5": 3.5129,
+    "claude-sonnet-5-5": 1.7564,
+    "grok-4.7": null,
+    "grok-4.3": 1.4492
+   }
+  },
+  {
+   "test": "c3",
+   "arm": "Full",
+   "runs": [
+    "checker-c3-gen",
+    "checker-c3-gen-repair"
+   ],
+   "score": "13.5 (rep.)",
+   "prompt_tokens": 3535026,
+   "completion_tokens": 124021,
+   "main_prompt_tokens": 3500454,
+   "cost": {
+    "subq-savant-1.4": 0.4155,
+    "gpt-6.3-astra": null,
+    "gpt-6.2-sol": null,
+    "gpt-6-luna": null,
+    "claude-opus-5-5": null,
+    "claude-sonnet-5-5": null,
+    "grok-4.7": null,
+    "grok-4.3": null
+   }
+  },
+  {
+   "test": "c3",
+   "arm": "H 32k",
+   "runs": [
+    "retr-c3-H-32k"
+   ],
+   "score": "8",
+   "prompt_tokens": 33402,
+   "completion_tokens": 50385,
+   "main_prompt_tokens": 33402,
+   "cost": {
+    "subq-savant-1.4": 0.0285,
+    "gpt-6.3-astra": 2.2826,
+    "gpt-6.2-sol": 0.5707,
+    "gpt-6-luna": 0.0285,
+    "claude-opus-5-5": 1.1814,
+    "claude-sonnet-5-5": 0.5907,
+    "grok-4.7": 0.3691,
+    "grok-4.3": 0.1677
+   }
+  },
+  {
+   "test": "c3",
+   "arm": "H 128k",
+   "runs": [
+    "retr-c3-H-128k"
+   ],
+   "score": "pending",
+   "status": "failed / no usage"
+  },
+  {
+   "test": "c3",
+   "arm": "H 512k",
+   "runs": [
+    "retr-c3-H-512k"
+   ],
+   "score": "16",
+   "prompt_tokens": 482842,
+   "completion_tokens": 79139,
+   "main_prompt_tokens": 482842,
+   "cost": {
+    "subq-savant-1.4": 0.0879,
+    "gpt-6.3-astra": 12.4738,
+    "gpt-6.2-sol": 3.1185,
+    "gpt-6-luna": 0.1559,
+    "claude-opus-5-5": 4.0936,
+    "claude-sonnet-5-5": 2.0468,
+    "grok-4.7": null,
+    "grok-4.3": 1.6028
+   }
+  },
+  {
+   "test": "c3",
+   "arm": "A1 32k",
+   "runs": [
+    "retr-c3-A1-32k",
+    "retr-plan-c3"
+   ],
+   "score": "7.5",
+   "prompt_tokens": 41057,
+   "completion_tokens": 64286,
+   "main_prompt_tokens": 33569,
+   "cost": {
+    "subq-savant-1.4": 0.0362,
+    "gpt-6.3-astra": 2.8999,
+    "gpt-6.2-sol": 0.7249,
+    "gpt-6-luna": 0.0362,
+    "claude-opus-5-5": 1.4992,
+    "claude-sonnet-5-5": 0.7496,
+    "grok-4.7": 0.4679,
+    "grok-4.3": 0.212
+   }
+  },
+  {
+   "test": "c3",
+   "arm": "A1 128k",
+   "runs": [
+    "retr-c3-A1-128k",
+    "retr-plan-c3"
+   ],
+   "score": "10",
+   "prompt_tokens": 131074,
+   "completion_tokens": 101374,
+   "main_prompt_tokens": 123586,
+   "cost": {
+    "subq-savant-1.4": 0.0638,
+    "gpt-6.3-astra": 5.1036,
+    "gpt-6.2-sol": 1.2758,
+    "gpt-6-luna": 0.0638,
+    "claude-opus-5-5": 2.7091,
+    "claude-sonnet-5-5": 1.3545,
+    "grok-4.7": 0.8704,
+    "grok-4.3": 0.4172
+   }
+  },
+  {
+   "test": "c3",
+   "arm": "A1 512k",
+   "runs": [
+    "retr-c3-A1-512k",
+    "retr-plan-c3"
+   ],
+   "score": "15.5",
+   "prompt_tokens": 489522,
+   "completion_tokens": 96727,
+   "main_prompt_tokens": 482034,
+   "cost": {
+    "subq-savant-1.4": 0.0973,
+    "gpt-6.3-astra": 13.3011,
+    "gpt-6.2-sol": 3.3252,
+    "gpt-6-luna": 0.1662,
+    "claude-opus-5-5": 4.4801,
+    "claude-sonnet-5-5": 2.24,
+    "grok-4.7": null,
+    "grok-4.3": 1.6637
+   }
+  }
+ ]
+}

@@ -1,0 +1,2091 @@
+{
+ "document_summary": "Detected policy type(s): breach notification policy; security incident response policy. The offline screen compares policy language with a fixed December 2026 corpus; an apparent match is not evidence of implementation, and unmatched clauses are not necessarily unlawful.",
+ "entity_type_analysis": "The assumed entity is a Texas hospital district, a political subdivision operating a critical access hospital and a rural health clinic. It is a HIPAA covered provider as specified in the scope; electronic covered transactions, not ownership or rural status, are the provider coverage criterion. Texas chapter 181 includes governmental health care entities handling PHI, and chapter 241 expressly includes hospital districts as governmental units. The district and its board are subject to local records, public-information and open-meeting laws; those laws do not themselves make confidential PHI public. Neither a state agency, a Chapter 121 public health district, a payer, a QHIN, nor a Part 2 program is inferred from district status. The exact enabling act, CAH versus clinic record series, Part 2 roles, and conditional Texas breach coverage require separate confirmation.",
+ "applicable_rules": [
+  {
+   "law": "HIPAA Privacy Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The stated district is a covered health care provider; the Privacy Rule addresses PHI, including uses, disclosures and individual rights.",
+   "citation": {
+    "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+    "section": "78 FR 5566, preamble, B.i",
+    "quote": "health care providers who conduct \n\ncovered health care transactions electronically, health plans, and health care clearinghouses.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district's covered-entity status triggers the safeguards for ePHI, independent of whether a product is certified.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.306(a)(1)",
+    "quote": "Ensure the confidentiality, integrity, and availability of all electronic protected health information the covered entity or business associate creates, receives, maintains, or transmits.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Breach Notification Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Unsecured-PHI breaches can trigger notification, separately from the broader Security Rule response and reporting duties.",
+   "citation": {
+    "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+    "section": "45 CFR 164.402",
+    "quote": "Breach means the acquisition, access, use, or disclosure of protected health information in a manner not permitted under subpart E of this part which compromises the security or privacy of the protected health information.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "CAH clinical records condition",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The stated critical access hospital is subject to its own clinical records condition, including confidentiality and retention.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr485.638",
+    "section": "42 CFR 485.638(c)",
+    "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "A qualifying federally assisted SUD program or covered receipt of its records triggers role-specific duties; the district's status must be verified.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.11",
+    "quote": "Part 2 program means a federally assisted program (federally assisted as defined in § 2.12(b) and program as defined in this section).",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Health and Safety Code chapter 181",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A governmental health care unit handling PHI falls within the broader Texas covered-entity definition.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+    "section": "Sec. 181.001(b)(2)(A)",
+    "quote": "The term includes a business associate, health care payer, governmental unit, information or \n\ncomputer management entity, school, health researcher, health care facility, clinic, health care provider, or person who maintains an Internet site;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas hospital licensing, chapter 241",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The licensing provision expressly reaches governmental units operating a hospital, including the stated district.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+    "section": "Chapter 241, definitions, item (6)",
+    "quote": "\"Governmental unit\" means a political subdivision of the state, including a hospital district, county, or municipality, and any department, division, board, or other agency of a political subdivision.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Texas Public Information Act",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The stated district is subject to the Act, and adopted policies and completed audits are among the listed classes requiring disclosure analysis.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch552-public-information-act",
+    "section": "Sec. 552.022(a)(1)",
+    "quote": "a completed report, audit, evaluation, or investigation made of, for, or by a governmental body, except as provided by Section 552.108;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Open Meetings Act",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The statutory definition includes the governing board of a special district created by law.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch551-open-meetings-act",
+    "section": "Sec. 551.001(3)(H)",
+    "quote": "(H) the governing board of a special district created by law;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "TSLAC Local Schedule HR",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district's public hospital records are subject to applicable series minima and preservation holds.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+    "section": "Local Schedule HR, HR4800-04",
+    "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "TSLAC Local Schedule GR",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "District records in applicable common series, including qualifying automated audit trails, have schedule-specific retention requirements.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+    "section": "Local Schedule GR, GR5800-01",
+    "quote": "processed; history files/tapes; records of on-line updates to application files or security logs. | Until audit requirements met.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Texas medical committee confidentiality",
+   "layer": "texas_privacy_ai",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Only qualifying records and proceedings receive the specific protections and closed-meeting treatment described in the excerpt.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch161-public-health-provisions",
+    "section": "Sec. 161.032(a)",
+    "quote": "The records and proceedings of a medical committee are confidential and are not subject to court subpoena.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Business and Commerce Code §521.053",
+   "layer": "texas_privacy_ai",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "The text supplies timing and recipients but not enough of the coverage definitions and trigger to decide every district or vendor role.",
+   "citation": {
+    "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+    "section": "Sec. 521.053(i)",
+    "quote": "the 30th day after the date on which the person determines that the breach occurred if the breach involves at least 250 residents of this state.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "45 CFR Part 171: information blocking",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A provider's interference with access, exchange or use of EHI requires a separate analysis from HIPAA.",
+   "citation": {
+    "source_id": "L1-fr-final-2024-29683-hti3-protecting-care-access",
+    "section": "89 FR 102512, preamble, interaction with HIPAA",
+    "quote": "The information blocking regulations are based on statutory authority separate from HIPAA.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "2025 HIPAA Security Rule NPRM",
+   "layer": "federal",
+   "applies": "no",
+   "status": "proposed",
+   "why": "The corpus found no final rule as of December 9, 2026; the proposed amendments do not impose current duties.",
+   "citation": {
+    "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+    "section": "90 FR 898, corpus status note",
+    "quote": "PROPOSED ONLY — not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "FTC Health Breach Notification Rule",
+   "layer": "federal",
+   "applies": "no",
+   "status": "in_force",
+   "why": "The rule covers specified non-HIPAA personal health record roles, not the district in the stated HIPAA covered-entity role.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-16cfr318",
+    "section": "16 CFR 318.3(b)",
+    "quote": "vendors of personal health records and PHR \n\nrelated entities shall notify third party service providers of their status as vendors of personal health records or PHR related entities subject to this part.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Cyber Command state-agency planning provision",
+   "layer": "texas_privacy_ai",
+   "applies": "no",
+   "status": "in_force",
+   "why": "Section 2063.403 says state agency, not every district; its exclusion from this specific duty does not resolve local training or reporting.",
+   "citation": {
+    "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+    "section": "Sec. 2063.403(a)",
+    "quote": "Each state agency shall develop, and periodically update, an information security plan for protecting the security of the agency's information.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "topic": "Security management process",
+   "plan_quote": "## 7. Cybersecurity incidents",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Set procedures to prevent, detect, contain and correct security violations affecting ePHI.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(1)(i)",
+     "quote": "Implement policies and procedures to prevent, detect, contain, and correct security violations.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(a)(1)",
+     "quote": "Ensure the confidentiality, integrity, and availability of all electronic protected health information the covered entity or business associate creates, receives, maintains, or transmits.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(a)(2)",
+     "quote": "Protect against any reasonably anticipated threats or hazards to the security or integrity of such information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(a)(3)",
+     "quote": "Protect against any reasonably anticipated uses or disclosures of such information that are not permitted or required under subpart E of this part.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F2",
+   "topic": "Security risk analysis and management",
+   "plan_quote": "The Privacy Officer completes a four-factor risk assessment for every incident.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Assess ePHI confidentiality, integrity and availability risks and implement measures to reduce them to a reasonable and appropriate level.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(1)(ii)(A)",
+     "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(1)(ii)(B)",
+     "quote": "Implement security measures sufficient to reduce risks and vulnerabilities to a reasonable and appropriate level to comply with § 164.306(a).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Sec. 181.206(b)(1)",
+     "quote": "require the covered entity to submit to the commission the results of a risk analysis conducted by the covered entity if required by 45 C.F.R. Section 164.308(a)(1)(ii)(A); or",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F3",
+   "topic": "Assigned security responsibility",
+   "plan_quote": "## 7. Cybersecurity incidents",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Identify who develops and implements the Security Rule policies and procedures.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(2)",
+     "quote": "Identify the security official who is responsible for the development and implementation of the policies and procedures required by this subpart for the covered entity or business associate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F4",
+   "topic": "Security evaluation and documented maintenance",
+   "plan_quote": "## 7. Cybersecurity incidents",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Provide for periodic technical and nontechnical evaluation, reevaluation on relevant changes, and documented implementation of changes.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(8)",
+     "quote": "subsequently, in response to environmental or operational changes affecting the security of electronic protected health information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(e)",
+     "quote": "review and modify the security measures implemented under this subpart as needed to continue provision of reasonable and appropriate protection of electronic protected health information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.316(a)",
+     "quote": "may change its policies and procedures at any time, provided that the changes are documented and are implemented in accordance with this subpart.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F5",
+   "topic": "Security awareness for the entire workforce",
+   "plan_quote": "## 7. Cybersecurity incidents",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Include management and other workforce members in security awareness training.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(5)(i)",
+     "quote": "Implement a security awareness and training program for all members of its workforce (including management).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr160",
+     "section": "45 CFR 160.103",
+     "quote": "Workforce means employees, volunteers, trainees, and other persons whose conduct, in the performance of work for a covered entity or business associate, is under the direct control",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F6",
+   "topic": "Periodic security reminders",
+   "plan_quote": "## 7. Cybersecurity incidents",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The document does not clearly show the safeguard. Addressable is not optional: assess suitability, implement it if reasonable and appropriate, or document why not and implement a reasonable equivalent where appropriate.",
+   "recommended_action": "Provide recurring security reminders or assess and document the addressable specification.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(d)(3)",
+     "quote": "Document why it would not be reasonable and appropriate to implement the implementation specification; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(d)(3)",
+     "quote": "Implement an equivalent alternative measure if reasonable and appropriate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F7",
+   "topic": "Malicious software awareness procedures",
+   "plan_quote": "This policy sets out how the District responds when protected health information or sensitive personal information may have been acquired, used or disclosed without authorization.",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The document does not clearly show the safeguard. Addressable is not optional: assess suitability, implement it if reasonable and appropriate, or document why not and implement a reasonable equivalent where appropriate.",
+   "recommended_action": "Address prevention, detection and workforce reporting of malicious software.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(5)(ii)(B)",
+     "quote": "Procedures for guarding against, detecting, and reporting malicious software.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(d)(3)",
+     "quote": "Document why it would not be reasonable and appropriate to implement the implementation specification; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(d)(3)",
+     "quote": "Implement an equivalent alternative measure if reasonable and appropriate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F8",
+   "topic": "Respond to suspected and known incidents",
+   "plan_quote": "## 7. Cybersecurity incidents",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Identify and respond to suspected or known security incidents, including qualifying attempted interference, not just confirmed breaches.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(6)(ii)",
+     "quote": "Identify and respond to suspected or known security incidents; mitigate, to the extent practicable, harmful effects of security incidents that are known to the covered entity or business associate; and document security incidents and their outcomes.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.304",
+     "quote": "Security incident means the attempted or successful unauthorized access, use, disclosure, modification, or destruction of information or interference with system operations in an information system.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F9",
+   "topic": "Mitigation and incident outcomes",
+   "plan_quote": "## 7. Cybersecurity incidents",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Mitigate practicable harmful effects of known incidents and document incidents and their outcomes.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(6)(ii)",
+     "quote": "Identify and respond to suspected or known security incidents; mitigate, to the extent practicable, harmful effects of security incidents that are known to the covered entity or business associate; and document security incidents and their outcomes.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(b)(1)",
+     "quote": "The CAH maintains the confidentiality of record information and provides safeguards against loss, destruction, or unauthorized use.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F10",
+   "topic": "Breach escalation distinct from incident response",
+   "plan_quote": "## 7. Cybersecurity incidents",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Route possible unsecured-PHI breaches to the breach assessment and notification workflow; keep tracking other security incidents.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.304",
+     "quote": "Security incident means the attempted or successful unauthorized access, use, disclosure, modification, or destruction of information or interference with system operations in an information system.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(6)(ii)",
+     "quote": "Identify and respond to suspected or known security incidents; mitigate, to the extent practicable, harmful effects of security incidents that are known to the covered entity or business associate; and document security incidents and their outcomes.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.402",
+     "quote": "Breach means the acquisition, access, use, or disclosure of protected health information in a manner not permitted under subpart E of this part which compromises the security or privacy of the protected health information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+     "section": "45 CFR 164.404, 164.406, 164.408 (preamble summary)",
+     "quote": "the Secretary, and in some cases the media, following a “breach” of unsecured PHI.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": false
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F11",
+   "topic": "Complaint handling and nonretaliation",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Provide a privacy or breach-policy complaint process and bar intimidation or retaliation.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.414(a) and 164.530 (preamble discussion)",
+     "quote": "train workforce members on and have sanctions for failure to \n\ncomply with these policies and procedures, permit individuals to file complaints regarding these policies and procedures or a failure to comply with them",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2023-28857-hti1",
+     "section": "45 CFR 164.530(i)(1) (preamble discussion)",
+     "quote": "implement policies and procedures with respect to PHI that are designed to comply with the",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F12",
+   "topic": "Presumption of breach, assessment and documented exceptions",
+   "plan_quote": "The Privacy Officer completes a four-factor risk assessment for every incident.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Presume impermissible PHI use or disclosure is a breach unless a regulatory exception applies or a risk assessment demonstrates a low probability of compromise; do not use the old harm test.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.402",
+     "quote": "Breach means the acquisition, access, use, or disclosure of protected health information in a manner not permitted under subpart E of this part which compromises the security or privacy of the protected health information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.402 (final rule preamble)",
+     "quote": "a breach unless it can be determined through a risk assessment that there is a low probability that the data may be compromised.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.402 (final rule preamble)",
+     "quote": "a low probability that the protected health information has been compromised, rather than demonstrate that there is no significant risk of harm to the individual as was provided under the interim final rule.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.402(1)(i)",
+     "quote": "if such acquisition, access, or use was made in good faith and within the scope of authority and does not result in further use or disclosure in a manner not permitted under subpart E",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+     "section": "45 CFR 164.402(1) (preamble summary)",
+     "quote": "would not reasonably have been able to retain the \n\ninformation.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F13",
+   "topic": "HIPAA breach recipients and proof of disposition",
+   "plan_quote": "The District notifies each affected individual in writing within 90 days after the breach is discovered.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Route unsecured-PHI notices to affected individuals, HHS and, when applicable, media; record notices or the basis for not notifying.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+     "section": "45 CFR 164.404, 164.406, 164.408 (preamble summary)",
+     "quote": "the Secretary, and in some cases the media, following a “breach” of unsecured PHI.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": false
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.414(b) (final rule preamble)",
+     "quote": "documentation that all required notifications have been provided or that no breach occurred and \n\nnotification was not necessary.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.404(d) (final rule preamble)",
+     "quote": "not affirmatively agree to receive breach notices by email, or that withdraws a prior agreement, has a right to notice by first-class mail.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.404(c) (final rule preamble)",
+     "quote": "the circumstances surrounding the breach in a more general manner that still provides the \n\nindividual with pertinent information but that does not provide a roadmap to third parties for future breaches.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F14",
+   "topic": "HIPAA individual breach notice method and content",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Use first-class mail or affirmatively agreed electronic notice as applicable; address substitute notice and meaningful notice content, including circumstances and protective steps.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.404(d) (final rule preamble)",
+     "quote": "not affirmatively agree to receive breach notices by email, or that withdraws a prior agreement, has a right to notice by first-class mail.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.404(c) (final rule preamble)",
+     "quote": "the circumstances surrounding the breach in a more general manner that still provides the \n\nindividual with pertinent information but that does not provide a roadmap to third parties for future breaches.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.404(b) (final rule preamble)",
+     "quote": "the breach notification must still be mailed without unreasonable delay and in no case later than 60 calendar days after discovery of the",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F15",
+   "topic": "Discovery and business associate agency",
+   "plan_quote": "Business associates must report a breach of unsecured protected health information to the District within 90 days of discovery.",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Distinguish discovery from completion of an investigation and assess whether business associate knowledge is imputed to the district under agency principles.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.404(b) (final rule preamble)",
+     "quote": "the breach notification must still be mailed without unreasonable delay and in no case later than 60 calendar days after discovery of the",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.410 (final rule preamble and agency discussion)",
+     "quote": "a business associate may not be an agent of the covered entity, it would not be reasonable to impute the business associate's knowledge",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.314(a)(2)(i)(C)",
+     "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured protected health information as required by § 164.410.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F16",
+   "topic": "Law-enforcement delay: separate federal and Texas rules",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Specify federal documentation and the oral-delay limit absent a qualifying written instruction; separately track the Texas agency's instruction and clearance if Texas law applies.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.412(b) (final rule preamble)",
+     "quote": "the official and delay notification for no longer than 30 days, unless a written statement meeting the above requirements is provided during that time.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.412(a) (final rule preamble)",
+     "quote": "entity is required to delay the notification, notice, or posting for the time period specified by the official.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(d)",
+     "quote": "The notification shall be made as soon as the law enforcement agency determines that the notification will not compromise the investigation.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F17",
+   "topic": "Texas third-party data owner notice",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "applicability_question",
+   "severity": "medium",
+   "analysis": "The text does not clearly address this conditional duty. Confirm coverage rather than treating this as an established violation.",
+   "recommended_action": "If Texas §521.053(c) applies, report immediately on discovery to the owner or license holder when the acquisition condition is met; do not substitute the federal outer cap.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.314(a)(2)(i)(C)",
+     "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured protected health information as required by § 164.410.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "45 CFR 164.410(b) (existing rule described in footnote 824)",
+     "quote": "without unreasonable delay and in no case later than 60 days from the discovery",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(c)",
+     "quote": "shall notify the owner or license holder of the information of any breach of system security immediately after discovering the breach",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F18",
+   "topic": "Texas AG submission and content",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "applicability_question",
+   "severity": "medium",
+   "analysis": "The text does not clearly address this conditional duty. Confirm coverage rather than treating this as an established violation.",
+   "recommended_action": "For a covered Texas event, report as soon as practicable via the AG's electronic form; include circumstances, Texas counts and direct notices, measures taken/planned and law-enforcement involvement.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)",
+     "quote": "the 30th day after the date on which the person determines that the breach occurred if the breach involves at least 250 residents of this state.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)",
+     "quote": "shall notify the attorney general of that breach as soon as practicable and not later than",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)(1)–(6)",
+     "quote": "electronically using a form accessed through the attorney general's Internet website and must include:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)(1)",
+     "quote": "a detailed description of the nature and circumstances of the breach or the use of sensitive personal information acquired as a result of the breach;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F19",
+   "topic": "Texas notice methods and substitute prerequisites",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "applicability_question",
+   "severity": "medium",
+   "analysis": "The text does not clearly address this conditional duty. Confirm coverage rather than treating this as an established violation.",
+   "recommended_action": "If §521.053 applies, distinguish written, qualifying electronic and substitute notice, or a qualifying internal procedure; verify the cost, count or insufficient-contact predicate for substitute notice.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(e)–(g)",
+     "quote": "electronic notice, if the notice is provided in accordance with 15 U.S.C. Section 7001; or",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(f)",
+     "quote": "the cost of providing notice would exceed $250,000, the number of affected persons exceeds 500,000, or the person does not have sufficient contact information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(b) (partial excerpt)",
+     "quote": "later than the 60th day after the date on which the person determines that the breach occurred, except as provided by Subsection (d)",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F20",
+   "topic": "Texas consumer reporting agency notice",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "applicability_question",
+   "severity": "medium",
+   "analysis": "The text does not clearly address this conditional duty. Confirm coverage rather than treating this as an established violation.",
+   "recommended_action": "If the rule applies and more than 10,000 people require notice at one time, notify nationwide consumer reporting agencies without unreasonable delay about timing, distribution and content.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(h)",
+     "quote": "If a person is required by this section to notify at one time more than 10,000 persons of a breach of system security, the person shall also notify each consumer reporting agency",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(b) (partial excerpt)",
+     "quote": "later than the 60th day after the date on which the person determines that the breach occurred, except as provided by Subsection (d)",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F21",
+   "topic": "Preservation holds suspend routine destruction",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "One or more elements were not found in operative language in this document. Another policy or an applicable exception may address them.",
+   "recommended_action": "Suspend relevant destruction for litigation, claims, negotiations, audits, public-information requests, administrative and other qualifying actions until resolution and the applicable minimum have both been satisfied.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr485.638",
+     "section": "42 CFR 485.638(c)",
+     "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, Introduction",
+     "quote": "be destroyed if any litigation, claim, negotiation, audit, public information request, administrative review, or other action involving the record is initiated prior to the destruction of the record until the completion of",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, Introduction",
+     "quote": "the action and the resolution of all issues that arise from it or until the expiration of the retention period of the record, whichever is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "Local Schedule GR, GR5800-01",
+     "quote": "processed; history files/tapes; records of on-line updates to application files or security logs. | Until audit requirements met.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Sec. 552.022(a)(1)",
+     "quote": "a completed report, audit, evaluation, or investigation made of, for, or by a governmental body, except as provided by Section 552.108;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F22",
+   "topic": "HIPAA individual notice: 60 calendar days from discovery",
+   "plan_quote": "The District notifies each affected individual in writing within 90 days after the breach is discovered.",
+   "category": "conflict",
+   "severity": "high",
+   "analysis": "The stated interval exceeds the cited outer limit if applied to this recipient and trigger.",
+   "recommended_action": "State the correct clock, unit, trigger and applicable exceptions explicitly.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.404(b) (final rule preamble)",
+     "quote": "the breach notification must still be mailed without unreasonable delay and in no case later than 60 calendar days after discovery of the",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.410 (final rule preamble and agency discussion)",
+     "quote": "a business associate may not be an agent of the covered entity, it would not be reasonable to impute the business associate's knowledge",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(b) (partial excerpt)",
+     "quote": "later than the 60th day after the date on which the person determines that the breach occurred, except as provided by Subsection (d)",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F23",
+   "topic": "HIPAA business associate notice: 60 days from discovery",
+   "plan_quote": "Business associates must report a breach of unsecured protected health information to the District within 90 days of discovery.",
+   "category": "conflict",
+   "severity": "high",
+   "analysis": "The stated interval exceeds the cited outer limit if applied to this recipient and trigger.",
+   "recommended_action": "State the correct clock, unit, trigger and applicable exceptions explicitly.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.314(a)(2)(i)(C)",
+     "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured protected health information as required by § 164.410.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "45 CFR 164.410(b) (existing rule described in footnote 824)",
+     "quote": "without unreasonable delay and in no case later than 60 days from the discovery",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(c)",
+     "quote": "shall notify the owner or license holder of the information of any breach of system security immediately after discovering the breach",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F24",
+   "topic": "Texas AG notice: 30 days from determination",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "applicability_question",
+   "severity": "medium",
+   "analysis": "No clear, attributable value for this clock or threshold was found in the policy.",
+   "recommended_action": "State the cited minimum, maximum or threshold and its trigger, or identify the governing procedure.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.404(b) (final rule preamble)",
+     "quote": "the breach notification must still be mailed without unreasonable delay and in no case later than 60 calendar days after discovery of the",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)",
+     "quote": "the 30th day after the date on which the person determines that the breach occurred if the breach involves at least 250 residents of this state.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)",
+     "quote": "shall notify the attorney general of that breach as soon as practicable and not later than",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F25",
+   "topic": "Texas AG notice: at least 250 Texas residents",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "applicability_question",
+   "severity": "medium",
+   "analysis": "No clear, attributable value for this clock or threshold was found in the policy.",
+   "recommended_action": "State the cited minimum, maximum or threshold and its trigger, or identify the governing procedure.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)",
+     "quote": "the 30th day after the date on which the person determines that the breach occurred if the breach involves at least 250 residents of this state.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)(1)–(6)",
+     "quote": "electronically using a form accessed through the attorney general's Internet website and must include:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F26",
+   "topic": "Texas consumer reporting agencies: more than 10,000 at one time",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "applicability_question",
+   "severity": "medium",
+   "analysis": "No clear, attributable value for this clock or threshold was found in the policy.",
+   "recommended_action": "State the cited minimum, maximum or threshold and its trigger, or identify the governing procedure.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(h)",
+     "quote": "If a person is required by this section to notify at one time more than 10,000 persons of a breach of system security, the person shall also notify each consumer reporting agency",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F27",
+   "topic": "Texas affected-person notice: outer 60-day determination limit",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "applicability_question",
+   "severity": "medium",
+   "analysis": "No clear, attributable value for this clock or threshold was found in the policy.",
+   "recommended_action": "State the cited minimum, maximum or threshold and its trigger, or identify the governing procedure.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.404(b) (final rule preamble)",
+     "quote": "the breach notification must still be mailed without unreasonable delay and in no case later than 60 calendar days after discovery of the",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(b) (partial excerpt)",
+     "quote": "later than the 60th day after the date on which the person determines that the breach occurred, except as provided by Subsection (d)",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(d)",
+     "quote": "The notification shall be made as soon as the law enforcement agency determines that the notification will not compromise the investigation.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F28",
+   "topic": "Texas third-party notice is immediate",
+   "plan_quote": "# Mesquite Flats Hospital District — Breach Notification Policy (SYNTHETIC TEST DOCUMENT)",
+   "category": "applicability_question",
+   "severity": "medium",
+   "analysis": "No clear, attributable value for this clock or threshold was found in the policy.",
+   "recommended_action": "State the cited minimum, maximum or threshold and its trigger, or identify the governing procedure.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.314(a)(2)(i)(C)",
+     "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured protected health information as required by § 164.410.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(c)",
+     "quote": "shall notify the owner or license holder of the information of any breach of system security immediately after discovering the breach",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  }
+ ],
+ "attorney_review": [
+  {
+   "issue": "Local cybersecurity and AI duties versus state-agency duties",
+   "why": "Resolve which local training, AI review, incident reporting and confidentiality provisions actually apply; the supplied chapter excerpts do not establish those operative duties.",
+   "citations": [
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.403(a)",
+     "quote": "Each state agency shall develop, and periodically update, an information security plan for protecting the security of the agency's information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+     "section": "Sec. 2063.202(a)(4)",
+     "quote": "loan resources to state agencies and covered entities to promote continuity of operations while the agency or entity restores the systems affected by a cybersecurity incident;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-gov-ch2054-information-resources-ai-local-government",
+     "section": "Sec. 2054.575(a)",
+     "quote": "A state agency shall, with available funds, identify information security issues and develop a plan to prioritize the remediation and mitigation of those issues.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Periodic security reminders",
+   "why": "The document does not clearly show the safeguard. Addressable is not optional: assess suitability, implement it if reasonable and appropriate, or document why not and implement a reasonable equivalent where appropriate.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(d)(3)",
+     "quote": "Document why it would not be reasonable and appropriate to implement the implementation specification; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(d)(3)",
+     "quote": "Implement an equivalent alternative measure if reasonable and appropriate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Malicious software awareness procedures",
+   "why": "The document does not clearly show the safeguard. Addressable is not optional: assess suitability, implement it if reasonable and appropriate, or document why not and implement a reasonable equivalent where appropriate.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.308(a)(5)(ii)(B)",
+     "quote": "Procedures for guarding against, detecting, and reporting malicious software.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(d)(3)",
+     "quote": "Document why it would not be reasonable and appropriate to implement the implementation specification; and",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.306(d)(3)",
+     "quote": "Implement an equivalent alternative measure if reasonable and appropriate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Texas third-party data owner notice",
+   "why": "The text does not clearly address this conditional duty. Confirm coverage rather than treating this as an established violation.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(c)",
+     "quote": "shall notify the owner or license holder of the information of any breach of system security immediately after discovering the breach",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.314(a)(2)(i)(C)",
+     "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured protected health information as required by § 164.410.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "45 CFR 164.410(b) (existing rule described in footnote 824)",
+     "quote": "without unreasonable delay and in no case later than 60 days from the discovery",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Texas AG submission and content",
+   "why": "The text does not clearly address this conditional duty. Confirm coverage rather than treating this as an established violation.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)",
+     "quote": "the 30th day after the date on which the person determines that the breach occurred if the breach involves at least 250 residents of this state.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)",
+     "quote": "shall notify the attorney general of that breach as soon as practicable and not later than",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)(1)–(6)",
+     "quote": "electronically using a form accessed through the attorney general's Internet website and must include:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)(1)",
+     "quote": "a detailed description of the nature and circumstances of the breach or the use of sensitive personal information acquired as a result of the breach;",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Texas notice methods and substitute prerequisites",
+   "why": "The text does not clearly address this conditional duty. Confirm coverage rather than treating this as an established violation.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(e)–(g)",
+     "quote": "electronic notice, if the notice is provided in accordance with 15 U.S.C. Section 7001; or",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(f)",
+     "quote": "the cost of providing notice would exceed $250,000, the number of affected persons exceeds 500,000, or the person does not have sufficient contact information",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(b) (partial excerpt)",
+     "quote": "later than the 60th day after the date on which the person determines that the breach occurred, except as provided by Subsection (d)",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Texas consumer reporting agency notice",
+   "why": "The text does not clearly address this conditional duty. Confirm coverage rather than treating this as an established violation.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(h)",
+     "quote": "If a person is required by this section to notify at one time more than 10,000 persons of a breach of system security, the person shall also notify each consumer reporting agency",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(b) (partial excerpt)",
+     "quote": "later than the 60th day after the date on which the person determines that the breach occurred, except as provided by Subsection (d)",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "HIPAA individual notice: 60 calendar days from discovery",
+   "why": "Verify the record or notice class, actual trigger, calculation and exceptions or holds.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.404(b) (final rule preamble)",
+     "quote": "the breach notification must still be mailed without unreasonable delay and in no case later than 60 calendar days after discovery of the",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.410 (final rule preamble and agency discussion)",
+     "quote": "a business associate may not be an agent of the covered entity, it would not be reasonable to impute the business associate's knowledge",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(b) (partial excerpt)",
+     "quote": "later than the 60th day after the date on which the person determines that the breach occurred, except as provided by Subsection (d)",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "HIPAA business associate notice: 60 days from discovery",
+   "why": "Verify the record or notice class, actual trigger, calculation and exceptions or holds.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.314(a)(2)(i)(C)",
+     "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured protected health information as required by § 164.410.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "45 CFR 164.410(b) (existing rule described in footnote 824)",
+     "quote": "without unreasonable delay and in no case later than 60 days from the discovery",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(c)",
+     "quote": "shall notify the owner or license holder of the information of any breach of system security immediately after discovering the breach",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Texas AG notice: 30 days from determination",
+   "why": "Confirm the predicate and identify the applicable clock or threshold in the approved workflow.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)",
+     "quote": "the 30th day after the date on which the person determines that the breach occurred if the breach involves at least 250 residents of this state.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)",
+     "quote": "shall notify the attorney general of that breach as soon as practicable and not later than",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.404(b) (final rule preamble)",
+     "quote": "the breach notification must still be mailed without unreasonable delay and in no case later than 60 calendar days after discovery of the",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Texas AG notice: at least 250 Texas residents",
+   "why": "Confirm the predicate and identify the applicable clock or threshold in the approved workflow.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)",
+     "quote": "the 30th day after the date on which the person determines that the breach occurred if the breach involves at least 250 residents of this state.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)(1)–(6)",
+     "quote": "electronically using a form accessed through the attorney general's Internet website and must include:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Texas consumer reporting agencies: more than 10,000 at one time",
+   "why": "Confirm the predicate and identify the applicable clock or threshold in the approved workflow.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(h)",
+     "quote": "If a person is required by this section to notify at one time more than 10,000 persons of a breach of system security, the person shall also notify each consumer reporting agency",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Texas affected-person notice: outer 60-day determination limit",
+   "why": "Confirm the predicate and identify the applicable clock or threshold in the approved workflow.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(b) (partial excerpt)",
+     "quote": "later than the 60th day after the date on which the person determines that the breach occurred, except as provided by Subsection (d)",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.404(b) (final rule preamble)",
+     "quote": "the breach notification must still be mailed without unreasonable delay and in no case later than 60 calendar days after discovery of the",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(d)",
+     "quote": "The notification shall be made as soon as the law enforcement agency determines that the notification will not compromise the investigation.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Texas third-party notice is immediate",
+   "why": "Confirm the predicate and identify the applicable clock or threshold in the approved workflow.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(c)",
+     "quote": "shall notify the owner or license holder of the information of any breach of system security immediately after discovering the breach",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-45cfr164",
+     "section": "45 CFR 164.314(a)(2)(i)(C)",
+     "quote": "Report to the covered entity any security incident of which it becomes aware, including breaches of unsecured protected health information as required by § 164.410.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Part 2 scope and role",
+   "why": "Confirm whether there is a federally assisted qualifying program within the district, or whether particular records are held as a covered recipient or lawful holder; an SUD diagnosis alone does not decide scope.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.11",
+     "quote": "Part 2 program means a federally assisted program (federally assisted as defined in § 2.12(b) and program as defined in this section).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.12(e)(1)",
+     "quote": "Coverage includes, but is not limited to, those treatment or rehabilitation programs, employee assistance programs, programs within general hospitals, school-based programs, and private practitioners",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.11",
+     "quote": "Lawful holder means a person who is bound by this part because they have received records as the result of one of the following:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.20",
+     "quote": "However, no state law may either authorize or compel any use or disclosure prohibited by the regulations in this part.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Texas breach coverage and parallel clocks",
+   "why": "Confirm person, ownership or maintenance, covered computerized data, affected population and procedural exceptions under the full statute; compare HIPAA discovery, Texas determination and immediate owner notice separately.",
+   "citations": [
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(b) (partial excerpt)",
+     "quote": "later than the 60th day after the date on which the person determines that the breach occurred, except as provided by Subsection (d)",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(c)",
+     "quote": "shall notify the owner or license holder of the information of any breach of system security immediately after discovering the breach",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+     "section": "Sec. 521.053(i)",
+     "quote": "the 30th day after the date on which the person determines that the breach occurred if the breach involves at least 250 residents of this state.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.404(b) (final rule preamble)",
+     "quote": "the breach notification must still be mailed without unreasonable delay and in no case later than 60 calendar days after discovery of the",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.410 (final rule preamble and agency discussion)",
+     "quote": "a business associate may not be an agent of the covered entity, it would not be reasonable to impute the business associate's knowledge",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Proposed only — investigation, remediation and documentation",
+   "why": "The proposal adds root-cause remediation, eradication and detailed documentation, with separate proposed plan maintenance and testing considerations. Not in force on the supplied snapshot.",
+   "citations": [
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(12)(ii)(B)",
+     "quote": "Identify and remediate, to the extent practicable, the root cause(s) of security incidents that are suspected or known to the covered entity or business associate.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+     "section": "Proposed 45 CFR 164.308(a)(12)(ii)(B)(5)",
+     "quote": "For suspected and known security incidents, develop and maintain documentation of investigations, analyses, mitigation, and remediation.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  }
+ ],
+ "not_in_corpus": [
+  "The full §521.053 trigger and covered-person definitions, full HIPAA breach risk-factor and exception text, HHS/media population thresholds and reporting deadlines, and complete notice content/substitute-notice rules are not in the excerpts. Do not borrow a number from another law.",
+  "The corpus describes the current business-associate 60-day breach cap in a footnote to the Security Rule proposal; the cap is attributed to existing §164.410(b), not to the proposed amendments.",
+  "The operative full HIPAA documentation retention provisions and complete Texas local-government records statutes (chapters 201, 203 and 205) are not supplied; do not apply a documentation period to all patient charts, backups or audit logs.",
+  "The full information-blocking definition and all Privacy, Infeasibility, and Protecting Care Access conditions/current amendments are not present; exception coverage cannot be resolved from the snippets.",
+  "The PIA and Open Meetings Act excerpts do not provide the full request deadlines, exception and attorney-general procedures, meeting notice rules, or closed-meeting procedure. The Eastland and Runnels enabling acts are listed but not supplied, and North Runnels succession is unverified.",
+  "The TRAIGA/HB 149 provisions, Texas EHR AI provisions, §2054.0965(c), §2054.5191 and §2063.103 operative text, and SB 815 rules are missing. The supplied §1557 excerpt describes a proposal, not the operative clinical decision-support standard. No AI disclosure, local training or incident-reporting deadline is inferred."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

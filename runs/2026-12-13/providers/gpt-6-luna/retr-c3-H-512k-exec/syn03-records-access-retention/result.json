@@ -1,0 +1,737 @@
+{
+ "document_summary": "The document was classified as: patient access to health records and medical records retention / destruction policy. The checker found 13 document-based requirement observations, including missing-topic checks and any explicit deadline conflicts detected by deterministic text matching. These findings do not certify compliance or assess implementation outside the submitted text.",
+ "entity_type_analysis": "The review scope identifies the entity as a Texas hospital district, political subdivision, HIPAA covered entity, critical access hospital, and operator of a rural health clinic. The Texas Local Government Code definition includes special-purpose districts, supporting local-government records and incident-reporting analysis. The supplied TRAIGA definition of governmental entity expressly excludes hospital districts, while other Texas Government Code provisions separately refer to local governments. Part 2 applies only if the district's program and records meet its federal-assistance and program tests; that status cannot be inferred from the entity label alone.",
+ "applicable_rules": [
+  {
+   "law": "Texas Health & Safety Code ch. 183",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Texas law requires covered entities to keep controlled electronic health records in the United States and protect their confidentiality, integrity, and availability; the storage provision applies from 2026-01-01.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+    "section": "Tex. Health & Safety Code § 183.002(a)",
+    "quote": "A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Health & Safety Code ch. 183",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Texas EHR law limits access to people who need the information for duties related to treatment, payment, or health care operations.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+    "section": "Tex. Health & Safety Code § 183.002(b)",
+    "quote": "electronic health record information of this state's residents, other than open data, is accessible only to individuals who require the information to perform duties within the scope of the individual's employment related to treatment, payment, or health care operations.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "HIPAA Privacy Rule and Texas Health & Safety Code ch. 181",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The policy should reconcile the federal access process with Texas's 15-business-day electronic-record rule where the provider's system can fulfill the request.",
+   "citation": {
+    "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+    "section": "45 CFR 164.524(b)",
+    "quote": "The final rule modifies the timeliness requirements for right to access and to obtain a copy of protected health information at § 164.524(b).",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas hospital and local-government records law",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The corpus includes a hospital statute and Local Schedule HR with different age cutoffs; the longer schedule minimum and any hold must be evaluated before destruction.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr482.24",
+    "section": "42 CFR 482.24(b)(1)",
+    "quote": "Medical records must be retained in their original or legally reproduced form for a period of at least 5 years.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Local Schedule HR",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The supplied local schedule specifies a seven-year period for Medicare-certified rural health clinic records.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+    "section": "Local Schedule HR, HR4775-45",
+    "quote": "reports of physical examinations, diagnostic and laboratory test results; physician's orders, reports of treatments and medications; and signatures of the physician or other health care professionals. | 7 years from date of last entry.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "HIPAA Privacy Rule and Texas Health & Safety Code § 181.102",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Texas requires qualifying electronic records within 15 business days after a written request; federal access timing and applicable exceptions also matter.",
+   "citation": {
+    "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+    "section": "45 CFR 164.524(b)",
+    "quote": "The final rule modifies the timeliness requirements for right to access and to obtain a copy of protected health information at § 164.524(b).",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Health & Safety Code ch. 183",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "Chapter 183 requires U.S.-located EHR storage, access limited to work duties, and reasonable safeguards.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+    "section": "Tex. Health & Safety Code § 183.002(a)",
+    "quote": "A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas local-government records law",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "District policy and procedure documents are local-government records; the adopted schedule and holds govern their disposition.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+    "section": "Local Schedule GR, GR1000-38",
+    "quote": "procedures, rules, and regulations governing the operations or activities of a local government as a whole or any of its departments, programs, services, or projects. | US, expired, or discontinued + 5 years.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Texas Public Information Act",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "District records can be public information, but protected health information is excluded from public disclosure under the cited provision.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch552-public-information-act",
+    "section": "Tex. Gov't Code § 552.002(a)",
+    "quote": "information that is written, produced, collected, assembled, or maintained under a law or ordinance or in connection with the transaction of official business",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Part 2 applies only if the relevant program and records meet its federal-assistance and program definitions; that fact is not established by a policy title.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.12(b)",
+    "quote": "A program is considered to be federally assisted if:",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "Part 2 does not itself require a Part 2 program to provide access, although HIPAA access rights can apply to covered-entity records in a designated record set.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.23(a)",
+    "quote": "These regulations do not prohibit a part 2 program from giving a patient access to their own records, including the opportunity to inspect and copy any records that the part 2 program maintains about the patient.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "2026 HIPAA Privacy Rule final amendment",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "final_not_yet_effective",
+   "why": "The final amendment has a future effective and compliance date; it is not a current deadline on 2026-12-13.",
+   "citation": {
+    "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+    "section": "Section IV.A",
+    "quote": "Because most states do not impose time limits on covered entities that are as short as 15 days, access to PHI in such states will be markedly improved.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  }
+ ],
+ "findings": [
+  {
+   "id": "F1",
+   "topic": "Texas electronic-health-record location and safeguards",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "No matching policy language was found for this requirement. The quoted heading identifies the policy being reviewed; absence from this document is not proof of noncompliance elsewhere.",
+   "recommended_action": "Document the U.S.-storage requirement, including cloud and subcontracted storage, and confirm safeguards for the EHR environment.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Tex. Health & Safety Code § 183.002(a)",
+     "quote": "A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Tex. Health & Safety Code § 183.002(c)",
+     "quote": "Each covered entity shall implement reasonable and appropriate administrative, physical, and technical safeguards to protect the confidentiality, integrity, and availability of electronic health record information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F2",
+   "topic": "Texas EHR access limited to work duties",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "No matching policy language was found for this requirement. The quoted heading identifies the policy being reviewed; absence from this document is not proof of noncompliance elsewhere.",
+   "recommended_action": "Tie EHR permissions to documented job duties and review access when duties change.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Tex. Health & Safety Code § 183.002(b)",
+     "quote": "electronic health record information of this state's residents, other than open data, is accessible only to individuals who require the information to perform duties within the scope of the individual's employment related to treatment, payment, or health care operations.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F3",
+   "topic": "Patient access rights and privacy practices",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses this topic. The cited requirement is consistent with the practice described, subject to implementation and the full legal text.",
+   "recommended_action": "State the applicable deadline and process for access, including written requests under Texas law and any shorter applicable deadline.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.524(b)",
+     "quote": "The final rule modifies the timeliness requirements for right to access and to obtain a copy of protected health information at § 164.524(b).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code § 181.102(a)",
+     "quote": "not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record, shall provide the requested record to the person in electronic form",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F4",
+   "topic": "Texas hospital record retention and litigation hold",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses this topic. The cited requirement is consistent with the practice described, subject to implementation and the full legal text.",
+   "recommended_action": "Use the applicable hospital, CAH, RHC, and local schedule periods; apply the longer applicable minimum and suspend destruction during a hold.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr482.24",
+     "section": "42 CFR 482.24(b)(1)",
+     "quote": "Medical records must be retained in their original or legally reproduced form for a period of at least 5 years.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Tex. Health & Safety Code § 241.103(a)",
+     "quote": "A hospital may authorize the disposal of any medical record on or after the 10th anniversary of the date on which the patient who is the subject of the record was last treated.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Tex. Health & Safety Code § 241.103(b)",
+     "quote": "on or after the date of the patient's 20th birthday or on or after the 10th anniversary of the date on which the patient was last treated, whichever date is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F5",
+   "topic": "Rural health clinic record retention",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "No matching policy language was found for this requirement. The quoted heading identifies the policy being reviewed; absence from this document is not proof of noncompliance elsewhere.",
+   "recommended_action": "Confirm the clinic's certification and use the applicable RHC retention period, while applying any longer requirement.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, HR4775-45",
+     "quote": "reports of physical examinations, diagnostic and laboratory test results; physician's orders, reports of treatments and medications; and signatures of the physician or other health care professionals. | 7 years from date of last entry.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F6",
+   "topic": "Texas electronic health-record access deadline",
+   "plan_quote": "Health Information Management (HIM) responds within 30 days of receiving the request and may take one 30-day extension if it tells the patient why in writing. This applies to paper and electronic records, including requests for an electronic copy of",
+   "category": "consistent",
+   "severity": "none",
+   "analysis": "The policy addresses this topic. The cited requirement is consistent with the practice described, subject to implementation and the full legal text.",
+   "recommended_action": "State the 15-business-day Texas deadline for qualifying EHR requests and preserve any shorter deadline imposed by other law.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+     "section": "45 CFR 164.524(b)",
+     "quote": "The final rule modifies the timeliness requirements for right to access and to obtain a copy of protected health information at § 164.524(b).",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+     "section": "Tex. Health & Safety Code § 181.102(a)",
+     "quote": "not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record, shall provide the requested record to the person in electronic form",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F7",
+   "topic": "U.S. storage and access controls for electronic health records",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "high",
+   "analysis": "No matching policy language was found for this requirement. The quoted heading identifies the policy being reviewed; absence from this document is not proof of noncompliance elsewhere.",
+   "recommended_action": "Address geographic storage, vendor and cloud controls, role-based access, and safeguards for EHR data.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Tex. Health & Safety Code § 183.002(a)",
+     "quote": "A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Tex. Health & Safety Code § 183.002(b)",
+     "quote": "electronic health record information of this state's residents, other than open data, is accessible only to individuals who require the information to perform duties within the scope of the individual's employment related to treatment, payment, or health care operations.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+     "section": "Tex. Health & Safety Code § 183.002(c)",
+     "quote": "Each covered entity shall implement reasonable and appropriate administrative, physical, and technical safeguards to protect the confidentiality, integrity, and availability of electronic health record information.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F8",
+   "topic": "Retention of policy and procedure records under the local schedule",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No matching policy language was found for this requirement. The quoted heading identifies the policy being reviewed; absence from this document is not proof of noncompliance elsewhere.",
+   "recommended_action": "Assign the policy to the records-control schedule and retain it through the superseded/discontinued period and any applicable hold.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+     "section": "Local Schedule GR, GR1000-38",
+     "quote": "procedures, rules, and regulations governing the operations or activities of a local government as a whole or any of its departments, programs, services, or projects. | US, expired, or discontinued + 5 years.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F9",
+   "topic": "Public-information requests and protected health information",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "gap",
+   "severity": "medium",
+   "analysis": "No matching policy language was found for this requirement. The quoted heading identifies the policy being reviewed; absence from this document is not proof of noncompliance elsewhere.",
+   "recommended_action": "Explain referral of public-information requests to the records officer and separation/redaction of confidential patient information.",
+   "federal_citations": [],
+   "texas_citations": [
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Tex. Gov't Code § 552.002(a)",
+     "quote": "information that is written, produced, collected, assembled, or maintained under a law or ordinance or in connection with the transaction of official business",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-gov-ch552-public-information-act",
+     "section": "Tex. Gov't Code § 552.002(d)",
+     "quote": "Protected health information as defined by Section 181.006, Health and Safety Code, is not public information and is not subject to disclosure under this chapter.",
+     "check": {
+      "quote": "near",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "needs_attorney": false,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F10",
+   "topic": "Conditional applicability of 42 CFR part 2",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The document does not identify whether a federally assisted Part 2 program or covered Part 2 records are involved. The rule is conditional, not assumed to apply.",
+   "recommended_action": "Document whether the district operates a federally assisted Part 2 program and identify affected records, recipients, and workflows.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.12(b)",
+     "quote": "A program is considered to be federally assisted if:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F11",
+   "topic": "Part 2 patient-access distinction",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The document does not identify whether a federally assisted Part 2 program or covered Part 2 records are involved. The rule is conditional, not assumed to apply.",
+   "recommended_action": "Distinguish Part 2 access rules from HIPAA access obligations for records held by the covered entity.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.23(a)",
+     "quote": "These regulations do not prohibit a part 2 program from giving a patient access to their own records, including the opportunity to inspect and copy any records that the part 2 program maintains about the patient.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F12",
+   "topic": "Upcoming HIPAA access-timing amendment",
+   "plan_quote": "Health Information Management (HIM) responds within 30 days of receiving the request and may take one 30-day extension if it tells the patient why in writing. This applies to paper and electronic records, including requests for an electronic copy of",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "A final HIPAA Privacy Rule amendment is scheduled to take effect in 2027, after this program's current date. This note is prospective and does not treat the amendment as presently effective.",
+   "recommended_action": "Calendar the final rule's compliance date and update the access workflow by then, while meeting any shorter currently applicable Texas deadline.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Section IV.A",
+     "quote": "Because most states do not impose time limits on covered entities that are as short as 15 days, access to PHI in such states will be markedly improved.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  },
+  {
+   "id": "F13",
+   "topic": "Conditional applicability of 42 CFR part 2",
+   "plan_quote": "# Mesquite Flats Hospital District — Patient Access to Records and Record Retention (SYNTHETIC TEST DOCUMENT)",
+   "category": "applicability_question",
+   "severity": "low",
+   "analysis": "The policy does not say whether the district operates a federally assisted substance-use-disorder program. Part 2 applicability depends on program and record facts, not the policy title.",
+   "recommended_action": "Document whether the district operates a federally assisted Part 2 program and identify affected records, recipients, and workflows.",
+   "federal_citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.12(b)",
+     "quote": "A program is considered to be federally assisted if:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ],
+   "texas_citations": [],
+   "needs_attorney": true,
+   "plan_quote_check": "exact"
+  }
+ ],
+ "attorney_review": [
+  {
+   "issue": "Texas hospital record retention and litigation hold",
+   "why": "The corpus includes a hospital statute and Local Schedule HR with different age cutoffs; the longer schedule minimum and any hold must be evaluated before destruction.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr482.24",
+     "section": "42 CFR 482.24(b)(1)",
+     "quote": "Medical records must be retained in their original or legally reproduced form for a period of at least 5 years.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Tex. Health & Safety Code § 241.103(a)",
+     "quote": "A hospital may authorize the disposal of any medical record on or after the 10th anniversary of the date on which the patient who is the subject of the record was last treated.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+     "section": "Tex. Health & Safety Code § 241.103(b)",
+     "quote": "on or after the date of the patient's 20th birthday or on or after the 10th anniversary of the date on which the patient was last treated, whichever date is later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    },
+    {
+     "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+     "section": "Local Schedule HR, HR4800-04",
+     "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Conditional applicability of 42 CFR part 2",
+   "why": "Part 2 applies only if the relevant program and records meet its federal-assistance and program definitions; that fact is not established by a policy title.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.12(b)",
+     "quote": "A program is considered to be federally assisted if:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Part 2 patient-access distinction",
+   "why": "Part 2 does not itself require a Part 2 program to provide access, although HIPAA access rights can apply to covered-entity records in a designated record set.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.23(a)",
+     "quote": "These regulations do not prohibit a part 2 program from giving a patient access to their own records, including the opportunity to inspect and copy any records that the part 2 program maintains about the patient.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Transition to the final HIPAA access-timing amendment",
+   "why": "Confirm effective and compliance dates and reconcile them with Texas's shorter electronic-record access deadline.",
+   "citations": [
+    {
+     "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+     "section": "Section IV.A",
+     "quote": "Because most states do not impose time limits on covered entities that are as short as 15 days, access to PHI in such states will be markedly improved.",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": null
+     }
+    }
+   ]
+  },
+  {
+   "issue": "Whether 42 CFR Part 2 applies to this district's records or program",
+   "why": "The district's program-level federal-assistance and program-status facts are not established in the policy text.",
+   "citations": [
+    {
+     "source_id": "L1-fed-ecfr-42cfr2",
+     "section": "42 CFR 2.12(b)",
+     "quote": "A program is considered to be federally assisted if:",
+     "check": {
+      "quote": "exact",
+      "coverage": 1.0,
+      "section_found": true
+     }
+    }
+   ]
+  }
+ ],
+ "not_in_corpus": [
+  "The corpus is a set of retrieved excerpts, not the complete or official current text of every cited law; verify each conclusion against official current sources.",
+  "The corpus does not establish the district's exact enabling act, county population, current district boundaries, or whether any contingent successor district has been created.",
+  "The corpus does not provide the complete Texas records schedules or every specialty-specific retention rule; the specific record series and any applicable amendments must be verified.",
+  "The corpus does not provide the full text of all Texas Government Code Chapter 2054 AI provisions or implementing rules; do not infer unquoted duties.",
+  "A policy review cannot establish whether systems, vendors, workforce practices, or operational controls actually implement the written policy."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

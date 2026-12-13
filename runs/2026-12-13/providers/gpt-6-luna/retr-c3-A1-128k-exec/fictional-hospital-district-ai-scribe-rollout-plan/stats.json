@@ -1,0 +1,30 @@
+{
+ "verification": {
+  "citations": {
+   "exact": 52,
+   "near": 2,
+   "absent": 1,
+   "bad_source": 0,
+   "section_mismatch": 0,
+   "total": 55
+  },
+  "plan_quotes_not_verbatim": 0,
+  "problems": [
+   {
+    "where": "attorney_review: Map rural health clinic records to the correct retention ser",
+    "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+    "section": "13 Tex. Admin. Code \u00a7 7.136, HR4775-45",
+    "quote": "*HR4775-45 | RURAL HEALTH CARE CLINICS CERTIFIED FOR PARTICIPATION IN MEDICARE | Patient health records including identification and social data, evidence of consent forms | 7 years from date of last entry.",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.85,
+     "section_found": true
+    }
+   }
+  ]
+ },
+ "timings": {
+  "total_s": 0.04
+ },
+ "usage": {}
+}

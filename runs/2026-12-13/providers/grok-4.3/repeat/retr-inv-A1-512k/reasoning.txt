@@ -1,0 +1,57 @@
+I am inventorying every fixed time limit in the retrieved TSLAC Local Schedule HR corpus.
+
+The inventory will cover three categories: patient record access requests, breach and security-incident notifications, and retention of patient records and HIPAA or 42 CFR Part 2 documentation. Each entry will include the clock status from the source text, the status attribute, and a verbatim citation. The output will also flag any instances where federal and Texas law set different clocks for the same duty.
+
+I have begun extracting Category A time limits. The 2026 final HIPAA Privacy Rule amendment sets a 15-calendar-day clock for patient record requests, while the base 45 CFR 164.524 still specifies 30 days.
+
+Texas hospital licensing law sets a 10-year retention period for medical records. The TMB rule covers retention rather than access response times. HIPAA governs the access response clock.
+
+The 2026 HIPAA amendment is marked final_not_yet_effective, effective January 19, 2027, with compliance due July 19, 2027. The base 30-day rule remains in force. Texas medical records privacy law contains no fixed response time for patient requests.
+
+The 2026 HIPAA amendment also preserves the 60-day clock for record amendments under 45 CFR 164.526. Texas breach notification law sets a 60-day deadline under L2-tx-bcc-ch521 §521.053, which falls under Category B.
+
+Texas hospital records retain a 10-year period under L2-tx-hsc-ch241.103, but the excerpt does not specify a response time for patient requests; HIPAA likely governs that clock instead. The breach notification deadline of 60 days is identical in both federal and Texas law.
+
+The federal Privacy Rule does not specify a retention period for medical records. The Security Rule mandates six years for policies, and 42 CFR 482.24 sets five years for medical records. Texas hospital licensing law requires ten years under L2-tx-hsc-ch241.103. This creates a disagreement between federal and Texas retention standards.
+
+The 2024 final HIPAA Privacy Rule amendment does not change Part 2 retention requirements. Texas Chapter 611 also contains no fixed retention period for mental health records in the provided excerpt.
+
+For breach notification to the Secretary, HIPAA requires a 60-day deadline when fewer than 500 individuals are affected, and immediate or within 60 days when more are affected.
+
+Texas breach notification law also requires a 60-day deadline for notices to individuals. For fewer than 500 affected, the state must log the incident annually within 60 days after the end of the year.
+
+The 2026 HIPAA amendment text explicitly states the access response clock is "no later than 15 calendar days after receipt of the request, with the possibility of one 30-calendar-day extension." The base 45 CFR 164.524 still specifies 30 days. The 2026 source does not alter the 60-day amendment clock in 45 CFR 164.526 or the base accounting response time.
+
+The 2026 HIPAA amendment text does not specify a time limit for accounting of disclosures. The 45 CFR 164.404 breach notification deadline is in force and requires no later than 60 calendar days after discovery, with no unreasonable delay.
+
+The 60-day breach notification deadline for fewer than 500 affected individuals applies to the Secretary under HIPAA and to notices to individuals under Texas Chapter 521.053. Part 2 breach notifications are also due within 60 days.
+
+For retention, the Security Rule requires six years for documentation under 45 CFR 164.316. The hospital records retention standard is five years under 42 CFR 482.24.
+
+Texas hospital records retain for ten years past the last date of service or until the patient turns twenty-one, whichever is later. The TSLAC Local Schedule HR also lists retention periods of seven and ten years and permanent retention for some record types.
+
+Texas law also requires the Attorney General to receive breach notices for fewer than 500 affected individuals within 60 days after the end of the calendar year. The 2024 final HIPAA Privacy Rule amendment preserves the 60-day deadline for Part 2 breach notifications.
+
+The 2024 final HIPAA Privacy Rule amendment sets a three-year accounting clock for Part 2 under § 2.25. Texas Chapter 181 contains no fixed time limits.
+
+The 2024 final HIPAA Privacy Rule amendment sets a three-year window for Part 2 accounting of disclosures, effective January 19, 2024 and due by January 19, 2026. The base HIPAA rule still governs the sixty-day response clock for these requests.
+
+Texas retention schedules also specify five and seven years for documentation, creating another federal-versus-Texas disagreement. The inventory is complete. I am now formatting the output as a JSON array of clock objects.
+
+I am now structuring the JSON output with a "disagreements" array and a disclaimer. I have begun defining the first clock object for the 15-day access response under family A.
+
+The base 30-day access response clock is marked in_force. The 60-day amendment response clock is also in_force.
+
+The 60-day amendment response clock is confirmed as in_force under the base HIPAA rule. The 2026 amendment text does not alter this deadline. A new clock object for breach notification to individuals is being added under family B.
+
+The breach notification clock for fewer than 500 affected individuals is now defined as 60 days after the end of the calendar year. A new clock object for Secretary notification when 500 or more individuals are affected is being added under family B.
+
+The federal HIPAA rule also requires notifying prominent media outlets of breaches affecting 500 or more residents within 60 days after discovery. A new clock object for Part 2 program breach notifications to individuals is being added under family B.
+
+Part 2 breach notification to individuals is confirmed at 60 days under § 2.16(b). A new clock object for Texas persons notifying individuals of system security breaches is being added under family B, with a 60-day deadline under L2-tx-bcc-ch521 §521.053(b).
+
+The breach log submission clock for fewer than 500 affected individuals is 60 days after the end of the calendar year. The federal Security Rule requires six years of retention for policies and procedures under 45 CFR 164.316(b)(1). A new clock object for hospital medical record retention is being added.
+
+The federal medical record retention clock is 5 years under 42 CFR 482.24(b)(1). The Texas hospital retention clock is 10 years under L2-tx-hsc-ch241 §241.103. A new clock object for Part 2 program retention of disclosure records for accounting is being added.
+
+The 2026 amendment text specifies a 15-day access response clock and a 30-day extension. It also sets the reviewing official's denial review to "within a reasonable period of time." The inventory will list only the main deadlines.

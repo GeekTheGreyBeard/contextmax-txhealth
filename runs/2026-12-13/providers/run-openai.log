@@ -1,0 +1,4 @@
+gpt-6-luna retr-inv-H-32k: in=30889 cached=0 written=30886 out=18117 $0.0129 billed=None 95.0s finish=stop
+retr-inv-H-32k {'prompt_tokens': 30889, 'completion_tokens': 18117, 'total_tokens': 49006, 'prompt_tokens_details': {'cached_tokens': 0, 'cache_write_tokens': 30886, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 15076, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}} 30624
+gpt-6-luna retr-inv-A1-32k: in=30883 cached=0 written=30880 out=19755 $0.0137 billed=None 101.8s finish=stop
+retr-inv-A1-32k {'prompt_tokens': 30883, 'completion_tokens': 19755, 'total_tokens': 50638, 'prompt_tokens_details': {'cached_tokens': 0, 'cache_write_tokens': 30880, 'audio_tokens': 0}, 'completion_tokens_details': {'reasoning_tokens': 13427, 'audio_tokens': 0, 'accepted_prediction_tokens': 0, 'rejected_prediction_tokens': 0}} 30647

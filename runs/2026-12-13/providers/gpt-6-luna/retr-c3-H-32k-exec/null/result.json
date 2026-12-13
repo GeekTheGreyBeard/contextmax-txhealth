@@ -1,0 +1,17 @@
+{
+ "document_summary": "The input document is empty. No policy type could be identified and no document-specific compliance findings can be made.",
+ "entity_type_analysis": "The stated deployment context is a Texas hospital district and political subdivision that operates a critical access hospital and rural health clinic and is a HIPAA covered entity; those facts are treated as assumptions, not facts proven by the policy text. The corpus includes a Chapter 281 hospital-district records provision, a population-limited North Runnels enabling-act excerpt, and Local Schedule HR material, but does not establish which specific enabling act or county-specific chapter governs this district. Part 2 applies only if the relevant SUD program or lawful holder falls within its federal scope; that fact is uncertain here. The corpus does not provide enough operative text to decide Public Information Act, Open Meetings Act, or most Texas medical-privacy and AI questions.",
+ "applicable_rules": [],
+ "findings": [],
+ "attorney_review": [],
+ "not_in_corpus": [
+  "The corpus does not include the operative Texas Public Information Act provisions or enough text to assess its records, disclosure, and exception requirements.",
+  "The corpus does not include the operative Texas Open Meetings Act provisions.",
+  "The corpus does not include the complete Texas medical-record privacy statutes and implementing rules identified in the source table.",
+  "The corpus does not include the complete current HIPAA Privacy Rule right-of-access text or the complete HIPAA breach-notification deadlines and procedures.",
+  "The corpus includes only selected Local Schedule HR retention rows, not every record class that may apply to a hospital district, CAH, or RHC.",
+  "The corpus does not establish the district's exact enabling act, county, RHC classification, Medicaid record categories, or any SUD program's federal-assistance status.",
+  "The corpus does not provide operative Texas AI-law excerpts sufficient to assess AI-specific duties."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

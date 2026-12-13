@@ -1,0 +1,40 @@
+{
+ "name": "retr-inv-H-32k",
+ "provider": "openai",
+ "model": "gpt-6.2-sol",
+ "started": "2026-12-13T07:21:05-0700",
+ "max_tokens": 120000,
+ "reasoning_effort": "high",
+ "retrieval": "H",
+ "budget": 32000,
+ "test": "inv",
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 30889,
+  "completion_tokens": 12885,
+  "total_tokens": 43774,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 30886,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 5035,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "timings": {
+  "total_s": 142.7,
+  "ttft_s": 62.1
+ },
+ "id": "chatcmpl-EuejhB0zsyCeVWbjZzRlnDjld9GJe",
+ "cached_tokens": 0,
+ "cache_write_tokens": 30886,
+ "billed_output_tokens": 12885,
+ "repeat": false,
+ "cost_usd": 0.2061,
+ "cost_source": "list-price computation from API usage"
+}

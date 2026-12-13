@@ -1,0 +1,17 @@
+The task requires producing JSON for a hypothetical scenario where the 2024 HIPAA Security Rule NPRM is adopted exactly as proposed.
+
+The JSON must contain a real_status field, a spots array with change details, an optional checker_patch, and a disclaimer. The corpus only holds the proposed NPRM.
+
+I am mapping the four synthetic policies to required changes under the proposed NPRM. The proposed rule introduces MFA, encryption, and patch management requirements. I will also check cross-references in other corpus law and the checker code.
+
+I am now drafting replacement text for each policy spot. The real_status field will note that the NPRM is proposed only and not in force. I am examining syn02-user-authentication specifically, which currently allows shared logins, mandates 8-character passwords with 180-day expiry, lacks MFA, and omits auto-logoff.
+
+The checker code references proposed terms like prop_mfa and must be updated. Deadlines and cross-references also need review. Each synthetic policy will be audited for mismatches with the proposed 45 CFR 164 requirements.
+
+The audit is narrowing to security-specific gaps. syn02 must require unique user IDs and MFA, replacing the current shared-login provision. syn04's backup and testing requirements are being reviewed for 72-hour restore alignment. Breach notification rules are excluded because the NPRM does not alter them.
+
+The audit now includes admin safeguards such as patch management and risk analysis. The checker code must also be updated to reflect the adopted status of proposed terms like prop_mfa.
+
+A concrete spot is being drafted for syn02-user-authentication. The shared-login provision would be replaced with a unique-account and MFA requirement, citing the proposed 45 CFR 164 sections. The audit continues across the remaining policies.
+
+The corpus contains both the current in-force 45 CFR 164 and the proposed NPRM. Updating cross-references to reflect hypothetical adoption will be complex. I am now constructing the JSON output with roughly five or six spots.

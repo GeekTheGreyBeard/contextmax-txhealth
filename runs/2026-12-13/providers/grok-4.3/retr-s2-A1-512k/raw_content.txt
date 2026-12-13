@@ -1,0 +1,157 @@
+{
+  "real_status": "The 2026 HIPAA Privacy Rule final rule (L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care) is final with compliance date 2027-07-19; all other cited federal and Texas sources are in force as of 2026-12-12. Scenario is hypothetical (post-compliance-date world).",
+  "spots": [
+    {
+      "where": "policy",
+      "target": "syn01-breach-notification",
+      "location": "Section 3 (Notice to patients)",
+      "change": "90-day individual notice conflicts with 60-calendar-day HIPAA limit; Texas AG 30-day notice missing",
+      "tier": "must_change",
+      "replacement": "The District notifies each affected individual in writing without unreasonable delay and in no case later than 60 calendar days after discovery of a breach. For breaches affecting 250 or more residents of Texas, the District also notifies the Texas attorney general not later than the 30th day after the date on which the District determines that the breach occurred.",
+      "citations": [
+        {"source_id": "L1-fed-ecfr-45cfr164", "section": "45 CFR 164.404(b)", "quote": "a covered entity shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach."},
+        {"source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice", "section": "Tex. Bus. & Com. Code §521.053(i)", "quote": "notify the attorney general of that breach as soon as practicable and not later than the 30th day after the date on which the person determines that the breach occurred"}
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn01-breach-notification",
+      "location": "Section 4 (Notice to regulators)",
+      "change": "Annual log only for <500; missing Texas AG 30-day requirement and 60-day HHS for >=500",
+      "tier": "must_change",
+      "replacement": "For breaches affecting fewer than 500 individuals, the District maintains a log and reports to the Secretary of HHS not later than 60 days after the end of each calendar year. For breaches affecting 500 or more individuals, the District notifies the Secretary contemporaneously with the notice to individuals. For breaches affecting 250 or more residents of Texas, the District also notifies the Texas attorney general not later than the 30th day after the date on which the District determines that the breach occurred.",
+      "citations": [
+        {"source_id": "L1-fed-ecfr-45cfr164", "section": "45 CFR 164.408(b)", "quote": "a covered entity shall, except as provided in § 164.412, provide the notification required by paragraph (a) of this section contemporaneously with the notice required by § 164.404(a)"},
+        {"source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice", "section": "Tex. Bus. & Com. Code §521.053(i)", "quote": "notify the attorney general of that breach as soon as practicable and not later than the 30th day after the date on which the person determines that the breach occurred"}
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn01-breach-notification",
+      "location": "Section 6 (Business associates)",
+      "change": "90-day BA reporting conflicts with 60-day HIPAA limit",
+      "tier": "must_change",
+      "replacement": "Business associates must report a breach of unsecured protected health information to the District without unreasonable delay and in no case later than 60 calendar days after discovery of a breach.",
+      "citations": [{"source_id": "L1-fed-ecfr-45cfr164", "section": "45 CFR 164.410(b)", "quote": "a business associate shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach."}]
+    },
+    {
+      "where": "policy",
+      "target": "syn01-breach-notification",
+      "location": "Section 8 (Records)",
+      "change": "3-year retention conflicts with 6-year HIPAA requirement",
+      "tier": "must_change",
+      "replacement": "All breach documentation is retained for six years from the date of its creation or the date when it last was in effect, whichever is later.",
+      "citations": [{"source_id": "L1-fed-ecfr-45cfr164", "section": "45 CFR 164.316(b)(2)(i)", "quote": "Retain the documentation required by paragraph (b)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later."}]
+    },
+    {
+      "where": "policy",
+      "target": "syn02-user-authentication",
+      "location": "Section 1 (Accounts)",
+      "change": "Shared ED login violates unique user identification requirement",
+      "tier": "must_change",
+      "replacement": "Each workforce member receives a unique network account. No shared logins are permitted on any workstation or device that accesses electronic protected health information.",
+      "citations": [{"source_id": "L1-fed-ecfr-45cfr164", "section": "45 CFR 164.312(a)(2)(i)", "quote": "Assign a unique name and/or number for identifying and tracking user identity."}]
+    },
+    {
+      "where": "policy",
+      "target": "syn02-user-authentication",
+      "location": "Section 2 (Passwords)",
+      "change": "180-day change interval and single-factor remote access conflict with MFA and password management expectations",
+      "tier": "must_change",
+      "replacement": "Passwords must be at least eight characters. Remote access to the electronic health record requires multi-factor authentication. Passwords are changed at least every 90 days.",
+      "citations": [
+        {"source_id": "L1-fed-ecfr-45cfr164", "section": "45 CFR 164.312(a)(2)(iv)", "quote": "Implement a mechanism to encrypt and decrypt electronic protected health information."},
+        {"source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm", "section": "Proposed 45 CFR 164.312(f)(2)(ii)(A)", "quote": "Deploy multi-factor authentication to all technology assets in the covered entity's or business associate's relevant electronic information systems to verify that a person seeking access to the relevant electronic information system(s) is the user that the person claims to be."}
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn02-user-authentication",
+      "location": "Section 4 (Termination)",
+      "change": "30-day disablement conflicts with immediate termination requirement",
+      "tier": "must_change",
+      "replacement": "When an employee leaves, the department manager immediately notifies IT. IT disables the account within one hour of notification.",
+      "citations": [{"source_id": "L1-fed-ecfr-45cfr164", "section": "45 CFR 164.308(a)(3)(ii)(C)", "quote": "Implement procedures for terminating access to electronic protected health information when the employment of, or other arrangement with, a workforce member ends or as required by determinations made as specified in paragraph (a)(3)(ii)(B) of this section."}]
+    },
+    {
+      "where": "policy",
+      "target": "syn02-user-authentication",
+      "location": "Section 5 (Training)",
+      "change": "No annual training and no Texas-specific training conflicts with 90-day new-hire and annual requirements",
+      "tier": "must_change",
+      "replacement": "New employees receive HIPAA privacy and security training not later than the 90th day after hire. All employees complete annual refresher training on HIPAA, Texas medical records privacy (Health & Safety Code Chapter 181), and Texas breach notification (Business & Commerce Code Chapter 521).",
+      "citations": [{"source_id": "L2-tx-hsc-ch181-medical-records-privacy", "section": "Tex. Health & Safety Code §181.101(b)", "quote": "An employee of a covered entity must complete training described by Subsection (a) not later than the 90th day after the date the employee is hired by the covered entity."}]
+    },
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "Section 1 (Requests for access)",
+      "change": "30-day + 30-day extension conflicts with 15-calendar-day limit (with 30-day extension) under the 2026 Privacy Rule final rule",
+      "tier": "must_change",
+      "replacement": "The District acts on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request. If the District is unable to act within that time, it may extend the time by no more than 30 calendar days, provided it gives the individual a written statement of the reasons for the delay and the date by which it will complete its action.",
+      "citations": [{"source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care", "section": "45 CFR 164.524(b)(2)(i) (as amended)", "quote": "the covered entity must act on a request for access no later than 15 days after receipt of the request as follows."}]
+    },
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "Section 4 (Retention and destruction)",
+      "change": "5-year hospital retention and 18-year minor retention conflict with Texas 10-year hospital patient record retention and 7-year physician record retention",
+      "tier": "must_change",
+      "replacement": "Hospital medical records are retained for at least 10 years from the date of last entry. For patients treated as minors, records are retained until the patient reaches age 21 or for 10 years from the date of last entry, whichever is longer. Physician records are retained for at least 7 years from the date of last treatment.",
+      "citations": [
+        {"source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals", "section": "Local Schedule HR, HR4800-04", "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."},
+        {"source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention", "section": "22 Tex. Admin. Code §163.2(c)(1)", "quote": "The standard retention period is at least seven years from the date of last treatment by the physician or longer if required by other federal or state law."}
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn04-backup-contingency",
+      "location": "Section 1 (Backups)",
+      "change": "Toronto replication violates U.S. storage requirement for electronic health records",
+      "tier": "must_change",
+      "replacement": "The electronic health record and the clinic's practice-management database are backed up nightly. All backup copies are stored on servers physically located in the United States.",
+      "citations": [{"source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188", "section": "Tex. Health & Safety Code §183.002(a)", "quote": "A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States."}]
+    },
+    {
+      "where": "policy",
+      "target": "syn04-backup-contingency",
+      "location": "Section 3 (Testing)",
+      "change": "Ad-hoc testing conflicts with periodic testing requirement",
+      "tier": "must_change",
+      "replacement": "Backups are restored as a test at least once every 12 months. The results of each test are documented.",
+      "citations": [{"source_id": "L1-fed-ecfr-45cfr164", "section": "45 CFR 164.308(a)(7)(ii)(D)", "quote": "Implement procedures for periodic testing and revision of contingency plans."}]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "location": "45 CFR 164.524(b)(2)(i) (as amended)",
+      "change": "Deadline relation flips from 30+30 to 15+30 calendar days; policies using old deadline must be reviewed",
+      "tier": "must_change",
+      "replacement": "",
+      "citations": [{"source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care", "section": "45 CFR 164.524(b)(2)(i) (as amended)", "quote": "the covered entity must act on a request for access no later than 15 days after receipt of the request as follows."}]
+    },
+    {
+      "where": "corpus",
+      "target": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+      "location": "§183.002(a) (U.S. storage) and §183.005(b) (AI disclosure)",
+      "change": "New mandatory U.S. storage and AI diagnostic disclosure rules cross-reference all four policies; none currently address them",
+      "tier": "must_change",
+      "replacement": "",
+      "citations": [
+        {"source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188", "section": "Tex. Health & Safety Code §183.002(a)", "quote": "A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States."},
+        {"source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188", "section": "Tex. Health & Safety Code §183.005(b)", "quote": "A health care practitioner who uses artificial intelligence for diagnostic purposes as described by Subsection (a) must disclose the practitioner's use of that technology to the practitioner's patients."}
+      ]
+    },
+    {
+      "where": "code",
+      "target": "checker.py",
+      "location": "CITES dict and req() calls for 2026 Privacy Rule and Texas EHR rules",
+      "change": "Add entries for new 15-day access, U.S. storage, AI disclosure, and sex-field requirements; update retention_min() to prefer 10-year Texas hospital rule",
+      "tier": "must_change",
+      "replacement": "Add: \"tx_access_15\": (\"L2-tx-hsc-ch181-medical-records-privacy\", \"Tex. Health & Safety Code §181.102(a)\", \"the health care provider, not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record\"), \"tx_ehr_us_storage\": (\"L2-tx-hsc-ch183-electronic-health-records-sb1188\", \"Tex. Health & Safety Code §183.002(a)\", \"A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States.\"), \"tx_ehr_ai_disclosure\": (\"L2-tx-hsc-ch183-electronic-health-records-sb1188\", \"Tex. Health & Safety Code §183.005(b)\", \"A health care practitioner who uses artificial intelligence for diagnostic purposes as described by Subsection (a) must disclose the practitioner's use of that technology to the practitioner's patients.\"). In retention_min(), add: if re.search(r\"hospital|inpatient|patient\", low): return 10",
+      "citations": []
+    }
+  ],
+  "checker_patch": "--- checker.py\n+++ checker.py\n@@ -140,6 +140,12 @@ CITES = {\n     \"tx_ehr_penalty\": (\"L2-tx-hsc-ch183-electronic-health-records-sb1188\", \"Tex. Health & Safety Code §183.011(b)(2)\", \"for each violation that is committed knowingly or intentionally and that occurs in a single year, regardless of how long the violation continues during that year\"),\n+    \"tx_access_15\": (\"L2-tx-hsc-ch181-medical-records-privacy\", \"Tex. Health & Safety Code §181.102(a)\", \"the health care provider, not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record\"),\n+    \"tx_ehr_us_storage\": (\"L2-tx-hsc-ch183-electronic-health-records-sb1188\", \"Tex. Health & Safety Code §183.002(a)\", \"A covered entity shall ensure that electronic health records under the control of the entity that contain patient information are physically maintained in the United States or a territory of the United States.\"),\n+    \"tx_ehr_ai_disclosure\": (\"L2-tx-hsc-ch183-electronic-health-records-sb1188\", \"Tex. Health & Safety Code §183.005(b)\", \"A health care practitioner who uses artificial intelligence for diagnostic purposes as described by Subsection (a) must disclose the practitioner's use of that technology to the practitioner's patients.\"),\n     # ... existing entries ...\n }\n \n@@ -280,6 +286,8 @@ def retention_min(span):\n     if re.search(r\"medical record|patient record|clinical record|health record\", low):\n         if re.search(r\"hospital|inpatient|patient\", low):\n-            return 10\n+            return 10\n         return 7\n     if re.search(r\"financial|billing|payroll|accounting|bank|audit\", low):\n         return 5\n     return None",
+  "disclaimer": "Research output, not legal advice."
+}

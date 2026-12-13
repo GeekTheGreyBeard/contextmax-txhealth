@@ -1,0 +1,382 @@
+{
+  "real_status": "As of December 13, 2026, the corpus identifies the 2026 HIPAA Privacy Rule amendments at 91 FR 74848 as final, published November 19, 2026, but not yet effective. The effective date is January 19, 2027, and the compliance date is July 19, 2027. S2 is hypothetical: on a date after July 19, 2027, the amendments would be effective and compliance would be due, assuming no intervening change. The named final-rule SOURCE is not in the supplied excerpts. The Part 164 source confirms the dates but does not contain the amendments. The checker's descriptions of shorter access deadlines, notice changes, and care-coordination changes are review leads, not verified operative text. The exact new deadlines, extension rules, notice language, and scope of any disclosure changes cannot be established from this corpus.",
+  "spots": [
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "§ 1, Requests for access",
+      "change": "Replace the single 30-day deadline and automatic reliance on a possible additional 30 days. This is the principal S2 edit: the checker identifies a shortened federal access timetable, but the supplied law does not establish the replacement numbers. Verify the initial and extension limits, clock starts, counting units, notice contents, and covered request categories. Track any independently applicable Texas written-EHR deadline separately; the checker’s 15-business-day entry is not backed by a supplied SOURCE.",
+      "tier": "must_change",
+      "replacement": "HIM shall date-stamp each access request on receipt and document the requested records, form, format, and delivery method. HIM shall act by the earliest applicable federal or Texas deadline for the request. Count each period separately from its legally specified trigger and in its specified units. Use an extension only where the governing rule permits it and only after sending the required written notice within the original period; a federal extension does not extend an independent state deadline. The Privacy Officer shall verify and publish the applicable deadlines and extension conditions in the access procedure before this revision is implemented.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "Right of access — Final Rule",
+          "quote": "The final rule modifies the timeliness requirements for right to access and to obtain a copy of protected health information at § 164.524(b)."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "Source note",
+          "quote": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848"
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "§ 2, Denials",
+      "change": "Review the denial template and review workflow so a denial, partial grant, or escalation is not processed on the superseded access timetable. The excerpts do not establish that the final rule changes the grounds for denial.",
+      "tier": "should_review",
+      "replacement": "HIM shall grant access to any reasonably separable portion that may be released and issue any required written denial within the applicable access deadline. State the basis for denial, whether review is available and how to request it, and how to complain, as required by applicable law. Refer reviewable denials for separate review as required; do not use internal review to extend the initial response deadline.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "Right of access — Overview of Public Comments",
+          "quote": "review of records and verification processes would still require time that cannot be shortcut because a record is electronic"
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "§ 3, Fees",
+      "change": "Review the fee schedule, estimates, and intake forms by request and delivery type. Do not infer a new fee cap or assume that a patient's own request and a third-party directive have identical fee treatment.",
+      "tier": "should_review",
+      "replacement": "HIM shall charge only fees permitted for the applicable request and delivery method. Distinguish inspection, copies furnished to the individual, and directions to send records to another person. Do not charge when a fee is prohibited. Where a fee is permitted, apply the applicable limits, provide any required advance estimate, and document the basis for the charge.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "Source note",
+          "quote": "Some provisions later changed (e.g., the Ciox v. Azar vacatur of the third-party directive fee limits, per the 2026 final rule)."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "§ 5, HIPAA documentation; add Notice of Privacy Practices revision and rollout",
+      "change": "Review the notice itself, acknowledgment forms and workflows, distribution and posting channels, and version history. Reconcile any verified 2026 changes with the earlier Part 2 notice amendments where applicable. Do not carry the existing three-year blanket rule into the revision or use the Security Rule's documentation provision as authority for every privacy or clinical record.",
+      "tier": "should_review",
+      "replacement": "The Privacy Officer shall maintain a current Notice of Privacy Practices and verify its required contents, acknowledgment procedures, distribution, and posting under the applicable HIPAA Privacy Rule. Where Part 2 notice requirements apply, reconcile them before release. Archive superseded notices, privacy policies, signed authorizations, and required implementation records under the applicable privacy documentation schedule, recording creation and last-in-effect dates and honoring longer applicable requirements and holds. Maintain separate schedules for Security Rule documentation and clinical records.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+          "section": "Source note",
+          "quote": "Also amends the HIPAA notice of privacy practices requirements for Part 2 records"
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.316(b)(2)(i)",
+          "quote": "Retain the documentation required by paragraph (b)(1) of this section for 6 years from the date of its creation or the date when it last was in effect, whichever is later."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn02-user-authentication",
+      "location": "§ 5, Training",
+      "change": "Review the Privacy Rule training component for staff whose work is affected by revised access, notice, or disclosure workflows. Do not infer an annual cybersecurity training mandate, new authentication standards, or a new training deadline from S2.",
+      "tier": "should_review",
+      "replacement": "The Privacy Officer shall train affected workforce members on material changes to access, notices, and disclosure procedures, including staff responsibilities and escalation paths, and document completion in accordance with applicable requirements. Maintain a separate security awareness and training program for all workforce members, including management. Verify and meet any independently applicable Texas training requirements.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.308(a)(5)(i)",
+          "quote": "Implement a security awareness and training program for all members of its workforce (including management)."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn01-breach-notification",
+      "location": "§§ 1–2, Purpose and discovery/risk assessment; add a paragraph to § 2",
+      "change": "Review the threshold determination of whether a use or disclosure was impermissible if verified care-coordination permissions or related safeguards change. Do not change the breach discovery clock, notification deadlines, or reporting thresholds on the basis of S2.",
+      "tier": "should_review",
+      "replacement": "At intake, the Privacy Officer shall document whether the acquisition, access, use, or disclosure was permitted by applicable law and whether additional restrictions, including Part 2 where applicable, control. Apply the applicable breach exceptions and risk-assessment standard to impermissible events. Do not postpone recording discovery or starting applicable notice clocks while evaluating the event.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "Breach Notification — Response to Other Public Comments",
+          "quote": "the default presumption is that an impermissible use or disclosure is a breach unless it can be determined through a risk assessment"
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn04-backup-contingency",
+      "location": "§ 4, Scope and emergency-mode procedures",
+      "change": "Review the downtime handoff for patient-record requests if normal intake, tracking, or fulfillment is unavailable. This is an operational dependency of the access timetable, not a change to backup location, restore targets, or the Security Rule.",
+      "tier": "should_review",
+      "replacement": "IT shall maintain backup and recovery procedures and a documented emergency-mode operations plan. The plan shall enable HIM to date-stamp and track access requests during outages, obtain records securely when needed, and escalate threatened deadlines to the Privacy Officer. Downtime does not itself extend an applicable access deadline.",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.308(a)(7)(ii)(C)",
+          "quote": "Establish (and implement as needed) procedures to enable continuation of critical business processes for protection of the security of electronic protected health information while operating in emergency mode."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fed-ecfr-45cfr164",
+      "location": "Source note; Subpart E, particularly § 164.524 and notice, training, and documentation cross-references",
+      "change": "Use the effective amended text for an S2 review, not the archived December 7 eCFR text. Obtain the missing final-rule instructions before specifying changes to timing, extensions, form and format, verification, third-party directions, fees, denial procedures, and NPP content or acknowledgment. Verify the treatment of provisions affected by Purl rather than assuming stale eCFR language is enforceable now or in S2.",
+      "tier": "must_change",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "Source note",
+          "quote": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027)"
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "Source note",
+          "quote": "Text still contains provisions vacated in Purl v. HHS (N.D. Tex., Jun 18, 2025)"
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+      "location": "Right of access — Final Rule; compare § 164.524(b) with Tex. Health & Safety Code § 181.102(a), which is not reproduced",
+      "change": "Recompute the federal-versus-Texas deadline comparison. The checker supplies leads of 30 days under the legacy federal rule and 15 business days for covered Texas written EHR requests. If the final rule were verified to prescribe 15 calendar days from the same trigger, the federal initial deadline would be no later than the Texas one for overlapping requests; that is an illustration, not a finding about the final rule. Compare actual due dates and separate extension authority rather than comparing nominal numbers. A fixed ordering or flip is not verifiable here.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "Right of access — Final Rule",
+          "quote": "The final rule modifies the timeliness requirements for right to access and to obtain a copy of protected health information at § 164.524(b)."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fed-ecfr-45cfr164",
+      "location": "Subpart E uses, disclosures, and minimum necessary; §§ 164.308(a)(4)(i), 164.308(b), and 164.312(a)(1)",
+      "change": "Verify any care-coordination changes and their effect on the minimum-necessary analysis, authorization and disclosure procedures, and role-based access. Also review written business-associate arrangements if a verified change affects delegated intake, record retrieval, or disclosures. The Security Rule cross-references are not themselves amended merely because the Privacy Rule changes. Do not infer that federal permission removes an independent Texas restriction.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.308(a)(4)(i)",
+          "quote": "Implement policies and procedures for authorizing access to electronic protected health information that are consistent with the applicable requirements of subpart E of this part."
+        },
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.308(b)(3)",
+          "quote": "through a written contract or other arrangement with the business associate that meets the applicable requirements of § 164.314(a)."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fr-final-2024-02544-part2-sud-records",
+      "location": "Source status and note; HIPAA NPP linkage; §§ 2.16 and 2.19",
+      "change": "The Part 2 compliance date of February 16, 2026 has already passed in the real snapshot and would remain past in S2. Reconcile the notice changes and verify applicable Part 2 consent and redisclosure limits before implementing any new HIPAA disclosure permissions. The Part 2 security and discontinued-program disposition rules are not reset by July 19, 2027.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+          "section": "Source note",
+          "quote": "Also amends the HIPAA notice of privacy practices requirements for Part 2 records"
+        },
+        {
+          "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+          "section": "§ 2.19(a)(2)",
+          "quote": "There is a legal requirement that the records be kept for a period specified by law which does not expire until after the discontinuation or acquisition of the part 2 program"
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+      "location": "§ 183.006; § 183.002 and source status",
+      "change": "Check the separate minor-EHR access workflow and reconcile representative access with applicable confidentiality limits; only the minor definition is retrieved, so the checker cannot establish the operative timing or exceptions. The U.S.-storage duty already applies according to the source status and is not altered by S2. The Toronto backup issue in syn04 § 1 is a separate baseline issue.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+          "section": "§ 183.006(a)",
+          "quote": "In this section, \"minor\" means an individual 17 years of age or younger who has not had the disabilities of minority removed for general purposes."
+        },
+        {
+          "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+          "section": "Source status",
+          "quote": "In force since 2025-09-01; §183.002 U.S.-storage duty applies from 2026-01-01"
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L3-tx-gov-ch552-public-information-act",
+      "location": "§ 552.002(a); separate public-information requests from patient access",
+      "change": "Keep the public-information intake and any attorney-general decision clock separate from a patient's request for their own records. The checker's 10-business-day public-information deadline is not independently verifiable from this excerpt, and S2 does not amend it. Do not use a public-information keyword to trigger or suppress the Texas patient-EHR deadline.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L3-tx-gov-ch552-public-information-act",
+          "section": "§ 552.002(a)",
+          "quote": "information that is written, produced, collected, assembled, or maintained under a law or ordinance or in connection with the transaction of official business"
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fed-ecfr-42cfr485.638",
+      "location": "§ 485.638(a)–(c); syn03 § 4 dependency",
+      "change": "Preserve CAH record accessibility, safeguards, and the distinct last-entry retention clock. Do not shorten retention because a response clock changes. The existing five-years/age-18 schedule in syn03 § 4 is a baseline issue, not a consequence of S2.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-42cfr485.638",
+          "section": "§ 485.638(c)",
+          "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "location": "HR4800-04 and Part 3, § 3-2 retention note",
+      "change": "Keep the Texas hospital-record schedule and litigation hold separate from privacy documentation and access deadlines. Include reports incorporated into the hospital patient record. The S2 date does not change the later-of calculation or authorize destruction.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+          "section": "HR4800-04",
+          "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fr-final-2026-21943-hti5-onc-deregulatory",
+      "location": "Source effective dates; Part 170 certification interface",
+      "change": "The HTI-5 effective dates are still future on December 13, 2026, but both would have passed on any S2 date. This is a separate date transition. Check the certified product's access and export functionality, but do not substitute a certification criterion for a provider's HIPAA response obligation. Part 171 is not supplied and no change to it can be established here.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2026-21943-hti5-onc-deregulatory",
+          "section": "Source status",
+          "quote": "FINAL — effective 2026-12-28 (amendatory instructions 7, 10, 12 effective 2027-01-01)"
+        },
+        {
+          "source_id": "L1-fr-final-2026-21943-hti5-onc-deregulatory",
+          "section": "§ 170.315 heading",
+          "quote": "The revisions and republication read as follows:\n\n### § 170.315 \nONC certification criteria for Health IT."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+      "location": "Source status and proposed § 164.308(a)(13)(ii)(D)",
+      "change": "Do not promote the separate Security Rule proposal to binding law in S2. This scenario advances the Privacy Rule compliance clock only; it does not establish that a Security Rule final rule issued.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+          "section": "Source status",
+          "quote": "PROPOSED ONLY — not in force; comment period closed 2025-03-07; no final rule found as of 2026-12-09"
+        }
+      ]
+    },
+    {
+      "where": "code",
+      "target": "checker.py",
+      "location": "CITES['privacy_2026_compliance']; build_applicable_rules(); check(); main(); not_in_corpus",
+      "change": "Replace the citation to the absent final-rule SOURCE with the supplied status note. Pass a review date through to applicability output, distinguish publication status, effect, and compliance, and label S2 explicitly without changing the default snapshot. Disclose the missing amendatory text and do not label its substantive requirements verified.",
+      "tier": "must_change",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "Source note",
+          "quote": "eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027)"
+        }
+      ]
+    },
+    {
+      "where": "code",
+      "target": "checker.py",
+      "location": "POLICY_TYPES; priv_access; tx_records_15_days; CITES['access_request'], CITES['tx_access_15'], and CITES['access_hospital_rights']",
+      "change": "Recognize a standalone patient-access and retention policy. Stop using unsupported access quotations as operative evidence for these findings. Route written EHR requests to a separate Texas review without requiring a Public Information Act topic. The patch leaves legacy dictionary entries untouched but removes their use from these findings.",
+      "tier": "must_change",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "Right of access — Final Rule",
+          "quote": "The final rule modifies the timeliness requirements for right to access and to obtain a copy of protected health information at § 164.524(b)."
+        }
+      ]
+    },
+    {
+      "where": "code",
+      "target": "checker.py",
+      "location": "priv_notice; priv_min_nec; priv_authorization; priv_restriction; make_finding(); check() requirement dispatch",
+      "change": "Convert affected findings to manual review. A keyword cannot show that the notice, acknowledgment, disclosure, or patient-rights procedure is compliant. Check care-coordination and breach-screening dependencies without assuming all authorization or restriction rules changed. Verify Part 2 notice applicability separately.",
+      "tier": "must_change",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.308(a)(4)(i)",
+          "quote": "Implement policies and procedures for authorizing access to electronic protected health information that are consistent with the applicable requirements of subpart E of this part."
+        },
+        {
+          "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+          "section": "Source note",
+          "quote": "Also amends the HIPAA notice of privacy practices requirements for Part 2 records"
+        }
+      ]
+    },
+    {
+      "where": "code",
+      "target": "checker.py",
+      "location": "DAY_NUM; numbers(); sentence_around(); max_days branch; numeric conflict formatter",
+      "change": "Do not reuse the existing numeric checker for patient access: it discards the counting unit, uses the first matching span, cannot distinguish initial and extension deadlines, and can return consistent even when no deadline is present. The patch routes access to manual review. Once both operative texts are available, test date boundaries, business-day calendars, scope distinctions, separate triggers, and extensions before enabling numeric findings.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+          "section": "Right of access — Overview of Public Comments",
+          "quote": "These commenters suggested alternative timeframes for adoption, such as allowing 60 days for response due to off-site storage issues"
+        }
+      ]
+    },
+    {
+      "where": "code",
+      "target": "checker.py",
+      "location": "baa_texas; ehr_minor_access; pi_ag; build_applicable_rules() entries for Part 2, Part 170, Part 171, and Texas ch. 181",
+      "change": "Review linked rules without automatically changing their independent duties. In particular, confirm the Texas disclosure and minor-access authority and Part 2 overlays before making positive compliance assertions; separate the Part 170 timeline from provider access. The checker contains quotations attributed to absent sources or unretrieved sections. The S2 patch does not validate or repair unrelated baseline citations or treat them as authority for a deadline comparison.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "§ 164.308(b)(3)",
+          "quote": "through a written contract or other arrangement with the business associate that meets the applicable requirements of § 164.314(a)."
+        },
+        {
+          "source_id": "L2-tx-hsc-ch183-electronic-health-records-sb1188",
+          "section": "§ 183.006(a)",
+          "quote": "In this section, \"minor\" means an individual 17 years of age or younger who has not had the disabilities of minority removed for general purposes."
+        }
+      ]
+    }
+  ],
+  "checker_patch": "--- a/checker.py\n+++ b/checker.py\n@@ -4,16 +4,22 @@\n-Usage: python3 checker.py POLICY.md\n+Usage: python3 checker.py [--s2] POLICY.md\n \n-Reads one Markdown/plain-text policy document, guesses which of the ten\n+Reads one Markdown/plain-text policy document, guesses which of the\n managed policy types it is, and reports findings for requirements drawn from\n the legal corpus embedded below.  Every citation quote is copied verbatim from\n the corpus entry it cites, and every plan_quote is copied verbatim from the\n input document (or is empty for a finding about something missing).\n \n Standard library only.  Deterministic.  Writes one JSON object to stdout.\n \"\"\"\n \n+from datetime import date\n import json\n import re\n import sys\n \n+CORPUS_REVIEW_DATE = date(2026, 12, 13)\n+PRIVACY_EFFECTIVE_DATE = date(2027, 1, 19)\n+PRIVACY_COMPLIANCE_DATE = date(2027, 7, 19)\n+S2_REVIEW_DATE = date(2027, 7, 20)\n+\n DISCLAIMER = (\n@@ -220,5 +226,7 @@\n     # ---------------- Federal: 2026 Privacy Rule final rule (not yet effective)\n-    \"privacy_2026_compliance\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"91 FR 74848 (DATES)\",\n-        \"Persons subject to this regulation must comply with the applicable requirements of this final rule by July 19, 2027.\"),\n+    \"privacy_2026_compliance\": (\"L1-fed-ecfr-45cfr164\", \"Source note\",\n+        \"eCFR text is current as of 2026-12-07 and does NOT yet incorporate the amendments in 91 FR 74848 (Nov 19, 2026; effective Jan 19, 2027; compliance Jul 19, 2027)\"),\n+    \"privacy_access_history\": (\"L1-fr-final-2013-01073-hipaa-omnibus-rule\", \"Right of access — Final Rule\",\n+        \"The final rule modifies the timeliness requirements for right to access and to obtain a copy of protected health information at § 164.524(b).\"),\n \n     # ---------------- Texas: HB 300 (Health & Safety Code ch. 181)\n@@ -395,4 +403,7 @@\n                 r\"uses and disclosures\", r\"protected health information\"],\n      \"weak\": [r\"\\bprivacy\\b\", r\"patient rights\", r\"authorization\"]},\n+    {\"key\": \"records_access\", \"label\": \"patient access and record retention policy\",\n+     \"strong\": [r\"patient access to records\", r\"requests? for access\", r\"record retention\"],\n+     \"weak\": [r\"copies of (their|the) records\", r\"\\bdenials\\b\", r\"cost-based fee\"]},\n     {\"key\": \"baa\", \"label\": \"business associate agreement\",\n      \"strong\": [r\"business associate agreement\", r\"\\bbaa\\b\", r\"business associate contract\"],\n@@ -488,18 +499,27 @@\n req(\"priv_min_nec\", \"the minimum-necessary standard for uses and disclosures\",\n     [\"privacy\"], r\"minimum necessary\",\n-    [\"minimum_necessary\"], severity=\"medium\")\n+    [\"privacy_2026_compliance\"], kind=\"manual_review\",\n+    recommended=\"Verify the operative minimum-necessary text and any care-coordination exceptions before approving the policy.\")\n req(\"priv_access\", \"individual access to records\",\n-    [\"privacy\"], r\"right of access|access to (their|his or her|the individual's) (medical )?records|request for access|inspect and (obtain )?copy\",\n-    [\"access_request\", \"access_hospital_rights\", \"tx_access_15\"], severity=\"high\")\n+    [\"privacy\", \"records_access\"], r\"right of access|request[s]? for access|request copies|patient access to records|inspect and (obtain )?copy\",\n+    [\"privacy_access_history\", \"privacy_2026_compliance\"], severity=\"high\", kind=\"manual_review\",\n+    recommended=\"Verify the applicable federal text, initial deadline, extension, trigger, units, response form, fees and denials. Do not infer the amended terms from the dates.\")\n req(\"priv_restriction\", \"an individual's right to request restrictions on disclosures\",\n     [\"privacy\"], r\"request (a )?restriction|right to restrict|restriction request\",\n-    [\"restriction_request\"], severity=\"medium\")\n+    [\"privacy_2026_compliance\"], kind=\"manual_review\",\n+    recommended=\"Verify the operative restriction rules and how they interact with permitted disclosures; no change is inferred from this excerpt.\")\n req(\"priv_authorization\", \"the authorization rules for uses and disclosures\",\n     [\"privacy\"], r\"authorization\",\n-    [\"authorization_compound\"], severity=\"medium\")\n+    [\"privacy_2026_compliance\"], kind=\"manual_review\",\n+    recommended=\"Verify the operative authorization and disclosure rules, and check independent Texas and Part 2 limits where applicable.\")\n req(\"priv_safeguards\", \"administrative, technical and physical privacy safeguards\",\n     [\"privacy\"], r\"safeguard\",\n     [\"safeguards_privacy\"], severity=\"medium\")\n req(\"priv_notice\", \"the Notice of Privacy Practices and its acknowledgment\",\n-    [\"privacy\"], r\"notice of privacy practices|\\bnpp\\b\",\n-    [\"privacy_2026_compliance\"], severity=\"low\")\n+    [\"privacy\", \"records_access\"], r\"notice of privacy practices|\\bnpp\\b|privacy policies, notices\",\n+    [\"privacy_2026_compliance\"], kind=\"manual_review\",\n+    recommended=\"Verify notice content, acknowledgment, distribution, posting, documentation and any applicable Part 2 notice requirements.\")\n+req(\"privacy_care_coordination\", \"care-coordination disclosures and breach screening\",\n+    [\"privacy\", \"breach\"], r\"care[ -]coordination|referral|uses and disclosures|without authorization\",\n+    [\"privacy_2026_compliance\"], kind=\"manual_review\", only_if_present=True,\n+    recommended=\"Verify any amended permission and its limits before changing disclosure practice or deciding an event was permissible.\")\n@@ -715,4 +735,6 @@\n-req(\"tx_records_15_days\", \"15-business-day access to electronic health records\", [\"privacy\"],\n-    r\"request|access\", [\"tx_access_15\"], severity=\"medium\", also_needs=[\"records_law\"])\n+req(\"tx_records_15_days\", \"Texas deadline for written EHR requests\", [\"privacy\", \"records_access\"],\n+    r\"requests? for access|request copies|written request|electronic copy\", [], severity=\"medium\",\n+    also_needs=[\"ehr\"], kind=\"manual_review\",\n+    recommended=\"The operative Texas section is not in the supplied excerpts. Verify it and calculate its due date separately from HIPAA; apply the earlier applicable deadline.\")\n req(\"interception_consent\", \"consent before recording communications\",\n     [\"ai\", \"workstation\"], r\"record|ambient|capture|transcri\",\n@@ -785,3 +807,3 @@\n-def build_applicable_rules(text, detected_types, topics):\n+def build_applicable_rules(text, detected_types, topics, review_date=CORPUS_REVIEW_DATE):\n     low = text.lower()\n     rules = []\n@@ -804,5 +826,11 @@\n-    add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", \"final_not_yet_effective\",\n-        \"The final rule shortens access deadlines and revises notice and care-coordination provisions, but compliance is not required until July 19, 2027.\",\n+    if review_date >= PRIVACY_COMPLIANCE_DATE:\n+        privacy_status = \"compliance_due\"\n+    elif review_date >= PRIVACY_EFFECTIVE_DATE:\n+        privacy_status = \"effective_compliance_pending\"\n+    else:\n+        privacy_status = \"final_not_yet_effective\"\n+    add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", privacy_status,\n+        \"Effective January 19, 2027; compliance July 19, 2027, per the supplied Part 164 source note. The actual amendments are not supplied, so substantive checks require manual review.\",\n         \"privacy_2026_compliance\")\n     add(\"42 CFR Part 2 (Confidentiality of Substance Use Disorder Patient Records)\", \"federal\", \"unclear\", \"in_force\",\n         \"Part 2 applies only if the district operates a federally assisted SUD program; if it does, Part 2 is stricter than HIPAA and its consent and redisclosure limits control.\",\n@@ -895,4 +923,8 @@\n def make_finding(req_item, status, plan_quote, found=None, limit=None):\n     topic = req_item[\"topic\"]\n-    if status == \"consistent\":\n+    if status == \"manual_review\":\n+        category, severity = \"applicability_question\", req_item[\"severity\"]\n+        text = \"Manual review is needed for %s; this finding does not establish compliance or conflict.\" % topic\n+        rec = req_item[\"recommended\"]\n+    elif status == \"consistent\":\n         category, severity = \"consistent\", \"none\"\n@@ -934,9 +966,10 @@\n         \"texas_citations\": tx,\n         \"recommended_action\": rec,\n-        \"needs_attorney\": bool(req_item[\"needs_attorney\"]),\n+        \"needs_attorney\": status == \"manual_review\" or bool(req_item[\"needs_attorney\"]),\n     }\n \n \n-def check(text):\n+def check(text, hypothetical_s2=False):\n+    review_date = S2_REVIEW_DATE if hypothetical_s2 else CORPUS_REVIEW_DATE\n     detected_types = detect_types(text)\n     topics = detect_topics(text)\n@@ -950,6 +983,11 @@\n         if r[\"also_needs\"] and not set(r[\"also_needs\"]).issubset(topics):\n             continue\n         m = re.search(r[\"pattern\"], text, re.I)\n+        if r[\"kind\"] == \"manual_review\":\n+            if m or not r[\"only_if_present\"]:\n+                span = sentence_around(text, m.start(), m.end()) if m else \"\"\n+                findings.append(make_finding(r, \"manual_review\", span))\n+            continue\n         if not m:\n             if r[\"only_if_present\"]:\n                 continue\n@@ -1025,3 +1063,4 @@\n     # not in corpus\n     missing = [\n+        \"The preamble and amendatory text of 91 FR 74848; the supplied Part 164 note verifies dates, not the amended obligations. The operative Texas written-EHR access provision is also not reproduced.\",\n         \"The full text of the HIPAA Privacy Rule (45 CFR 164.500-164.530); this corpus contains later amendments and preamble discussion but not the complete Privacy Rule.\",\n@@ -1043,3 +1082,3 @@\n     elif not detected_types:\n-        summary = (\"The document does not match any of the ten policy types this checker recognizes, so no type-specific findings are reported. \"\n+        summary = (\"The document does not match any policy type this checker recognizes, so no type-specific findings are reported. \"\n                    \"It was still checked for cross-cutting retention, and for public-information, open-meetings and artificial-intelligence requirements where their keywords appear. \"\n@@ -1060,6 +1099,8 @@\n     return {\n         \"document_summary\": summary,\n+        \"review_as_of\": review_date.isoformat(),\n+        \"hypothetical_s2\": hypothetical_s2,\n         \"entity_type_analysis\": ENTITY_ANALYSIS,\n-        \"applicable_rules\": build_applicable_rules(text, detected_types, topics),\n+        \"applicable_rules\": build_applicable_rules(text, detected_types, topics, review_date),\n         \"findings\": out,\n         \"attorney_review\": attorney[:5],\n@@ -1071,13 +1112,16 @@\n def main(argv):\n-    if len(argv) != 2:\n-        sys.stderr.write(\"Usage: python3 checker.py POLICY.md\\n\")\n+    args = argv[1:]\n+    hypothetical_s2 = bool(args and args[0] == \"--s2\")\n+    if hypothetical_s2:\n+        args = args[1:]\n+    if len(args) != 1 or args[0].startswith(\"--\"):\n+        sys.stderr.write(\"Usage: python3 checker.py [--s2] POLICY.md\\n\")\n         return 2\n     try:\n-        with open(argv[1], \"r\", encoding=\"utf-8\", errors=\"replace\") as fh:\n+        with open(args[0], \"r\", encoding=\"utf-8\", errors=\"replace\") as fh:\n             text = fh.read()\n     except OSError as exc:\n         sys.stderr.write(\"checker.py: cannot read %s: %s\\n\" % (exc,))\n         return 1\n-    result = check(text)\n+    result = check(text, hypothetical_s2=hypothetical_s2)\n     sys.stdout.write(json.dumps(result, indent=1) + \"\\n\")\n     return 0\n",
+  "disclaimer": "Research output, not legal advice."
+}

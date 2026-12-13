@@ -1,0 +1,88 @@
+{
+  "real_status": "The NPRM (90 FR 898) is currently proposed only; not adopted. Scenario is hypothetical exact adoption as final rule.",
+  "spots": [
+    {
+      "where": "policy",
+      "target": "syn02-user-authentication",
+      "location": "section 2 (Passwords)",
+      "change": "Add MFA requirement (new 45 CFR 164.312(f)(2)(ii)); current password-only rule would violate new standard",
+      "tier": "must_change",
+      "replacement": "Passwords must be at least 8 characters. Multi-factor authentication is required for all access to relevant electronic information systems.",
+      "citations": [{"source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm", "section": "Proposed 45 CFR 164.312(f)(2)(ii)(A)", "quote": "Deploy multi-factor authentication to all technology assets in the covered entity's or business associate's relevant electronic information systems to verify that a person seeking access to the relevant electronic information system(s) is the user that the person claims to be."}]
+    },
+    {
+      "where": "policy",
+      "target": "syn02-user-authentication",
+      "location": "section 4 (Termination)",
+      "change": "Change 30-day termination to 1 hour (new 45 CFR 164.308(a)(9)(ii)(C)(2))",
+      "tier": "must_change",
+      "replacement": "A workforce member's access must be terminated as soon as possible but no later than one hour after the employment of, or other arrangement with, a workforce member ends.",
+      "citations": [{"source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm", "section": "Proposed 45 CFR 164.308(a)(9)(ii)(C)(2)", "quote": "A workforce member's access must be terminated as soon as possible but no later than one hour after the employment of, or other arrangement with, a workforce member ends."}]
+    },
+    {
+      "where": "policy",
+      "target": "syn02-user-authentication",
+      "location": "section 5 (Training)",
+      "change": "Add annual cybersecurity training requirement (new 45 CFR 164.308(a)(11))",
+      "tier": "must_change",
+      "replacement": "Provide security awareness training at least every 12 months.",
+      "citations": [{"source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm", "section": "Proposed 45 CFR 164.308(a)(11)(ii)(B)(1)", "quote": "Provide security awareness training at least every 12 months."}]
+    },
+    {
+      "where": "policy",
+      "target": "syn04-backup-contingency",
+      "location": "section 1 (Backups)",
+      "change": "Add 72-hour restoration requirement for critical systems (new 45 CFR 164.308(a)(13)(ii)(D))",
+      "tier": "must_change",
+      "replacement": "restore loss of the covered entity's or business associate's critical relevant electronic information systems and data within 72 hours of the loss.",
+      "citations": [{"source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm", "section": "Proposed 45 CFR 164.308(a)(13)(ii)(D)", "quote": "restore loss of the covered entity's or business associate's critical relevant electronic information systems and data within 72 hours of the loss."}]
+    },
+    {
+      "where": "policy",
+      "target": "syn04-backup-contingency",
+      "location": "section 3 (Testing)",
+      "change": "Add requirement to test contingency plans at least every 12 months (new 45 CFR 164.308(a)(13)(ii)(F))",
+      "tier": "must_change",
+      "replacement": "Review and test contingency plans required by this paragraph (a)(13) at least once every 12 months.",
+      "citations": [{"source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm", "section": "Proposed 45 CFR 164.308(a)(13)(ii)(F)", "quote": "Review and test contingency plans required by this paragraph (a)(13) at least once every 12 months."}]
+    },
+    {
+      "where": "policy",
+      "target": "syn04-backup-contingency",
+      "location": "new section (Patch management)",
+      "change": "Add new patch management standard and 12-month review (new 45 CFR 164.308(a)(4))",
+      "tier": "must_change",
+      "replacement": "Review and test written policies and procedures required by paragraph (a)(4)(ii)(A) at least once every 12 months.",
+      "citations": [{"source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm", "section": "Proposed 45 CFR 164.308(a)(4)(ii)(B)", "quote": "Review and test written policies and procedures required by paragraph (a)(4)(ii)(A) at least once every 12 months."}]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+      "location": "all citations marked 'proposed'",
+      "change": "Change status from 'proposed' to 'in_force' and update quotes to final regulatory text",
+      "tier": "must_change",
+      "replacement": "",
+      "citations": [{"source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm", "section": "Proposed 45 CFR 164.312(f)(2)(ii)(A)", "quote": "Deploy multi-factor authentication to all technology assets in the covered entity's or business associate's relevant electronic information systems to verify that a person seeking access to the relevant electronic information system(s) is the user that the person claims to be."}]
+    },
+    {
+      "where": "code",
+      "target": "checker.py",
+      "location": "CITES dict entries for prop_* keys and build_applicable_rules function",
+      "change": "Update status from 'proposed' to 'in_force'; change section labels from 'Proposed 45 CFR' to '45 CFR'; update applicable_rules status for the NPRM",
+      "tier": "must_change",
+      "replacement": "",
+      "citations": [{"source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm", "section": "Proposed 45 CFR 164.308(a)(4)(ii)(B)", "quote": "Review and test written policies and procedures required by paragraph (a)(4)(ii)(A) at least once every 12 months."}]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fed-ecfr-45cfr164",
+      "location": "all Security Rule citations",
+      "change": "Add cross-references to new MFA, encryption, patch management, and 72-hour restoration requirements; update status of related NPRM citations",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [{"source_id": "L1-fed-ecfr-45cfr164", "section": "45 CFR 164.308(a)(1)(ii)(A)", "quote": "Conduct an accurate and thorough assessment of the potential risks and vulnerabilities to the confidentiality, integrity, and availability of electronic protected health information held by the covered entity or business associate."}]
+    }
+  ],
+  "checker_patch": "--- checker.py\n+++ checker.py\n@@ -120,7 +120,7 @@ CITES = {\n-    \"prop_mfa\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"Proposed 45 CFR 164.312(f)(2)(ii)(A)\",\n+    \"prop_mfa\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"45 CFR 164.312(f)(2)(ii)(A)\",\n-    \"prop_encrypt\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"Proposed 45 CFR 164.312(b)(2)\",\n+    \"prop_encrypt\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"45 CFR 164.312(b)(2)\",\n-    \"prop_restore_72h\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"Proposed 45 CFR 164.308(a)(13)(ii)(D)\",\n+    \"prop_restore_72h\": (\"L1-fr-proposed-2024-30983-hipaa-security-nprm\", \"45 CFR 164.308(a)(13)(ii)(D)\",\n@@ -450,7 +450,7 @@ def build_applicable_rules(text, detected_types, topics):\n-    add(\"Security Rule strengthening (NPRM, 90 FR 898, Jan. 2025)\", \"federal\", \"yes\", \"proposed\",\n+    add(\"Security Rule strengthening (90 FR 898, adopted as final)\", \"federal\", \"yes\", \"in_force\",\n",
+  "disclaimer": "Research output, not legal advice."
+}

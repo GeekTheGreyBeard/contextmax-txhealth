@@ -1,0 +1,40 @@
+{
+ "name": "retr-inv-A1-512k",
+ "provider": "openai",
+ "model": "gpt-6-luna",
+ "started": "2026-12-13T07:30:19-0700",
+ "max_tokens": 120000,
+ "reasoning_effort": "high",
+ "retrieval": "A1",
+ "budget": 512000,
+ "test": "inv",
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 477088,
+  "completion_tokens": 22727,
+  "total_tokens": 499815,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 477085,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 13234,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "timings": {
+  "total_s": 130.1,
+  "ttft_s": 87.9
+ },
+ "id": "chatcmpl-EuesdgeiOukAp5TfG8SWcWK22X9LU",
+ "cached_tokens": 0,
+ "cache_write_tokens": 477085,
+ "billed_output_tokens": 22727,
+ "repeat": false,
+ "cost_usd": 0.1363,
+ "cost_source": "list-price computation from API usage"
+}

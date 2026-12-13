@@ -1,0 +1,41 @@
+{
+ "name": "retr-c3-A1-32k",
+ "provider": "openai",
+ "model": "gpt-6-luna",
+ "started": "2026-12-13T07:20:37-0700",
+ "max_tokens": 128000,
+ "reasoning_effort": "high",
+ "retrieval": "A1",
+ "budget": 32000,
+ "test": "c3",
+ "prompt_version": "c3",
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 33310,
+  "completion_tokens": 26203,
+  "total_tokens": 59513,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 33307,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 11651,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "timings": {
+  "total_s": 136.4,
+  "ttft_s": 69.3
+ },
+ "id": "chatcmpl-EuejGYZuDqXH9cGvvUv2nzXHcjCaE",
+ "cached_tokens": 0,
+ "cache_write_tokens": 33307,
+ "billed_output_tokens": 26203,
+ "repeat": false,
+ "cost_usd": 0.0173,
+ "cost_source": "list-price computation from API usage"
+}

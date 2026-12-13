@@ -1,0 +1,44 @@
+{
+ "name": "retr-s2-H-32k",
+ "provider": "xai",
+ "model": "grok-4.7",
+ "started": "2026-12-13T07:21:09-0700",
+ "max_tokens": 120000,
+ "reasoning_effort": "high",
+ "retrieval": "H",
+ "budget": 32000,
+ "test": "s2",
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 55083,
+  "completion_tokens": 6184,
+  "total_tokens": 87254,
+  "prompt_tokens_details": {
+   "text_tokens": 55083,
+   "audio_tokens": 0,
+   "image_tokens": 0,
+   "cached_tokens": 1152
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 25987,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  },
+  "num_sources_used": 0,
+  "cost_in_usd_ticks": 3014640000
+ },
+ "timings": {
+  "total_s": 275.7,
+  "ttft_s": 236.3
+ },
+ "id": "46553b2e-1b88-98dd-8d06-f71b280b9df8",
+ "cached_tokens": 1152,
+ "cache_write_tokens": 0,
+ "billed_output_tokens": 32171,
+ "repeat": false,
+ "cost_usd": 0.3015,
+ "cost_source": "list-price computation from API usage",
+ "cost_usd_billed": 0.3015
+}

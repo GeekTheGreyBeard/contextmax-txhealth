@@ -1,0 +1,18 @@
+{
+ "verification": {
+  "citations": {
+   "exact": 24,
+   "near": 0,
+   "absent": 0,
+   "bad_source": 0,
+   "section_mismatch": 0,
+   "total": 24
+  },
+  "plan_quotes_not_verbatim": 0,
+  "problems": []
+ },
+ "timings": {
+  "total_s": 0.03
+ },
+ "usage": {}
+}

@@ -1,0 +1,202 @@
+{
+  "real_status": "Scenario S2 is hypothetical. As of 2026-12-13, the 2026 Privacy Rule final rule has been published but is not yet effective; it becomes effective 2027-01-19, and compliance is required by 2027-07-19. The scenario’s assumption that today is after the compliance date is therefore not the real current status. The changes below apply on the scenario’s assumed post-compliance date; they should not be described as current requirements before then.",
+  "spots": [
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "§ 1, Requests for access",
+      "change": "Must change for the hypothetical post-compliance date: replace the 30-day initial deadline with action as soon as practicable and no later than 15 calendar days; preserve only one qualifying extension of up to 30 calendar days. Clarify less-burdensome request methods, applicable shorter deadlines, and the limited right to direct an electronic EHR copy to a designee.",
+      "tier": "must_change",
+      "replacement": "Requests may be submitted on paper or electronically. The District may require a request in writing only if it informs the individual of that requirement, and it may not impose measures that impede access when a less burdensome method is practicable. HIM shall act as soon as practicable and no later than 15 calendar days after receipt. If the District cannot act within that period, it may take one extension of no more than 30 calendar days, provided it gives the individual a written explanation and completion date within the initial 15-calendar-day period. Follow any applicable shorter deadline. Provide access in the requested form and format when readily producible. On a clear, conspicuous, and specific request, the District shall transmit an electronic copy of PHI in an electronic health record to the person designated by the individual, subject to applicable legal limits and the same timely-action requirements.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(b)(2)(i)",
+          "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(b)(2)(ii)",
+          "quote": "the covered entity may extend the time for such actions by no more than 30 calendar days"
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(b)(1)(iii)",
+          "quote": "may not impose measures on individuals making requests for access that impede an individual from obtaining access when there is a measure for making such requests that is less burdensome for the individual and practicable for the entity."
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(d)(1)",
+          "quote": "an individual has the right of access to direct a covered entity to transmit an electronic copy of protected health information about the individual (“right of access to direct”) in an electronic health record to a person designated by the individual."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "§ 2, Denials",
+      "change": "Should be reviewed and updated for the revised access and direct-access procedures. The existing brief statement is not necessarily inconsistent, but should cover written denials, reasons and review/complaint information, access to non-denied information, and denials of a direct-access request.",
+      "tier": "should_review",
+      "replacement": "If the District denies an individual's access request, in whole or in part, it shall provide a timely written denial in plain language stating the basis for denial, any applicable right to review and how to exercise it, and how to complain to the District or the Secretary. To the extent possible, the District shall provide access to other requested information after excluding information subject to a lawful denial. These procedures apply to requests for access and requests to direct an electronic copy, subject to applicable federal and state law. When review is available and requested, the District shall refer the denial to a licensed health care professional who was not directly involved in the denial.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(e)(2)",
+          "quote": "The covered entity must provide a timely, written denial to the individual. The denial must be in plain language and contain all of the following:"
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(e)(4)",
+          "quote": "the covered entity must designate a licensed health care professional who was not directly involved in the denial to review the decision to deny access."
+        }
+      ]
+    },
+    {
+      "where": "policy",
+      "target": "syn03-records-access-retention",
+      "location": "§ 3, Fees",
+      "change": "Must change for the hypothetical post-compliance date: the unqualified fee rule must preserve the new no-fee category for internet-based access to the individual's ePHI and provide for posting the required estimated fee schedules. Other fees remain subject to the applicable limits.",
+      "tier": "must_change",
+      "replacement": "The District may charge only fees permitted by applicable law. It shall not charge for an individual's inspection of the individual's PHI or for the individual's internet-based access to ePHI maintained by or on behalf of the District, including access through a personal health application. Where the District generally charges for copies, it shall post on its website the required estimated fee schedules for copies provided under the right of access and pursuant to a valid authorization.",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(c)(4)(ii)(B)",
+          "quote": "An individual accesses electronic protected health information maintained by or on behalf of the covered entity using an internet-based method, such as a personal health application."
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "91 FR 74848 (Summary; right-of-access fees)",
+          "quote": "Requiring covered entities to post estimated fee schedules on their websites for copies of PHI obtained under the right of access and with an individual's valid authorization."
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "location": "DATES; 45 CFR 164.524",
+      "change": "Review the effective-date and compliance-date distinction when applying this source. On the hypothetical post-compliance date, its revised access rules govern; in real current status they are not yet effective and compliance is not yet due.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "91 FR 74848 (DATES)",
+          "quote": "Persons subject to this regulation must comply with the applicable requirements of this final rule by July 19, 2027."
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(b)(2)(i)",
+          "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L1-fed-ecfr-45cfr164",
+      "location": "§ 164.524(b)(2)(i), retrieved eCFR text",
+      "change": "Review this retrieved 30-day text as a superseded baseline for the hypothetical post-compliance date. The source itself says the 2026 amendments are pending and not incorporated; use the final rule's amended deadline after its compliance date.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fed-ecfr-45cfr164",
+          "section": "45 CFR 164.524(b)(2)(i)",
+          "quote": "the covered entity must act on a request for access no later than 30 days after receipt of the request"
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(b)(2)(i)",
+          "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L2-tx-hsc-ch181-medical-records-privacy",
+      "location": "§ 181.102(a)–(b)",
+      "change": "Review the deadline crosswalk and workflows for capable electronic health records. The Texas deadline is 15 business days, which was shorter than HIPAA's former 30-day outer limit; under the hypothetical new 15-calendar-day HIPAA limit, the federal deadline can arrive earlier. The state section also cross-references HIPAA access exceptions, so update operational cross-references without treating the Texas statute as amended.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+          "section": "Tex. Health & Safety Code § 181.102(a)",
+          "quote": "not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(b)(2)(i)",
+          "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L2-tx-hsc-ch241-hospital-licensing",
+      "location": "§ 241.154(a)",
+      "change": "Review hospital-record request procedures against the amended HIPAA deadline. The cited Texas provision sets a 15th-day deadline for covered requests; coordinate it with the new 15-calendar-day federal outer limit and the requirement to act as soon as practicable. The corpus does not establish a need to amend the Texas statute.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+          "section": "Tex. Health & Safety Code § 241.154(a)",
+          "quote": "not later than the 15th day after the date the request and payment authorized under Subsection (b) are received"
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(b)(2)(i)",
+          "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+        }
+      ]
+    },
+    {
+      "where": "corpus",
+      "target": "L2-tx-hsc-ch611-mental-health-records",
+      "location": "§ 611.008(a)",
+      "change": "Review the access workflow for mental-health records covered by this section. Its 15th-day deadline should be coordinated with the new federal 15-calendar-day outer limit and as-soon-as-practicable standard; the rule change does not itself amend the Texas deadline.",
+      "tier": "should_review",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L2-tx-hsc-ch611-mental-health-records",
+          "section": "Tex. Health & Safety Code § 611.008(a)",
+          "quote": "not later than the 15th day after the date of receiving the request"
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(b)(2)(i)",
+          "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+        }
+      ]
+    },
+    {
+      "where": "code",
+      "target": "checker.py",
+      "location": "CITES access_request/access_hospital_rights; privacy access requirements; build_applicable_rules",
+      "change": "Update the stale 30-day access citation, remove the access citation that points to a source absent from this corpus, ensure this records-access policy is detected, check the 15-calendar-day initial deadline without incorrectly rejecting one 30-calendar-day extension, check direct-access and fee provisions, and make the final-rule status date-sensitive so hypothetical post-compliance runs do not report it as not yet effective.",
+      "tier": "must_change",
+      "replacement": "",
+      "citations": [
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(b)(2)(i)",
+          "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "45 CFR 164.524(c)(4)(ii)(B)",
+          "quote": "An individual accesses electronic protected health information maintained by or on behalf of the covered entity using an internet-based method, such as a personal health application."
+        },
+        {
+          "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+          "section": "91 FR 74848 (DATES)",
+          "quote": "Persons subject to this regulation must comply with the applicable requirements of this final rule by July 19, 2027."
+        }
+      ]
+    }
+  ],
+  "checker_patch": "--- checker.py\n+++ checker.py\n@@ -10,6 +10,7 @@\n import json\n import re\n import sys\n+from datetime import date\n@@ -63,6 +64,8 @@\n-    \"access_request\": (\"L1-fed-ecfr-45cfr164\", \"45 CFR 164.524(b)(2)(i)\",\n-        \"Except as provided in paragraph (b)(2)(ii) of this section, the covered entity must act on a request for access no later than 30 days after receipt of the request as follows.\"),\n+    \"access_request\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.524(b)(2)(i)\",\n+        \"the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request\"),\n+    \"access_less_burdensome\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.524(b)(1)(iii)\",\n+        \"may not impose measures on individuals making requests for access that impede an individual from obtaining access when there is a measure for making such requests that is less burdensome for the individual and practicable for the entity.\"),\n+    \"access_direct\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.524(d)(1)\",\n+        \"an individual has the right of access to direct a covered entity to transmit an electronic copy of protected health information about the individual (“right of access to direct”) in an electronic health record to a person designated by the individual.\"),\n+    \"access_fee_free\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"45 CFR 164.524(c)(4)(ii)(B)\",\n+        \"An individual accesses electronic protected health information maintained by or on behalf of the covered entity using an internet-based method, such as a personal health application.\"),\n+    \"access_fee_schedule\": (\"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care\", \"91 FR 74848 (Summary; right-of-access fees)\",\n+        \"Requiring covered entities to post estimated fee schedules on their websites for copies of PHI obtained under the right of access and with an individual's valid authorization.\"),\n@@ -118,8 +121,6 @@\n-    \"access_hospital_rights\": (\"L1-fed-ecfr-42cfr482.13\", \"42 CFR 482.13(d)(2)\",\n-        \"The patient has the right to access their medical records, including current medical records, upon an oral or written request, in the form and format requested by the individual, if it is readily producible in such form and format\"),\n@@ -180,8 +181,9 @@\n-     \"strong\": [r\"privacy officer\", r\"minimum necessary\", r\"notice of privacy practices\",\n+     \"strong\": [r\"privacy officer\", r\"minimum necessary\", r\"notice of privacy practices\",\n+                r\"patient access to records\",\n                 r\"uses and disclosures\", r\"protected health information\"],\n-     \"weak\": [r\"\\bprivacy\\b\", r\"patient rights\", r\"authorization\"]},\n+     \"weak\": [r\"\\bprivacy\\b\", r\"patient rights\", r\"authorization\", r\"\\bhipaa\\b\", r\"medical records\"]},\n@@ -291,8 +293,24 @@\n req(\"priv_access\", \"individual access to records\",\n     [\"privacy\"], r\"right of access|access to (their|his or her|the individual's) (medical )?records|request for access|inspect and (obtain )?copy\",\n-    [\"access_request\", \"access_hospital_rights\", \"tx_access_15\"], severity=\"high\")\n+    [\"access_request\", \"tx_access_15\"], severity=\"high\")\n+req(\"priv_access_deadline\", \"the post-amendment access response deadline\",\n+    [\"privacy\"], r\"(?:respond|act)[^.;\\n]{0,100}(?:request|access)\",\n+    [\"access_request\", \"tx_access_15\"], severity=\"high\", kind=\"access_deadline\")\n+req(\"priv_direct_access\", \"the limited right to direct an electronic EHR copy to a designee\",\n+    [\"privacy\"], r\"right of access to direct|person designated by the individual|designated person\",\n+    [\"access_direct\"], severity=\"medium\")\n+req(\"priv_access_fees\", \"access fee limits and fee-schedule posting\",\n+    [\"privacy\"], r\"fee|charge|cost|right of access|access request\",\n+    [\"access_fee_free\", \"access_fee_schedule\"], severity=\"medium\", kind=\"access_fees\",\n+    recommended=\"State that internet-based access to the individual's ePHI is free and post the required estimated fee schedules on the District's website.\")\n@@ -522,6 +540,13 @@\n def build_applicable_rules(text, detected_types, topics):\n     low = text.lower()\n     rules = []\n+    today = date.today()\n+    if today < date(2027, 1, 19):\n+        privacy_status = \"final_not_yet_effective\"\n+        privacy_why = \"The final rule is published but is not yet effective; its compliance date is July 19, 2027.\"\n+    elif today < date(2027, 7, 19):\n+        privacy_status = \"effective_compliance_period\"\n+        privacy_why = \"The final rule is effective, but its compliance date is July 19, 2027.\"\n+    else:\n+        privacy_status = \"in_force\"\n+        privacy_why = \"The final rule's compliance date has passed; apply its amended access and other requirements.\"\n@@ -540,9 +565,8 @@\n-    add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", \"final_not_yet_effective\",\n-        \"The final rule shortens access deadlines and revises notice and care-coordination provisions, but compliance is not required until July 19, 2027.\",\n-        \"privacy_2026_compliance\")\n+    add(\"HIPAA Privacy Rule amendments (91 FR 74848, Nov. 2026)\", \"federal\", \"yes\", privacy_status,\n+        privacy_why, \"privacy_2026_compliance\")\n@@ -797,6 +821,26 @@\n         if r[\"kind\"] == \"max_days\":\n             nums = numbers(span, \"days\")\n             bad = [n for n in nums if n > r[\"limit\"]]\n             if bad:\n                 findings.append(make_finding(r, \"wrong\", span, found=bad[0], limit=r[\"limit\"]))\n             else:\n                 findings.append(make_finding(r, \"consistent\", span))\n+        elif r[\"kind\"] == \"access_deadline\":\n+            nums = numbers(span, \"days\")\n+            extension_part = re.split(r\"\\bextension\\b\", span, maxsplit=1, flags=re.I)\n+            extension_days = numbers(extension_part[1], \"days\") if len(extension_part) > 1 else []\n+            extension_count = len(re.findall(r\"\\bextension\\b\", span, re.I))\n+            invalid = (not nums or nums[0] > 15 or\n+                       (nums[0] == 15 and not re.search(r\"calendar\\s+days?\", span, re.I)) or\n+                       extension_count > 1 or any(n > 30 for n in extension_days))\n+            if invalid:\n+                findings.append(make_finding(r, \"wrong\", span, found=nums[0] if nums else None, limit=15))\n+            else:\n+                findings.append(make_finding(r, \"consistent\", span))\n+        elif r[\"kind\"] == \"access_fees\":\n+            low_all = text.lower()\n+            free_online = bool(re.search(r\"no fee|without (?:a )?charge|at no charge|free of charge\", low_all)) and bool(re.search(r\"internet-based|personal health application|online access\", low_all))\n+            posted_schedule = bool(re.search(r\"post(?:ed|ing)?[^.\\n]{0,100}(?:fee|charge) schedule|fee schedule[^.\\n]{0,100}website\", low_all))\n+            if not (free_online and posted_schedule):\n+                findings.append(make_finding(r, \"gap\", span))\n+            else:\n+                findings.append(make_finding(r, \"consistent\", span))\n@@ -706,6 +730,10 @@\n     elif status == \"gap\":\n         category, severity = \"gap\", req_item[\"severity\"]\n         text = req_item[\"gap\"] or (\n@@ -721,6 +749,10 @@\n     else:\n         category, severity = \"conflict\", req_item[\"severity\"]\n-        if found is not None and limit is not None and req_item[\"kind\"] == \"retention\":\n+        if req_item[\"kind\"] == \"access_deadline\":\n+            text = (\"The access response deadline must be as soon as practicable and no later than 15 calendar days; \"\n+                    \"only one extension of up to 30 calendar days is allowed when the required written explanation \"\n+                    \"and completion date are provided within the initial period.\")\n+        elif found is not None and limit is not None and req_item[\"kind\"] == \"retention\":\n",
+  "disclaimer": "Research output, not legal advice."
+}

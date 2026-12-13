@@ -1,0 +1,41 @@
+{
+ "name": "retr-c3-A1-128k",
+ "provider": "openai",
+ "model": "gpt-6.2-sol",
+ "started": "2026-12-13T07:29:59-0700",
+ "max_tokens": 128000,
+ "reasoning_effort": "high",
+ "retrieval": "A1",
+ "budget": 128000,
+ "test": "c3",
+ "prompt_version": "c3",
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 122884,
+  "completion_tokens": 10046,
+  "total_tokens": 132930,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 122881,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 1254,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "timings": {
+  "total_s": 112.2,
+  "ttft_s": 19.7
+ },
+ "id": "chatcmpl-EuesJeUvGSR00dwRhK9I7UVDYvZM9",
+ "cached_tokens": 0,
+ "cache_write_tokens": 122881,
+ "billed_output_tokens": 10046,
+ "repeat": false,
+ "cost_usd": 0.4077,
+ "cost_source": "list-price computation from API usage"
+}

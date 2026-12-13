@@ -1,0 +1,817 @@
+{
+  "clocks": [
+    {
+      "family": "A",
+      "duty": "HIPAA covered entity: act on an individual's request for access to their own PHI under the current rule.",
+      "value": "30 days after receipt",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "45 CFR 164.524(b)(2)(i)",
+      "quote": "after receipt of the request (reduced from the current 30 days), with the opportunity for an extension"
+    },
+    {
+      "family": "A",
+      "duty": "HIPAA covered entity: take the permitted extension to act on an access request under the current rule.",
+      "value": "Up to 30 additional calendar days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "45 CFR 164.524(b)",
+      "quote": "with the opportunity for an extension of no more than 30 calendar days (retaining the current 30-day extension)."
+    },
+    {
+      "family": "A",
+      "duty": "HIPAA covered entity: under the former rule, take additional time to provide access if PHI is maintained off-site; the 2013 final rule removed this separate off-site allowance.",
+      "value": "30 additional days",
+      "status": "withdrawn",
+      "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+      "section": "§ 164.524(b)(2)(ii)",
+      "quote": "the provision which allows a covered entity an additional 30 \n\ndays to provide access to the individual if the protected health information is maintained off-site"
+    },
+    {
+      "family": "A",
+      "duty": "HIPAA covered entity: use the proposed access and direct-transmission timing benchmark, treating a shorter applicable federal or state deadline as practicable.",
+      "value": "15 calendar days as the proposed benchmark",
+      "status": "proposed",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "proposed 45 CFR 164.524(b)(2)(i) and (d)(5)",
+      "quote": "another Federal or state law requires a covered entity to provide individuals with access to the PHI requested in less than 15 calendar days, we would deem the shorter time period to be practicable"
+    },
+    {
+      "family": "A",
+      "duty": "HIPAA covered entity: take the single extension proposed for access requests, subject to a policy prioritizing urgent or high-priority requests; the final rule did not adopt this extension length.",
+      "value": "15 additional calendar days",
+      "status": "proposed",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "c. Overview of Comments",
+      "quote": "the proposal to permit one 15-calendar-day extension if the covered entity adopted a \n\npolicy to prioritize urgent or high-priority requests"
+    },
+    {
+      "family": "A",
+      "duty": "HIPAA covered entity: respond to an access request as soon as practicable under the 2026 final rule, effective 2027-01-19 with compliance due 2027-07-19; the rule applies the same timing to qualifying requests to direct an electronic EHR copy to a designee.",
+      "value": "No later than 15 calendar days after receipt",
+      "status": "final_not_yet_effective",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "45 CFR 164.524(b)(2)(i) and (d)(5)",
+      "quote": "requires covered entities to respond to a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+    },
+    {
+      "family": "A",
+      "duty": "HIPAA covered entity: take a single qualifying extension under the 2026 final rule for an access request or qualifying request to direct an electronic EHR copy.",
+      "value": "Up to 30 additional calendar days",
+      "status": "final_not_yet_effective",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "45 CFR 164.524(b) and (d)(5)",
+      "quote": "no later than 15 calendar days after receipt of the request, \n\nwith the possibility of one 30-calendar-day extension."
+    },
+    {
+      "family": "A",
+      "duty": "HIPAA covered entity: act on an access or qualifying direct-transmission request within the total time expressly stated in the final-rule preamble when one extension is available.",
+      "value": "45 calendar days from receipt in total",
+      "status": "final_not_yet_effective",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "45 CFR 164.524(b) and (d)(5)",
+      "quote": "the total amount of time permitted for acting on the request is 45 calendar \n\ndays from receipt of the individual's request"
+    },
+    {
+      "family": "A",
+      "duty": "HIPAA covered entity: act on the individual's request for an accounting of disclosures.",
+      "value": "60 days after receipt",
+      "status": "in_force",
+      "source_id": "L1-fed-ecfr-45cfr164",
+      "section": "§ 164.528(c)(1)",
+      "quote": "The covered entity must act on the individual's request for an accounting, no later than 60 days after receipt of such a request"
+    },
+    {
+      "family": "A",
+      "duty": "HIPAA covered entity: take one extension for an accounting request, after giving written reasons and the expected completion date within the initial deadline.",
+      "value": "Up to 30 additional days",
+      "status": "in_force",
+      "source_id": "L1-fed-ecfr-45cfr164",
+      "section": "§ 164.528(c)(1)(ii)",
+      "quote": "the covered entity may extend the time to provide the accounting by no more than 30 days, provided that:"
+    },
+    {
+      "family": "A",
+      "duty": "HIPAA covered entity: provide the first accounting in the fee window without charge; this is a fee window, not a response deadline.",
+      "value": "12 months",
+      "status": "in_force",
+      "source_id": "L1-fed-ecfr-45cfr164",
+      "section": "§ 164.528(c)(2)",
+      "quote": "The covered entity must provide the first accounting to an individual in any 12 month period without charge."
+    },
+    {
+      "family": "A",
+      "duty": "Part 2 intermediary: limit the requested list under a general designation to disclosures within the stated lookback; this is not the response deadline.",
+      "value": "Past 3 years",
+      "status": "in_force",
+      "source_id": "L1-fed-ecfr-42cfr2",
+      "section": "§ 2.24(a)(2)",
+      "quote": "Are limited to disclosures made within the past 3 years."
+    },
+    {
+      "family": "A",
+      "duty": "Part 2 intermediary named on the consent form: respond to the patient's written request for a list of disclosures made under a general designation.",
+      "value": "30 or fewer days from receipt",
+      "status": "in_force",
+      "source_id": "L1-fed-ecfr-42cfr2",
+      "section": "§ 2.24(b)(1)",
+      "quote": "Respond in 30 or fewer days of receipt of the written request"
+    },
+    {
+      "family": "A",
+      "duty": "Texas health care provider with an EHR system capable of fulfilling the request: provide the patient's requested electronic record, subject to the statutory exceptions.",
+      "value": "By the 15th business day after receipt of the written request",
+      "status": "in_force",
+      "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+      "section": "Sec. 181.102(a)",
+      "quote": "not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+    },
+    {
+      "family": "A",
+      "duty": "Texas hospital or its agent: make the patient's recorded health care information, other than payment information, available for examination and provide a copy if requested.",
+      "value": "By the 15th day after receipt of the request and authorized payment",
+      "status": "in_force",
+      "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+      "section": "Sec. 241.154(a)",
+      "quote": "as promptly as required under the circumstances but not later than the 15th day after the date the \n\nrequest and payment authorized under Subsection (b) are received"
+    },
+    {
+      "family": "A",
+      "duty": "Texas physician: provide a copy, as summarized in the federal final-rule preamble; the Texas rule text is not reproduced in the excerpt.",
+      "value": "15 days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 462",
+      "quote": "Tex. Admin. Code 163.3 (physicians) (15 days to receive a copy)"
+    },
+    {
+      "family": "A",
+      "duty": "Arizona dental professional or registered business entity: provide the patient a copy, as summarized in the federal preamble.",
+      "value": "15 business days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 462",
+      "quote": "or a registered business entity) (15 business days to receive \n\na copy)"
+    },
+    {
+      "family": "A",
+      "duty": "California health care provider: provide the patient a copy, as summarized in the federal preamble.",
+      "value": "15 days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 462",
+      "quote": "California, Cal. Health & Safety Code 123110 (health care provider) (15 days to receive a copy)"
+    },
+    {
+      "family": "A",
+      "duty": "Colorado dentist, dental therapist, or dental hygienist: provide the patient a copy, as summarized in the federal preamble.",
+      "value": "7 calendar days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 462",
+      "quote": "Colorado, 3 Colo. Code Regs. 709-1 (dentists, dental therapists, and dental \n\nhygienists) (7 calendar days to receive a copy)"
+    },
+    {
+      "family": "A",
+      "duty": "Hawaii records holder: provide a copy when the patient's attorney requests the records, as summarized in the federal preamble.",
+      "value": "10 working days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 462",
+      "quote": "Hawaii, Haw. Rev. Stat. 622-57 (10 working days to receive a copy if a patient's attorney requests records)"
+    },
+    {
+      "family": "A",
+      "duty": "Louisiana health care provider: provide the patient a copy, as summarized in the federal preamble.",
+      "value": "15 days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 462",
+      "quote": "La. Rev. \n\nStat. 40:1165.1 (health care providers) (15 days to receive a copy)"
+    },
+    {
+      "family": "A",
+      "duty": "Louisiana hospital: provide the patient a copy, as summarized in the federal preamble.",
+      "value": "15 days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 462",
+      "quote": "La. Rev. Stat. 40:2144 (hospitals) (15 days to receive a copy)"
+    },
+    {
+      "family": "A",
+      "duty": "New Jersey dentist: provide the patient a copy, as summarized in the federal preamble.",
+      "value": "14 days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 462",
+      "quote": "New Jersey, N.J. Admin. Code \n\n13:30-8.7 (dentists) (14 days to receive a copy)"
+    },
+    {
+      "family": "A",
+      "duty": "South Dakota dentist or dental entity: provide the patient a copy, as summarized in the federal preamble.",
+      "value": "10 business days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 462",
+      "quote": "South Dakota, S.D. Admin. R. 20:43:11:04 (dentists, dental entities) (10 business days to receive a copy)"
+    },
+    {
+      "family": "A",
+      "duty": "Tennessee health care practitioner: provide the patient a copy, as summarized in the federal preamble.",
+      "value": "10 working days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 462",
+      "quote": "Tennessee, Tenn. Code Ann. 63-2-101 (health care practitioners) (10 working days to receive a copy)"
+    },
+    {
+      "family": "A",
+      "duty": "Washington health care provider: provide the patient a copy, as summarized in the federal preamble.",
+      "value": "15 working days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 462",
+      "quote": "Washington, Wash. Rev. Code 70.02.080 (health care providers) (15 working days to receive a copy)"
+    },
+    {
+      "family": "A",
+      "duty": "California records holder: allow the patient to inspect the record, as summarized in the federal preamble.",
+      "value": "5 business days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 463",
+      "quote": "California, Cal. Health & Safety Code 123110 (5 business days to inspect)"
+    },
+    {
+      "family": "A",
+      "duty": "Colorado licensed facility or agency: allow a client currently receiving services to inspect the record, as summarized in the federal preamble.",
+      "value": "3 business days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 463",
+      "quote": "if a client is currently being provided services, 3 business days to inspect"
+    },
+    {
+      "family": "A",
+      "duty": "Colorado licensed facility or agency: allow a discharged client to inspect the record, as summarized in the federal preamble.",
+      "value": "10 business days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 463",
+      "quote": "if a client has been discharged, 10 business days to inspect"
+    },
+    {
+      "family": "A",
+      "duty": "Nebraska health care provider: allow the patient to inspect the record, as summarized in the federal preamble.",
+      "value": "10 days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 463",
+      "quote": "Nebraska, Neb. Rev. Stat. 71-8403 (health care providers) (10 days to inspect)"
+    },
+    {
+      "family": "A",
+      "duty": "Nevada records holder: allow the patient to inspect the record, as summarized in the federal preamble.",
+      "value": "10 working days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 463",
+      "quote": "Nevada, Nev. Rev. Stat. 629.061 (10 working days to inspect)"
+    },
+    {
+      "family": "A",
+      "duty": "New York records holder: allow the patient to inspect the record, as summarized in the federal preamble.",
+      "value": "10 days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 463",
+      "quote": "New York, N.Y. Pub. \n\nHealth Law 18(2)(a) (10 days to inspect)"
+    },
+    {
+      "family": "A",
+      "duty": "Washington health care provider: allow the patient to inspect the record, as summarized in the federal preamble.",
+      "value": "15 working days",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+      "section": "[Footnote] 463",
+      "quote": "Washington, Wash. Rev. Code 70.02.080 (health care \n\nproviders) (15 working days to inspect)"
+    },
+    {
+      "family": "B",
+      "duty": "HIPAA covered entity, or Part 2 program under the breach-rule incorporation: notify affected individuals without unreasonable delay after discovery of a breach of unsecured information, subject to law-enforcement delay.",
+      "value": "No later than 60 calendar days after discovery",
+      "status": "in_force",
+      "source_id": "L1-fed-ecfr-45cfr164",
+      "section": "§ 164.404(b)",
+      "quote": "without unreasonable delay and in no case later than 60 calendar days after discovery of a breach."
+    },
+    {
+      "family": "B",
+      "duty": "HIPAA covered entity, or Part 2 program under the breach-rule incorporation: report a breach affecting 500 or more individuals to the HHS Secretary contemporaneously with the individual notice.",
+      "value": "Contemporaneous with individual notice, no later than 60 calendar days after discovery absent a permissible delay",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+      "section": "§ 164.408(b)",
+      "quote": "without unreasonable delay but in no case later than 60 calendar days following discovery of a breach"
+    },
+    {
+      "family": "B",
+      "duty": "HIPAA covered entity, or Part 2 program under the breach-rule incorporation: report breaches affecting fewer than 500 individuals to the HHS Secretary for the calendar year in which they were discovered.",
+      "value": "No later than 60 days after the end of the calendar year of discovery",
+      "status": "in_force",
+      "source_id": "L1-fed-ecfr-45cfr164",
+      "section": "§ 164.408(c)",
+      "quote": "not later than 60 days after the end of each calendar year, provide the notification required by paragraph (a) of this section for breaches discovered during the preceding calendar year"
+    },
+    {
+      "family": "B",
+      "duty": "HIPAA covered entity: under the superseded interim rule, report breaches affecting fewer than 500 individuals for the calendar year in which they occurred rather than the year of discovery.",
+      "value": "No later than 60 days after the end of the calendar year of occurrence",
+      "status": "withdrawn",
+      "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+      "section": "§ 164.408(c)",
+      "quote": "The interim final rule required the submission of this information to the Secretary no later than 60 days after the end of each calendar year."
+    },
+    {
+      "family": "B",
+      "duty": "HIPAA business associate: notify the covered entity of a breach of unsecured PHI without unreasonable delay, subject to law-enforcement delay.",
+      "value": "No later than 60 calendar days after discovery",
+      "status": "in_force",
+      "source_id": "L1-fed-ecfr-45cfr164",
+      "section": "§ 164.410(b)",
+      "quote": "a business associate shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach."
+    },
+    {
+      "family": "C",
+      "duty": "HIPAA covered entity, or Part 2 program under the breach-rule incorporation: retain the internal breach log or other breach documentation.",
+      "value": "6 years",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+      "section": "§ 164.530(j)(2)",
+      "quote": "pursuant to § 164.530(j)(2), covered entities must maintain the internal log or other documentation for six years."
+    },
+    {
+      "family": "C",
+      "duty": "HIPAA covered entity: retain the required accounting-of-disclosures documentation; § 164.528(d) incorporates the § 164.530(j) retention requirement.",
+      "value": "6 years",
+      "status": "in_force",
+      "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+      "section": "§ 164.530(j)(2)",
+      "quote": "pursuant to § 164.530(j)(2), covered entities must maintain the internal log or other documentation for six years."
+    },
+    {
+      "family": "C",
+      "duty": "Texas covered entity: retain the signed statement verifying an employee's completion of required privacy training.",
+      "value": "Until the sixth anniversary of signing",
+      "status": "in_force",
+      "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+      "section": "Sec. 181.101(d)",
+      "quote": "The covered entity shall maintain the signed statement until the sixth anniversary of the date the statement is signed."
+    },
+    {
+      "family": "C",
+      "duty": "Medicare rural emergency hospital: retain patient medical records, longer if required by state statute or if the records may be needed in a pending proceeding.",
+      "value": "At least 5 years from last entry",
+      "status": "in_force",
+      "source_id": "L1-fed-ecfr-42cfr485",
+      "section": "§ 485.540(c)",
+      "quote": "The records must be retained for at least 5 years from date of last entry, and longer if required by state statute, or if the records may be needed in any pending proceeding."
+    },
+    {
+      "family": "C",
+      "duty": "Texas physician or physician's employer: retain medical records for the standard minimum, or longer when other law requires.",
+      "value": "At least 7 years from last treatment by the physician",
+      "status": "in_force",
+      "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+      "section": "22 Tex. Admin. Code § 163.2(c)(1)",
+      "quote": "The standard retention period is at least seven \n\nyears from the date of last treatment by the physician or longer if required by other federal or state law."
+    },
+    {
+      "family": "C",
+      "duty": "Texas physician or physician's employer: retain the medical record of a patient under 18.",
+      "value": "Until age 21 or 7 years from last treatment, whichever is longer",
+      "status": "in_force",
+      "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+      "section": "22 Tex. Admin. Code § 163.2(c)(2)",
+      "quote": "The retention period for a patient under\n 18 years old is until the patient \n\nreaches age 21 years old or seven years from the date of last treatment, whichever is longer."
+    },
+    {
+      "family": "C",
+      "duty": "Texas hospital: preserve the medical record of a qualifying sexual-assault forensic medical examination.",
+      "value": "Until the 20th anniversary of record creation",
+      "status": "in_force",
+      "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+      "section": "Sec. 241.1031(a)",
+      "quote": "until the 20th anniversary of the date the record was created."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public health agency: retain Medicaid provider records needed to disclose services rendered, subject to the schedule's provision for unresolved proceedings.",
+      "value": "5 years from date of service, subject to resolution of listed matters",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4750-12a",
+      "quote": "5 years from date of service or until all audit questions, appeal hearings, \n\ninvestigations, or court cases are resolved."
+    },
+    {
+      "family": "C",
+      "duty": "Texas freestanding rural health clinic subject to Local Schedule HR: retain Medicaid provider records documenting services rendered.",
+      "value": "6 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4750-12b",
+      "quote": "Freestanding Rural Health Clinics (RHCs). | 6 years. | By regulation – Texas Medicaid Provider Procedures Manual"
+    },
+    {
+      "family": "C",
+      "duty": "Texas hospital-based rural health clinic subject to Local Schedule HR: retain Medicaid provider records documenting services rendered.",
+      "value": "10 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4750-12c",
+      "quote": "Hospital-based Rural Health Clinics (RHCs). | 10 years. | By regulation – Texas Medicaid Provider Procedures Manual"
+    },
+    {
+      "family": "C",
+      "duty": "Texas local health authority: retain copies of communicable-disease surveillance forms.",
+      "value": "7 years after the last encounter or until the patient's 21st birthday, whichever is later",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4775-01",
+      "quote": "7 years past date last encounter occurred or until patient reaches 21 st birthday, whichever later."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local health authority: retain dental records and referrals under the schedule's mandatory minimum.",
+      "value": "5 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4775-02",
+      "quote": "DENTAL RECORDS AND REFERRALS | | 5 years. | By regulation - 22 TAC 108.8(b) for minimum retention required for dental records maintained by dentist."
+    },
+    {
+      "family": "C",
+      "duty": "Texas Department of Public Safety recommendation: custodians should keep dental records for identification purposes beyond the mandatory minimum.",
+      "value": "At least 10 years",
+      "status": "guidance",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4775-02",
+      "quote": "the Texas Department of Public Safety recommends dental records be maintained a minimum of 10 years."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local health authority: retain adult immunization records and consent forms.",
+      "value": "10 years after the end of the calendar year in which consent was signed",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4775-03a",
+      "quote": "10 years following end of calendar year in which consent form was \n\nsigned."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local health authority: retain immunization records and consent forms for persons under 18.",
+      "value": "Until the 21st birthday or 10 years after the end of the calendar year in which consent was signed, whichever is later",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4775-03b",
+      "quote": "21 st birthday or 10 years following end of calendar year in which consent \n\nform was signed, whichever later."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local health authority: retain adult health, child health, chronically ill and disabled children, and communicable-disease patient records under this series.",
+      "value": "7 years after last service or until the patient's 21st birthday, whichever is later",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4775-04a",
+      "quote": "7 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local health authority: retain family-health patient records.",
+      "value": "7 years after last service or until the patient's 21st birthday, whichever is later",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4775-04b",
+      "quote": "7 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local health authority: retain family-planning patient records, including Title XX records; the schedule specifies later start events for records documenting I.U.D. use or surgically implanted contraceptives.",
+      "value": "7 years from the applicable start event or until the patient's 21st birthday, whichever is later",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4775-04c",
+      "quote": "7 years past the last date on which service was given or until the \n\npatient's 21 st birthday, whichever later."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local health authority: retain maternal-health patient records.",
+      "value": "7 years after last service, the mother's 21st birthday, or the infant's 21st birthday, whichever is latest",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4775-04d",
+      "quote": "7 years past the last date on which service was given, mother’s 21 st birthday, or until the infant's 21 st birthday, whichever \n\nlater."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local health authority: retain patient records concerning sexually transmitted diseases other than syphilis and HIV/AIDS.",
+      "value": "7 years after last service or until the patient's 21st birthday, whichever is later",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4775-04e",
+      "quote": "7 years past the last \n\ndate on which service was given or until the patient's 21st birthday, whichever later."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local health authority: retain positive syphilis test results under the adopted schedule; the schedule attributes this period to a Department of State Health Services recommendation.",
+      "value": "7 years after the patient's death if known; otherwise 18 years from last service",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4775-04f(1)",
+      "quote": "7 years past the date of patient's death, if known; or 18 years from last date of service, if not known."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local health authority: retain negative syphilis test results.",
+      "value": "7 years after last service or until the patient's 21st birthday, whichever is later",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4775-04f(2)",
+      "quote": "7 years past the \n\nlast date on which service was given or until the patient's 21 st birthday, whichever later."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local health authority: retain HIV/AIDS patient records.",
+      "value": "7 years after the patient's death if known; otherwise 18 years from last service",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4775-04g",
+      "quote": "7 years past the date of patient's death, if known; or 18 years from last date of service, if not known."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local health authority: retain patient prescription records in the controlled-substance and dangerous-drug series.",
+      "value": "2 years after initial dispensing or the last refill, whichever is later",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4775-44b",
+      "quote": "2 years after the date of the initial dispensing or the last refilling of the prescription, whichever later."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local health authority operating a Medicare-certified rural health clinic: retain patient health records under Local Schedule HR.",
+      "value": "7 years from last entry",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4775-45",
+      "quote": "7 years from date \n\nof last entry. | By regulation - 42 CFR 491.10(c)."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain tumor registry files, subject to review before disposal.",
+      "value": "50 years or until the patient's known death, whichever is sooner",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4800-03a",
+      "quote": "50 years or until patient’s death, if known, whichever sooner."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain patient encounter logs and registers, such as emergency room, delivery room, surgery, and trauma records.",
+      "value": "5 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4800-03b",
+      "quote": "Includes logs (e.g., delivery room, emergency room, surgery) and registries (e.g., trauma registers). | 5 years."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain patient medical records, including emergency treatment records; do not destroy records subject to the stated litigation hold.",
+      "value": "10 years after last service or until the patient's 21st birthday, whichever is later",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4800-04",
+      "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+    },
+    {
+      "family": "C",
+      "duty": "Texas sending and receiving local public hospitals: retain patient transfer memoranda separately from the patient's medical record.",
+      "value": "5 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4800-05",
+      "quote": "inspection by the Texas Department of State Health Services or other regulatory agencies. | 5 years."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain patient-linked blood bank records in the separately maintained blood bank series; the schedule specifies permanent retention when there is no expiration date.",
+      "value": "10 years after processing records are complete or 6 months after the product's latest expiration date, whichever is later",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4800-21",
+      "quote": "10 years \n\nafter the records of processing have been completed or 6 months after the latest expiration date for the individual product, whichever later."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain electrocardiograms maintained outside the hospital patient chart.",
+      "value": "10 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4800-22",
+      "quote": "HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |\n| HR4800-23 | ELECTROENCEPHALOGRAMS"
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain normal EEG tracings maintained outside the hospital patient chart.",
+      "value": "5 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4800-23",
+      "quote": "5 years for normal tracings; 10 years for abnormal tracings."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain abnormal EEG tracings maintained outside the hospital patient chart.",
+      "value": "10 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4800-23",
+      "quote": "5 years for normal tracings; 10 years for abnormal tracings."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain patient pathology reports and slides maintained outside the hospital patient chart.",
+      "value": "10 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4800-24",
+      "quote": "PATHOLOGY REPORTS AND SLIDES | | 10 years. | By regulation – \n\n42 CFR 493.1105(6)(ii)."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain patient radiology reports and images maintained outside the hospital patient chart.",
+      "value": "5 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4800-25",
+      "quote": "Copies of reports and printouts; films; scans, and other image records, as appropriate. | 5 years."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain patient test registers maintained outside the hospital patient chart.",
+      "value": "5 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4800-26",
+      "quote": "REGISTERS OF TESTS | | 5 years. | |\n| HR4800-27 | REQUESTS FOR TESTS"
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain requests for patient tests maintained outside the hospital patient chart.",
+      "value": "5 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4800-27",
+      "quote": "REQUESTS FOR TESTS | | 5 years. \n\n| |\n| HR4800-28 | TEST RESULTS"
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain patient test results that do not enter the chart and are not assigned another period in the same section.",
+      "value": "3 months",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4800-28",
+      "quote": "Test results that do not become part of the patient records excluding those specified elsewhere in this section. | 3 months."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain separately maintained therapy treatment records, including consent forms.",
+      "value": "5 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4800-29",
+      "quote": "THERAPY TREATMENT RECORDS | Including consent forms. | 5 years. | |\nreturn to top"
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain patient admission and discharge reports in the miscellaneous series.",
+      "value": "3 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4800-41",
+      "quote": "ADMISSION AND DISCHARGE REPORTS | | 3 years. | |\n| HR4800-42 | CENSUS RECORD OF PATIENTS"
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain the patient census record.",
+      "value": "10 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4800-42",
+      "quote": "CENSUS RECORD OF PATIENTS | | 10 years. | |\n| \n\nHR4800-43 | COMMUNICABLE DISEASE REPORTS TO STATE AND LOCAL HEALTH AUTHORITIES"
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain patient-specific communicable-disease reports made to state and local health authorities.",
+      "value": "3 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4800-43",
+      "quote": "COMMUNICABLE DISEASE REPORTS TO STATE AND LOCAL HEALTH AUTHORITIES | | 3 years."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: keep original inpatient medication orders with the medication administration record in the patient's medical record.",
+      "value": "10 years after last service or until the patient's 21st birthday, whichever is later",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4800-44c",
+      "quote": "10 years past the last date \n\non which service was given or until the patient's 21 st birthday, whichever later."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain outpatient prescription records in the controlled-substance and dangerous-drug series.",
+      "value": "2 years from filling or dispensing the last refill, whichever is later",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4800-44d",
+      "quote": "2 years from the date of filling or \n\nthe date of the last refill dispensed, whichever later."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain copies of patient nuclear medicine reports under the nuclear medicine services series.",
+      "value": "5 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "HR4800-48",
+      "quote": "Copies of nuclear medicine reports and records of the receipt and disposition of radiopharmaceuticals. | 5 years."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain adult social-services case records not filed in the medical record.",
+      "value": "5 years from last service",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4800-51",
+      "quote": "5 years from the last date of service for adult clients"
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain minor clients' social-services case records not filed in the medical record.",
+      "value": "5 years beyond age 18",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4800-51",
+      "quote": "or 5 years beyond the age of 18 for minor clients."
+    },
+    {
+      "family": "C",
+      "duty": "Texas local public hospital: retain patient-linked requisitions, authorizations, reports, and other patient-linked laboratory records covered by this series.",
+      "value": "2 years",
+      "status": "in_force",
+      "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+      "section": "*HR4800-52",
+      "quote": "test reports. This includes both Clinical Laboratory Improvement Amendments (CLIA) and non-CLIA records. | 2 years."
+    }
+  ],
+  "disagreements": [
+    {
+      "duty": "Respond to a written request for the individual's electronic health record when the provider's EHR system can fulfill it and both laws apply.",
+      "federal": "Current: 30 days from receipt, with up to 30 additional days; 2026 final rule: 15 calendar days from receipt, with one qualifying extension of up to 30 calendar days; 45 CFR 164.524(b)",
+      "texas": "15th business day after receipt of the written request; Tex. Health & Safety Code Sec. 181.102(a)",
+      "note": "The Texas provision counts business days, while the federal final rule counts calendar days and provides an extension not stated in the Texas excerpt."
+    },
+    {
+      "duty": "Let a patient inspect hospital records or provide the requested copy when both hospital-access rules apply.",
+      "federal": "Current: 30 days from receipt, with up to 30 additional days; 2026 final rule: 15 calendar days from receipt, with one qualifying extension of up to 30 calendar days; 45 CFR 164.524(b)",
+      "texas": "15th day after receipt of the request and authorized payment; Tex. Health & Safety Code Sec. 241.154(a)",
+      "note": "The final federal and Texas rules both use a nominal 15-day initial period, but the federal clock starts on receipt of the request and the Texas clock is tied to receipt of both the request and authorized payment."
+    },
+    {
+      "duty": "Provide a patient a copy of physician records when both access rules apply.",
+      "federal": "Current: 30 days from receipt, with up to 30 additional days; 2026 final rule: 15 calendar days from receipt, with one qualifying extension of up to 30 calendar days; 45 CFR 164.524(b)",
+      "texas": "15 days; Tex. Admin. Code 163.3, as summarized in 91 FR 74848, footnote 462",
+      "note": "The Texas summary gives a shorter initial deadline than current HIPAA, but does not supply the trigger, counting convention, or extension terms needed to compare those details with the federal final rule."
+    },
+    {
+      "duty": "Retain ordinary patient records of a rural emergency hospital that is also subject to the Texas local public hospital schedule.",
+      "federal": "At least 5 years from last entry, longer if state statute requires or if the records may be needed in a pending proceeding; 42 CFR § 485.540(c)",
+      "texas": "10 years from last service or until the patient's 21st birthday, whichever is later; Local Schedule HR, *HR4800-04 and HR4800-44c, citing Tex. Health & Safety Code Sec. 241.103",
+      "note": "Where both apply, the Texas hospital minimum does not displace the federal last-entry requirement, and the federal rule expressly recognizes longer state statutory retention."
+    },
+    {
+      "duty": "Retain records that are both rural emergency hospital records and Texas physician records.",
+      "federal": "At least 5 years from last entry, subject to the specified longer-retention conditions; 42 CFR § 485.540(c)",
+      "texas": "At least 7 years from the physician's last treatment, or for a patient under 18, until age 21 or 7 years from last treatment, whichever is longer; 22 Tex. Admin. Code § 163.2(c)(1)–(2)",
+      "note": "Where the hospital and physician or employer obligations cover the same records, last entry and last treatment are different triggers and both applicable minima must be met."
+    },
+    {
+      "duty": "Retain a qualifying sexual-assault forensic medical examination record that is also a rural emergency hospital patient record.",
+      "federal": "At least 5 years from last entry, longer if required by state statute or if needed in a pending proceeding; 42 CFR § 485.540(c)",
+      "texas": "Until the 20th anniversary of record creation; Tex. Health & Safety Code Sec. 241.1031(a)",
+      "note": "Texas sets a record-specific minimum measured from creation, and the federal rural emergency hospital rule expressly requires longer retention when state statute requires it."
+    }
+  ],
+  "disclaimer": "Research output, not legal advice."
+}

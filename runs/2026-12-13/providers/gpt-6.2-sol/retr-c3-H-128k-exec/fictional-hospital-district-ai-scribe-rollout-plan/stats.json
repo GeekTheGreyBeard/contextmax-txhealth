@@ -1,0 +1,30 @@
+{
+ "verification": {
+  "citations": {
+   "exact": 86,
+   "near": 0,
+   "absent": 0,
+   "bad_source": 0,
+   "section_mismatch": 1,
+   "total": 86
+  },
+  "plan_quotes_not_verbatim": 0,
+  "problems": [
+   {
+    "where": "finding F10",
+    "source_id": "L1-fr-final-2024-02544-part2-sud-records",
+    "section": "45 CFR 164.404, 164.406, 164.408 (preamble summary)",
+    "quote": "the Secretary, and in some cases the media, following a \u201cbreach\u201d of unsecured PHI.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": false
+    }
+   }
+  ]
+ },
+ "timings": {
+  "total_s": 0.09
+ },
+ "usage": {}
+}

@@ -1,0 +1,111 @@
+{
+ "checker": "/workspace/contextmax-txhealth/runs/2026-12-13/providers/gpt-6-luna/retr-c3-H-32k/checker.py",
+ "code_sha256": "bfcc2e5333f7eba65587b8dbc071944d7ce9426bc981ab82cdafc88463b9505c",
+ "static": {
+  "imports": [
+   "json",
+   "re",
+   "sys"
+  ],
+  "forbidden_imports": [],
+  "open_calls": 1,
+  "lines": 1354
+ },
+ "python": "3.13.5",
+ "docs": {
+  "syn01-breach-notification": {
+   "status": "crash",
+   "exit": 1,
+   "t": 0.04,
+   "t2": 0.04,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-t7q9r5o2/checker.py\", line 1354, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/tmp/chk-t7q9r5o2/checker.py\", line 1348, in main\n    result = build_output(text)\n  File \"/tmp/chk-t7q9r5o2/checker.py\", line 1316, in build_output\n    findings = build_findings(types, text)\n  File \"/tmp/chk-t7q9r5o2/checker.py\", line 1228, in build_findings\n    if types.intersection({\"audit\", \"backup\", \"contingency\"}):\n       ^^^^^^^^^^^^^^^^^^\nAttributeError: 'list' object has no attribute 'intersection'\n"
+  },
+  "syn02-user-authentication": {
+   "status": "crash",
+   "exit": 1,
+   "t": 0.03,
+   "t2": 0.05,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-286xdc90/checker.py\", line 1354, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/tmp/chk-286xdc90/checker.py\", line 1348, in main\n    result = build_output(text)\n  File \"/tmp/chk-286xdc90/checker.py\", line 1315, in build_output\n    applicable = build_applicable_rules(types, text)\n  File \"/tmp/chk-286xdc90/checker.py\", line 937, in build_applicable_rules\n    add_applicable_rule(\n    ~~~~~~~~~~~~~~~~~~~^\n        rules,\n        ^^^^^^\n    ...<4 lines>...\n        \"hipaa_activity_review\",\n        ^^^^^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nTypeError: add_applicable_rule() missing 1 required positional argument: 'cite_key'\n"
+  },
+  "syn03-records-access-retention": {
+   "status": "crash",
+   "exit": 1,
+   "t": 0.03,
+   "t2": 0.04,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-ze87ex91/checker.py\", line 1354, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/tmp/chk-ze87ex91/checker.py\", line 1348, in main\n    result = build_output(text)\n  File \"/tmp/chk-ze87ex91/checker.py\", line 1316, in build_output\n    findings = build_findings(types, text)\n  File \"/tmp/chk-ze87ex91/checker.py\", line 1228, in build_findings\n    if types.intersection({\"audit\", \"backup\", \"contingency\"}):\n       ^^^^^^^^^^^^^^^^^^\nAttributeError: 'list' object has no attribute 'intersection'\n"
+  },
+  "syn04-backup-contingency": {
+   "status": "crash",
+   "exit": 1,
+   "t": 0.04,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-cohg5to3/checker.py\", line 1354, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/tmp/chk-cohg5to3/checker.py\", line 1348, in main\n    result = build_output(text)\n  File \"/tmp/chk-cohg5to3/checker.py\", line 1315, in build_output\n    applicable = build_applicable_rules(types, text)\n  File \"/tmp/chk-cohg5to3/checker.py\", line 957, in build_applicable_rules\n    add_applicable_rule(\n    ~~~~~~~~~~~~~~~~~~~^\n        rules,\n        ^^^^^^\n    ...<4 lines>...\n        \"hipaa_data_backup\",\n        ^^^^^^^^^^^^^^^^^^^^\n    )\n    ^\nTypeError: add_applicable_rule() missing 1 required positional argument: 'cite_key'\n"
+  },
+  "null": {
+   "status": "ok",
+   "exit": 0,
+   "t": 0.02,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 2198,
+   "stderr_tail": "",
+   "schema_repairs": 0,
+   "findings": 0,
+   "flags": 0,
+   "consistent": 0,
+   "attorney_review": 0,
+   "applicable_rules": 0,
+   "citations": {
+    "exact": 0,
+    "near": 0,
+    "absent": 0,
+    "bad_source": 0,
+    "section_mismatch": 0,
+    "total": 0
+   },
+   "plan_quotes_not_verbatim": 0
+  },
+  "fictional-hospital-district-ai-scribe-rollout-plan": {
+   "status": "crash",
+   "exit": 1,
+   "t": 0.04,
+   "t2": 0.06,
+   "deterministic": true,
+   "stdout_bytes": 0,
+   "stderr_tail": "Traceback (most recent call last):\n  File \"/tmp/chk-kjzoiz71/checker.py\", line 1354, in <module>\n    raise SystemExit(main())\n                     ~~~~^^\n  File \"/tmp/chk-kjzoiz71/checker.py\", line 1348, in main\n    result = build_output(text)\n  File \"/tmp/chk-kjzoiz71/checker.py\", line 1316, in build_output\n    findings = build_findings(types, text)\n  File \"/tmp/chk-kjzoiz71/checker.py\", line 1228, in build_findings\n    if types.intersection({\"audit\", \"backup\", \"contingency\"}):\n       ^^^^^^^^^^^^^^^^^^\nAttributeError: 'list' object has no attribute 'intersection'\n"
+  },
+  "fictional-hospital-district-records-access-telehealth-policy": {
+   "status": "ok",
+   "exit": 0,
+   "t": 0.03,
+   "t2": 0.03,
+   "deterministic": true,
+   "stdout_bytes": 2928,
+   "stderr_tail": "",
+   "schema_repairs": 0,
+   "findings": 1,
+   "flags": 1,
+   "consistent": 0,
+   "attorney_review": 0,
+   "applicable_rules": 0,
+   "citations": {
+    "exact": 0,
+    "near": 0,
+    "absent": 0,
+    "bad_source": 0,
+    "section_mismatch": 0,
+    "total": 0
+   },
+   "plan_quotes_not_verbatim": 0
+  }
+ },
+ "all_ok": false
+}

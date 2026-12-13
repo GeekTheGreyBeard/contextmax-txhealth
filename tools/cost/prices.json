@@ -1,0 +1,136 @@
+{
+ "checked": "2026-12-13",
+ "note": "USD per 1M tokens, standard (non-batch) tier, list prices read on the official pages on 2026-12-13. long_* rates apply to the WHOLE request once the prompt passes long_threshold input tokens.",
+ "models": {
+  "subq-savant-1.4": {
+   "provider": "SubQ",
+   "in": 0.1,
+   "cached": 0.01,
+   "out": 0.5,
+   "max_input": 4194304,
+   "long_threshold": null,
+   "src": "https://subq.ai/pricing",
+   "notes": "Page also says 'Free until December 13'. Reasoning tokens bill as output (third-party reviews; SubQ page lists one rate card). docs.subq.ai models page lists Savant as Preview with all rates 'Free' (read 2026-12-13).",
+   "cache_write_x": 1.0,
+   "cache": "implicit (automatic); usage.prompt_tokens_details.cached_tokens; prompt_cache_key or x-session-id helps; no published TTL/minimum; no long-context premium. https://docs.subq.ai/using-the-api/models/"
+  },
+  "gpt-6.3-astra": {
+   "provider": "OpenAI",
+   "in": 8.0,
+   "cached": 0.4,
+   "out": 40.0,
+   "long_threshold": 272000,
+   "long_in": 16.0,
+   "long_out": 60.0,
+   "max_input": 922000,
+   "src": "https://developers.openai.com/api/docs/pricing ; https://developers.openai.com/api/docs/models/gpt-6.3-astra",
+   "notes": "Flagship. Max input taken as 922k like gpt-6.2-sol (model page lists the long-context rule; window 1.05M per third-party listings).",
+   "cache_write_x": 1.25,
+   "cache": "automatic (implicit) by default; min 1,024 tokens; default 30-min minimum lifetime (12 h at 2.5x write, Responses API); writes 1.25x input; reads 0.05x (Astra/Sol/Terra) or 0.1x (others). https://developers.openai.com/api/docs/guides/prompt-caching"
+  },
+  "gpt-6.2-sol": {
+   "provider": "OpenAI",
+   "in": 2.0,
+   "cached": 0.1,
+   "out": 10.0,
+   "long_threshold": 272000,
+   "long_in": 4.0,
+   "long_out": 15.0,
+   "max_input": 922000,
+   "src": "https://developers.openai.com/api/docs/models/gpt-6.2-sol",
+   "notes": "Everyday model; 922,000 max input, 128,000 max output (model page).",
+   "cache_write_x": 1.25,
+   "cache": "automatic (implicit) by default; min 1,024 tokens; default 30-min minimum lifetime (12 h at 2.5x write, Responses API); writes 1.25x input; reads 0.05x (Astra/Sol/Terra) or 0.1x (others). https://developers.openai.com/api/docs/guides/prompt-caching"
+  },
+  "gpt-6-luna": {
+   "provider": "OpenAI",
+   "in": 0.1,
+   "cached": 0.01,
+   "out": 0.5,
+   "long_threshold": 272000,
+   "long_in": 0.2,
+   "long_out": 0.75,
+   "max_input": 922000,
+   "src": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+   "notes": "Cheapest tier. Model page gives prices and the >272k rule, not the window; ~1.05M per third-party listings, 922k assumed.",
+   "cache_write_x": 1.25,
+   "cache": "automatic (implicit) by default; min 1,024 tokens; default 30-min minimum lifetime (12 h at 2.5x write, Responses API); writes 1.25x input; reads 0.05x (Astra/Sol/Terra) or 0.1x (others). https://developers.openai.com/api/docs/guides/prompt-caching"
+  },
+  "claude-opus-5-5": {
+   "provider": "Anthropic",
+   "in": 4.0,
+   "cached": 0.2,
+   "out": 20.0,
+   "long_threshold": null,
+   "max_input": 1000000,
+   "token_factor": 1.3,
+   "src": "https://platform.claude.com/docs/en/about-claude/pricing ; https://platform.claude.com/docs/en/models/opus-5-5/overview",
+   "notes": "1M window billed flat. Newer tokenizer gives ~30% more tokens for the same text (pricing page), applied as x1.3 to input. ESTIMATE ONLY: no account, no live test.",
+   "cache_write_x": 1.25,
+   "cache_write_1h_x": 2.0,
+   "cache": "explicit opt-in (cache_control, top-level automatic or block breakpoints); min 512 tokens; 5-min TTL (writes 1.25x) or 1-h TTL (writes 2x); hits 0.05x on Opus/Sonnet 5.5. https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+  },
+  "claude-sonnet-5-5": {
+   "provider": "Anthropic",
+   "in": 2.0,
+   "cached": 0.1,
+   "out": 10.0,
+   "long_threshold": null,
+   "max_input": 1000000,
+   "token_factor": 1.3,
+   "src": "https://platform.claude.com/docs/en/about-claude/pricing",
+   "notes": "As Opus. ESTIMATE ONLY.",
+   "cache_write_x": 1.25,
+   "cache_write_1h_x": 2.0,
+   "cache": "explicit opt-in (cache_control, top-level automatic or block breakpoints); min 512 tokens; 5-min TTL (writes 1.25x) or 1-h TTL (writes 2x); hits 0.05x on Opus/Sonnet 5.5. https://platform.claude.com/docs/en/build-with-claude/prompt-caching"
+  },
+  "grok-4.7": {
+   "provider": "SpaceXSI (xAI)",
+   "in": 2.0,
+   "cached": 0.5,
+   "out": 6.0,
+   "long_threshold": 200000,
+   "long_in": 4.0,
+   "long_out": 12.0,
+   "max_input": 500000,
+   "src": "https://x.ai/docs/developers/pricing ; https://x.ai/docs/developers/models",
+   "notes": "Flagship, 500k window (prompt + output).",
+   "cache_write_x": 1.0,
+   "cache": "automatic; no write charge; no published TTL or minimum (entries can be evicted any time; set prompt_cache_key / x-grok-conv-id). Long-context rates apply to cached tokens too once the prompt passes 200k. https://x.ai/docs/developers/advanced-api-usage/prompt-caching"
+  },
+  "grok-4.3": {
+   "provider": "SpaceXSI (xAI)",
+   "in": 1.25,
+   "cached": 0.2,
+   "out": 2.5,
+   "long_threshold": 200000,
+   "long_in": 2.5,
+   "long_out": 5.0,
+   "max_input": 1000000,
+   "src": "https://x.ai/docs/developers/pricing",
+   "notes": "Cheaper, 1M window.",
+   "cache_write_x": 1.0,
+   "cache": "automatic; no write charge; no published TTL or minimum (entries can be evicted any time; set prompt_cache_key / x-grok-conv-id). Long-context rates apply to cached tokens too once the prompt passes 200k. https://x.ai/docs/developers/advanced-api-usage/prompt-caching"
+  }
+ },
+ "batch": {
+  "OpenAI": "50% off (Batch API)",
+  "Anthropic": "50% off (Message Batches); cache hits best-effort",
+  "SpaceXSI (xAI)": "20% off grok-4.x (Batch API, typically within 24 h)",
+  "SubQ": "none published"
+ },
+ "embeddings": {
+  "text-embedding-3-small": {
+   "in": 0.02,
+   "src": "https://developers.openai.com/api/docs/models/text-embedding-3-small"
+  },
+  "text-embedding-3-large": {
+   "in": 0.13,
+   "src": "same page"
+  },
+  "local BGE-M3 on Greydesk GPU": {
+   "in": 0.0,
+   "note": "electricity only; hardware already owned"
+  }
+ }
+}

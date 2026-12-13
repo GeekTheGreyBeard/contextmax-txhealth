@@ -1,0 +1,63 @@
+{
+ "verification": {
+  "citations": {
+   "exact": 55,
+   "near": 0,
+   "absent": 4,
+   "bad_source": 0,
+   "section_mismatch": 0,
+   "total": 59
+  },
+  "plan_quotes_not_verbatim": 0,
+  "problems": [
+   {
+    "where": "applicable_rules: 42 CFR Part 2",
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.12(b)(3)",
+    "quote": "It is supported by funds provided by any department or agency of the United States by being a recipient of federal financial assistance in any form",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.82,
+     "section_found": true
+    }
+   },
+   {
+    "where": "finding F7",
+    "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+    "section": "Tex. Health & Safety Code \u00a7181.006",
+    "quote": "an individual's protected health information is not public information and is not subject to disclosure under Chapter 552, Government Code.",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.82,
+     "section_found": true
+    }
+   },
+   {
+    "where": "attorney_review: Part 2 program status and overlapping Texas confidentiality ",
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.12(b)(3)",
+    "quote": "It is supported by funds provided by any department or agency of the United States by being a recipient of federal financial assistance in any form",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.82,
+     "section_found": true
+    }
+   },
+   {
+    "where": "attorney_review: Part 2 program status and overlapping Texas confidentiality ",
+    "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+    "section": "Tex. Health & Safety Code \u00a7181.006",
+    "quote": "an individual's protected health information is not public information and is not subject to disclosure under Chapter 552, Government Code.",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.82,
+     "section_found": true
+    }
+   }
+  ]
+ },
+ "timings": {
+  "total_s": 0.04
+ },
+ "usage": {}
+}

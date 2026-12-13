@@ -1,0 +1,374 @@
+{
+ "assumptions": {
+  "Q_NEW": 2000,
+  "EMBED_TOKENS": 4529202
+ },
+ "per_query": {
+  "Full": {
+   "subq-savant-1.4": 0.3757986,
+   "gpt-6.3-astra": null,
+   "gpt-6.2-sol": null,
+   "gpt-6-luna": null,
+   "claude-opus-5-5": null,
+   "claude-sonnet-5-5": null,
+   "grok-4.7": null,
+   "grok-4.3": null
+  },
+  "H 32k": {
+   "subq-savant-1.4": 0.019232924999999998,
+   "gpt-6.3-astra": 1.6237974999999998,
+   "gpt-6.2-sol": 0.40594937499999995,
+   "gpt-6-luna": 0.02029746875,
+   "claude-opus-5-5": 0.8204151,
+   "claude-sonnet-5-5": 0.41020755,
+   "grok-4.7": 0.2648605,
+   "grok-4.3": 0.1281009375
+  },
+  "H 128k": {
+   "subq-savant-1.4": 0.033693425,
+   "gpt-6.3-astra": 2.96138,
+   "gpt-6.2-sol": 0.740345,
+   "gpt-6-luna": 0.03701725,
+   "claude-opus-5-5": 1.5072806,
+   "claude-sonnet-5-5": 0.7536403,
+   "grok-4.7": 0.5106835000000001,
+   "grok-4.3": 0.268181875
+  },
+  "H 512k": {
+   "subq-savant-1.4": 0.07063972500000001,
+   "gpt-6.3-astra": 12.411425000000001,
+   "gpt-6.2-sol": 3.1028562500000003,
+   "gpt-6-luna": 0.1551428125,
+   "claude-opus-5-5": 3.4157877,
+   "claude-sonnet-5-5": 1.70789385,
+   "grok-4.7": null,
+   "grok-4.3": 1.444145625
+  },
+  "A1 32k": {
+   "subq-savant-1.4": 0.026267375,
+   "gpt-6.3-astra": 2.22269,
+   "gpt-6.2-sol": 0.5556725,
+   "gpt-6-luna": 0.027783625,
+   "claude-opus-5-5": 1.123475,
+   "claude-sonnet-5-5": 0.5617375,
+   "grok-4.7": 0.3637285,
+   "grok-4.3": 0.176824375
+  },
+  "A1 128k": {
+   "subq-savant-1.4": 0.04048105,
+   "gpt-6.3-astra": 3.5402,
+   "gpt-6.2-sol": 0.88505,
+   "gpt-6-luna": 0.0442525,
+   "claude-opus-5-5": 1.8002716000000003,
+   "claude-sonnet-5-5": 0.9001358000000002,
+   "grok-4.7": 0.606459,
+   "grok-4.3": 0.31554874999999993
+  },
+  "A1 512k": {
+   "subq-savant-1.4": 0.0750697,
+   "gpt-6.3-astra": 12.7037375,
+   "gpt-6.2-sol": 3.175934375,
+   "gpt-6-luna": 0.15879671875,
+   "claude-opus-5-5": 3.6139309,
+   "claude-sonnet-5-5": 1.80696545,
+   "grok-4.7": null,
+   "grok-4.3": 1.4672615625
+  }
+ },
+ "cache_n": {
+  "subq-savant-1.4 Full": {
+   "cold": 0.3757986,
+   "warm": 0.06013791,
+   "N=1": 0.43593651,
+   "N=10": 0.9771777,
+   "N=100": 6.389589600000001,
+   "no_cache_101": 37.9556586
+  },
+  "subq-savant-1.4 A1 128k": {
+   "cold": 0.0337337,
+   "warm": 0.0219717575,
+   "N=1": 0.0557054575,
+   "N=10": 0.253451275,
+   "N=100": 2.23090945,
+   "no_cache_101": 3.4071037
+  },
+  "subq-savant-1.4 A1 512k": {
+   "cold": 0.06832234999999999,
+   "warm": 0.02430191,
+   "N=1": 0.09262425999999999,
+   "N=10": 0.31134144999999996,
+   "N=100": 2.4985133499999996,
+   "no_cache_101": 6.900557349999999
+  },
+  "gpt-6.3-astra A1 128k": {
+   "cold": 2.9640725,
+   "warm": 1.7094653000000002,
+   "N=1": 4.6735378,
+   "N=10": 20.0587255,
+   "N=100": 173.9106025,
+   "no_cache_101": null
+  },
+  "gpt-6.3-astra A1 512k": {
+   "cold": 12.12761,
+   "warm": 2.7365828,
+   "N=1": 14.864192800000001,
+   "N=10": 39.493438,
+   "N=100": 285.78589,
+   "no_cache_101": null
+  },
+  "gpt-6.2-sol A1 128k": {
+   "cold": 0.741018125,
+   "warm": 0.42736632500000005,
+   "N=1": 1.16838445,
+   "N=10": 5.014681375,
+   "N=100": 43.477650625,
+   "no_cache_101": null
+  },
+  "gpt-6.2-sol A1 512k": {
+   "cold": 3.0319025,
+   "warm": 0.6841457,
+   "N=1": 3.7160482000000004,
+   "N=10": 9.8733595,
+   "N=100": 71.4464725,
+   "no_cache_101": null
+  },
+  "gpt-6-luna A1 128k": {
+   "cold": 0.03705090625,
+   "warm": 0.022021757500000003,
+   "N=1": 0.059072663750000004,
+   "N=10": 0.25726848125,
+   "N=100": 2.2392266562500005,
+   "no_cache_101": null
+  },
+  "gpt-6-luna A1 512k": {
+   "cold": 0.151595125,
+   "warm": 0.039098444999999996,
+   "N=1": 0.19069356999999998,
+   "N=10": 0.542579575,
+   "N=100": 4.061439624999999,
+   "no_cache_101": null
+  },
+  "claude-opus-5-5 A1 128k": {
+   "cold": 1.681068625,
+   "warm": 0.8606939450000001,
+   "N=1": 2.54176257,
+   "N=10": 10.288008075,
+   "N=100": 87.750463125,
+   "no_cache_101": 152.3659639
+  },
+  "claude-opus-5-5 A1 512k": {
+   "cold": 3.960684,
+   "warm": 0.90372016,
+   "N=1": 4.86440416,
+   "N=10": 12.9978856,
+   "N=100": 94.3327,
+   "no_cache_101": 335.54555320000003
+  },
+  "claude-sonnet-5-5 A1 128k": {
+   "cold": 0.8405343125,
+   "warm": 0.43034697250000004,
+   "N=1": 1.270881285,
+   "N=10": 5.1440040375,
+   "N=100": 43.8752315625,
+   "no_cache_101": 76.18298195
+  },
+  "claude-sonnet-5-5 A1 512k": {
+   "cold": 1.980342,
+   "warm": 0.45186008,
+   "N=1": 2.43220208,
+   "N=10": 6.4989428,
+   "N=100": 47.16635,
+   "no_cache_101": 167.77277660000001
+  },
+  "grok-4.7 A1 128k": {
+   "cold": 0.510955,
+   "warm": 0.314922625,
+   "N=1": 0.8258776250000001,
+   "N=10": 3.66018125,
+   "N=100": 32.003217500000005,
+   "no_cache_101": 51.606455000000004
+  },
+  "grok-4.3 A1 128k": {
+   "cold": 0.2681846875,
+   "warm": 0.130962025,
+   "N=1": 0.3991467125,
+   "N=10": 1.5778049375,
+   "N=100": 13.3643871875,
+   "no_cache_101": 27.0866534375
+  },
+  "grok-4.3 A1 512k": {
+   "cold": 1.4198974999999998,
+   "warm": 0.3927539,
+   "N=1": 1.8126513999999998,
+   "N=10": 5.3474365,
+   "N=100": 40.6952875,
+   "no_cache_101": 143.40964749999998
+  }
+ },
+ "monthly": {
+  "subq-savant-1.4 Full": {
+   "clinic": 7.515972,
+   "hospital_cold": 187.89929999999998,
+   "hospital_warm": 36.3821688
+  },
+  "subq-savant-1.4 A1 32k": {
+   "clinic": 1.11414376,
+   "hospital_cold": 13.72248376,
+   "hospital_warm": null
+  },
+  "subq-savant-1.4 A1 128k": {
+   "clinic": 1.39841726,
+   "hospital_cold": 20.829321259999997,
+   "hospital_warm": null
+  },
+  "subq-savant-1.4 A1 512k": {
+   "clinic": 2.09019026,
+   "hospital_cold": 38.12364626,
+   "hospital_warm": null
+  },
+  "gpt-6.3-astra A1 32k": {
+   "clinic": 45.04259626,
+   "hospital_cold": 1111.93379626,
+   "hospital_warm": null
+  },
+  "gpt-6.3-astra A1 128k": {
+   "clinic": 71.39279626,
+   "hospital_cold": 1770.68879626,
+   "hospital_warm": null
+  },
+  "gpt-6.3-astra A1 512k": {
+   "clinic": 254.66354626000003,
+   "hospital_cold": 6352.4575462600005,
+   "hospital_warm": null
+  },
+  "gpt-6.2-sol A1 32k": {
+   "clinic": 11.70224626,
+   "hospital_cold": 278.42504626,
+   "hospital_warm": null
+  },
+  "gpt-6.2-sol A1 128k": {
+   "clinic": 18.28979626,
+   "hospital_cold": 443.11379625999996,
+   "hospital_warm": null
+  },
+  "gpt-6.2-sol A1 512k": {
+   "clinic": 64.10748376000001,
+   "hospital_cold": 1588.5559837600001,
+   "hospital_warm": null
+  },
+  "gpt-6-luna A1 32k": {
+   "clinic": 1.14446876,
+   "hospital_cold": 14.48060876,
+   "hospital_warm": null
+  },
+  "gpt-6-luna A1 128k": {
+   "clinic": 1.47384626,
+   "hospital_cold": 22.715046259999998,
+   "hospital_warm": null
+  },
+  "gpt-6-luna A1 512k": {
+   "clinic": 3.7647306350000003,
+   "hospital_cold": 79.987155635,
+   "hospital_warm": null
+  },
+  "claude-opus-5-5 A1 32k": {
+   "clinic": 23.05829626,
+   "hospital_cold": 562.3262962599999,
+   "hospital_warm": null
+  },
+  "claude-opus-5-5 A1 128k": {
+   "clinic": 36.59422826000001,
+   "hospital_cold": 900.7245962600001,
+   "hospital_warm": null
+  },
+  "claude-opus-5-5 A1 512k": {
+   "clinic": 72.86741426,
+   "hospital_cold": 1807.5542462600001,
+   "hospital_warm": null
+  },
+  "claude-sonnet-5-5 A1 32k": {
+   "clinic": 11.82354626,
+   "hospital_cold": 281.45754625999996,
+   "hospital_warm": null
+  },
+  "claude-sonnet-5-5 A1 128k": {
+   "clinic": 18.591512260000002,
+   "hospital_cold": 450.65669626000005,
+   "hospital_warm": null
+  },
+  "claude-sonnet-5-5 A1 512k": {
+   "clinic": 36.72810526000001,
+   "hospital_cold": 904.07152126,
+   "hospital_warm": null
+  },
+  "grok-4.7 A1 32k": {
+   "clinic": 7.86336626,
+   "hospital_cold": 182.45304626,
+   "hospital_warm": null
+  },
+  "grok-4.7 A1 128k": {
+   "clinic": 12.71797626,
+   "hospital_cold": 303.81829625999995,
+   "hospital_warm": null
+  },
+  "grok-4.3 A1 32k": {
+   "clinic": 4.12528376,
+   "hospital_cold": 89.00098376,
+   "hospital_warm": null
+  },
+  "grok-4.3 A1 128k": {
+   "clinic": 6.899771259999999,
+   "hospital_cold": 158.36317125999997,
+   "hospital_warm": null
+  },
+  "grok-4.3 A1 512k": {
+   "clinic": 29.93402751,
+   "hospital_cold": 734.21957751,
+   "hospital_warm": null
+  }
+ },
+ "retries": {
+  "subq-savant-1.4": {
+   "drop_124k": 0.0124,
+   "drop_full": 0.35
+  },
+  "gpt-6.3-astra": {
+   "drop_124k": 1.24,
+   "drop_full": null
+  },
+  "gpt-6.2-sol": {
+   "drop_124k": 0.31,
+   "drop_full": null
+  },
+  "gpt-6-luna": {
+   "drop_124k": 0.0155,
+   "drop_full": null
+  },
+  "claude-opus-5-5": {
+   "drop_124k": 0.6448,
+   "drop_full": null
+  },
+  "claude-sonnet-5-5": {
+   "drop_124k": 0.3224,
+   "drop_full": null
+  },
+  "grok-4.7": {
+   "drop_124k": 0.248,
+   "drop_full": null
+  },
+  "grok-4.3": {
+   "drop_124k": 0.155,
+   "drop_full": null
+  }
+ },
+ "planning": {
+  "subq-savant-1.4": 0.00674735,
+  "gpt-6.3-astra": 0.5761275,
+  "gpt-6.2-sol": 0.144031875,
+  "gpt-6-luna": 0.0072015937500000005,
+  "claude-opus-5-5": 0.2916977,
+  "claude-sonnet-5-5": 0.14584885,
+  "grok-4.7": 0.095504,
+  "grok-4.3": 0.0473640625
+ }
+}

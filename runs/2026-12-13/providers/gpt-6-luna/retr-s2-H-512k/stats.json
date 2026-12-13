@@ -1,0 +1,40 @@
+{
+ "name": "retr-s2-H-512k",
+ "provider": "openai",
+ "model": "gpt-6-luna",
+ "started": "2026-12-13T07:30:18-0700",
+ "max_tokens": 120000,
+ "reasoning_effort": "high",
+ "retrieval": "H",
+ "budget": 512000,
+ "test": "s2",
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 498606,
+  "completion_tokens": 28083,
+  "total_tokens": 526689,
+  "prompt_tokens_details": {
+   "cached_tokens": 0,
+   "cache_write_tokens": 498603,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 20655,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "timings": {
+  "total_s": 159.8,
+  "ttft_s": 126.1
+ },
+ "id": "chatcmpl-EuesdYO7DURelUZG3knaiasOzRxyU",
+ "cached_tokens": 0,
+ "cache_write_tokens": 498603,
+ "billed_output_tokens": 28083,
+ "repeat": false,
+ "cost_usd": 0.1457,
+ "cost_source": "list-price computation from API usage"
+}

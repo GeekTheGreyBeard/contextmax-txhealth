@@ -1,0 +1,51 @@
+I am inventorying fixed time limits from the corpus across three categories: patient record requests, breach or security-incident notifications, and retention of patient records and HIPAA or 42 CFR Part 2 documentation.
+
+I will extract each time limit as a JSON object with family, duty, value, status, source_id, section, and a verbatim quote. I will also flag any instances where federal and Texas law set different clocks for the same duty.
+
+I am scanning the Texas retention schedule for fixed time limits. I have identified retention periods of seven years past last service or 21st birthday, and ten years for some hospital patient records.
+
+The Texas schedule also contains five-year minimum retention periods and grant-related terms. Breach notification limits are sparse in this document.
+
+I am now examining the 2026 HIPAA final rule. It establishes a 15-day window for responding to patient access requests, extendable by 30 days. The rule becomes effective 60 days after publication and requires compliance within 180 days.
+
+The 2026 HIPAA final rule is now marked FINAL and effective January 19, 2027, with compliance due July 19, 2027.
+
+Another Texas schedule contains retention periods of five years, three years, permanent, and AV.
+
+Texas Health & Safety Code chapter 181 has only a few fixed time limits and does not directly address these duties.
+
+The Texas Medical Board rule mandates seven years of retention from last treatment. For minors, the period extends until age twenty-one or seven years, whichever is longer.
+
+The 2013 HIPAA Omnibus rule sets a thirty-day window for access requests and six years for documentation.
+
+42 CFR Part 485 requires five years of retention for radiologic services.
+
+The 2024 HIPAA reproductive privacy rule contains 60-day time limits, but it is vacated.
+
+Texas HSC chapter 182 has only a few fixed time limits, including some 30-day periods.
+
+The Part 2 final rule sets breach notification at 60 days, plus 30 and 10 day windows.
+
+The 2024 CMS prior-auth rule sets API response deadlines of one business day, five business days, and seven days.
+
+Texas B&CC chapter 521 mandates 60-day breach notification periods.
+
+Texas B&CC chapter 541 also requires 60-day breach notification, plus 30-day windows.
+
+Texas HSC chapter 281 contains no fixed time limits for these duties.
+
+Texas Government Code chapters 2252 and 551 have no applicable clocks.
+
+42 CFR 482.24 requires five years of retention for medical records. The ONC HTI-2 rule sets 60-day and 10-day deadlines. 42 CFR 495 and 45 CFR 171 contain various fixed time limits, including 30, 45, and 60 days.
+
+45 CFR 164.524 sets a 30-day window for patient access requests, extendable by another 30 days. 42 CFR 482.24 also establishes a 30-day period for some records.
+
+FTC 16 CFR 318 sets a 60-day window. Texas Government Code 2063 mandates 48 hours for some duties.
+
+Texas retention schedules include 50-year terms. Texas HSC chapter 241 requires 10 years for some records.
+
+A clock disagreement exists for documentation retention. Federal HIPAA and Part 2 require six years. Texas law mandates seven or ten years.
+
+I am now checking amendment deadlines. The federal HIPAA rule sets a 60-day window, but Texas law does not specify one for that duty.
+
+I will compile the complete inventory as JSON, including every fixed time limit and every disagreement between federal and Texas law.

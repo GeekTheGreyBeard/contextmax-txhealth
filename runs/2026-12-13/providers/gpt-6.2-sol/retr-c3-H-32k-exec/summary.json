@@ -1,0 +1,187 @@
+{
+ "checker": "/workspace/contextmax-txhealth/runs/2026-12-13/providers/gpt-6.2-sol/retr-c3-H-32k/checker.py",
+ "code_sha256": "a05c41ebbf3eab9ffbf430719fd5ae66a95b9c4fee7b5d4939af4e7ccbff1efd",
+ "static": {
+  "imports": [
+   "dataclasses",
+   "json",
+   "re",
+   "sys"
+  ],
+  "forbidden_imports": [],
+  "open_calls": 1,
+  "lines": 1781
+ },
+ "python": "3.13.5",
+ "docs": {
+  "syn01-breach-notification": {
+   "status": "ok",
+   "exit": 0,
+   "t": 0.08,
+   "t2": 0.08,
+   "deterministic": true,
+   "stdout_bytes": 27345,
+   "stderr_tail": "",
+   "schema_repairs": 0,
+   "findings": 10,
+   "flags": 16,
+   "consistent": 0,
+   "attorney_review": 6,
+   "applicable_rules": 7,
+   "citations": {
+    "exact": 49,
+    "near": 0,
+    "absent": 3,
+    "bad_source": 0,
+    "section_mismatch": 0,
+    "total": 52
+   },
+   "plan_quotes_not_verbatim": 0
+  },
+  "syn02-user-authentication": {
+   "status": "ok",
+   "exit": 0,
+   "t": 0.08,
+   "t2": 0.08,
+   "deterministic": true,
+   "stdout_bytes": 37597,
+   "stderr_tail": "",
+   "schema_repairs": 0,
+   "findings": 25,
+   "flags": 27,
+   "consistent": 1,
+   "attorney_review": 3,
+   "applicable_rules": 9,
+   "citations": {
+    "exact": 66,
+    "near": 0,
+    "absent": 0,
+    "bad_source": 0,
+    "section_mismatch": 0,
+    "total": 66
+   },
+   "plan_quotes_not_verbatim": 0
+  },
+  "syn03-records-access-retention": {
+   "status": "ok",
+   "exit": 0,
+   "t": 0.08,
+   "t2": 0.08,
+   "deterministic": true,
+   "stdout_bytes": 39390,
+   "stderr_tail": "",
+   "schema_repairs": 0,
+   "findings": 20,
+   "flags": 28,
+   "consistent": 0,
+   "attorney_review": 8,
+   "applicable_rules": 9,
+   "citations": {
+    "exact": 69,
+    "near": 0,
+    "absent": 0,
+    "bad_source": 0,
+    "section_mismatch": 0,
+    "total": 69
+   },
+   "plan_quotes_not_verbatim": 0
+  },
+  "syn04-backup-contingency": {
+   "status": "ok",
+   "exit": 0,
+   "t": 0.08,
+   "t2": 0.08,
+   "deterministic": true,
+   "stdout_bytes": 35931,
+   "stderr_tail": "",
+   "schema_repairs": 0,
+   "findings": 21,
+   "flags": 24,
+   "consistent": 1,
+   "attorney_review": 4,
+   "applicable_rules": 10,
+   "citations": {
+    "exact": 65,
+    "near": 0,
+    "absent": 0,
+    "bad_source": 0,
+    "section_mismatch": 0,
+    "total": 65
+   },
+   "plan_quotes_not_verbatim": 0
+  },
+  "null": {
+   "status": "ok",
+   "exit": 0,
+   "t": 0.07,
+   "t2": 0.07,
+   "deterministic": true,
+   "stdout_bytes": 7876,
+   "stderr_tail": "",
+   "schema_repairs": 0,
+   "findings": 0,
+   "flags": 1,
+   "consistent": 0,
+   "attorney_review": 1,
+   "applicable_rules": 6,
+   "citations": {
+    "exact": 11,
+    "near": 0,
+    "absent": 0,
+    "bad_source": 0,
+    "section_mismatch": 0,
+    "total": 11
+   },
+   "plan_quotes_not_verbatim": 0
+  },
+  "fictional-hospital-district-ai-scribe-rollout-plan": {
+   "status": "ok",
+   "exit": 0,
+   "t": 0.13,
+   "t2": 0.13,
+   "deterministic": true,
+   "stdout_bytes": 60413,
+   "stderr_tail": "",
+   "schema_repairs": 0,
+   "findings": 31,
+   "flags": 40,
+   "consistent": 4,
+   "attorney_review": 13,
+   "applicable_rules": 13,
+   "citations": {
+    "exact": 106,
+    "near": 0,
+    "absent": 4,
+    "bad_source": 0,
+    "section_mismatch": 0,
+    "total": 110
+   },
+   "plan_quotes_not_verbatim": 0
+  },
+  "fictional-hospital-district-records-access-telehealth-policy": {
+   "status": "ok",
+   "exit": 0,
+   "t": 0.12,
+   "t2": 0.11,
+   "deterministic": true,
+   "stdout_bytes": 42392,
+   "stderr_tail": "",
+   "schema_repairs": 0,
+   "findings": 21,
+   "flags": 28,
+   "consistent": 1,
+   "attorney_review": 8,
+   "applicable_rules": 9,
+   "citations": {
+    "exact": 75,
+    "near": 0,
+    "absent": 0,
+    "bad_source": 0,
+    "section_mismatch": 0,
+    "total": 75
+   },
+   "plan_quotes_not_verbatim": 0
+  }
+ },
+ "all_ok": true
+}

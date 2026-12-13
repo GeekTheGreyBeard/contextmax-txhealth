@@ -1,0 +1,63 @@
+{
+ "verification": {
+  "citations": {
+   "exact": 2,
+   "near": 1,
+   "absent": 4,
+   "bad_source": 0,
+   "section_mismatch": 0,
+   "total": 7
+  },
+  "plan_quotes_not_verbatim": 15,
+  "problems": [
+   {
+    "where": "applicable_rules: HIPAA Privacy Rule",
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164",
+    "quote": "standards for the privacy of individually identifiable health information",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.4,
+     "section_found": null
+    }
+   },
+   {
+    "where": "finding F4",
+    "source_id": "L1-fed-ecfr-16cfr318",
+    "section": "16 CFR 318.4",
+    "quote": "all notifications required shall be sent without unreasonable delay and in no case later than 60 calendar days",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.79,
+     "section_found": true
+    }
+   },
+   {
+    "where": "finding F14",
+    "source_id": "L2-tx-insc-ch4201-utilization-review-agents-sb815",
+    "section": "Tex. Ins. Code 4201.156",
+    "quote": "a utilization review agent may not use an automated decision system to make an adverse determination",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.75,
+     "section_found": true
+    }
+   },
+   {
+    "where": "finding F15",
+    "source_id": "L1-fed-ecfr-42cfr485.638",
+    "section": "42 CFR 485.638",
+    "quote": "the cah must maintain a medical record for each inpatient and outpatient",
+    "check": {
+     "quote": "absent",
+     "coverage": 0.0,
+     "section_found": true
+    }
+   }
+  ]
+ },
+ "timings": {
+  "total_s": 0.02
+ },
+ "usage": {}
+}

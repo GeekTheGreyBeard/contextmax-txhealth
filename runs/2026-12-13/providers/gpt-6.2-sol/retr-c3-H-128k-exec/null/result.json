@@ -1,0 +1,182 @@
+{
+ "document_summary": "The input document is empty; no policy type was identified. The offline screen compares policy language with a fixed December 2026 corpus; an apparent match is not evidence of implementation, and unmatched clauses are not necessarily unlawful.",
+ "entity_type_analysis": "The assumed entity is a Texas hospital district, a political subdivision operating a critical access hospital and a rural health clinic. It is a HIPAA covered provider as specified in the scope; electronic covered transactions, not ownership or rural status, are the provider coverage criterion. Texas chapter 181 includes governmental health care entities handling PHI, and chapter 241 expressly includes hospital districts as governmental units. The district and its board are subject to local records, public-information and open-meeting laws; those laws do not themselves make confidential PHI public. Neither a state agency, a Chapter 121 public health district, a payer, a QHIN, nor a Part 2 program is inferred from district status. The exact enabling act, CAH versus clinic record series, Part 2 roles, and conditional Texas breach coverage require separate confirmation.",
+ "applicable_rules": [
+  {
+   "law": "HIPAA Privacy Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The stated district is a covered health care provider; the Privacy Rule addresses PHI, including uses, disclosures and individual rights.",
+   "citation": {
+    "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+    "section": "78 FR 5566, preamble, B.i",
+    "quote": "health care providers who conduct \n\ncovered health care transactions electronically, health plans, and health care clearinghouses.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "HIPAA Security Rule",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district's covered-entity status triggers the safeguards for ePHI, independent of whether a product is certified.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-45cfr164",
+    "section": "45 CFR 164.306(a)(1)",
+    "quote": "Ensure the confidentiality, integrity, and availability of all electronic protected health information the covered entity or business associate creates, receives, maintains, or transmits.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "CAH clinical records condition",
+   "layer": "federal",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The stated critical access hospital is subject to its own clinical records condition, including confidentiality and retention.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr485.638",
+    "section": "42 CFR 485.638(c)",
+    "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute, or if the records may be needed in any pending proceeding.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "42 CFR Part 2",
+   "layer": "federal",
+   "applies": "unclear",
+   "status": "in_force",
+   "why": "A qualifying federally assisted SUD program or covered receipt of its records triggers role-specific duties; the district's status must be verified.",
+   "citation": {
+    "source_id": "L1-fed-ecfr-42cfr2",
+    "section": "42 CFR 2.11",
+    "quote": "Part 2 program means a federally assisted program (federally assisted as defined in § 2.12(b) and program as defined in this section).",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Health and Safety Code chapter 181",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "A governmental health care unit handling PHI falls within the broader Texas covered-entity definition.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+    "section": "Sec. 181.001(b)(2)(A)",
+    "quote": "The term includes a business associate, health care payer, governmental unit, information or \n\ncomputer management entity, school, health researcher, health care facility, clinic, health care provider, or person who maintains an Internet site;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas hospital licensing, chapter 241",
+   "layer": "texas_privacy_ai",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The licensing provision expressly reaches governmental units operating a hospital, including the stated district.",
+   "citation": {
+    "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+    "section": "Chapter 241, definitions, item (6)",
+    "quote": "\"Governmental unit\" means a political subdivision of the state, including a hospital district, county, or municipality, and any department, division, board, or other agency of a political subdivision.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "Texas Public Information Act",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The stated district is subject to the Act, and adopted policies and completed audits are among the listed classes requiring disclosure analysis.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch552-public-information-act",
+    "section": "Sec. 552.022(a)(1)",
+    "quote": "a completed report, audit, evaluation, or investigation made of, for, or by a governmental body, except as provided by Section 552.108;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "Texas Open Meetings Act",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The statutory definition includes the governing board of a special district created by law.",
+   "citation": {
+    "source_id": "L3-tx-gov-ch551-open-meetings-act",
+    "section": "Sec. 551.001(3)(H)",
+    "quote": "(H) the governing board of a special district created by law;",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": true
+    }
+   }
+  },
+  {
+   "law": "TSLAC Local Schedule HR",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "The district's public hospital records are subject to applicable series minima and preservation holds.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+    "section": "Local Schedule HR, HR4800-04",
+    "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  },
+  {
+   "law": "TSLAC Local Schedule GR",
+   "layer": "texas_local_government",
+   "applies": "yes",
+   "status": "in_force",
+   "why": "District records in applicable common series, including qualifying automated audit trails, have schedule-specific retention requirements.",
+   "citation": {
+    "source_id": "L3-tx-tslac-local-schedule-gr-records-common-to-all",
+    "section": "Local Schedule GR, GR5800-01",
+    "quote": "processed; history files/tapes; records of on-line updates to application files or security logs. | Until audit requirements met.",
+    "check": {
+     "quote": "exact",
+     "coverage": 1.0,
+     "section_found": null
+    }
+   }
+  }
+ ],
+ "findings": [],
+ "attorney_review": [],
+ "not_in_corpus": [
+  "No supported policy type was reliably identified. Entity-level applicability is reported, but type-specific silence is not treated as a compliance gap."
+ ],
+ "disclaimer": "Research tool output, not legal advice. It makes no compliance or certification claim. Every finding must be checked by qualified counsel against the official, current text of each law."
+}

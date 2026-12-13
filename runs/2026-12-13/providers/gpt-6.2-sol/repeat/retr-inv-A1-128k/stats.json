@@ -1,0 +1,40 @@
+{
+ "name": "retr-inv-A1-128k",
+ "provider": "openai",
+ "model": "gpt-6.2-sol",
+ "started": "2026-12-13T07:38:07-0700",
+ "max_tokens": 120000,
+ "reasoning_effort": "high",
+ "retrieval": "A1",
+ "budget": 128000,
+ "test": "inv",
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 120339,
+  "completion_tokens": 24040,
+  "total_tokens": 144379,
+  "prompt_tokens_details": {
+   "cached_tokens": 120336,
+   "cache_write_tokens": 0,
+   "audio_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 2164,
+   "audio_tokens": 0,
+   "accepted_prediction_tokens": 0,
+   "rejected_prediction_tokens": 0
+  }
+ },
+ "timings": {
+  "total_s": 265.9,
+  "ttft_s": 33.3
+ },
+ "id": "chatcmpl-Euf0BGZJMQa24cSQ0cAfkWXILwtvG",
+ "cached_tokens": 120336,
+ "cache_write_tokens": 0,
+ "billed_output_tokens": 24040,
+ "repeat": true,
+ "cost_usd": 0.2524,
+ "cost_source": "list-price computation from API usage"
+}
