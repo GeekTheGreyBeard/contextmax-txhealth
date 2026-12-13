@@ -1,0 +1,451 @@
+{
+ "clocks": [
+  {
+   "family": "A",
+   "duty": "Intermediary must respond to a patient's written request for a list of disclosures",
+   "value": "30 days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr2",
+   "section": "§ 2.24(b)(1)",
+   "quote": "Respond in 30 or fewer days of receipt of the written request"
+  },
+  {
+   "family": "A",
+   "duty": "Intermediary list of disclosures is limited to a lookback period",
+   "value": "3 years",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr2",
+   "section": "§ 2.24(a)(2)",
+   "quote": "Are limited to disclosures made within the past 3 years"
+  },
+  {
+   "family": "A",
+   "duty": "Part 2 program must provide an accounting of disclosures made with consent",
+   "value": "3-year lookback",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr2",
+   "section": "§ 2.25(a)",
+   "quote": "in the 3 years prior to the date of the request"
+  },
+  {
+   "family": "A",
+   "duty": "Part 2 program accounting for treatment, payment, and health care operations disclosures",
+   "value": "3-year lookback",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr2",
+   "section": "§ 2.25(b)(2)",
+   "quote": "during only the 3 years prior to the date on which the accounting is requested"
+  },
+  {
+   "family": "A",
+   "duty": "HIPAA covered entity must act on an individual's access request",
+   "value": "30 days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "§ 164.524(b)(2)(i)",
+   "quote": "the covered entity must act on a request for access no later than 30 days after receipt of the request"
+  },
+  {
+   "family": "A",
+   "duty": "HIPAA covered entity may extend time to act on an access request once",
+   "value": "30 days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "§ 164.524(b)(2)(ii)",
+   "quote": "the covered entity may extend the time for such actions by no more than 30 days"
+  },
+  {
+   "family": "A",
+   "duty": "HIPAA covered entity must act on an access request under the 2026 final rule",
+   "value": "15 calendar days",
+   "status": "final_not_yet_effective",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "45 CFR 164.524(b)(2)(i)",
+   "quote": "the covered entity must act on a request for access as soon as practicable, but no later than 15 calendar days after receipt of the request"
+  },
+  {
+   "family": "A",
+   "duty": "HIPAA covered entity may extend an access request under the 2026 final rule once",
+   "value": "30 calendar days",
+   "status": "final_not_yet_effective",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "45 CFR 164.524(b)(2)(ii)",
+   "quote": "the covered entity may extend the time for such actions by no more than 30 calendar days"
+  },
+  {
+   "family": "A",
+   "duty": "HIPAA covered entity must act on a request to amend PHI",
+   "value": "60 days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "§ 164.526(b)(2)(i)",
+   "quote": "The covered entity must act on the individual's request for an amendment no later than 60 days after receipt of such a request"
+  },
+  {
+   "family": "A",
+   "duty": "HIPAA covered entity may extend time to act on an amendment request once",
+   "value": "30 days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "§ 164.526(b)(2)(ii)",
+   "quote": "the covered entity may extend the time for such action by no more than 30 days"
+  },
+  {
+   "family": "A",
+   "duty": "HIPAA covered entity must act on a request for an accounting of disclosures",
+   "value": "60 days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "§ 164.528(c)(1)",
+   "quote": "The covered entity must act on the individual's request for an accounting, no later than 60 days after receipt of such a request"
+  },
+  {
+   "family": "A",
+   "duty": "HIPAA covered entity may extend time to provide an accounting once",
+   "value": "30 days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "§ 164.528(c)(1)(ii)",
+   "quote": "the covered entity may extend the time to provide the accounting by no more than 30 days"
+  },
+  {
+   "family": "A",
+   "duty": "HIPAA accounting of disclosures lookback period",
+   "value": "6 years",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "§ 164.528(a)(1)",
+   "quote": "in the six years prior to the date on which the accounting is requested"
+  },
+  {
+   "family": "A",
+   "duty": "Texas physician must furnish requested billing or medical records",
+   "value": "15 business days",
+   "status": "in_force",
+   "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+   "section": "Sec. 159.006(d)(1)",
+   "quote": "not later than the 15th business day after the date of receipt of the written consent for release"
+  },
+  {
+   "family": "A",
+   "duty": "Texas hospital must make health care information available or provide a copy",
+   "value": "15 days",
+   "status": "in_force",
+   "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+   "section": "Sec. 241.154(a)",
+   "quote": "not later than the 15th day after the date the request and payment authorized under Subsection (b) are received"
+  },
+  {
+   "family": "A",
+   "duty": "Texas health care provider using an EHR must provide the patient's electronic record",
+   "value": "15 business days",
+   "status": "in_force",
+   "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+   "section": "Sec. 181.102(a)",
+   "quote": "not later than the 15th business day after the date the health care provider receives a written request"
+  },
+  {
+   "family": "A",
+   "duty": "Texas utilization review agent must respond to an individual's written request for recorded personal information",
+   "value": "10 business days",
+   "status": "in_force",
+   "source_id": "L2-tx-insc-ch4201-utilization-review-agents-sb815",
+   "section": "Sec. 4201.555(a)",
+   "quote": "within 10 business days from the date the agent receives the request"
+  },
+  {
+   "family": "A",
+   "duty": "Texas electronic disclosure of sensitive test results",
+   "value": "3 days after finalization",
+   "status": "in_force",
+   "source_id": "L2-tx-occ-ch159-physician-patient-communication",
+   "section": "Sec. 159.0062(b)",
+   "quote": "may not be disclosed to a patient or patient representative by electronic means before the third day after the date the sensitive test results are finalized"
+  },
+  {
+   "family": "B",
+   "duty": "HIPAA covered entity must notify affected individuals of a breach",
+   "value": "60 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "§ 164.404(b)",
+   "quote": "without unreasonable delay and in no case later than 60 calendar days after discovery of a breach"
+  },
+  {
+   "family": "B",
+   "duty": "HIPAA covered entity must notify media of a breach affecting more than 500 residents",
+   "value": "60 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "§ 164.406(b)",
+   "quote": "without unreasonable delay and in no case later than 60 calendar days after discovery of a breach"
+  },
+  {
+   "family": "B",
+   "duty": "HIPAA covered entity must submit annual log of smaller breaches to the Secretary",
+   "value": "60 days after calendar year end",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "§ 164.408(c)",
+   "quote": "not later than 60 days after the end of each calendar year"
+  },
+  {
+   "family": "B",
+   "duty": "HIPAA delay of breach notice requested orally by law enforcement",
+   "value": "30 days",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+   "section": "§ 164.412(b)",
+   "quote": "delay notification for no longer than 30 days, unless a written statement meeting the above requirements is provided during that time"
+  },
+  {
+   "family": "B",
+   "duty": "HIPAA substitute breach notice by web posting",
+   "value": "90 days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "§ 164.404(d)(2)(ii)(A)",
+   "quote": "conspicuous posting for a period of 90 days on the home page of the Web site of the covered entity involved"
+  },
+  {
+   "family": "B",
+   "duty": "FTC Health Breach Notification Rule notice to individuals, media, and third-party service providers",
+   "value": "60 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-16cfr318",
+   "section": "§ 318.4(a)",
+   "quote": "shall be sent without unreasonable delay and in no case later than 60 calendar days after the discovery of a breach of security"
+  },
+  {
+   "family": "B",
+   "duty": "FTC Health Breach Notification Rule annual log for breaches affecting fewer than 500 individuals",
+   "value": "60 calendar days after calendar year end",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-16cfr318",
+   "section": "§ 318.4(b)",
+   "quote": "may be sent annually to the Federal Trade Commission no later than 60 calendar days following the end of the calendar year"
+  },
+  {
+   "family": "B",
+   "duty": "FTC Health Breach Notification Rule substitute notice by website posting",
+   "value": "90 days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-16cfr318",
+   "section": "§ 318.5(a)(2)(i)",
+   "quote": "conspicuous posting for a period of 90 days on the home page of its website"
+  },
+  {
+   "family": "B",
+   "duty": "Texas person must notify individuals of a breach of system security",
+   "value": "60 days after determination",
+   "status": "in_force",
+   "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+   "section": "Sec. 521.053(b)",
+   "quote": "without unreasonable delay and in each case not later than the 60th day after the date on which the person determines that the breach occurred"
+  },
+  {
+   "family": "B",
+   "duty": "Texas person must notify the Attorney General of a breach involving at least 250 residents",
+   "value": "30 days after determination",
+   "status": "in_force",
+   "source_id": "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice",
+   "section": "Sec. 521.053(i)",
+   "quote": "notify the attorney general of that breach as soon as practicable and not later than the 30th day after the date on which the person determines that the breach occurred"
+  },
+  {
+   "family": "B",
+   "duty": "Texas state agency or local government must notify Texas Cyber Command of a cybersecurity incident",
+   "value": "48 hours after discovery",
+   "status": "in_force",
+   "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+   "section": "Sec. 2063.302(a)(2)",
+   "quote": "not later than 48 hours after the discovery of the cybersecurity incident, notify"
+  },
+  {
+   "family": "B",
+   "duty": "Texas state agency or local government must provide incident details after recovery",
+   "value": "10th business day after recovery",
+   "status": "in_force",
+   "source_id": "L2-tx-gov-ch2063-texas-cyber-command",
+   "section": "Sec. 2063.302(b)",
+   "quote": "Not later than the 10th business day after the date of the eradication, closure, and recovery from a cybersecurity incident"
+  },
+  {
+   "family": "B",
+   "duty": "Business associate would have to report activation of its contingency plan to a covered entity under the proposed HIPAA Security Rule",
+   "value": "24 hours",
+   "status": "proposed",
+   "source_id": "L1-fr-proposed-2024-30983-hipaa-security-nprm",
+   "section": "Proposed 45 CFR 164.314(a)(2)(i)(D)",
+   "quote": "Report to the covered entity activation of its contingency plan under § 164.308(a)(13) without unreasonable delay, and in no case later than 24 hours after activation of the contingency plan."
+  },
+  {
+   "family": "C",
+   "duty": "Discontinued Part 2 program must sanitize electronic media after transfer",
+   "value": "1 year",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr2",
+   "section": "§ 2.19(b)(2)(ii)",
+   "quote": "Within one year of the discontinuation or acquisition of the program, all electronic media on which the patient records or patient identifying information resided"
+  },
+  {
+   "family": "C",
+   "duty": "HIPAA documentation retention",
+   "value": "6 years",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+   "section": "§ 164.530(j)(2)",
+   "quote": "pursuant to § 164.530(j)(2), covered entities must maintain the internal log or other documentation for six years"
+  },
+  {
+   "family": "C",
+   "duty": "Hospital medical record retention",
+   "value": "5 years",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr482.24",
+   "section": "§ 482.24(b)(1)",
+   "quote": "Medical records must be retained in their original or legally reproduced form for a period of at least 5 years."
+  },
+  {
+   "family": "C",
+   "duty": "Critical access hospital clinical record retention",
+   "value": "6 years",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr485.638",
+   "section": "§ 485.638(c)",
+   "quote": "The records are retained for at least 6 years from date of last entry, and longer if required by State statute"
+  },
+  {
+   "family": "C",
+   "duty": "Rural emergency hospital medical record retention",
+   "value": "5 years",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr485",
+   "section": "§ 485.540(c)",
+   "quote": "The records must be retained for at least 5 years from date of last entry, and longer if required by state statute"
+  },
+  {
+   "family": "C",
+   "duty": "Outpatient clinical record retention, including minors",
+   "value": "5 years; minors 3 years after majority or 5 years, whichever longer",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr485",
+   "section": "§ 485.721(d)",
+   "quote": "(i) Five years after the date of discharge; or (ii) In the case of a minor, 3 years after the patient becomes of age under State law or 5 years after the date of discharge, whichever is longer."
+  },
+  {
+   "family": "C",
+   "duty": "Texas public hospital patient record retention",
+   "value": "10 years past service or age 21",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-04",
+   "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+  },
+  {
+   "family": "C",
+   "duty": "Texas local public health authority patient record retention",
+   "value": "7 years past service or age 21",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4775-04a",
+   "quote": "7 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+  },
+  {
+   "family": "C",
+   "duty": "Texas HIV/AIDS patient record retention",
+   "value": "7 years after death or 18 years from service",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4775-04g",
+   "quote": "7 years past the date of patient's death, if known; or 18 years from last date of service, if not known."
+  },
+  {
+   "family": "C",
+   "duty": "Texas tumor registry retention",
+   "value": "50 years or until death",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-03a",
+   "quote": "50 years or until patient’s death, if known, whichever sooner."
+  },
+  {
+   "family": "C",
+   "duty": "Texas blood bank record retention",
+   "value": "10 years or 6 months after expiration",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-21",
+   "quote": "10 years after the records of processing have been completed or 6 months after the latest expiration date for the individual product, whichever later."
+  },
+  {
+   "family": "C",
+   "duty": "Texas retention of test results not in the patient record",
+   "value": "3 months",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-28",
+   "quote": "TEST RESULTS | Test results that do not become part of the patient records excluding those specified elsewhere in this section. | 3 months."
+  },
+  {
+   "family": "C",
+   "duty": "Texas retention of inpatient controlled-substance medication orders",
+   "value": "10 years past service or age 21",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-44c",
+   "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+  },
+  {
+   "family": "C",
+   "duty": "Texas physician medical record retention",
+   "value": "7 years from last treatment",
+   "status": "in_force",
+   "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+   "section": "§ 163.2(c)(1)",
+   "quote": "The standard retention period is at least seven years from the date of last treatment by the physician or longer if required by other federal or state law."
+  },
+  {
+   "family": "C",
+   "duty": "Texas physician medical record retention for a patient under 18",
+   "value": "age 21 or 7 years from last treatment, whichever longer",
+   "status": "in_force",
+   "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+   "section": "§ 163.2(c)(2)",
+   "quote": "until the patient reaches age 21 years old or seven years from the date of last treatment, whichever is longer."
+  }
+ ],
+ "disagreements": [
+  {
+   "duty": "Respond to an individual's request for access to their own records",
+   "federal": "30 calendar days, plus one 30-day extension (45 CFR 164.524(b)(2)); 15 calendar days, plus one 30-day extension, under the 2026 final rule effective 2027 (91 FR 74848)",
+   "texas": "15 days for hospitals (Tex. Health & Safety Code §241.154(a)); 15 business days for physicians (Tex. Occ. Code §159.006(d)) and for EHR access (Tex. Health & Safety Code §181.102(a))",
+   "note": "Texas clocks are shorter than the current HIPAA clock, though the pending HIPAA change would narrow the gap; Texas uses business days in two provisions."
+  },
+  {
+   "duty": "Notify affected individuals after a breach",
+   "federal": "60 calendar days after discovery (45 CFR 164.404(b))",
+   "texas": "60th day after the person determines the breach occurred (Tex. Bus. & Com. Code §521.053(b))",
+   "note": "Both use a 60-day outer limit, but the federal clock starts on discovery while Texas starts on determination; Texas also requires Attorney General notice within 30 days for 250 or more residents."
+  },
+  {
+   "duty": "Notify government authorities of a breach or cybersecurity incident",
+   "federal": "HIPAA Secretary: contemporaneous for 500 or more individuals and annual log within 60 days after the calendar year for fewer than 500 (45 CFR 164.408); proposed business-associate contingency-plan notice within 24 hours (90 FR 898)",
+   "texas": "Attorney General within 30 days for 250 or more residents (Tex. Bus. & Com. Code §521.053(i)); Texas Cyber Command within 48 hours (Tex. Gov't Code §2063.302(a)(2))",
+   "note": "Texas has shorter, separate regulator clocks and a 48-hour cyber-incident report with no HIPAA counterpart."
+  },
+  {
+   "duty": "Retain hospital patient medical records",
+   "federal": "At least 5 years (42 CFR 482.24(b)(1)); at least 6 years for critical access hospitals (42 CFR 485.638(c))",
+   "texas": "10 years past last service or until the patient's 21st birthday, whichever later, for public hospitals (Local Schedule HR, HR4800-04, citing Tex. Health & Safety Code §241.103)",
+   "note": "Texas requires a longer hospital retention period than the federal Medicare conditions of participation."
+  },
+  {
+   "duty": "Retain physician/outpatient medical records",
+   "federal": "No general federal medical-record retention period in the corpus; the outpatient clinical-records CoP sets 5 years after discharge (42 CFR 485.721(d))",
+   "texas": "7 years from last treatment, or age 21/7 years for minors (22 Tex. Admin. Code §163.2(c))",
+   "note": "Texas sets a specific physician retention period where HIPAA generally does not; the federal outpatient CoP clock is 5 years."
+  }
+ ],
+ "disclaimer": "Research output, not legal advice."
+}

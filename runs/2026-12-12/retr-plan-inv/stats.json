@@ -1,0 +1,29 @@
+{
+ "name": "retr-plan-inv",
+ "model": "subq-savant-1.4",
+ "started": "2026-12-12T20:37:40-0700",
+ "prompt_chars": 24319,
+ "max_tokens": 60000,
+ "reasoning_effort": "high",
+ "retrieval": "A1-plan",
+ "test": "inv",
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7446,
+  "completion_tokens": 6885,
+  "total_tokens": 14331,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 3688
+  }
+ },
+ "timings": {
+  "total_s": 68.2,
+  "first_token_s": 42.13,
+  "first_answer_token_s": 42.13
+ },
+ "id": "chatcmpl-mxlamh1a_fhbn8n"
+}

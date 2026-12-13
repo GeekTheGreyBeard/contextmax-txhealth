@@ -1,0 +1,622 @@
+{
+ "variant": "c3-A1",
+ "queries": [
+  {
+   "qid": "p0",
+   "text": "The user is a Texas hospital district (a political subdivision created under the Texas Health and Safety Code and its enabling act) that operates a critical access hospital and a rural health clinic, is a HIPAA covered entity, may operate a federally assisted substance use disorder program, and is subject to the Public Information Act, Open Meetings Act and local-government records law. Its compliance office maintains these eleven policy types:"
+  },
+  {
+   "qid": "p1",
+   "text": "HIPAA privacy policies and procedures (privacy manual)"
+  },
+  {
+   "qid": "p2",
+   "text": "business associate agreement"
+  },
+  {
+   "qid": "p3",
+   "text": "workforce sanctions policy"
+  },
+  {
+   "qid": "p4",
+   "text": "user identification and authentication policy"
+  },
+  {
+   "qid": "p5",
+   "text": "audit logging and review policy"
+  },
+  {
+   "qid": "p6",
+   "text": "workstation and device use policy"
+  },
+  {
+   "qid": "p7",
+   "text": "breach notification policy"
+  },
+  {
+   "qid": "p8",
+   "text": "security incident response policy"
+  },
+  {
+   "qid": "p9",
+   "text": "data backup policy"
+  },
+  {
+   "qid": "p10",
+   "text": "contingency planning (disaster recovery / emergency mode) policy"
+  },
+  {
+   "qid": "p11",
+   "text": "patient access to health records and medical records retention / destruction policy"
+  },
+  {
+   "qid": "doc",
+   "text": "The user is a Texas hospital district (a political subdivision created under the Texas Health and Safety Code and its enabling act) that operates a critical access hospital and a rural health clinic, is a HIPAA covered entity, may operate a federally assisted substance use disorder program, and is subject to the Public Information Act, Open Meetings Act and local-government records law. Its compliance office maintains these eleven policy types:\n  1. HIPAA privacy policies and procedures (privacy manual)\n  2. business associate agreement\n  3. workforce sanctions policy\n  4. user identification and authentication policy\n  5. audit logging and review policy\n  6. workstation and device use policy\n  7. breach notification policy\n  8. security incident response policy\n  9. data backup policy\n  10. contingency planning (disaster recovery / emergency mode) policy\n  11. patient access to health records and medical records retention / destruction policy"
+  },
+  {
+   "qid": "a0",
+   "issue": "HIPAA privacy manual: policies and procedures",
+   "text": "45 CFR 164.530(i) policies and procedures with respect to protected health information",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a1",
+   "issue": "HIPAA privacy manual: documentation and retention",
+   "text": "45 CFR 164.530(j) documentation retention six years",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a2",
+   "issue": "HIPAA privacy manual: uses and disclosures",
+   "text": "45 CFR 164.502 uses and disclosures of protected health information",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a3",
+   "issue": "HIPAA privacy manual: minimum necessary",
+   "text": "45 CFR 164.514 minimum necessary and de-identification",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a4",
+   "issue": "HIPAA preemption of Texas law",
+   "text": "45 CFR 160.203 contrary State law preemption",
+   "sources": [
+    "L1-fed-ecfr-45cfr160",
+    "L1-fed-ecfr-45cfr164",
+    "L2-tx-hsc-ch181-medical-records-privacy"
+   ]
+  },
+  {
+   "qid": "a5",
+   "issue": "Part 2 SUD program applicability",
+   "text": "42 CFR 2.12 applicability substance use disorder patient records",
+   "sources": [
+    "L1-fed-ecfr-42cfr2"
+   ]
+  },
+  {
+   "qid": "a6",
+   "issue": "Part 2 SUD confidentiality restrictions",
+   "text": "42 CFR 2.13 confidentiality restrictions disclosure of substance use disorder records",
+   "sources": [
+    "L1-fed-ecfr-42cfr2"
+   ]
+  },
+  {
+   "qid": "a7",
+   "issue": "Part 2 SUD consent",
+   "text": "42 CFR 2.31 consent requirements disclosure of patient identifying information",
+   "sources": [
+    "L1-fed-ecfr-42cfr2"
+   ]
+  },
+  {
+   "qid": "a8",
+   "issue": "Business associate definition",
+   "text": "45 CFR 160.103 business associate definition",
+   "sources": [
+    "L1-fed-ecfr-45cfr160"
+   ]
+  },
+  {
+   "qid": "a9",
+   "issue": "Business associate disclosures",
+   "text": "45 CFR 164.502(e) disclosures to business associates",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a10",
+   "issue": "Business associate contract",
+   "text": "45 CFR 164.504(e) business associate contracts and other arrangements",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a11",
+   "issue": "Part 2 qualified service organization agreement",
+   "text": "42 CFR 2.11 qualified service organization agreement definition",
+   "sources": [
+    "L1-fed-ecfr-42cfr2"
+   ]
+  },
+  {
+   "qid": "a12",
+   "issue": "Part 2 redisclosure by lawful holder",
+   "text": "42 CFR Part 2 lawful holder redisclosure prohibition",
+   "sources": [
+    "L1-fed-ecfr-42cfr2"
+   ]
+  },
+  {
+   "qid": "a13",
+   "issue": "Workforce sanctions",
+   "text": "45 CFR 164.530(e) sanctions for workforce members",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a14",
+   "issue": "Workforce sanctions",
+   "text": "45 CFR 164.308(a)(3)(ii)(C) termination procedures workforce security",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a15",
+   "issue": "User identification and authentication",
+   "text": "45 CFR 164.312(a)(2)(i) unique user identification",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a16",
+   "issue": "User identification and authentication",
+   "text": "45 CFR 164.312(d) person or entity authentication",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a17",
+   "issue": "User identification and authentication",
+   "text": "45 CFR 164.308(a)(5)(ii)(D) password management",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a18",
+   "issue": "Audit logging and review",
+   "text": "45 CFR 164.312(b) audit controls",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a19",
+   "issue": "Audit logging and review",
+   "text": "45 CFR 164.308(a)(1)(ii)(D) information system activity review",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a20",
+   "issue": "Audit logging and review",
+   "text": "13 Tex. Admin. Code 7.126 retention of information technology records audit logs",
+   "sources": [
+    "L3-tx-tslac-local-schedule-gr-records-common-to-all"
+   ]
+  },
+  {
+   "qid": "a21",
+   "issue": "Workstation and device use",
+   "text": "45 CFR 164.310(b) workstation use",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a22",
+   "issue": "Workstation and device use",
+   "text": "45 CFR 164.310(c) workstation security",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a23",
+   "issue": "Workstation and device use",
+   "text": "45 CFR 164.310(d)(2)(i) disposition of media and device and media controls",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a24",
+   "issue": "Workstation and device use",
+   "text": "45 CFR 164.312(a)(2)(iv) encryption and decryption",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a25",
+   "issue": "Breach notification under HIPAA",
+   "text": "45 CFR 164.402 notification in case of breach of unsecured protected health information",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a26",
+   "issue": "Breach notification under HIPAA",
+   "text": "45 CFR 164.404 notification to individuals",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a27",
+   "issue": "Breach notification under HIPAA",
+   "text": "45 CFR 164.410 notification by business associate",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a28",
+   "issue": "Breach notification under Texas law",
+   "text": "Texas Business & Commerce Code 521.053 notification of breach of system security",
+   "sources": [
+    "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice"
+   ]
+  },
+  {
+   "qid": "a29",
+   "issue": "Breach notification under Texas law",
+   "text": "Texas Business & Commerce Code 521.002 sensitive personal information definition",
+   "sources": [
+    "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice"
+   ]
+  },
+  {
+   "qid": "a30",
+   "issue": "Breach notification under Texas law",
+   "text": "Texas Business & Commerce Code 521.151 civil penalty attorney general",
+   "sources": [
+    "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice"
+   ]
+  },
+  {
+   "qid": "a31",
+   "issue": "Breach notification under Part 2",
+   "text": "42 CFR Part 2 breach of unsecured records notification",
+   "sources": [
+    "L1-fed-ecfr-42cfr2"
+   ]
+  },
+  {
+   "qid": "a32",
+   "issue": "Security incident response",
+   "text": "45 CFR 164.308(a)(6) security incident procedures",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a33",
+   "issue": "Security incident response",
+   "text": "45 CFR 164.304 definition security incident",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a34",
+   "issue": "Security incident response",
+   "text": "45 CFR 164.314(a) business associate contracts organizational requirements",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a35",
+   "issue": "Data backup",
+   "text": "45 CFR 164.308(a)(7)(ii)(A) data backup plan",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a36",
+   "issue": "Data backup",
+   "text": "45 CFR 164.308(a)(7)(ii)(B) disaster recovery plan",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a37",
+   "issue": "Contingency planning",
+   "text": "45 CFR 164.308(a)(7) contingency plan required",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a38",
+   "issue": "Contingency planning",
+   "text": "45 CFR 164.308(a)(7)(ii)(C) emergency mode operation plan",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a39",
+   "issue": "Contingency planning",
+   "text": "45 CFR 164.308(a)(7)(ii)(D) testing and revision procedures",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a40",
+   "issue": "Contingency planning and local records",
+   "text": "Texas Local Government Code Chapter 203 records management programs emergency preparedness",
+   "sources": [
+    "L3-tx-localgov-ch203-records-management-local-govts",
+    "L3-tx-tslac-local-schedule-gr-records-common-to-all"
+   ]
+  },
+  {
+   "qid": "a41",
+   "issue": "Patient access under HIPAA",
+   "text": "45 CFR 164.524 access of individuals to protected health information",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a42",
+   "issue": "Patient access under HIPAA",
+   "text": "45 CFR 164.524(b) requests for access timely action",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a43",
+   "issue": "Patient access under Part 2",
+   "text": "42 CFR Part 2 patient access to own substance use disorder records",
+   "sources": [
+    "L1-fed-ecfr-42cfr2"
+   ]
+  },
+  {
+   "qid": "a44",
+   "issue": "Patient access under Texas law",
+   "text": "Texas Health & Safety Code Chapter 181 patient access to medical records",
+   "sources": [
+    "L2-tx-hsc-ch181-medical-records-privacy"
+   ]
+  },
+  {
+   "qid": "a45",
+   "issue": "Patient access under Texas law",
+   "text": "Texas Occupations Code Chapter 159 physician-patient communication medical records",
+   "sources": [
+    "L2-tx-occ-ch159-physician-patient-communication"
+   ]
+  },
+  {
+   "qid": "a46",
+   "issue": "Patient access under Texas law",
+   "text": "22 Tex. Admin. Code 163.1 medical records patient access",
+   "sources": [
+    "L2-tx-tac-22-163.1-tmb-medical-records"
+   ]
+  },
+  {
+   "qid": "a47",
+   "issue": "Retention and destruction under HIPAA",
+   "text": "45 CFR 164.530(j) retention of documentation six years",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a48",
+   "issue": "Retention and destruction under HIPAA",
+   "text": "45 CFR 164.310(d)(2)(i) disposal of protected health information",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a49",
+   "issue": "Retention and destruction under Part 2",
+   "text": "42 CFR Part 2 dating retention and destruction of records",
+   "sources": [
+    "L1-fed-ecfr-42cfr2"
+   ]
+  },
+  {
+   "qid": "a50",
+   "issue": "Retention and destruction under Texas law",
+   "text": "22 Tex. Admin. Code 163.2 medical record retention",
+   "sources": [
+    "L2-tx-tac-22-163.2-tmb-medical-record-retention"
+   ]
+  },
+  {
+   "qid": "a51",
+   "issue": "Electronic health record storage",
+   "text": "Texas Health & Safety Code Chapter 183 electronic health records storage in the United States",
+   "sources": [
+    "L2-tx-hsc-ch183-electronic-health-records-sb1188"
+   ]
+  },
+  {
+   "qid": "a52",
+   "issue": "Local government records management",
+   "text": "Texas Local Government Code Chapter 201 records general provisions",
+   "sources": [
+    "L3-tx-localgov-ch201-records-general"
+   ]
+  },
+  {
+   "qid": "a53",
+   "issue": "Local government records management",
+   "text": "Texas Local Government Code Chapter 203 records management programs of local governments",
+   "sources": [
+    "L3-tx-localgov-ch203-records-management-local-govts"
+   ]
+  },
+  {
+   "qid": "a54",
+   "issue": "Local government records retention",
+   "text": "Texas Local Government Code Chapter 205 records retention local governments",
+   "sources": [
+    "L3-tx-localgov-ch205-records-retention-local-govts"
+   ]
+  },
+  {
+   "qid": "a55",
+   "issue": "TSLAC local retention schedules",
+   "text": "13 Tex. Admin. Code 7.126 Local Schedule GR records common to all local governments",
+   "sources": [
+    "L3-tx-tslac-local-schedule-gr-records-common-to-all"
+   ]
+  },
+  {
+   "qid": "a56",
+   "issue": "TSLAC public hospital retention schedule",
+   "text": "13 Tex. Admin. Code 7.136 Local Schedule HR records of public health agencies local public hospitals and hospital districts",
+   "sources": [
+    "L3-tx-tslac-local-schedule-hr-public-health-hospitals"
+   ]
+  },
+  {
+   "qid": "a57",
+   "issue": "Public Information Act",
+   "text": "Texas Government Code 552.101 information considered confidential by law medical records",
+   "sources": [
+    "L3-tx-gov-ch552-public-information-act"
+   ]
+  },
+  {
+   "qid": "a58",
+   "issue": "Public Information Act",
+   "text": "Texas Government Code 552.002 definition public information hospital district",
+   "sources": [
+    "L3-tx-gov-ch552-public-information-act"
+   ]
+  },
+  {
+   "qid": "a59",
+   "issue": "Public Information Act and medical records",
+   "text": "Texas Health & Safety Code Chapter 181 confidentiality of medical records public information",
+   "sources": [
+    "L2-tx-hsc-ch181-medical-records-privacy",
+    "L3-tx-gov-ch552-public-information-act"
+   ]
+  },
+  {
+   "qid": "a60",
+   "issue": "Open Meetings Act",
+   "text": "Texas Government Code Chapter 551 open meetings hospital district board",
+   "sources": [
+    "L3-tx-gov-ch551-open-meetings-act"
+   ]
+  },
+  {
+   "qid": "a61",
+   "issue": "Hospital district authority",
+   "text": "Texas Health & Safety Code Chapter 281 hospital district records",
+   "sources": [
+    "L3-tx-hsc-ch281-hospital-districts-counties-190k"
+   ]
+  },
+  {
+   "qid": "a62",
+   "issue": "Hospital district authority",
+   "text": "Texas Health & Safety Code Chapter 285 special provisions relating to hospital districts",
+   "sources": [
+    "L3-tx-hsc-ch285-special-provisions-hospital-districts"
+   ]
+  },
+  {
+   "qid": "a63",
+   "issue": "Hospital district enabling act",
+   "text": "Texas Special District Local Laws Code hospital district enabling act records",
+   "sources": [
+    "L3-tx-sdlc-ch1023-eastland-memorial-hospital-district",
+    "L3-tx-sdlc-ch1073-north-runnels-county-hospital-district"
+   ]
+  },
+  {
+   "qid": "a64",
+   "issue": "CMS critical access hospital records",
+   "text": "42 CFR 485.638 condition of participation clinical records",
+   "sources": [
+    "L1-fed-ecfr-42cfr485.638"
+   ]
+  },
+  {
+   "qid": "a65",
+   "issue": "CMS hospital patient rights",
+   "text": "42 CFR 482.13 patient rights confidentiality of patient records",
+   "sources": [
+    "L1-fed-ecfr-42cfr482.13"
+   ]
+  },
+  {
+   "qid": "a66",
+   "issue": "CMS hospital medical records",
+   "text": "42 CFR 482.24 condition of participation medical record services",
+   "sources": [
+    "L1-fed-ecfr-42cfr482.24"
+   ]
+  },
+  {
+   "qid": "a67",
+   "issue": "Texas hospital licensing records",
+   "text": "Texas Health & Safety Code Chapter 241 hospital licensing health care information",
+   "sources": [
+    "L2-tx-hsc-ch241-hospital-licensing"
+   ]
+  },
+  {
+   "qid": "a68",
+   "issue": "Texas hospital powers and duties",
+   "text": "Texas Health & Safety Code Chapter 311 hospital powers and duties records",
+   "sources": [
+    "L2-tx-hsc-ch311-hospital-powers-and-duties"
+   ]
+  },
+  {
+   "qid": "a69",
+   "issue": "Texas medical privacy safeguards",
+   "text": "Texas Health & Safety Code Chapter 181 covered entity reasonable procedures to protect health information",
+   "sources": [
+    "L2-tx-hsc-ch181-medical-records-privacy"
+   ]
+  }
+ ]
+}

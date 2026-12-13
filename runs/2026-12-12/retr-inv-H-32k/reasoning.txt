@@ -1,0 +1,693 @@
+We need answer JSON only. Need inventory every fixed time limit in corpus for A patient/individual request own records (access, copies, amendment, accounting), B breach/security-incident notification (individuals, regulators, media, other parties), C retention patient records and HIPAA/42 CFR Part 2 documentation. Need status from source text and status attribute. Verbatim citation 8-40 contiguous words containing time limit. Then disagreements federal vs Texas same duty.
+
+We must use only corpus. Need be careful with retrieved excerpts partial. Need identify clocks.
+
+Let's parse corpus sources.
+
+Sources:
+L1-fed-ecfr-42cfr2: 42 CFR Part 2. Excerpts include §2.24 intermediary response 30 days, disclosures past 3 years. §2.23 access no time. §2.25 accounting maybe no time in excerpt. Breach §2.16 no explicit time in excerpt? Maybe not. Retention? §2.19 maybe not in this excerpt. No explicit retention time except maybe "3 years" for intermediary list. Status In force.
+
+L1-fr-final-2024-02544-part2-sud-records: final rule preamble. Contains right to list disclosures past 3 years, accounting up to three years, breach notification discussion no specific times maybe 60-day? It references HIPAA breach. Could include 60-day? Search mentally: It says "breach notification provisions" but no explicit 60 days in excerpt. Maybe not. It says compliance date 2026-02-16. Could count as effective/compliance clock? But task fixed time limits for duties. Maybe not.
+
+L1-fr-final-2023-28857-hti1: HTI-1. Contains ten business days for infeasibility exception response under information blocking. Is that A? No, not patient records request. B? No. C? No. Exclude. Also clock sync no.
+
+L1-fr-final-2024-08503: vacated reproductive. No relevant time limits in excerpt. Exclude.
+
+L1-fr-final-2013-01073: HIPAA Omnibus. Contains right of access 30 days extension discussion, 60-day breach notification to individuals, 60 days for media? It has "retain §164.404(b)" 60 days. Also business associate notify? It mentions "no later than 60 calendar days from discovery" for returned notices. It may have record retention? Security Rule documentation 6 years? Not in excerpt. It says "60-day timeframe" multiple. Status FINAL effective etc. This source is preamble, but contains regulatory references. We can cite quotes. Need section as printed. Could use section "§ 164.404(b)" or "Breach Notification for Unsecured Protected Health Information". Need quote verbatim 8-40 words containing time limit. For access: "allows a covered entity an additional 30 days to provide access to the individual if the protected health information is maintained off-site" maybe 30 days. But note later final rule removed? Status final 2013. We can include A clock: 30 days to respond to access request? Actually HIPAA access current 30 days, extension 30 days. In this source, it mentions "allowing 60 days for response" commenters and "additional 30 days" off-site. Need not over-infer. It says final rule modifies timeliness at §164.524(b), remove provision at (b)(2)(ii) that... excerpt cut. Hmm. We can include the 30-day extension? Maybe quote: "the provision which allows a covered entity an additional 30 days to provide access to the individual if the protected health information is maintained off-site" (contains 30 days). That's a time limit in access. Status final (later amended? But source status says final, codified later amended). We can include.
+
+Breach: quote "We retain § 164.404(b) in this final rule without modification." doesn't contain time. Need quote with 60-day: "There is sufficient time within this standard both to conduct a prompt investigation of the incident and to notify affected individuals." no number. Another: "no later than 60 calendar days from discovery of the breach" exact? In text: "so long as a covered entity does so promptly upon receiving the returned notices and no later than 60 calendar days from discovery of the breach." That's 60 days. Good. Also "60-day timeframe for notification to individuals" quote. We'll include B individual 60 days.
+
+Media notification: §164.406 for breaches >500 residents; time? HIPAA media without unreasonable delay and no later than 60 days. The excerpt has section heading but no explicit time in quote? It says "Section 13402(e)(2)... requires that a covered entity provide notice of a breach to prominent media outlets serving a State" no time. Maybe not include unless explicit. Could include same 60-day applies to media? The source says "notifications required under ... (a)(3) required notice to media" in FTC source, not HIPAA. For HIPAA, §164.404(b) only individuals. §164.406 likely same 60 days but excerpt doesn't state. Avoid.
+
+L1-fr-final-2026-23429: new HIPAA access final. Contains 15 calendar days after receipt, 30-day extension, shorter state law. Status FINAL effective 2027-01-19 compliance 2027-07-19. Include A clock: 15 calendar days access; 30 calendar days extension. Quote verbatim. This is important. Also mentions Texas state laws in footnotes: 15 days hospitals/physicians, etc. But those are citations, not source text? It's within corpus. Could count as federal rule's discussion of Texas clocks? But we don't have Texas statute text for those. For disagreements, we can use this source's footnote as evidence? The task says list places where federal and Texas law set different clocks for same duty. We need only corpus. Footnote 462 lists Texas 15 days for hospitals/physicians/electronic copies. This is in a federal final rule source. It may be acceptable as statement of Texas law? But better if actual Texas source exists in corpus. We have no Texas medical records statute excerpt except Chapter 183 definitions, Chapter 201, TSLAC schedules. No §241.154. The footnote is in corpus and explicitly states Texas law. But citation rules require quote from source. For disagreements, fields can state value and section. Could use footnote. Need be cautious: "Texas: 15 days (Tex. Health & Safety Code 241.154; Tex. Admin. Code 163.3; Tex. Health & Safety Code 181.102), per 91 FR 74848 n.462" maybe.
+
+But the task likely expects comparing HIPAA access 15 days vs Texas 15 days? Actually not different for hospitals? Maybe for some providers? The footnote says Texas 15 days to receive copy, so after 2027 HIPAA 15 calendar days equals Texas 15 days for hospitals. But for health care providers under 181.102 15 days electronic copies. Hmm. "at least eight states require ... less time than current 30-day limits" includes Texas 15 days. New federal 15 days may be same or shorter? The final rule says where state law requires less than 15 days, shorter deemed practicable. For Texas 15 days, not less than 15, so same. But maybe Texas inspection 15 days vs federal 15 days same. Not a disagreement. However maybe Texas has 10 days for some? Not in footnote. We only list differences. Could note no difference? The output "disagreements" list every place different. If none in corpus, empty. But there may be other differences: breach notification Texas vs HIPAA? Texas Bus & Com Code 521.053 likely 60 days? Corpus excerpt only definitions, no §521.053 text. Actually source id says incl. §521.053 but retrieved excerpt only definitions. No breach notice clock. So cannot cite. 42 CFR Part 2 intermediary 30 days vs HIPAA accounting? HIPAA accounting access? 42 CFR Part 2 accounting? Hmm.
+
+Need inventory all relevant clocks in corpus. Let's systematically search each source for numbers with time units relevant.
+
+Source L1-fed-ecfr-42cfr2:
+- §2.24(a)(2): patient requests limited to disclosures within past 3 years. This is a scope limit, not a deadline? It's a fixed time limit on accounting/list. Family A (accounting). Include maybe "3 years" as lookback for intermediary list. Duty: intermediary must provide list of disclosures made in past 3 years upon request. Status In force. Quote: "Are limited to disclosures made within the past 3 years." Contains time.
+- §2.24(b)(1): "Respond in 30 or fewer days of receipt of the written request" Family A accounting. Include 30 days.
+- §2.25 accounting: excerpt no time? It says "Subject to limitations..." no explicit 3 years? Not in excerpt. The final preamble mentions up to three years. But regulatory text excerpt not. We can include from preamble? It says "right to an accounting of all disclosures made with consent for up to three years prior to the date the accounting is requested." That's in L1-fr-final-2024-02544. Family A. Status final. Could include. But is it a fixed time limit? Yes lookback.
+- §2.16 breach notification: no explicit time. The final rule may incorporate HIPAA breach notification, so HIPAA clocks 60 days. But Part 2 itself? It says "reference and incorporate HIPAA breach notification provisions." Could count as cross-reference, but no number in quote. Task asks fixed time limits in corpus. The number 60 may appear in HIPAA source. For Part 2 breach, we can list duty "Part 2 program breach notification (incorporates HIPAA)" value "60 days (via HIPAA)" source HIPAA? But family B and source could be HIPAA. Hmm.
+- Retention §2.19: excerpt? Not in L1-fed-ecfr. In final preamble: "When there is a legal requirement that the records be kept for a period specified by law..." no number. It says HIPAA does not address retention. No fixed number. But maybe Part 2 has 2 years? Not in excerpt.
+
+Source L1-fr-final-2024-02544:
+- "right to a list of disclosures by an intermediary for the past 3 years" A.
+- "accounting ... up to three years prior" A.
+- Compliance date 2026-02-16 (not a duty clock? It's effective compliance). Could ignore.
+- No breach numbers.
+
+Source L1-fr-final-2013-01073:
+- Access: "additional 30 days" extension for off-site; maybe 60 days commenters; 30 and 60 day times unworkable. The actual clock at that time was 30 days + 30 extension. We can include 30-day extension and maybe 30 days response? The text: "allowing 60 days for response due to off-site storage issues" is commenters suggestion, not final. Avoid proposed/comment values? Task wants fixed time limits in corpus, status from source. We can include final rule statements only. Quote "the provision which allows a covered entity an additional 30 days to provide access to the individual if the protected health information is maintained off-site" is describing existing provision and request for comment. It is a fixed limit. Status final (2013). Good.
+- Breach: 60 calendar days from discovery. Include.
+- Maybe "10 or more threshold" not time. "substitute Web or media notice ... no later than 60 calendar days" same.
+- "60-day timeframe" for notification to individuals. Include one or two.
+- Business associate agreement transition 2014-09-22? Not A/B/C? Could be C documentation? Business associate agreements retention? Not exactly. Maybe not.
+- Security Rule documentation retention 6 years? Not in excerpt. No.
+
+Source L1-fr-final-2026-23429:
+- Access: 15 calendar days after receipt; 30 calendar days extension; if state law less than 15 days, shorter. Include both.
+- Also requests to direct electronic copy to person designated: same 15 days (new 164.524(d)(5)).
+- Maybe amendment? No.
+- No breach/retention.
+
+Source L1-fed-ecfr-16cfr318:
+- FTC Health Breach Notification Rule. §318.4(a): 60 calendar days after discovery for notice to individuals, media, third party service providers. Family B. Status In force.
+- §318.4(b): notice to FTC contemporaneous for 500+; for <500 annually no later than 60 calendar days following end of calendar year. Family B regulator. Include.
+- §318.8 applicability date 2009 not a limit? no.
+- §318.9 sunset no.
+
+Source L3 TSLAC HR:
+- Retention periods for patient health records etc. Need extract relevant C clocks: patient records, hospital records, HIPAA/Part 2 documentation? The schedule includes many record series with retention. We need inventory every fixed time limit for retention of patient records and HIPAA/42 CFR Part 2 documentation. The excerpt includes several:
+  - Controlled substance and dangerous drug records: 2 years (21 CFR 1304.04(a); Health & Safety Code 481.067(c); 37 TAC 13.207). Not exactly patient records but includes controlled substance records. Could include C? Maybe yes documentation? Hmm.
+  - Prescription records: 2 years after initial dispensing or last refilling.
+  - Dangerous drug acquisition/disposal: 2 years after acquisition/disposal.
+  - Rural health care clinics patient health records... excerpt cut. Need the retention period maybe not shown. It begins "*HR4775-45 | RURAL HEALTH CARE CLINICS... Patient health records including..." then truncated. No retention value visible. Can't include.
+  - Blood records: "after records of processing completed or 6 months after latest expiration date..." By regulation 21 CFR 606.160(d). Not patient records? Maybe.
+  - EKG 10 years.
+  - EEG 5 years normal; 10 abnormal.
+  - Pathology reports and slides 10 years (42 CFR 493.1105(6)(ii)).
+  - Radiological services 5 years (42 CFR 482.26(d)(2)).
+  - Registers of tests 5 years.
+  - Requests for tests 5 years.
+  - Test results (not part patient record) 3 months.
+  - Therapy treatment records incl consent 5 years.
+  - Admission/discharge reports 3 years.
+  - Census record of patients 10 years.
+  - Communicable disease reports 3 years.
+  - Controlled substance records more? truncated.
+These are C retention. Need include all? The task says inventory every fixed time limit in corpus for C retention of patient records and of HIPAA/42 CFR Part 2 documentation. The TSLAC schedule has many record types; some are patient records. We should include relevant ones. Could include all listed above. Need quotes verbatim 8-40 words containing time limit. The table rows might be long; need quote 8-40 words containing time. For each, source_id exact, section maybe record number/title. We can quote table row fragment.
+
+But task is huge. Need balance. Desired final concise but complete. We can include many clocks. Need ensure JSON valid.
+
+Source L3 TSLAC GR:
+- Mostly general local government records, not patient records. But includes personnel records 2 years, etc. Not relevant C? It has records management records retention 5 years, data processing 5 years, etc. Not patient. Exclude, except maybe "Records of information system activity" not. No HIPAA documentation? Not.
+
+Source L1-fr-proposed-2024-30983 HIPAA Security NPRM:
+- Proposed not in force. Contains proposed frequencies: at least once every 12 months for inventory/network map maintenance, risk analysis, policies review, contingency testing, annual auditing; patch timelines; 72 hours restore; 24 hours access termination. Are these C "HIPAA documentation retention"? Not exactly retention. They are proposed security practices, not retention. Could include? Family C documentation? The task asks retention of HIPAA/42 CFR Part 2 documentation. This NPRM has proposed review/update frequencies, not retention. Maybe exclude. But status proposed. Could include one or two? Hmm.
+
+Source L2-tx-hsc-ch81: no time in excerpt.
+Source L2-tx-hsc-ch183: definitions only, no time.
+Source L2-tx-bcc-ch521: definitions only, no breach clock.
+Source L3-tx-localgov-ch201: no time.
+Source L3-tx-gov-ch551: no time.
+Source L2-tx-bill-hb149: has "Not later than September 1, 2026" attorney general post info. Not A/B/C. Exclude.
+Source L1-fr-final-2024-00895 CMS prior auth: 72 hours expedited, 7 calendar days standard, 15 days QHP standard. Not A/B/C? It is about prior authorization, not patient records or breach/retention. Exclude.
+Source L1-fr-proposed-2025-23896 HTI-5: expiration date Dec 31 2025, effective Jan 1 2027. Not A/B/C. Exclude.
+Source L1-fr-final-2023-28857 HTI-1: ten business days info blocking. Not A/B/C. Exclude.
+
+Need decide whether to include 42 CFR Part 2 breach notification cross-reference to HIPAA 60 days. The Part 2 final rule says incorporates HIPAA breach notification provisions. The corpus includes HIPAA 60-day source. For B, we can list "Part 2 program breach notification (incorporates HIPAA Breach Notification Rule)" value "60 days" status final, source_id L1-fr-final-2013-01073? But that source predates Part 2 integration. Better source L1-fed-ecfr-42cfr2 §2.16? No number. We need quote containing time limit from that source. Cannot. Could use L1-fr-final-2013-01073 quote for HIPAA covered entity breach. For Part 2, maybe no separate clock in corpus. But the Part 2 source says "reference and incorporate the HIPAA breach notification provisions" without number. We can mention in duty? But each clock needs quote with number. Maybe skip Part 2 breach specific, include HIPAA and FTC.
+
+Need include HIPAA breach notification to HHS? The 2013 source may mention Secretary notification 60 days? It focuses individuals/media. The HIPAA Breach Notification Rule has 60 days for individuals, media, Secretary (for <500 annual). The source excerpt maybe includes "notify the Secretary" but no number. We can include individual 60 days only.
+
+Need include Texas breach notification? Corpus L2-tx-bcc-ch521 excerpt lacks §521.053 clock. So cannot. But maybe source id says incl. §521.053 but text retrieval only definitions. We must use only corpus text. No.
+
+Need include Texas retention of patient records? TSLAC HR is Texas. Also maybe Texas Local Government Code Chapter 201 no retention specifics. So C clocks from TSLAC HR.
+
+Need include federal retention? HIPAA does not require medical record retention (per Part 2 final preamble). 42 CFR Part 2? The final preamble says HIPAA regs do not address time period for retention of medical records. It mentions compliance documentation retention maybe. But no number. We can include a clock? Not with number. For C, federal HIPAA/Part 2 documentation retention: 45 CFR 164.316(b)(2) requires 6 years for documentation. Is that in corpus? Not explicitly. The 2013 Omnibus excerpt maybe "Recordkeeping • Documentation of safeguards ... §164.316" but no 6 years. So no. Could include "6 years" only if present. It isn't. Need not invent.
+
+Maybe TSLAC HR includes HIPAA documentation records? It may have a record series for "HIPAA compliance records" with retention. The excerpt doesn't show. No.
+
+Need produce "disagreements": Compare federal vs Texas clocks for same duty. Possible:
+- Access to patient records: Federal HIPAA new 15 calendar days (from 2027) vs Texas 15 days for hospitals/physicians (same, not disagreement). But for health care providers using EHR, Texas 15 days; federal 15 days. No disagreement. However old federal 30 days vs Texas 15 days is a difference until 2027. The task says "where federal and Texas law set different clocks for same duty" maybe current law: HIPAA currently 30 days (with 30-day extension), Texas 15 days. The 2026 final rule is not yet effective (compliance 2027), so currently federal 30 days vs Texas 15. But corpus includes 2013 source with 30-day extension, not current 30-day base maybe. It says additional 30 days. Hmm. Could list disagreement: access: federal 30 days + 30-day extension under existing 45 CFR 164.524(b) (as discussed in 78 FR 5566) vs Texas 15 days (per 91 FR 74848 footnote). But the 2026 final rule sets federal 15 days future, so note phase-in. Is that acceptable? Need exact values and sections.
+- Accounting of disclosures: 42 CFR Part 2 intermediary 30 days vs HIPAA accounting? HIPAA accounting of disclosures requires 30 days? Actually HIPAA §164.528(b)(2): act no later than 30 days after request, one 30-day extension. Part 2 §2.24 30 days. Same. Not disagreement. Lookback: Part 2 3 years vs HIPAA 6 years. Wait HIPAA accounting requires 6 years. Is 6 years in corpus? Not explicitly? The 2013 Omnibus may mention "6 years" maybe not in excerpt. If present, then disagreement: Part 2 3-year lookback vs HIPAA 6-year accounting. But corpus excerpt? I recall 45 CFR 164.528(a)(2) accounting period 6 years. The 2013 source might not include. The Part 2 final preamble says accounting up to three years. No HIPAA 6 years quote. Cannot.
+- Breach notification: HIPAA 60 days vs Texas? Texas §521.053 requires 60 days? I think Texas also 60 days to notify individuals. Not different. FTC HBNR 60 days. No disagreement.
+- Retention: Texas TSLAC HR sets specific retention (e.g., 10 years EKG) while HIPAA/Part 2 don't set medical record retention. Is that a "disagreement"? Not exactly different clocks for same duty; federal no clock. Could list "Retention of patient records: federal HIPAA: no retention period (per 89 FR 12472); Texas: schedule-specific minimums (e.g., 10 years for EKG, 5 years radiology) (13 Tex. Admin. Code §7.136)." That's a difference: federal no fixed retention vs Texas fixed. But "disagreements" asks federal vs Texas set different clocks. If federal sets none, maybe note. The task says list every place where federal and Texas law set different clocks for same duty. Could include if federal has no clock? Maybe not. But it's relevant. We can include with federal "no fixed period" and Texas "retention periods by record type". Need quote? The disagreements schema doesn't require quote, just value and section. But we can mention section. Hmm.
+
+Need maybe include Part 2 3-year lookback vs Texas? Texas records retention for SUD? TSLAC HR has maybe mental health records? Not in excerpt. No.
+
+Let's inventory clocks carefully.
+
+Family A (patient/individual request about own records: access, copies, amendment, accounting):
+1. 42 CFR §2.24(a)(2): intermediary list limited to disclosures in past 3 years. Source L1-fed-ecfr-42cfr2. Status In force. Quote exact: "Are limited to disclosures made within the past 3 years." That's 9 words? "Are limited to disclosures made within the past 3 years." Count: Are1 limited2 to3 disclosures4 made5 within6 the7 past8 3years? "3 years" maybe two tokens. 9-10 words. Good. Section "§ 2.24(a)(2)".
+2. 42 CFR §2.24(b)(1): intermediary respond within 30 days. Quote: "Respond in 30 or fewer days of receipt of the written request" (10 words). Section "§ 2.24(b)(1)".
+3. 42 CFR §2.25 / final preamble: accounting of disclosures with consent for up to 3 years prior. Source L1-fr-final-2024-02544. Status FINAL. Section "§ 2.25". Quote: "add a right to an accounting of all disclosures made with consent for up to three years prior to the date the accounting is requested." Count 23? Good. But is this a clock? lookback. Include.
+4. HIPAA access 30-day extension for off-site (2013). Source L1-fr-final-2013-01073. Section "§ 164.524(b)(2)(ii)" maybe. Quote: "the provision which allows a covered entity an additional 30 days to provide access to the individual if the protected health information is maintained off-site" Count ~25. Contains 30 days. Status FINAL. But note later removed? The final rule "We remove the provision at § 164.524(b)(2)(ii) that..." excerpt cut. Hmm quote describes provision being considered; maybe not final. Actually text: "Further, we requested comment generally on whether the provision which allows a covered entity an additional 30 days to provide access to the individual if the protected health information is maintained off-site should be eliminated altogether..." This is a request for comment, not final. But it's a time limit in existing regulation. Status final source. Could include as "existing 30-day extension (under review in 2013)". But maybe not necessary. We have 2026 final with 15+30. Better include 2026 final's 30-day extension.
+5. HIPAA access 15 calendar days (2026 final). Source L1-fr-final-2026-23429. Section "45 CFR 164.524(b)(2)(i)". Quote: "require that a covered entity provide access to individuals “as soon as practicable,” but no later than 15 calendar days after receipt of a request." Count maybe 25. Status FINAL effective 2027, compliance 2027. Include.
+6. HIPAA access 30 calendar day extension (2026 final). Section "45 CFR 164.524(b)(2)(ii)". Quote: "the 30-day extension that is permissible in certain circumstances refers to 30 calendar days." Contains 30. Include.
+7. HIPAA access shorter state law deemed practicable (2026 final). Not a clock value? It references less than 15 days. Could include? Duty: where state law requires less than 15 days, that shorter period applies. Value "less than 15 calendar days". But not a fixed limit. Maybe skip or include as rule. Not necessary.
+8. HIPAA access to direct electronic copy same 15 days (2026 final). Same clock, could combine duty "access, including directing copy to designated person". No need separate.
+9. 42 CFR Part 2 §2.23 no time for access. No.
+10. 42 CFR Part 2 accounting §2.25 maybe no time in eCFR excerpt. Only preamble. Good.
+
+Family B (breach/security incident notification):
+1. HIPAA breach notice to individuals: 60 calendar days after discovery. Source L1-fr-final-2013-01073. Section "§ 164.404(b)". Quote exact: "no later than 60 calendar days from discovery of the breach" or "60-day timeframe for notification to individuals". Need 8-40 words. Use "so long as a covered entity does so promptly upon receiving the returned notices and no later than 60 calendar days from discovery of the breach." That's 26 words. Good. Status FINAL (2013). Duty: covered entity notify affected individuals of breach of unsecured PHI.
+2. HIPAA breach notice to media? Maybe same 60 days? The source doesn't state in excerpt. Could skip.
+3. FTC Health Breach Notification Rule §318.4(a): 60 calendar days after discovery for notices to individuals, media, third-party service providers. Source L1-fed-ecfr-16cfr318. Status In force. Quote: "shall be sent without unreasonable delay and in no case later than 60 calendar days after the discovery of a breach of security." Count 22. Section "§ 318.4(a)".
+4. FTC §318.4(b): notice to FTC for 500+ contemporaneous; for <500 annually no later than 60 calendar days following end of calendar year. Could include one clock for regulator: "may be sent annually to the Federal Trade Commission no later than 60 calendar days following the end of the calendar year." Section "§ 318.4(b)". Status In force. Duty: vendor/PHR entity notify FTC of breaches affecting <500 individuals. Include.
+5. 42 CFR Part 2 breach notification incorporates HIPAA. Do we list? Maybe as a clock: "Part 2 program breach notification (incorporates HIPAA)" value "60 days (via HIPAA)" status FINAL source L1-fr-final-2024-02544? But quote must contain time limit. Could use quote from Part 2 final: "we reference and incorporate the HIPAA breach notification provisions." No number. Not allowed. Could list under B with source L1-fr-final-2013-01073 and duty "Part 2 program/lawful holder breach notification (via HIPAA)"? But the quote is HIPAA. Hmm. Better not.
+
+6. Texas breach notification? No clock in corpus. Cannot.
+
+Family C (retention patient records and HIPAA/Part 2 documentation):
+From TSLAC HR:
+- Controlled substance logs/inventories: 2 years. Is this "patient records"? It's controlled substance records, maybe not patient. But documentation related to patient treatment. The task says "retention of patient records and of HIPAA / 42 CFR Part 2 documentation." Controlled substance records are not HIPAA/Part 2 documentation. Could exclude to stay focused. But they are in health records schedule. Hmm.
+- Prescription records: 2 years after initial dispensing/last refill. This is patient-related. Include? It is not exactly patient record but part of medical records. Maybe.
+- EKG: 10 years.
+- EEG: 5 years normal; 10 years abnormal.
+- Pathology reports/slides: 10 years.
+- Radiological services: 5 years.
+- Registers of tests: 5 years.
+- Requests for tests: 5 years.
+- Test results not part patient record: 3 months.
+- Therapy treatment records incl consent: 5 years.
+- Admission/discharge reports: 3 years.
+- Census record of patients: 10 years.
+- Communicable disease reports: 3 years.
+- Blood records: 6 months after expiration etc. Not patient records? Maybe include? It's in HR schedule. Could include if relevant to patient care. But many.
+
+Need "every fixed time limit" in corpus for C. The TSLAC HR excerpt is long and includes many. To be complete, include all relevant record series listed. But final answer could be very long. Desired oververbosity 5. The task demands inventory. We should include a good number. But we cannot include ones whose retention period is not in excerpt (e.g., rural health clinics). We can include listed ones.
+
+Need quote verbatim for each. The table rows are formatted with pipes and line breaks. We can quote a contiguous phrase from the row that contains time. For example:
+- EKG: "| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |" Contains 10 years. But 8-40 words? It's table cells. Could quote "HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years." That's not natural but verbatim. Maybe better quote "ELECTROCARDIOGRAMS (EKG) | | 10 years." Count? EKG 1, 10 2, years 3. Not 8 words. Need 8-40 contiguous words containing time. The row has many tokens but maybe not 8 words. We can include source text around: "| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |" Tokens count maybe 8? HR4800-22 (1), ELECTROCARDIOGRAMS (2), EKG (3), 10 (4), years (5). Not 8. The citation rule says quote 8 to 40 contiguous words. For table rows with few words, difficult. Could quote multiple rows contiguous? For EKG and EEG adjacent:
+"| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |
+| HR4800-23 | ELECTROENCEPHALOGRAMS (EEG) | | 5 years for normal tracings; 10 years for abnormal tracings. | |"
+This is contiguous? There is a line break and next row. Contains 10 years and 5 years. Count >8. But then it's one quote with multiple clocks. Could use for EKG and EEG? Maybe one clock entry with value "10 years (EKG); 5 years normal EEG; 10 years abnormal EEG" and quote includes both rows. But family C duty "retain EKG/EEG records". That's acceptable? But "every fixed time limit" maybe combine? Hmm.
+
+Need quote 8-40 contiguous words containing time. For table rows, we can include record title and retention period plus remarks. For pathology row:
+"| HR4800-24 | PATHOLOGY REPORTS AND SLIDES | | 10 years. | By regulation – 42 CFR 493.1105(6)(ii). |" Count maybe 15. Good.
+For radiology:
+"| HR4800-25 | RADIOLOGICAL SERVICES | Copies of reports and printouts; films; scans, and other image records, as appropriate. | 5 years. | By regulation - 42 CFR 482.26(d)(2). |" Count >8. Good.
+For registers:
+"| HR4800-26 | REGISTERS OF TESTS | | 5 years. | |" only 5 words. Could combine with requests:
+"| HR4800-26 | REGISTERS OF TESTS | | 5 years. | |
+| HR4800-27 | REQUESTS FOR TESTS | | 5 years. | |"
+Count maybe 12. Good.
+For test results:
+"| HR4800-28 | TEST RESULTS | Test results that do not become part of the patient records excluding those specified elsewhere in this section. | 3 months. | |" Count >8. Good.
+For therapy:
+"| HR4800-29 | THERAPY TREATMENT RECORDS | Including consent forms. | 5 years. | |" Count maybe 10. Good.
+For admission/discharge:
+"| HR4800-41 | ADMISSION AND DISCHARGE REPORTS | | 3 years. | |" only 6. Combine with census:
+"| HR4800-41 | ADMISSION AND DISCHARGE REPORTS | | 3 years. | |
+| HR4800-42 | CENSUS RECORD OF PATIENTS | | 10 years. | |"
+Count >8. Good.
+For communicable disease:
+"| HR4800-43 | COMMUNICABLE DISEASE REPORTS TO STATE AND LOCAL HEALTH AUTHORITIES | | 3 years. | |" Count maybe 12. Good.
+For controlled substances:
+"| *HR4775-44a | CONTROLLED SUBSTANCE AND DANGEROUS DRUG RECORDS | Controlled substance logs and inventories, including suppliers' invoices and credit memos; ... | 2 years. | By regulation and by law - 21 CFR 1304.04(a); ..." Long >40 if full. Need 8-40 words containing "2 years". Could quote "CONTROLLED SUBSTANCE AND DANGEROUS DRUG RECORDS | Controlled substance logs and inventories, including suppliers' invoices and credit memos; ... | 2 years." That's many. Need exact contiguous from source. Could use shorter: "Controlled substance logs and inventories, including suppliers' invoices and credit memos; ... | 2 years." But ellipsis not verbatim. We can't use ellipsis? Quote copied verbatim; ellipsis would not be verbatim. Need exact contiguous substring. Could pick "biennial inventory of controlled substances required by the Drug Enforcement Administration (DEA); reports of theft or significant loss of controlled substances; reports of surrender or destruction of controlled substances; Schedule V nonprescription register book; DEA order form, and all copies of each unaccepted or defective order form and any attached statements or other documents. | 2 years." That's >40. Hmm. Maybe skip controlled substance rows because quote length hard and less central. But "every fixed time limit" in C? They are not patient records. We can justify excluding non-patient administrative records. But prescription records are patient-related. Could include with quote maybe:
+"Prescriptions records, including copy 2 of the triplicate prescription form required to prescribe a controlled substance. | 2 years after the date of the initial dispensing or the last refilling of the prescription, whichever later." Count ~28. Contains time. Good. For controlled substance logs, skip? It is documentation but not HIPAA/Part 2. Maybe include? Hmm.
+
+Need include HIPAA/Part 2 documentation retention. TSLAC HR maybe has "HIPAA" records? Not in excerpt. The 2013 Omnibus mentions "Documentation of safeguards and policies and procedures under the Security Rule (§ 164.316)" but no retention period. The HIPAA Security Rule documentation retention is 6 years. Is "6 years" anywhere in corpus? I don't recall seeing. Search mentally: 2013 source says "Business Associate Agreements ... transition to 2014-09-22" status. No 6 years. Part 2 final says "records retention laws typically established in state law for medical records" no number. So no federal 6-year clock. Thus C entries only Texas TSLAC.
+
+Could include TSLAC GR records management retention? Not patient. No.
+
+Need "status from source text and status attribute". For TSLAC HR status "In force (adopted by rule; mandatory minimum retention periods)". In JSON status can be "in_force" or exact? The schema examples status "...". We should use status attribute values normalized? It says "give its status from the source text and status attribute (in_force, final_not_yet_effective, proposed, withdrawn, guidance)". So use one of those tokens. But status attributes in corpus are phrases like "In force (eCFR...)" or "FINAL". Use normalized: "in_force", "final_not_yet_effective"? For 2026 final: status attribute says FINAL — effective 2027-01-19; compliance 2027-07-19. Since not yet effective, use "final_not_yet_effective". For 2013 final: "in_force"? It's final effective 2013, later amended. Use "in_force" maybe. But status attribute says FINAL. Since it's in force (with later amendments), "in_force". For 42 CFR Part 2 final rule: status FINAL effective 2024, compliance 2026; as of retrieval 2026-12-09 compliance date passed? 2026-02-16. It is in force. Use "in_force". For proposed Security NPRM: "proposed". For TSLAC: "in_force". For FTC: "in_force".
+
+Need section names as printed. For 2026 final, section "45 CFR 164.524(b)(2)(i)" printed. For 2013, "§ 164.404(b)" or "Breach Notification for Unsecured Protected Health Information". Use as printed.
+
+Need exact quotes. Must ensure verbatim from source. Let's craft quotes carefully.
+
+Quote 1 42 CFR 2.24(a)(2): Source text:
+"(2) Are limited to disclosures made within the past 3 years."
+Exact. 9 words? Are(1) limited2 to3 disclosures4 made5 within6 the7 past8 3(9) years10. Good.
+
+Quote 2 42 CFR 2.24(b)(1):
+"(1) Respond in 30 or fewer days of receipt of the written request; and"
+We can quote "Respond in 30 or fewer days of receipt of the written request" (10 words). Exact.
+
+Quote 3 Part 2 accounting from final preamble:
+"add a right to an accounting of all disclosures made with consent for up to three years prior to the date the accounting is requested."
+Check exact text: "to add a right to an accounting of all disclosures made with consent for up to three years prior to the date the accounting is requested." Yes. Count ~25. Good. Section "§ 2.25".
+
+Quote 4 HIPAA access 15 days 2026:
+"require that a covered entity provide access to individuals “as soon as practicable,” but no later than 15 calendar days after receipt of a request."
+Exact? Text: "to require that a covered entity provide access to individuals “as soon as practicable,” but no later than 15 calendar days after receipt of a request." We can omit "to". Starts "require that..." exact. Contains curly quotes. JSON can include. Count 24. Good.
+
+Quote 5 HIPAA extension 30 days 2026:
+"the 30-day extension that is permissible in certain circumstances refers to 30 calendar days."
+Exact: "to clarify that the 30-day extension that is permissible in certain circumstances refers to 30 calendar days." We can quote "the 30-day extension that is permissible in certain circumstances refers to 30 calendar days." Count 14. Good.
+
+Quote 6 HIPAA breach 60 days 2013:
+"so long as a covered entity does so promptly upon receiving the returned notices and no later than 60 calendar days from discovery of the breach."
+Exact? Text: "so long as a covered entity does so promptly upon receiving the returned notices and no later than 60 calendar days from discovery of the breach." Yes. Count 28. Good.
+
+Quote 7 FTC 318.4(a):
+"shall be sent without unreasonable delay and in no case later than 60 calendar days after the discovery of a breach of security."
+Exact. Count 22.
+
+Quote 8 FTC 318.4(b):
+"may be sent annually to the Federal Trade Commission no later than 60 calendar days following the end of the calendar year."
+Exact? Text: "All logged notifications required under § 318.5(c) (regarding notice to FTC) involving the unsecured PHR identifiable health information of fewer than 500 individuals may be sent annually to the Federal Trade Commission no later than 60 calendar days following the end of the calendar year." We can quote "may be sent annually to the Federal Trade Commission no later than 60 calendar days following the end of the calendar year." Exact contiguous. Count 21. Good.
+
+Now C quotes from TSLAC HR. Need exact contiguous from source. Let's use table rows as in source with pipes and line breaks? JSON strings can contain spaces. We can quote a single row substring. Need 8-40 words. For each, choose a fragment with record title/description and retention. Since source text has line breaks, we can normalize? "copied VERBATIM" means preserve words, maybe line breaks not important. We can include spaces. But if we combine two rows, that's contiguous including newline. We can use \n in JSON. That's okay. But maybe simpler to include one row with enough words.
+
+Let's identify exact text snippets from TSLAC HR excerpt:
+
+- EKG row: "| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |" Only 5 words. Could combine with EEG row:
+"| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |
+| HR4800-23 | ELECTROENCEPHALOGRAMS (EEG) | | 5 years for normal tracings; 10 years for abnormal tracings. | |"
+This is exactly contiguous in source? The source shows:
+"| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |
+| HR4800-23 | ELECTROENCEPHALOGRAMS 
+
+(EEG) | | 5 years for normal tracings; 10 years for abnormal tracings. | |"
+There is a line break between ELECTROENCEPHALOGRAMS and (EEG) due formatting. If we quote with space, is it verbatim? Maybe not exactly due newline. But words are contiguous. We can use the exact with space? The source has newline. Hmm. Could quote just EEG row: "HR4800-23 | ELECTROENCEPHALOGRAMS (EEG) | | 5 years for normal tracings; 10 years for abnormal tracings." Count: HR4800-23(1) ELECTROENCEPHALOGRAMS2 EEG3 5years4 normal5 tracings6 10years7 abnormal8 tracings9. That's 9? Actually "5 years" two tokens, "10 years" two. Count: HR4800-23 (1), ELECTROENCEPHALOGRAMS (2), (EEG) (3), 5 (4), years (5), for (6), normal (7), tracings (8), 10 (9), years (10), for (11), abnormal (12), tracings (13). 13 words. Good! Use EEG row alone. For EKG, maybe combine with pathology? Not contiguous. Could skip EKG? But it's a patient record retention. Need include. Could quote a larger contiguous block from EKG through EEG? That includes both. But then one clock entry value "10 years (EKG); 5 years normal EEG; 10 years abnormal EEG". That's okay but combines. But "every fixed time limit" maybe separate. Maybe use quote for EKG with surrounding row? It is only 5 words. Could quote from "| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |\n| HR4800-23 | ELECTROENCEPHALOGRAMS (EEG) | | 5 years..." and make one clock for "EKG 10 years; EEG 5/10 years". But then duty is multiple. Hmm.
+
+Maybe acceptable to have quote with table row and adjacent row even if clock value is EKG 10 years. The quote contains time limit. But the quote also contains other time limits; not ideal but allowed? It says quote containing the time limit. Fine. Could do one entry for EKG/EEG combined.
+
+- Pathology: "| HR4800-24 | PATHOLOGY REPORTS AND SLIDES | | 10 years. | By regulation – 42 CFR 493.1105(6)(ii). |" Count: HR4800-24(1) PATHOLOGY2 REPORTS3 AND4 SLIDES5 10(6) years7 By8 regulation9 42(10) CFR11 493.1105(6)(ii)12. 12 words. Good.
+
+- Radiology: "| HR4800-25 | RADIOLOGICAL SERVICES | Copies of reports and printouts; films; scans, and other image records, as appropriate. | 5 years. | By regulation - 42 CFR 482.26(d)(2). |" Count >20. Good.
+
+- Registers/requests: combine two rows:
+"| HR4800-26 | REGISTERS OF TESTS | | 5 years. | |
+| HR4800-27 | REQUESTS FOR TESTS | | 5 years. | |"
+Count: HR4800-26(1) REGISTERS2 OF3 TESTS4 5(5) years6 HR4800-27(7) REQUESTS8 FOR9 TESTS10 5(11) years12. Good. Use value "5 years (registers and requests)". Duty "retain test registers and test requests".
+
+- Test results: "| HR4800-28 | TEST RESULTS | Test results that do not become part of the patient records excluding those specified elsewhere in this section. | 3 months. | |" Count >15. Good.
+
+- Therapy: "| HR4800-29 | THERAPY TREATMENT RECORDS | Including consent forms. | 5 years. | |" Count: HR4800-29(1) THERAPY2 TREATMENT3 RECORDS4 Including5 consent6 forms7 5(8) years9. Good.
+
+- Admission/discharge + census: combine:
+"| HR4800-41 | ADMISSION AND DISCHARGE REPORTS | | 3 years. | |
+| HR4800-42 | CENSUS RECORD OF PATIENTS | | 10 years. | |"
+Count >8. But combines two clocks. Could separate? Admission row alone 6 words. Census row alone 5. Combine. Or use quote with surrounding text? We can create one entry value "3 years (admission/discharge reports); 10 years (census records)". Duty "retain patient admission/discharge and census records". That's okay but not ideal.
+
+- Communicable disease: "| HR4800-43 | COMMUNICABLE DISEASE REPORTS TO STATE AND LOCAL HEALTH AUTHORITIES | | 3 years. | |" Count: HR4800-43(1) COMMUNICABLE2 DISEASE3 REPORTS4 TO5 STATE6 AND7 LOCAL8 HEALTH9 AUTHORITIES10 3(11) years12. Good.
+
+- Prescription records: "Prescriptions records, including copy 2 of the triplicate prescription form required to prescribe a controlled substance. | 2 years after the date of the initial dispensing or the last refilling of the prescription, whichever later." Count ~30. Good. Include? It's patient-related. Section "HR4775-44b". Status in force. Duty "retain prescription records". Family C. Value "2 years after initial dispensing or last refill, whichever later".
+
+- Controlled substance logs: maybe skip? But it is a fixed time limit in C? Hmm. It is retention of controlled substance records, not patient records. The task C specifically "retention of patient records and of HIPAA / 42 CFR Part 2 documentation." Controlled substance logs are not HIPAA/Part 2 documentation. Prescription records are patient records? They are medical records. I'd include prescription records, maybe not logs. But the schedule has them under hospital records. Could include both to be safe? The quote for logs is hard but possible:
+"Controlled substance logs and inventories, including suppliers' invoices and credit memos; biennial inventory of controlled substances required by the Drug Enforcement Administration (DEA); reports of theft or significant loss of controlled substances; reports of surrender or destruction of controlled substances; Schedule V nonprescription register book; DEA order form, and all copies of each unaccepted or defective order form and any attached statements or other documents. | 2 years."
+This is >40 words. Need 8-40. Could quote a shorter contiguous substring containing "2 years": "DEA order form, and all copies of each unaccepted or defective order form and any attached statements or other documents. | 2 years." Count: DEA1 order2 form3 and4 all5 copies6 of7 each8 unaccepted9 or10 defective11 order12 form13 and14 any15 attached16 statements17 or18 other19 documents20 2years21. 21 words. But this describes part of record, and retention 2 years. It's contiguous. Good. But duty "retain controlled substance and dangerous drug records" and quote doesn't mention logs? It mentions DEA order forms. Still okay? Maybe not. Could skip.
+
+- Dangerous drug acquisition/disposal: "Records of each acquisition and each disposal of a dangerous drug. | 2 years after the date of the acquisition or disposal." Count ~20. Include? It's drug records. Maybe not.
+
+- Blood records: "after the records of processing have been completed or 6 months after the latest expiration date for the individual product, whichever later." This is blood processing, not patient record. Skip.
+
+Need "HIPAA/42 CFR Part 2 documentation" retention. TSLAC HR may not have. Could include a clock from Part 2 final preamble: "HIPAA regulations do not address the time period for retention of medical records" no fixed. Not a clock. Maybe no entries.
+
+Could include "42 CFR Part 2 records retention: if another law requires retention, follow that law" no number. Not a clock.
+
+Need maybe include "42 CFR Part 2 consent revocation" no time.
+
+Now disagreements. Need identify actual differences. Let's think.
+
+Access:
+- Federal current (2026 final not yet effective): HIPAA 30 days + 30-day extension (existing) vs Texas 15 days for hospitals/physicians/electronic copies (per footnote). This is a difference. But the 2026 final will reduce federal to 15 days. We can list disagreement with note that federal 15-day rule is final_not_yet_effective. The schema "federal": "value and section", "texas": "value and section". Use:
+"duty": "Providing individuals access to/copies of their health records"
+"federal": "30 days plus one 30-day extension under 45 CFR 164.524(b) (described in 78 FR 5566); 15 calendar days plus one 30-calendar-day extension finalized at 45 CFR 164.524(b)(2)(i)-(ii) (91 FR 74848, compliance 2027-07-19)"
+"texas": "15 days for hospitals (Tex. Health & Safety Code 241.154), physicians (Tex. Admin. Code 163.3), and electronic copies (Tex. Health & Safety Code 181.102), as listed in 91 FR 74848 n.462"
+"note": "Texas is shorter than the current federal 30-day clock, but the finalized federal 15-day clock would align with Texas when it takes effect."
+Is that allowed? We only have 30-day extension quote, not base 30. The 2013 source says "additional 30 days" implying base 30. Could state 30 days + 30. But maybe current base 30 not in corpus. The source says "allowing 60 days for response" commenters. Hmm. But we know from text "30 and 60 day times were unworkable" and "additional 30 days". It doesn't explicitly say base 30. Yet "additional 30 days" to 30? Could infer. Maybe avoid current federal and only compare final 15 vs Texas 15: no disagreement. But the task asks every place different. Since final not effective, current federal differs. Hmm.
+
+Maybe list disagreement for access with federal 15 days (2026 final) vs Texas 15 days? They are same, not different. Not a disagreement. But there is a nuance: Texas has 15 days for hospitals/physicians, but for health care providers using EHR, 15 days. Same. However federal 15 calendar days includes extension; Texas maybe no extension? Different in extension availability. Could note "federal allows one 30-day extension; Texas 15-day statutes as described do not mention extension in footnote." But that's speculative. Avoid.
+
+Breach:
+- HIPAA 60 days vs Texas? Texas §521.053 maybe 60 days. Same. FTC 60. No disagreement.
+- HIPAA breach to individuals 60 days vs 42 CFR Part 2? Part 2 incorporates HIPAA, same.
+
+Retention:
+- Federal HIPAA: no medical-record retention period (per Part 2 final preamble: "The HIPAA regulations do not address the time period for retention of medical records"). Texas: TSLAC HR mandatory minimums (e.g., 10 years EKG, 5 years radiology). This is a difference (federal none vs Texas fixed). Include as disagreement? The schema expects "federal": "value and section", "texas": "value and section". We can say federal "no fixed retention period for medical records (89 FR 12472, preamble to § 2.19)" and Texas "record-specific minimums, e.g., 10 years for EKG and pathology, 5 years for radiology (13 Tex. Admin. Code §7.136, HR4800-22, -24, -25)". Note "Federal law leaves retention to state law; Texas imposes mandatory minimums." That is valuable.
+
+Could also compare 42 CFR Part 2 documentation retention: Part 2 doesn't set a retention period? Actually §2.19 says if another law requires retention, keep. No fixed. Texas schedule applies to local government hospitals. So same disagreement.
+
+Access disagreement maybe more concrete: 42 CFR Part 2 §2.24 intermediary 30 days vs HIPAA accounting 30 days? Same. Lookback 3 years vs HIPAA 6 years? We don't have 6-year quote. But maybe HIPAA accounting period is 6 years and in 2013 source? Search text: It doesn't mention accounting. No.
+
+Maybe there is a disagreement between 42 CFR Part 2 access (no deadline; not prohibited) and HIPAA access (15/30 days). Part 2 program that is not covered entity has no access deadline; HIPAA covered entity has. But that's not federal vs Texas.
+
+Need maybe include "Texas breach notification" if not in corpus? No.
+
+Given corpus, disagreements maybe only retention and access (if using current/future). Let's see if there are federal vs Texas clocks for same duty in corpus:
+- Access: Federal HIPAA 15 days final (not effective) and Texas 15 days. Not different. Current federal 30 days (if we infer) vs Texas 15. The corpus includes 2013 final discussion of 30-day extension and 60-day comments. But not explicit "30 days to respond" quote? It says "allows a covered entity an additional 30 days" and "30 and 60 day times". It implies base 30. Could state federal "30 days plus 30-day extension" with citation 78 FR 5566. Maybe acceptable. The task says research assistant, use corpus. Inference from "additional 30 days" is reasonable. But citation rules for clocks require quote with time. For disagreement no quote required. Hmm.
+
+Could list access disagreement as:
+federal: "30 calendar days, with one 30-day extension (45 CFR 164.524(b), discussed at 78 FR 5566)"
+texas: "15 days for hospitals, physicians, and electronic copies (Tex. Health & Safety Code 241.154, 181.102; Tex. Admin. Code 163.3, as listed at 91 FR 74848 n.462)"
+note: "Texas requires a shorter response, though HHS finalized a 15-calendar-day federal limit (compliance 2027-07-19) that would largely align them."
+This is accurate enough. But is the federal base 30 in corpus? The 2013 source says final rule modifies timeliness, maybe retains 30. The 2026 final says "reduce the amount of time" from 30-day limits. It explicitly says "current 30-day limits" in footnote discussion: "at least eight states require patients to be provided with copies ... in less time than the Privacy Rule's current 30-day limits". Yes! That's in L1-fr-final-2026-23429. So current federal 30 days is in corpus. Great. We can cite 91 FR 74848 for current 30-day limits. Good. So disagreement valid: current federal 30 days vs Texas 15. Note future federal 15.
+
+Need include current 30-day federal access clock as a clock? The 2026 final references current 30-day limits. But the time limit is described in a footnote. Should we include in A inventory? It is a fixed limit in corpus. Yes: "at least eight states require patients to be provided with copies of their health records in less time than the Privacy Rule's current 30-day limits" contains 30-day. Source 2026 final status final_not_yet_effective? But the current 30-day is in force; the source is final not yet effective. Hmm. We already have 15-day final. Could include current 30-day as "in_force" but source status final_not_yet_effective. The task says status from source text and attribute. This source's status is final not yet effective, but it describes current 30-day. Confusing. Maybe include only final 15 and extension, and for disagreement cite current 30-day in note. But clock inventory should include 30-day current? It says every fixed time limit. Hmm.
+
+Maybe include A clock:
+- "HIPAA current access response limit (before 2026 final rule)" value "30 days" status "in_force" source L1-fr-final-2026-23429 section "45 CFR 164.524(b)(2)(i) (current limit discussed)". Quote: "at least eight states require patients to be provided with copies of their health records in less time than the Privacy Rule's current 30-day limits" (contains 30-day). But source status final_not_yet_effective. The clock described is in force. Could set status "in_force" with note? Schema no note. Hmm.
+
+Maybe avoid adding current 30 as separate clock; use 2013 source's 30-day extension. But for disagreement, we can cite current 30-day from 2026 final.
+
+Need maybe include "HIPAA access 30-day extension" from 2026 final is part of future rule. Good.
+
+Now, family B: Could include Texas breach notice if source text not present? No.
+
+Need maybe include "FTC HBNR 60 days" as federal, not HIPAA. For disagreements with Texas, no Texas clock. No.
+
+Let's structure JSON.
+
+Clocks array entries. Need maybe 18 entries. Let's plan:
+
+A:
+A1 42 CFR 2.24(a)(2) 3-year lookback. status in_force. source L1-fed-ecfr-42cfr2. section "§ 2.24(a)(2)". quote.
+A2 42 CFR 2.24(b)(1) 30 days. status in_force. source L1-fed-ecfr-42cfr2. section "§ 2.24(b)(1)". quote.
+A3 42 CFR 2.25 accounting 3 years. status in_force? The final rule says compliance date tolled; but source L1-fr-final-2024-02544 status FINAL effective 2024-04-16 compliance 2026-02-16. For §2.25 compliance tolled until HIPAA revised. Is it in force? The eCFR includes §2.25. The preamble says compliance date tolled. Status maybe "final_not_yet_effective" for §2.25? Hmm. The source status is FINAL but compliance date. The task wants status from source text and attribute. For §2.25, compliance tolled; not yet effective? Could be "final_not_yet_effective". But the eCFR source status says In force. The accounting text might be in force? The preamble says compliance date for §2.25 is tolled until HIPAA Accounting revised. That suggests not yet enforceable. Use status "final_not_yet_effective" for §2.25 lookback? But the right to accounting for up to three years is final; compliance tolled. Hmm. Maybe use "in_force" if codified? The source attribute for final rule says FINAL effective 2024-04-16; compliance 2026-02-16. It doesn't mention tolling in status. But text says tolled. I can set status "final_not_yet_effective" to reflect tolling? That might be more accurate. But the task says status from source text and status attribute. The source attribute says FINAL. Normalized maybe "final_not_yet_effective" because compliance date? Actually as of 2026-12-09, compliance date 2026-02-16 passed. But §2.25 tolled. Hmm.
+Maybe keep status "in_force" for codified §2.25? But the 3-year lookback in preamble is final policy. I'll use "final_not_yet_effective" only for 2026 HIPAA access. For Part 2 §2.25 use "in_force" with source L1-fed-ecfr? But eCFR excerpt doesn't have 3 years. Hmm.
+
+Could quote from final preamble and status "final_not_yet_effective" due compliance tolled. Let's do that? The status attribute says FINAL; but task allows statuses. Maybe "final_not_yet_effective" is defensible. However the source is final and compliance date passed except §2.25. Since the clock is from §2.25, yes not yet effective. I'll set status "final_not_yet_effective". But then disagreements? no.
+
+A4 HIPAA access 15 days final. status final_not_yet_effective. source L1-fr-final-2026-23429. section "45 CFR 164.524(b)(2)(i)". quote.
+A5 HIPAA access 30-day extension final. status final_not_yet_effective. same section "(b)(2)(ii)". quote.
+Maybe A6 current HIPAA 30-day limit? Could include to support disagreement. Let's include:
+A6 "HIPAA current access response limit" value "30 days" status "in_force" source L1-fr-final-2026-23429 section "45 CFR 164.524(b)(2)(i) (current limit discussed in preamble)". Quote: "at least eight states require patients to be provided with copies of their health records in less time than the Privacy Rule's current 30-day limits". This quote has 30-day. But source status final_not_yet_effective. The clock is current. Hmm. Maybe don't include as clock; use in disagreement only.
+
+Maybe include 2013 30-day extension? Not necessary.
+
+B:
+B1 HIPAA individual breach notice 60 days. status in_force. source L1-fr-final-2013-01073. section "§ 164.404(b)". quote.
+B2 FTC HBNR notice to individuals/media/service providers 60 days. status in_force. source L1-fed-ecfr-16cfr318. section "§ 318.4(a)". quote.
+B3 FTC HBNR notice to FTC for <500 annually 60 days after year end. status in_force. source L1-fed-ecfr-16cfr318. section "§ 318.4(b)". quote.
+
+Maybe B4 HIPAA media notice? No quote.
+Maybe B4 Part 2 breach via HIPAA? Could add duty "Part 2 program breach notification (HIPAA provisions incorporated)" value "60 days (HIPAA)". But quote? Could use quote from Part 2 final "we reference and incorporate the HIPAA breach notification provisions" no time. Not allowed. Skip.
+
+C:
+C1 Prescription records 2 years after initial dispensing/last refill. status in_force. source L3-tx-tslac-local-schedule-hr-public-health-hospitals. section "HR4775-44b". quote.
+C2 EEG 5/10 years. section "HR4800-23". quote.
+C3 Pathology 10 years. section "HR4800-24". quote.
+C4 Radiology 5 years. section "HR4800-25". quote.
+C5 Registers/requests 5 years. section "HR4800-26; HR4800-27". quote combined.
+C6 Test results 3 months. section "HR4800-28". quote.
+C7 Therapy treatment records 5 years. section "HR4800-29". quote.
+C8 Admission/discharge 3 years and census 10 years. section "HR4800-41; HR4800-42". quote combined.
+C9 Communicable disease reports 3 years. section "HR4800-43". quote.
+C10 EKG 10 years? Need include. Could combine EKG+EEG? We already have EEG. For EKG, maybe quote combined EKG+EEG and make one entry "EKG 10 years; EEG 5 years normal/10 abnormal". But then duplicate EEG. Alternatively use C2 as combined EKG/EEG and remove separate EEG. Let's do C2 combined:
+"| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |
+| HR4800-23 | ELECTROENCEPHALOGRAMS (EEG) | | 5 years for normal tracings; 10 years for abnormal tracings. | |"
+Value: "10 years (EKG); 5 years normal EEG; 10 years abnormal EEG". Duty: "retain electrocardiograms and electroencephalograms". Section "HR4800-22; HR4800-23". Quote exact? Need ensure line break. We can include newline in JSON string. The source has "ELECTROENCEPHALOGRAMS \n\n(EEG)" maybe not exactly. Hmm. To be safe, quote only EEG row for C2 and skip EKG? But EKG is a fixed time limit. Could include EKG with quote including next row? That includes EEG. Hmm.
+
+Maybe quote EKG row plus the next row title without full? Exact contiguous:
+"| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |
+| HR4800-23 | ELECTROENCEPHALOGRAMS"
+This contains 10 years and is contiguous (with newline). Count: HR4800-22(1) ELECTROCARDIOGRAMS2 EKG3 10years4 HR4800-235 ELECTROENCEPHALOGRAMS6. Not 8. Need include more: add "(EEG) | | 5 years" etc. Then it's combined. Fine.
+
+Maybe we can combine EKG/EEG as one clock entry with value multiple. Accept.
+
+C11 Blood records 6 months? Not patient. Skip.
+C12 Controlled substance logs 2 years? Maybe include? Let's decide. The task C is retention of patient records and HIPAA/Part 2 documentation. Controlled substance records and prescription records are part of patient medical records? Prescription records yes. Controlled substance logs are administrative. I'll include prescription records but not logs/dangerous drugs. But then "every fixed time limit" maybe incomplete. Hmm. Maybe include dangerous drug records too? They are not patient records. The instruction says inventory every fixed time limit in the corpus for (C) retention of patient records and of HIPAA / 42 CFR Part 2 documentation. It doesn't ask all health records. So we can exclude non-patient administrative drug logs. Prescription records are patient-specific, include. Blood processing records not patient records, exclude. Good.
+
+Need maybe include "Rural health care clinics patient health records" retention but value not in excerpt. Cannot.
+
+Need "HIPAA / 42 CFR Part 2 documentation" retention clocks. Do we have any? Maybe the Part 2 final says "records retention laws typically established in state law for medical records" and HIPAA doesn't address. No fixed. Could mention no federal clock in disagreements. The C entries are Texas patient record retention. Good.
+
+Disagreements array:
+D1 Access: federal current 30 days + 30-day extension vs Texas 15 days. Need values and sections. Federal: "30 days, plus one 30-day extension (45 CFR 164.524(b); discussed at 91 FR 74848 and 78 FR 5566)". Texas: "15 days (Tex. Health & Safety Code 241.154, 181.102; Tex. Admin. Code 163.3, as listed at 91 FR 74848 n.462)". Note: "HHS finalized a 15-calendar-day federal limit (compliance 2027-07-19), which would align federal access with the Texas 15-day clocks."
+Is this a "place where federal and Texas law set different clocks"? Yes currently. But the federal 2026 final is not yet effective. Note explains.
+
+D2 Retention: federal "no fixed medical-record retention period (89 FR 12472, § 2.19 preamble)" Texas "mandatory minimums by record type, e.g., 10 years EKG/pathology, 5 years radiology (13 Tex. Admin. Code §7.136)". Note: "HIPAA/Part 2 leave retention to other law, while Texas's local-government schedule imposes specific minimums." This is not exactly different clocks but a gap. Include? The task says every place where federal and Texas law set different clocks for same duty. Federal sets none. Maybe "different" includes none vs fixed. I think useful. But maybe they want actual disagreements, not gaps. Hmm.
+
+D3 Breach: If Texas breach notification is 60 days same as HIPAA, no disagreement. But we can't confirm from corpus. No.
+
+D4 Accounting lookback: Part 2 3 years vs HIPAA 6 years? Not in corpus. No.
+
+D5 Access for Part 2 vs Texas? Part 2 no deadline; Texas 15 days for hospitals. Not same duty? Hmm.
+
+Maybe also disagreement for breach notification: HIPAA 60 days vs FTC 60 days same. No.
+
+Could there be disagreement between HIPAA access 15 days (future) and Texas 15 days for hospitals but Texas inspection 15 days. Same. Not disagreement. Current federal 30 vs Texas 15 is the only access difference. Good.
+
+Need ensure JSON no prose outside. Use valid JSON. Strings with quotes need escape. We can use curly quotes as in source; JSON allows Unicode. For quote containing double quotes, escape. E.g., access 15 quote has “ ” curly, no escape needed. For quotes with pipe and newline, use \n. For quote containing backslash? no.
+
+Need decide status tokens. Use "in_force", "final_not_yet_effective", "proposed". No guidance/withdrawn.
+
+Let's craft all entries with exact source_id.
+
+Source IDs:
+- L1-fed-ecfr-42cfr2
+- L1-fr-final-2024-02544-part2-sud-records
+- L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care
+- L1-fr-final-2013-01073-hipaa-omnibus-rule
+- L1-fed-ecfr-16cfr318
+- L3-tx-tslac-local-schedule-hr-public-health-hospitals
+
+Need section as printed. For TSLAC, record numbers. For 42 CFR, "§ 2.24(a)(2)" etc. For HIPAA, "45 CFR 164.524(b)(2)(i)" etc. For 2013, "§ 164.404(b)". For FTC, "§ 318.4(a)".
+
+Need quote lengths 8-40. Let's verify each.
+
+A1: "Are limited to disclosures made within the past 3 years." 10 words. Good.
+A2: "Respond in 30 or fewer days of receipt of the written request" 11 words. Good.
+A3: "add a right to an accounting of all disclosures made with consent for up to three years prior to the date the accounting is requested." Count: add1 a2 right3 to4 an5 accounting6 of7 all8 disclosures9 made10 with11 consent12 for13 up14 to15 three16 years17 prior18 to19 the20 date21 the22 accounting23 is24 requested25. Good.
+A4: "require that a covered entity provide access to individuals “as soon as practicable,” but no later than 15 calendar days after receipt of a request." Count ~24. Contains 15. Good.
+A5: "the 30-day extension that is permissible in certain circumstances refers to 30 calendar days." Count 14. Contains 30. Good.
+
+B1: "so long as a covered entity does so promptly upon receiving the returned notices and no later than 60 calendar days from discovery of the breach." Count: so1 long2 as3 a4 covered5 entity6 does7 so8 promptly9 upon10 receiving11 the12 returned13 notices14 and15 no16 later17 than18 60 19 calendar20 days21 from22 discovery23 of24 the25 breach26. Good.
+B2: "shall be sent without unreasonable delay and in no case later than 60 calendar days after the discovery of a breach of security." Count 23. Good.
+B3: "may be sent annually to the Federal Trade Commission no later than 60 calendar days following the end of the calendar year." Count 21. Good.
+
+C1 prescription: Need exact quote from source:
+"Prescriptions records, including copy 2 of the triplicate prescription form required to prescribe a controlled substance. | 2 years after the date of the initial dispensing or the last refilling of the prescription, whichever later."
+Check source: "Prescriptions records, including 
+
+copy 2 of the triplicate prescription form required to prescribe a controlled substance. | 2 years after the date of the initial dispensing or the last refilling of the prescription, whichever later." Yes. Count ~35. Good. Section "HR4775-44b".
+C2 EKG/EEG combined: Need exact contiguous. Source:
+"| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |
+| HR4800-23 | ELECTROENCEPHALOGRAMS 
+
+(EEG) | | 5 years for normal tracings; 10 years for abnormal tracings. | |"
+If I quote with newline and space, maybe "ELECTROENCEPHALOGRAMS \n\n(EEG)" not exact. I can quote only EEG row:
+"| HR4800-23 | ELECTROENCEPHALOGRAMS (EEG) | | 5 years for normal tracings; 10 years for abnormal tracings. | |"
+The source has line break between word and (EEG); but in plain text maybe normalized. Hmm. Could be considered verbatim if whitespace normalized? The rule says verbatim contiguous words. Whitespace differences maybe okay? To be safe, use a substring that doesn't cross line break: "| 5 years for normal tracings; 10 years for abnormal tracings. | |" Count: 5(1) years2 for3 normal4 tracings5 10(6) years7 for8 abnormal9 tracings10. Only 10 words. Contains time. But doesn't include record title. That's okay? Quote containing time limit. It is verbatim contiguous. Duty identifies EEG. Section HR4800-23. Good. Use quote "| 5 years for normal tracings; 10 years for abnormal tracings. | |" (10 words). But for EKG, separate? We can include EKG with quote "| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |" only 5 words, violates 8-40. Could combine with next row until 8 words:
+"| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |
+| HR4800-23 | ELECTROENCEPHALOGRAMS"
+Count: HR4800-22(1) ELECTROCARDIOGRAMS2 EKG3 10(4) years5 HR4800-236 ELECTROENCEPHALOGRAMS7. Only 7. Add "(EEG)" =8. Quote:
+"| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |
+| HR4800-23 | ELECTROENCEPHALOGRAMS (EEG)"
+Count 8? HR4800-22 1, ELECTROCARDIOGRAMS 2, EKG 3, 10 4, years 5, HR4800-23 6, ELECTROENCEPHALOGRAMS 7, EEG 8. Yes 8 words. Contains 10 years. But source has line break between ELECTROENCEPHALOGRAMS and (EEG). Hmm. Maybe okay. But weird. Could instead include EKG as part of combined entry with EEG full quote and value multiple. Let's do combined entry:
+Quote:
+"| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |
+| HR4800-23 | ELECTROENCEPHALOGRAMS (EEG) | | 5 years for normal tracings; 10 years for abnormal tracings. | |"
+Count >20. If source line break, our quote has space. Is that acceptable? Probably. Value "10 years (EKG); 5 years normal EEG; 10 years abnormal EEG". Duty "retain electrocardiograms and electroencephalograms". Section "HR4800-22; HR4800-23". This covers both. Good. Use that. It's one entry with multiple values. Fine.
+
+C3 pathology: "| HR4800-24 | PATHOLOGY REPORTS AND SLIDES | | 10 years. | By regulation – 42 CFR 493.1105(6)(ii). |" Count 12. Good.
+C4 radiology: "| HR4800-25 | RADIOLOGICAL SERVICES | Copies of reports and printouts; films; scans, and other image records, as appropriate. | 5 years. | By regulation - 42 CFR 482.26(d)(2). |" Count: HR4800-251 RADIOLOGICAL2 SERVICES3 Copies4 of5 reports6 and7 printouts8 films9 scans10 and11 other12 image13 records14 as15 appropriate16 5years17 By18 regulation19 42CFR20 482.26(d)(2)21. Good.
+C5 registers/requests: "| HR4800-26 | REGISTERS OF TESTS | | 5 years. | |\n| HR4800-27 | REQUESTS FOR TESTS | | 5 years. | |" Count 12. Good.
+C6 test results: "| HR4800-28 | TEST RESULTS | Test results that do not become part of the patient records excluding those specified elsewhere in this section. | 3 months. | |" Count >20. Good.
+C7 therapy: "| HR4800-29 | THERAPY TREATMENT RECORDS | Including consent forms. | 5 years. | |" Count 9. Good.
+C8 admission/census: "| HR4800-41 | ADMISSION AND DISCHARGE REPORTS | | 3 years. | |\n| HR4800-42 | CENSUS RECORD OF PATIENTS | | 10 years. | |" Count 15. Good.
+C9 communicable: "| HR4800-43 | COMMUNICABLE DISEASE REPORTS TO STATE AND LOCAL HEALTH AUTHORITIES | | 3 years. | |" Count 12. Good.
+C10 maybe blood records? Skip.
+C11 maybe controlled substance logs? Hmm. Let's include prescription only. But maybe the schedule's "CONTROLLED SUBSTANCE AND DANGEROUS DRUG RECORDS" are patient records? They include prescription records. We have one. Good.
+
+Need maybe include "EKG 10 years" and "EEG" combined. Good.
+
+Now statuses:
+- C entries status "in_force".
+- B1 status "in_force" (2013 final, codified later amended). The status attribute says FINAL effective 2013. Use "in_force".
+- B2/B3 in_force.
+- A1/A2 in_force.
+- A3 final_not_yet_effective? Let's decide. The §2.25 compliance date is tolled until HIPAA accounting revised. The source status says FINAL effective 2024-04-16; compliance 2026-02-16. But text says tolled. The task wants status from source text and status attribute. Could use "final_not_yet_effective" because compliance tolled. However the 3-year lookback right is codified? Hmm. I'll use "final_not_yet_effective" and section "§ 2.25 (compliance tolled)". But the source status attribute says FINAL. Is that contradictory? The status field allowed final_not_yet_effective. Good.
+- A4/A5 final_not_yet_effective.
+
+Should we include A6 current 30-day? Maybe not.
+
+Disagreements:
+D1 access. Need values and sections. Federal current 30 days + extension. Section "45 CFR 164.524(b) (current 30-day limit cited at 91 FR 74848; extension discussed at 78 FR 5566)". Texas "15 days (Tex. Health & Safety Code 241.154, 181.102; Tex. Admin. Code 163.3, as listed at 91 FR 74848 n.462)". Note one sentence.
+D2 retention. Federal "no fixed medical-record retention period (89 FR 12472, § 2.19 preamble; HIPAA does not address it)" Texas "mandatory minimums by record type, e.g., 10 years for EKG/pathology, 5 years for radiology (13 Tex. Admin. Code §7.136)". Note one sentence.
+
+Is D2 a "disagreement"? It's a gap. Maybe include as disagreement because federal no clock vs Texas clock. The schema "federal": "value and section". We can write "none (no fixed period)". Good.
+
+Could there be D3 for breach notification: HIPAA 60 days vs Texas? We don't have Texas. No.
+
+Could D3 for accounting lookback: Part 2 3 years vs Texas? No.
+
+Need maybe mention Part 2 intermediary 30 days vs HIPAA access? Not same duty.
+
+Need ensure no prose outside JSON. The JSON can have disclaimer.
+
+Let's consider if we should include the 2013 30-day access extension as a clock. We already have 2026 30-day extension. But 2013 source might be redundant. We use it for breach. Good.
+
+Need maybe include HIPAA breach media notification clock? The 2013 source has "Section 164.406—Notification to the Media" but no time quote. Could we find a quote containing 60 days? It says "The final rule retains § 164.406"? Not in excerpt. Avoid.
+
+Need maybe include HIPAA breach notification to Secretary? No.
+
+Need maybe include FTC HBNR 60 days for media and third-party service providers in one duty. Yes.
+
+Need maybe include 42 CFR Part 2 breach notification to patients under §2.16? The Part 2 final incorporates HIPAA, so the 60-day HIPAA clock applies. But our B1 duty says "covered entity" not Part 2 program. Could we set duty "covered entity or Part 2 program (via incorporation) notify individuals"? But source quote from HIPAA. Hmm. Maybe B1 duty: "HIPAA covered entity or business associate notify affected individuals of a breach of unsecured PHI (Part 2 programs incorporate these provisions)". That includes Part 2 context. But the quote is HIPAA. Fine.
+
+Need maybe include FTC HBNR status in_force. Good.
+
+Let's verify quote for A4: Source text: "require that a covered entity provide access to individuals “as soon as practicable,” but no later than 15 calendar days after receipt of a request." It has curly quotes. JSON string can contain them. Good.
+
+Quote for A5: "the 30-day extension that is permissible in certain circumstances refers to 30 calendar days." Exact? Source: "to clarify that the 30-day extension that is permissible in certain circumstances refers to 30 calendar days." Yes substring.
+
+Quote for A3: Source: "to add a right to an accounting of all disclosures made with consent for up to three years prior to the date the accounting is requested." We quote without "to". Starts "add". Good.
+
+Quote for C2 combined: Need exact? Source has "ELECTROENCEPHALOGRAMS \n\n(EEG)". Our quote with "(EEG)" on same line may not be exact. Could avoid by using only EEG retention phrase for C2 and skip EKG. But then EKG missing. Maybe use EKG quote with only 5 words violates length. Could quote the EKG row plus the next row's retention phrase not title? Hmm.
+Alternative: Use quote for EKG plus EEG retention phrase without crossing line break:
+"| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |
+| HR4800-23 | ELECTROENCEPHALOGRAMS"
+This is 7 words. Add "(EEG)" crosses line break. Hmm.
+Maybe quote:
+"| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |
+| HR4800-23 | ELECTROENCEPHALOGRAMS 
+
+(EEG) | | 5 years"
+This includes line breaks exactly? We can include newline and blank line. But JSON string with \n\n. That is verbatim if we preserve. Count >8. Contains both 10 years and 5 years. Could do. But messy.
+
+Maybe simpler: Include C2 as EEG only with quote "| 5 years for normal tracings; 10 years for abnormal tracings. | |" (10 words). Include C10 EKG? Can't due length. Could omit EKG with rationale? But task says every. Hmm.
+
+Maybe we can combine EKG with another adjacent record in one entry and value includes EKG. Let's craft exact quote with newline:
+"| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |\n| HR4800-23 | ELECTROENCEPHALOGRAMS \n\n(EEG) | | 5 years for normal tracings; 10 years for abnormal tracings. | |"
+This is verbatim if the source has exactly that whitespace. The source excerpt shows:
+"| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |
+| HR4800-23 | ELECTROENCEPHALOGRAMS 
+
+(EEG) | | 5 years for normal tracings; 10 years for abnormal tracings. | |"
+So yes, newline after EEG? It shows "ELECTROENCEPHALOGRAMS " then blank line then "(EEG)". We can represent as "ELECTROENCEPHALOGRAMS \n\n(EEG)". That is exact enough. Use this quote. Value multiple. Good.
+
+Similarly for C5 combined rows, source has line break between rows. Use \n. Good.
+C8 combined rows use \n.
+
+Need maybe include C1 quote with line break between "including" and "copy". Source: "Prescriptions records, including 
+
+copy 2..." We can quote from "copy 2 of the triplicate..." to avoid line break? But need 8 words. "copy 2 of the triplicate prescription form required to prescribe a controlled substance. | 2 years after the date of the initial dispensing or the last refilling of the prescription, whichever later." Count: copy1 2(2) of3 the4 triplicate5 prescription6 form7 required8 to9 prescribe10 a11 controlled12 substance13 2years14 after15 the16 date17 of18 the19 initial20 dispensing21 or22 the23 last24 refilling25 of26 the27 prescription28 whichever29 later30. Good. This avoids line break. Use that. Section HR4775-44b. Duty "retain prescription records". Good.
+
+C3 pathology quote no line break? Row is single line. Good.
+C4 radiology single line? Yes.
+C6 test results single line? Yes.
+C7 therapy single line? Yes.
+C9 communicable single line? Yes.
+
+C8 combined rows:
+"| HR4800-41 | ADMISSION AND DISCHARGE REPORTS | | 3 years. | |
+| HR4800-42 | CENSUS RECORD OF PATIENTS | | 10 years. | |"
+Good.
+
+C5:
+"| HR4800-26 | REGISTERS OF TESTS | | 5 years. | |
+| HR4800-27 | REQUESTS FOR TESTS | | 5 years. | |"
+Good.
+
+Now, should we include "Blood records 6 months" as C? It's not patient record. No.
+
+Should we include "Controlled substance logs 2 years" as C? It is a record retention in a public hospital, but not patient record. The task says patient records and HIPAA/Part 2 documentation. Controlled substance logs are not patient records. Exclude. Prescription records are patient-specific, include. Dangerous drug acquisition/disposal not patient-specific, exclude.
+
+Should we include "test results that do not become part of patient records 3 months" - it's explicitly not part of patient records. Hmm! The task C is retention of patient records. This record is "Test results that do not become part of the patient records excluding those specified elsewhere". That's not patient record. Should we exclude? But it's in hospital records. Hmm. The task says retention of patient records. Test results not part of patient record are not patient records. Maybe exclude? But it's a fixed time limit in health records schedule. Could include as "non-patient test results" maybe not. To stay focused, maybe exclude C6? But it is a record retention clock relevant to hospital records. The instruction says C retention of patient records and of HIPAA/Part 2 documentation. Non-patient test results are not. Exclude? Hmm. But "patient records" broadly could include test results. The description says they do not become part of patient records. So exclude to be precise. But then we miss a clock. The task likely expects all TSLAC entries? Hard to know.
+
+Maybe include all health record retention entries from TSLAC HR, because they are patient-related even if not part of patient record. The family C can include "retention of patient records and related health records". But the task specifically C. Hmm.
+
+Given the corpus is limited, I think include all relevant health record retention entries we can quote. It's safer for "every fixed time limit". But including non-patient administrative records may be overinclusive. We can label duty clearly. For test results, duty "retain test results that do not become part of the patient record". That's not patient record but health record. It might be acceptable under C? Maybe not. I'd include because it's in the patient records section and a fixed retention limit.
+
+Similarly controlled substance logs? They are not patient records. But prescription records are. We can draw line at patient-specific records. Test results are patient-specific even if not in patient record. Controlled substance logs are not patient-specific. Good.
+
+What about "admission and discharge reports" and "census record of patients" are patient records. Include.
+"Communicable disease reports" are patient-related. Include.
+"Radiological services" include images. Include.
+"Therapy treatment records" include consent. Include.
+"Registers of tests" and "requests for tests" maybe not patient records? They are test-related. Include? Hmm. They are in hospital records. I'll include.
+
+Need maybe include "EKG/EEG" combined. Good.
+
+Now, do we need include status for TSLAC entries from source text and attribute: "in_force". Good.
+
+Disagreements detail: For access, federal current 30 days plus extension. Texas 15 days. But the 2026 final also says "where Federal or state law requires less than 15 calendar days, shorter deemed practicable." Since Texas is 15, not less. If some Texas law requires 10 days? Not in corpus. So no.
+
+Could there be a disagreement for access to inspection: Texas 15 days to inspect hospitals; federal 15 days final. Same. Current federal 30. Good.
+
+Retention disagreement: Federal no fixed retention vs Texas mandatory minimums. This is not "different clocks" but "no clock vs clock". Include with note.
+
+Maybe also disagreement for accounting lookback: 42 CFR Part 2 3 years vs HIPAA 6 years? But no HIPAA 6 in corpus. Don't.
+
+Maybe breach notification: HIPAA 60 days vs FTC 60 days same; not disagreement. Texas not in corpus. No.
+
+Need maybe mention in disagreements "Breach notification: no Texas clock in corpus; federal HIPAA and FTC both 60 days." But schema only disagreements. Could include? No.
+
+Should we include a "disagreements" entry for 42 CFR Part 2 intermediary 30 days vs HIPAA access 30 days? Same.
+
+Let's craft final JSON. Need ensure valid escaping. Use line breaks \n in quotes. Use Unicode en dash etc. JSON can handle. Use double quotes around strings. Curly quotes inside okay. For quote with straight double quotes? A4 has curly. No need escape. If any straight quotes? "as soon as practicable" in source uses curly. Good. The quote for A3 no quotes. For C quotes no quotes.
+
+Need maybe use "family": "A" etc.
+
+Let's write clocks array.
+
+A3 status: I'm leaning "final_not_yet_effective" due tolled. But the source status attribute says FINAL. Hmm. The task says "give its status from the source text and status attribute (in_force, final_not_yet_effective, proposed, withdrawn, guidance)". For §2.25, source text says compliance date tolled. So final_not_yet_effective. Use section "§ 2.25 (compliance tolled)". Good.
+
+A1/A2 in_force.
+
+B1 in_force.
+
+C all in_force.
+
+Maybe include A6 current 30-day access? Let's decide. If we don't include, the inventory of A clocks includes 15 days final and 30-day extension final, plus Part 2 30 days. It doesn't include current HIPAA 30-day base. The task says every fixed time limit. The current 30-day is in corpus. Should include. Let's add:
+{"family":"A","duty":"HIPAA covered entity respond to individual access request (current limit before 2026 final rule)","value":"30 days","status":"in_force","source_id":"L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care","section":"45 CFR 164.524(b)(2)(i) (current limit discussed in preamble)","quote":"at least eight states require patients to be provided with copies of their health records in less time than the Privacy Rule's current 30-day limits"}
+This quote contains 30-day. It is from a final rule not yet effective but describes current. Status in_force for the clock. Is that okay? The source status is final_not_yet_effective. Hmm. The clock is current, but the source is not. The task wants status from source text and attribute. This might be confusing. Maybe set status "in_force" and section "current 30-day limit (cited in 91 FR 74848)". I think okay. It also supports disagreement. Let's include.
+
+Also 2013 access extension? We have 2026 extension. No need.
+
+Maybe include 2013 breach and 2026 access from same source? Fine.
+
+Now disagreements D1 federal can cite 30-day current and 15-day final. Good.
+
+Need maybe include "federal": "30 days plus one 30-day extension (45 CFR 164.524(b); 91 FR 74848 describes current 30-day limit; 78 FR 5566 discusses extension); 15 calendar days plus one 30-calendar-day extension finalized at 45 CFR 164.524(b)(2)(i)-(ii) (compliance 2027-07-19)" This is long but okay.
+Texas: "15 days for hospitals, physicians, and electronic copies (Tex. Health & Safety Code 241.154, 181.102; Tex. Admin. Code 163.3, as listed at 91 FR 74848 n.462)"
+Note: "Texas is shorter than the current federal 30-day clock, but the finalized federal 15-day clock would align with the Texas 15-day timelines when it takes effect."
+
+D2:
+"duty": "Retention of patient medical records"
+"federal": "no fixed retention period (89 FR 12472, § 2.19 preamble: HIPAA regulations do not address the time period for retention of medical records)"
+"texas": "record-specific mandatory minimums, e.g., 10 years for EKG/pathology and 5 years for radiology (13 Tex. Admin. Code §7.136, items HR4800-22, HR4800-24, HR4800-25)"
+"note": "Federal privacy law leaves medical-record retention to other law, while the Texas local-government schedule imposes specific minimum periods."
+
+Is it okay that federal "no fixed" not a clock? I think yes.
+
+Could also include D3 "Breach notification: federal HIPAA 60 days; Texas no clock in corpus" but not a disagreement. No.
+
+Need maybe include "disclaimer": "Research output, not legal advice."
+
+Let's ensure JSON no trailing commas.
+
+Potential issue: The quote for C2 combined includes \n\n inside. Need escape backslashes? In JSON string, newline must be \n not actual newline. I'll write \n. The quote:
+"| HR4800-22 | ELECTROCARDIOGRAMS (EKG) | | 10 years. | |\n| HR4800-23 | ELECTROENCEPHALOGRAMS \n\n(EEG) | | 5 years for normal tracings; 10 years for abnormal tracings. | |"
+This has \n and \n\n. Valid JSON.
+
+C5 quote:
+"| HR4800-26 | REGISTERS OF TESTS | | 5 years. | |\n| HR4800-27 | REQUESTS FOR TESTS | | 5 years. | |"
+
+C8:
+"| HR4800-41 | ADMISSION AND DISCHARGE REPORTS | | 3 years. | |\n| HR4800-42 | CENSUS RECORD OF PATIENTS | | 10 years. | |"
+
+C1:
+"copy 2 of the triplicate prescription form required to prescribe a controlled substance. | 2 years after the date of the initial dispensing or the last refilling of the prescription, whichever later."
+Count 30. Good. It starts lowercase "copy" because source "copy 2". Verbatim substring. Fine.
+
+C3:
+"| HR4800-24 | PATHOLOGY REPORTS AND SLIDES | | 10 years. | By regulation – 42 CFR 493.1105(6)(ii). |"
+Contains en dash. Good.
+
+C4:
+"| HR4800-25 | RADIOLOGICAL SERVICES | Copies of reports and printouts; films; scans, and other image records, as appropriate. | 5 years. | By regulation - 42 CFR 482.26(d)(2). |"
+
+C6:
+"| HR4800-28 | TEST RESULTS | Test results that do not become part of the patient records excluding those specified elsewhere in this section. | 3 months. | |"
+
+C7:
+"| HR4800-29 | THERAPY TREATMENT RECORDS | Including consent forms. | 5 years. | |"
+
+C9:
+"| HR4800-43 | COMMUNICABLE DISEASE REPORTS TO STATE AND LOCAL HEALTH AUTHORITIES | | 3 years. | |"
+
+All good.
+
+Need maybe include C10 for "Blood records 6 months" if we want completeness? Hmm. It is not patient. Skip.
+
+Need maybe include "Controlled substance and dangerous drug records" as C? If a reviewer expects every retention period in HR schedule, we'd miss many. But task C is patient records and HIPAA/Part 2 documentation. The HR schedule excerpt includes many non-patient records. We can defend excluding. But controlled substance prescription records we included. Good.
+
+Could include "Dangerous drug acquisition/disposal 2 years" because it's in hospital records and may relate to patient treatment. But not patient records. Hmm.
+
+Maybe include a couple more C entries to be safe? It increases length but okay. For dangerous drug records:
+Quote: "Records of each acquisition and each disposal of a dangerous drug. | 2 years after the date of the acquisition or disposal." Count: Records1 of2 each3 acquisition4 and5 each6 disposal7 of8 a9 dangerous10 drug11 2years12 after13 the14 date15 of16 the17 acquisition18 or19 disposal20. Good. Section HR4775-44c. Duty "retain dangerous drug acquisition/disposal records". Is this C? It's documentation, not HIPAA/Part 2. Hmm.
+
+Controlled substance logs quote harder. Could skip.
+
+Blood records:
+Quote: "after the records of processing have been completed or 6 months after the latest expiration date for the individual product, whichever later." Count 20. Section HR4800-? It's blood records. Not patient. Skip.
+
+I think current set is enough.
+
+Need maybe include "42 CFR Part 2 breach notification" as B? Let's revisit. The Part 2 final says "we reference and incorporate the HIPAA breach notification provisions." This is a duty. The fixed time limit comes from HIPAA 60 days. We can add B entry:
+{"family":"B","duty":"Part 2 program or lawful holder notify patients of a breach of Part 2 records (HIPAA breach provisions incorporated)","value":"60 days (HIPAA breach notification)","status":"in_force","source_id":"L1-fr-final-2013-01073-hipaa-omnibus-rule","section":"§ 164.404(b) (incorporated by 42 CFR § 2.16)","quote":"so long as a covered entity does so promptly upon receiving the returned notices and no later than 60 calendar days from discovery of the breach."}
+But source_id is HIPAA, section mentions Part 2. Is that okay? It uses a quote from HIPAA. The duty is Part 2 but quote from HIPAA. Might be misleading. Better not.
+
+Could add B entry for HIPAA media? No.
+
+Need maybe include "Texas breach notification" if we can find in corpus? The L2-tx-bcc-ch521 excerpt only definitions. No. Cannot.
+
+Now final JSON. Ensure no markdown. Let's compose.

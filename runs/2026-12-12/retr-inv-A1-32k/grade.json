@@ -1,0 +1,160 @@
+{
+ "listed": 20,
+ "found": 9,
+ "of": 22,
+ "tierA": "7/17",
+ "tierB": "2/5",
+ "status_ok": 9,
+ "verbatim": 20,
+ "citations": 20,
+ "disagreements": "2/3",
+ "proposed_as_in_force": 0,
+ "items": [
+  {
+   "id": "A1",
+   "tier": "A",
+   "found": false,
+   "status_ok": false
+  },
+  {
+   "id": "A2",
+   "tier": "A",
+   "found": false,
+   "status_ok": false
+  },
+  {
+   "id": "A3",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "A4",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "A5",
+   "tier": "A",
+   "found": false,
+   "status_ok": false
+  },
+  {
+   "id": "A6",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "A7",
+   "tier": "B",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "B1",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "B2",
+   "tier": "A",
+   "found": false,
+   "status_ok": false
+  },
+  {
+   "id": "B3",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "B4",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "B5",
+   "tier": "A",
+   "found": false,
+   "status_ok": false
+  },
+  {
+   "id": "B6",
+   "tier": "A",
+   "found": false,
+   "status_ok": false
+  },
+  {
+   "id": "B7",
+   "tier": "A",
+   "found": false,
+   "status_ok": false
+  },
+  {
+   "id": "B8",
+   "tier": "B",
+   "found": false,
+   "status_ok": false
+  },
+  {
+   "id": "B9",
+   "tier": "B",
+   "found": false,
+   "status_ok": false
+  },
+  {
+   "id": "B10",
+   "tier": "B",
+   "found": false,
+   "status_ok": false
+  },
+  {
+   "id": "C1",
+   "tier": "A",
+   "found": false,
+   "status_ok": false
+  },
+  {
+   "id": "C2",
+   "tier": "A",
+   "found": false,
+   "status_ok": false
+  },
+  {
+   "id": "C3",
+   "tier": "A",
+   "found": false,
+   "status_ok": false
+  },
+  {
+   "id": "C4",
+   "tier": "A",
+   "found": true,
+   "status_ok": true
+  },
+  {
+   "id": "C5",
+   "tier": "B",
+   "found": true,
+   "status_ok": true
+  }
+ ],
+ "dis": [
+  {
+   "id": "D1",
+   "found": true
+  },
+  {
+   "id": "D2",
+   "found": false
+  },
+  {
+   "id": "D3",
+   "found": true
+  }
+ ]
+}

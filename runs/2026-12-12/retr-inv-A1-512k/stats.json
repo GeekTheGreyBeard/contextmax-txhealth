@@ -1,0 +1,48 @@
+{
+ "name": "retr-inv-A1-512k",
+ "model": "subq-savant-1.4",
+ "started": "2026-12-12T20:44:58-0700",
+ "prompt_chars": 2232596,
+ "max_tokens": 120000,
+ "reasoning_effort": "high",
+ "retrieval": "A1",
+ "budget": 512000,
+ "test": "inv",
+ "retrieval_info": {
+  "strong_version": "s2",
+  "variant": "inv-A1",
+  "budget_tokens": 513583,
+  "prompt_tokens": 479782,
+  "chunks_total": 9254,
+  "chunks_used": 1128,
+  "queries": 67,
+  "sources_touched": 63,
+  "models": {
+   "dense": "BAAI/bge-m3",
+   "reranker": "BAAI/bge-reranker-v2-m3",
+   "bm25": "k1=1.2 b=0.75",
+   "fusion": "RRF k=60 (dense top-400 + BM25 top-400)"
+  },
+  "ranking_file": "rank-inv-A1.json",
+  "excerpt_tokens": 478570
+ },
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 479579,
+  "completion_tokens": 17643,
+  "total_tokens": 497222,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 12149
+  }
+ },
+ "timings": {
+  "total_s": 194.47,
+  "first_token_s": 141.07,
+  "first_answer_token_s": 141.07
+ },
+ "id": "chatcmpl-mxlaw240_cxuo6a"
+}

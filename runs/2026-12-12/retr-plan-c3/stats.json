@@ -1,0 +1,29 @@
+{
+ "name": "retr-plan-c3",
+ "model": "subq-savant-1.4",
+ "started": "2026-12-12T20:37:40-0700",
+ "prompt_chars": 24618,
+ "max_tokens": 60000,
+ "reasoning_effort": "high",
+ "retrieval": "A1-plan",
+ "test": "c3",
+ "ok": true,
+ "finish_reason": "stop",
+ "usage": {
+  "prompt_tokens": 7488,
+  "completion_tokens": 13747,
+  "total_tokens": 21235,
+  "prompt_tokens_details": {
+   "cached_tokens": 0
+  },
+  "completion_tokens_details": {
+   "reasoning_tokens": 10632
+  }
+ },
+ "timings": {
+  "total_s": 106.67,
+  "first_token_s": 92.32,
+  "first_answer_token_s": 92.32
+ },
+ "id": "chatcmpl-mxlamhff_10klvy"
+}

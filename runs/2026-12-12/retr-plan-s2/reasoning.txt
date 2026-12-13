@@ -1,0 +1,401 @@
+We need answer only JSON. Need plan searches for retrieval. Need read task: synthetic policies for Mesquite Flats Hospital District, four policies: breach notification, user identification/authentication, patient access/retention, backup/contingency. Scenario S2: today after compliance date of 2026 HIPAA Privacy Rule final rule but today it is final not yet effective? Wait wording: "today is after the compliance date of the 2026 HIPAA Privacy Rule final rule (L1-fr-final-2026-23429...). Today it is final but not yet effective." Contradiction? Maybe means scenario where final rule is in force? Need understand. The table says final rule effective 2027-01-19; compliance date 2027-07-19. Scenario says "today is after the compliance date" then "Today it is final but not yet effective." Hmm perhaps they intend a temporal scenario: today after compliance date, so it is effective? But last sentence says final but not yet effective. Maybe they want search queries about applicability of 2026 Privacy Rule, especially if after compliance date. Need not resolve fully; queries should retrieve controlling text. We need spot every area of law task needs, write 30-70 queries, 1-3 per issue, with optional sources.
+
+We need produce JSON only. Need include queries for issues in the policies and entity context. Need cover federal HIPAA/Part2/CMS/ONC and Texas statutes/rules, local gov records law. Also maybe AI? The policies mention no AI except no? User identification, backup, breach, patient access/retention. Task includes table of contents with many sources, but relevant: breach notification: HIPAA breach notification 45 CFR 164.400-414, Texas ch 521, local government breach notice, 42 CFR Part 2 breach, FTC not applicable, CAH/hospital CoP records maybe, records retention. User auth: HIPAA Security 164.308, 164.310, 164.312, password, MFA proposed, workforce termination, training, Texas HB300 training, TMB? Patient access: HIPAA right of access 164.524, 42 CFR 482.13(d), 485.638, Texas ch 181 access 15 business days, mental health records, minor access, Chapter 183 minor EHR access maybe, retention: 42 CFR 482.24 5 years, 485.638 6 years, Tex HSC 241.103 10 years, TSLAC HR 10 years/21st birthday, TMB 7 years, HIPAA documentation 6 years, backup: HIPAA contingency 164.308(a)(7), proposed 72h, Texas EHR US storage (cloud Toronto) chapter 183, TSLAC records maybe. Local government: Public Information Act, Open Meetings maybe if board adoption? Records retention local schedules. Business associates? Breach BA 90 days vs 60. Media notification. Risk assessment. Encryption safe harbor. Cybersecurity incident. Retention of breach documentation 3 years vs 6. State agency notification incorrect "does not notify any state agency" conflicts with Texas AG 30 days and local gov 521.053. Also Texas breach individual 60 days, AG 30 days, 250+ residents? Need query.
+
+Need phrase queries like law. Need 30-70 total. We can create around 50 queries. Must include sources from TOC where likely. Need ensure source ids valid. Each query 1-3 per issue. Could make issue labels specific.
+
+Need decide how many issues. Could group. Need "Spot every area of law the TASK needs" We should include queries covering:
+
+1. HIPAA breach discovery and 60-day individual notice (45 CFR 164.404)
+2. HIPAA media notice 500+ residents (164.406)
+3. HHS Secretary notice 500+ contemporaneous; <500 annual log (164.408)
+4. Business associate breach notice 60 days (164.410)
+5. Breach risk assessment four factors / presumption (164.402)
+6. Content of breach notice (164.404(c))
+7. Encryption safe harbor unsecured PHI (164.402)
+8. Documentation retention 6 years (164.316(b)(2), 164.530(j))
+9. Security incident response/documentation (164.308(a)(6))
+10. Texas breach notification 60 days individual (521.053(b))
+11. Texas AG notification 30 days (521.053(i)) and 250 residents maybe threshold
+12. Local government breach notification requirements (Loc Gov 205.010(b))
+13. Texas identity theft destruction/encryption (521.052)
+14. 42 CFR Part 2 breach of unsecured records same as HIPAA (2.16(b)); consent/redisclosure maybe.
+15. FTC HBNR not applicable to covered entity (16 CFR 318.1)
+16. CAH/hospital record confidentiality and retention (482.24, 485.638)
+17. User unique ID (164.312(a)(2)(i))
+18. Shared login/workstation access (164.308(a)(4), 164.310(b)(c))
+19. Password management (164.308(a)(5)(ii)(D))
+20. MFA/authentication (164.312(d), proposed 164.312(f)(2)(ii)(A))
+21. Automatic logoff/session controls (164.312(a)(2)(iii))
+22. Emergency access (164.312(a)(2)(ii))
+23. Termination/access revocation (164.308(a)(3)(ii)(C))
+24. Security awareness training (164.308(a)(5)(i)); Texas 90-day training (181.101(b))
+25. Audit controls/activity review (164.312(b), 164.308(a)(1)(ii)(D))
+26. Workforce sanctions (164.308(a)(1)(ii)(C), 164.530(e))
+27. Texas HB300 HIPAA compliance (181.004), authorization for electronic disclosure (181.154)
+28. Patient access 30 days (164.524(b)(2)), 2026 Privacy Rule amendments maybe new deadline; need scenario after compliance date? Search 2026 final rule access provisions. Query "91 FR 74848 individual access 30 days" maybe.
+29. Texas access 15 business days for electronic health record (181.102)
+30. Hospital patient rights access form/format (482.13(d)(2))
+31. CAH confidentiality (485.638(b))
+32. Denial review / harmful to patient mental health (611.0045)
+33. Minor access / parent access (Chapter 183.006; Fam Code 32; 611)
+34. Retention hospital 5 years (482.24(b)(1))
+35. CAH 6 years (485.638(c))
+36. Texas hospital 10 years (241.103)
+37. TMB 7 years (22 TAC 163.2)
+38. TSLAC HR 10 years / 21st birthday (Local Schedule HR)
+39. HIPAA privacy documentation 6 years (164.530(j))
+40. Notice before destruction? Policy says no notice; maybe law? Need query maybe not clear. Could query "destruction of medical records notice patient" with sources TSLAC/241.103.
+41. Backup plan (164.308(a)(7)(ii)(A))
+42. Disaster recovery/data restoration (164.308(a)(7)(ii)(B))
+43. Emergency mode operations (164.308(a)(7)(ii)(C))
+44. Testing/revision contingency (164.308(a)(7)(ii)(D))
+45. Proposed 72-hour restoration (90 FR 898)
+46. Texas EHR US storage requirement (183.002) because Toronto
+47. Texas EHR safeguards/access requirements (183.005? 183.004?)
+48. Texas EHR biological sex field and algorithmic decision tool (183.007) maybe less relevant but table includes; if policy addresses EHR? User auth/backup, yes maybe.
+49. Texas EHR minor access (183.006)
+50. Backup retention/local records schedules (TSLAC GR) maybe audit logs? For backup records retention? Could query local government records retention for backup/disaster recovery.
+51. Public Information Act treatment of PHI (552.002(d)) and prompt production (552.221)
+52. Open Meetings Act if board adopts policies (551.002, 551.041, 551.103)
+53. Hospital district enabling act? Maybe not necessary? The entity is hospital district; local gov law maybe. Could query hospital district powers? Table includes ch 281 etc but fictional. Maybe not needed.
+54. Section 1557? Policies patient access maybe accessibility; not central. Could include query for auxiliary aids/accessible formats if patient access. Maybe.
+55. ADA/504 web accessibility? Not relevant unless website notice. Breach notice website posting. Could query web accessibility? Hmm maybe not.
+56. Information blocking? Patient access to records; information blocking maybe relevant. Query 45 CFR 171.103.
+57. ONC certification? Not needed.
+58. EMTALA? No.
+59. Public health communicable disease? No.
+60. Telehealth? No.
+61. AI? User auth? No AI except maybe algorithms in EHR. Could include Chapter 183 algorithm sex field if EHR. But task is not about AI; table of contents includes AI, but need every area law task needs. The policies don't mention AI. But Chapter 183 includes AI disclosure if practitioner uses AI for diagnosis; not in policy. Probably not needed. But user says "Spot every area of law the TASK needs (federal HIPAA/Part 2/CMS/ONC AND Texas statutes and rules, local-government and records law)" Maybe they expect ONC? Backup/contingency and EHR maybe ONC certification? Hmm. Could include information blocking, ONC certification criteria for EHR, TEFCA? Maybe less.
+
+Need produce 30-70 queries. I can aim ~55. Need each query phrased statutory. Need sources up to 4 from TOC. Need only JSON. Ensure valid JSON, no markdown.
+
+Need think scenario S2 specifically: 2026 Privacy Rule final rule. It is final but not yet effective? Actually "today is after the compliance date" means it is effective/compliance required. But "Today it is final but not yet effective" maybe means today is before effective? Hmm. Could include queries about access deadline under 2026 final rule, and notice of privacy practices changes, and applicability. We need retrieve controlling text. Query "91 FR 74848 access 30 days extension 2026 Privacy Rule" etc. Since source id L1-fr-final-2026-23429... likely.
+
+Let's parse policies and identify specific conflicts:
+- Breach policy: 90 days for patients (should be 60). Website posting if 10+ outdated contact (HIPAA requires substitute notice if 10+ insufficient/outdated, but also maybe website? 164.404(b)(2) maybe). Regulator: <500 annual log within 60 days after year end correct? HIPAA requires within 60 days after end of calendar year. 500+ contemporaneous with individual notice correct. "Does not notify any state agency" wrong for Texas AG and local gov. Media: >500 Texas residents -> should be 500+ residents of state or jurisdiction; okay. BA 90 days -> should 60. Cybersecurity: no outside reporting unless patient info breached maybe HIPAA security incident documentation still; also Texas breach if sensitive personal info. Records 3 years -> HIPAA breach documentation 6 years.
+- Auth: shared login violates unique user. 8 chars/180 days maybe weak but not necessarily legal? Password management. Remote access only password -> MFA not currently required final (proposed only), but authentication addressable. Session stays logged in -> auto logoff. Termination 30 days -> must terminate promptly; no fixed 30 but should be timely. Training first year -> Texas requires 90 days, HIPAA training; annual cybersecurity training? Texas cybersecurity training for local government employees maybe Gov't Code 2054.5191? Table mentions ch2063 transferred. Need query. Policy says not required annual cybersecurity training; Texas may require cybersecurity training for local government employees. Table has L2-tx-gov-ch2063-texas-cyber-command incl §2063.103 cybersecurity/AI training transferred from §2054.5191. Need query "cybersecurity training local government employees annual". Also Texas privacy training 90 days. "HIPAA stricter law" false because Texas more stringent in some areas.
+- Patient access: 30 days + extension okay under current HIPAA; 2026 final rule maybe shorter? Need query. Texas 15 business days for electronic health record; policy 30 days conflicts. Fees cost-based okay. Denials allowed by HIPAA, but Texas mental health record access maybe. Retention: hospital medical records destroyed five years after last visit; federal 5 years for hospital, CAH 6 years, Texas hospital 10 years, TSLAC HR 10 years or 21st birthday. For minors destroyed at 18 conflicts TSLAC until 21st birthday? It says 10 years past last service or until 21st birthday whichever later. If minor, 18 could be earlier than 21. No notice maybe not required? HIPAA docs 3 years -> 6 years.
+- Backup: Toronto violates Texas 183.002 US storage. Backups nightly okay. Disaster recovery plan okay. Testing "whenever IT has time" not periodic. Scope emergency mode informal -> must establish. Retention of backups? Local schedule. Maybe encryption of backups? Policy doesn't mention encryption; HIPAA encryption addressable. Query.
+
+Need include local government records law: TSLAC Local Schedule GR and HR; Public Information Act; Open Meetings. Maybe hospital district enabling acts? The task says local-government and records law. Include queries for records retention schedules and public information. Open meetings maybe because board adopted policy, but not necessarily. Could include 1-2 queries.
+
+Need include Part 2: If SUD program, breach notice, consent, redisclosure. Policy doesn't mention Part 2. Query.
+
+Need include CMS CoP: patient rights/records, CAH records. Query.
+
+Need include ONC: information blocking for patient access; ONC certification maybe EHR. Query.
+
+Need include section 1557 maybe patient access auxiliary aids; not central but maybe. Could include one query for accessible formats.
+
+Need include Texas mental health records, minor consent, communicable disease? No.
+
+Need include Texas Cybersecurity training (Gov Code 2054.5191/2063.103) because policy says no annual cybersecurity training. Need source L2-tx-gov-ch2063-texas-cyber-command. Query.
+
+Need include Texas breach notification for local government: Loc Gov 205.010. Query.
+
+Need include Texas AG breach threshold 250 residents? The policy says no state agency. Query "attorney general 250 residents 30 days". Source ch521.
+
+Need include HIPAA breach notice to state? HIPAA doesn't require state AG; Texas does.
+
+Need include FTC HBNR not applicable? The policy doesn't mention FTC. Maybe not needed but entity analysis says. Could include query "HIPAA covered entity FTC Health Breach Notification Rule not apply". But task needs? It is federal breach law. Include one.
+
+Need include 42 CFR Part 2 breach, consent. Include 2 queries.
+
+Need include 2026 Privacy Rule: access, notice, care coordination, effective date. Since scenario S2. Queries:
+- "91 FR 74848 right of access 30 days individual request electronic health record"
+- "91 FR 74848 notice of privacy practices amendments compliance July 19 2027"
+- "2026 HIPAA Privacy Rule final rule effective date compliance date"
+Maybe source L1-fr-final-2026-23429.
+
+Need include 2013 Omnibus? Maybe for breach and BA. Could include but not necessary. The table includes it. Query "business associate agreement breach notification 60 days 2013 Omnibus Rule" with source L1-fr-final-2013-01073 and 45 CFR 164.410. But table of contents source is final rule. Could include.
+
+Need include HIPAA Security NPRM for MFA/encryption/72h, noting proposed. Queries.
+
+Need include HHS section 504 web compliance? Breach notice website posting may need web accessibility. Could include one query "web content mobile applications accessibility special district government April 26 2028" with sources DOJ IFR, section504 IFR. Maybe relevant because breach notice posted on website. But maybe overkill. "Every area of law task needs" includes website posting. Include 1 query.
+
+Need include Texas Data Privacy and Security Act? Hospital district is exempt, and PHI exempt. Could include query to confirm exemption. Maybe not needed for breach? Texas breach notification applies regardless. TDPSA not. Could include one.
+
+Need include TRAIGA? No AI. But maybe Chapter 183 algorithm sex field. Hmm.
+
+Need include Open Meetings Act: Board adoption, policy review. Query "governmental body written notice agenda open meeting hospital district". Source L3-tx-gov-ch551. Maybe one issue with 2 queries.
+
+Need include Public Information Act: records requests for policies, breach logs. Query "public information promptly produce protected health information not public". Source L3-tx-gov-ch552.
+
+Need include TSLAC records retention: breach documentation, audit logs, patient records, backup. Queries:
+- "Local Schedule HR hospital patient records 10 years past last date service or 21st birthday"
+- "Local Schedule GR audit logs security system 6 years?" Actually TSLAC GR audit logs maybe retention? Query.
+- "Local Schedule GR contracts banking records retention" maybe not relevant.
+- "Local Schedule GR records common all local governments retention". Maybe.
+
+Need include hospital district enabling act? Not relevant to policies except authority. Could skip or include one query "hospital district board powers rules records" maybe source ch281/ch282. But fictional district not in corpus. Probably not needed.
+
+Need count. Let's draft issues and queries. Need 30-70 total. I'll make around 56. Each issue 1-3 queries. Need maybe not too many issues. Could group by policy.
+
+Let's structure JSON array. Issue labels concise.
+
+Need ensure each query phrased like law. Use defined terms and section numbers.
+
+Potential queries:
+
+Breach:
+1 issue "HIPAA breach discovery and individual notice deadline" query: "45 CFR 164.404(b) covered entity notify affected individuals without unreasonable delay no later than 60 calendar days after discovery of a breach" sources ["L1-fed-ecfr-45cfr164"].
+2 same issue maybe "45 CFR 164.402 breach presumption low probability PHI compromised risk assessment" sources 45cfr164.
+3 "Substitute notice insufficient or out-of-date contact information 10 or more individuals website posting 45 CFR 164.404(b)(2)".
+4 "Media notification 500 or more residents of State or jurisdiction 45 CFR 164.406" 
+5 "Secretary notification 500 or more individuals contemporaneously annual log fewer than 500 45 CFR 164.408"
+6 "Business associate notify covered entity 60 calendar days after discovery 45 CFR 164.410(b)"
+7 "Content of breach notification 45 CFR 164.404(c) description types date discovery mitigation contact"
+8 "Encryption safe harbor unsecured protected health information 45 CFR 164.402"
+9 "Retention breach documentation six years 45 CFR 164.316(b)(2)(i) 164.530(j)(2)"
+10 "Security incident identify respond mitigate document 45 CFR 164.308(a)(6)(ii)"
+11 "Texas breach notification 60th day sensitive personal information Tex Bus & Com Code 521.053(b)"
+12 "Texas attorney general notification 30th day 250 residents 521.053(i)"
+13 "Local government breach notification requirements Section 521.053 Tex Loc Gov Code 205.010(b)"
+14 "Destruction or encryption of sensitive personal information Tex Bus & Com Code 521.052(b)"
+15 "42 CFR Part 2 breach unsecured records same manner as covered entity 42 CFR 2.16(b)"
+16 "42 CFR Part 2 consent redisclosure restrictions 2.31 2.33"
+17 "FTC Health Breach Notification Rule does not apply HIPAA covered entities 16 CFR 318.1(a)"
+18 "Hospital patient records confidentiality and retention 42 CFR 482.24(b) 485.638(b)(c)"
+
+Auth:
+19 "Unique user identification 45 CFR 164.312(a)(2)(i)"
+20 "Workforce access authorization role-based access 45 CFR 164.308(a)(4)(ii)(B)"
+21 "Workstation use and physical safeguards shared login 45 CFR 164.310(b)(c)"
+22 "Password management addressable 45 CFR 164.308(a)(5)(ii)(D)"
+23 "Authentication verify identity 45 CFR 164.312(d)"
+24 "Multi-factor authentication proposed 45 CFR 164.312(f)(2)(ii)(A) 90 FR 898"
+25 "Automatic logoff inactivity 45 CFR 164.312(a)(2)(iii)"
+26 "Emergency access procedures 45 CFR 164.312(a)(2)(ii)"
+27 "Termination access employment ends 45 CFR 164.308(a)(3)(ii)(C)"
+28 "Security awareness training all workforce 45 CFR 164.308(a)(5)(i)"
+29 "Texas privacy training 90th day after hire Tex Health & Safety Code 181.101(b)"
+30 "Texas cybersecurity training local government employees annual Gov't Code 2054.5191 2063.103" source L2-tx-gov-ch2063.
+31 "Audit controls record examine information system activity 45 CFR 164.312(b) 164.308(a)(1)(ii)(D)"
+32 "Sanctions workforce members 45 CFR 164.308(a)(1)(ii)(C) 164.530(e)(1)"
+33 "Texas covered entity comply HIPAA and separate authorization electronic disclosure 181.004 181.154(b)"
+
+Patient access/retention:
+34 "Right of access 30 days one 30-day extension 45 CFR 164.524(b)(2)"
+35 "2026 HIPAA Privacy Rule final rule right of access amendments 91 FR 74848 compliance July 19 2027"
+36 "Texas 15 business day electronic health record request Tex Health & Safety Code 181.102(a)"
+37 "Hospital patient right access medical records form and format 42 CFR 482.13(d)(2)"
+38 "CAH confidentiality safeguards records 42 CFR 485.638(b)(1)"
+39 "Denial of access review mental health records harmful 611.0045(b)"
+40 "Minor parent access electronic health record Chapter 183.006"
+41 "Minor consent treatment Tex Fam Code 32.003"
+42 "Hospital medical record retention 5 years 42 CFR 482.24(b)(1)"
+43 "CAH records retained 6 years from last entry 42 CFR 485.638(c)"
+44 "Texas hospital medical record 10th anniversary Tex Health & Safety Code 241.103(a)"
+45 "Texas Medical Board record retention seven years 22 TAC 163.2(c)(1)"
+46 "TSLAC Local Schedule HR patient records 10 years past last service or 21st birthday"
+47 "HIPAA privacy documentation retention six years 45 CFR 164.530(j)(2)"
+48 "Notice before destruction of records? maybe query 'destruction medical records notice patient' sources 241.103, TSLAC HR, 22 TAC 163.2." Is there legal requirement? Not sure. Could include one general query.
+49 "Fees reasonable cost-based access 45 CFR 164.524(c)" maybe policy says. Query.
+50 "Information blocking access electronic health information 45 CFR 171.103" source 45cfr171.
+
+Backup:
+51 "Data backup plan retrievable exact copies ePHI 45 CFR 164.308(a)(7)(ii)(A)"
+52 "Disaster recovery restore lost data 45 CFR 164.308(a)(7)(ii)(B)"
+53 "Emergency mode operations critical business processes 45 CFR 164.308(a)(7)(ii)(C)"
+54 "Periodic testing and revision contingency plans 45 CFR 164.308(a)(7)(ii)(D)"
+55 "Proposed 72-hour restoration critical systems 90 FR 898 45 CFR 164.308(a)(13)(ii)(D)"
+56 "Texas electronic health records physically maintained United States Tex Health & Safety Code 183.002(a)"
+57 "Texas EHR safeguards access controls Chapter 183.004 183.005" maybe.
+58 "Encryption ePHI at rest and transit 45 CFR 164.312(a)(2)(iv) 164.312(e)(1)"
+59 "Local government records retention backup disaster recovery TSLAC Local Schedule GR" source L3.
+
+Local gov:
+60 "Public Information Act promptly produce public information PHI not public Tex Gov't Code 552.221 552.002(d)"
+61 "Open Meetings Act notice agenda closed meeting recording Tex Gov't Code 551.002 551.041 551.103"
+62 "Hospital district board records retention Local Schedule GR" maybe.
+63 "ADA title II web accessibility special district compliance April 26 2028" sources DOJ IFR. Maybe.
+
+That's 63. Good. Need maybe trim to 60. The instruction 30-70. 63 okay. Need ensure each issue 1-3 queries. Some issues have 2-3. Good.
+
+Need sources: up to 4. For many queries, source id likely. Need use exact ids from TOC. For cross-cutting query, sources maybe relevant. Could include []? "optionally list up to 4 source ids" We can include sources for most. Need not overdo. But they ask "For each query, optionally list up to 4 source ids from table of contents where answer most likely lives". We'll include.
+
+Need be careful with query phrasing. They want like law itself. Use "shall" etc. Good.
+
+Need only JSON. No markdown. Ensure quotes escaped. Let's craft compact but valid JSON.
+
+Need maybe include issue labels and queries. Let's write.
+
+Check source IDs:
+L1-fed-ecfr-45cfr164
+L1-fed-ecfr-45cfr160
+L1-fed-ecfr-42cfr2
+L1-fed-ecfr-42cfr482.13
+L1-fed-ecfr-42cfr482.24
+L1-fed-ecfr-42cfr485.638
+L1-fed-ecfr-16cfr318
+L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care
+L1-fr-proposed-2024-30983-hipaa-security-nprm
+L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice
+L2-tx-hsc-ch181-medical-records-privacy
+L2-tx-hsc-ch611-mental-health-records
+L2-tx-hsc-ch183-electronic-health-records-sb1188
+L2-tx-fam-ch32-consent-to-treatment-of-child
+L2-tx-gov-ch2063-texas-cyber-command
+L2-tx-gov-ch2054-information-resources-ai-local-government
+L3-tx-localgov-ch205-records-retention-local-govts
+L3-tx-tslac-local-schedule-hr-public-health-hospitals
+L3-tx-tslac-local-schedule-gr-records-common-to-all
+L3-tx-gov-ch552-public-information-act
+L3-tx-gov-ch551-open-meetings-act
+L3-tx-hsc-ch241-hospital-licensing
+L2-tx-tac-22-163.2-tmb-medical-record-retention
+L1-fr-ifr-2026-07663-ada-title-ii-web-compliance-date-extension
+L1-fr-ifr-2026-09266-hhs-section-504-web-compliance-date-extension
+L1-fed-ecfr-45cfr171
+L2-tx-bcc-ch541-consumer-data-protection-tdpsa maybe for TDPSA exemption; not necessary.
+L2-tx-bcc-ch552-traiga... if AI? no.
+L1-fed-ecfr-45cfr92 maybe for accessibility; not necessary.
+L1-fr-final-2013-01073-hipaa-omnibus-rule maybe for BA breach? Could source 45cfr164 enough.
+L1-fr-final-2024-02544-part2-sud-records maybe for Part 2; but 42cfr2 source enough. Could include both.
+
+Need include 42 CFR Part 2 state law preemption maybe query. Already consent/redisclosure. Maybe include "42 CFR 2.20 state law may not authorize or compel disclosure prohibited" one query. That makes 64. Fine.
+
+Need include Texas breach local government and AG. Good.
+
+Need include HIPAA preemption / more stringent Texas law because policy says HIPAA stricter. Query "45 CFR 160.203(b) state law more stringent HIPAA preemption" and "45 CFR 160.202 more stringent definition". Could include under auth training issue. That's important. Add 2 queries maybe issue "HIPAA preemption and more stringent Texas privacy law". Sources 45cfr160. That brings 65. Good.
+
+Need include "Texas does not notify state agency" conflict. Already AG/local.
+
+Need include "website posting substitute notice" and "web accessibility" maybe. Good.
+
+Need maybe include "breach notice to media 500 residents of Texas" query. Good.
+
+Need include "breach documentation 3 years" conflict. Good.
+
+Need include "business associate report 90 days" conflict. Good.
+
+Need include "records kept three years" also privacy docs. Good.
+
+Need include "patient access 30 days extension" and "Texas 15 days". Good.
+
+Need include "records destroyed when minor turns 18" conflict with TSLAC 21. Query "records of minors retained until 21st birthday Local Schedule HR" maybe issue retention. Good.
+
+Need include "backup in Toronto" Chapter 183. Good.
+
+Need include "emergency mode handled informally" query. Good.
+
+Need include "testing whenever IT has time" query periodic. Good.
+
+Need include "shared login" query unique user. Good.
+
+Need include "workstations stay logged in" auto logoff. Good.
+
+Need include "remote access only password" authentication/MFA. Good.
+
+Need include "termination within 30 days" query. Good.
+
+Need include "training first year" Texas 90 days. Good.
+
+Need include "annual cybersecurity training not required" query. Good.
+
+Need include "policy reviewed every three years" maybe not legal. Could skip.
+
+Need include "fee cost-based" query. Good.
+
+Need include "denial only HIPAA reasons" maybe Texas mental health. Good.
+
+Need include "no notice about destruction" query. Might be no requirement; still retrieve. Good.
+
+Need include "records retention local government" TSLAC. Good.
+
+Need include "open meetings" maybe board adoption. Good.
+
+Need include "Public Information Act" maybe records. Good.
+
+Need include "hospital district enabling act" maybe not. Could include one query for hospital district authority? Hmm "local-government and records law" already.
+
+Need include "Texas Health & Safety Code ch 181 training applies to employees of covered entity" yes.
+
+Need include "Texas cybersecurity training" source L2-tx-gov-ch2063. Query phrase "local government employees complete cybersecurity training annually" maybe.
+
+Need ensure JSON array not too verbose. Let's compose around 65 entries. Need count maybe 65. That's okay.
+
+Let's write final JSON. Need no trailing commas. Use standard quotes. Avoid special characters? Use §? Could use "45 CFR 164.404(b)" fine. Use "Tex. Bus. & Com. Code" etc.
+
+Let's enumerate mentally:
+1 breach individual
+2 breach risk
+3 substitute notice
+4 media
+5 secretary
+6 BA
+7 content
+8 encryption safe harbor
+9 retention breach docs
+10 security incident
+11 Texas individual
+12 Texas AG
+13 local gov breach
+14 Texas destruction/encryption
+15 Part2 breach
+16 Part2 consent/redisclosure
+17 Part2 state law preemption
+18 FTC HBNR
+19 hospital/CAH records confidentiality
+20 unique ID
+21 access authorization
+22 workstation shared login
+23 password
+24 authentication
+25 MFA proposed
+26 auto logoff
+27 emergency access
+28 termination
+29 security training
+30 Texas 90-day training
+31 Texas cybersecurity training
+32 audit controls
+33 sanctions
+34 Texas HIPAA compliance/authorization
+35 HIPAA preemption
+36 more stringent definition
+37 right access 30 days
+38 2026 final rule access
+39 Texas 15 days
+40 hospital access form/format
+41 CAH confidentiality
+42 mental health denial
+43 minor parent EHR
+44 minor consent
+45 hospital retention 5
+46 CAH 6
+47 Texas hospital 10
+48 TMB 7
+49 TSLAC HR 10/21
+50 HIPAA privacy docs 6
+51 destruction notice
+52 fees
+53 information blocking
+54 backup plan
+55 disaster recovery
+56 emergency mode
+57 testing
+58 proposed 72h
+59 Texas EHR US storage
+60 Texas EHR safeguards
+61 encryption ePHI
+62 TSLAC backup retention
+63 PIA
+64 OMA
+65 web accessibility
+66 final rule effective/compliance date maybe? We have 38. Maybe add "2026 Privacy Rule effective date January 19 2027 compliance July 19 2027" issue. But scenario says after compliance. Could include one query. That's 66. Good.
+
+Need maybe include "TDPSA exemption" not necessary. "TRAIGA" not necessary. "ONC certification" not necessary? The user said federal HIPAA/Part 2/CMS/ONC. ONC area: information blocking (ONC), maybe certification. Could include one query "ONC certification criteria apply to Health IT Modules not covered entity" but maybe not needed. To satisfy ONC, information blocking is ONC. Good. Could include "45 CFR 170.315(b)(11) decision support" but no AI. Not needed.
+
+Need include "CMS" CoP and EMTALA? EMTALA not relevant. But CMS CoP records yes. Good.
+
+Need include "42 CFR Part 2" yes.
+
+Need include "Texas statutes and rules" yes.
+
+Need include "local-government and records law" yes.
+
+Need ensure queries are 30-70. 66 okay.
+
+Need final only JSON. Let's produce.

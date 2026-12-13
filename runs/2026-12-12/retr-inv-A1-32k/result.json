@@ -1,0 +1,205 @@
+{
+ "clocks": [
+  {
+   "family": "A",
+   "duty": "Covered entity must act on a request for access to PHI, including directing an electronic copy to a designee",
+   "value": "15 calendar days, plus one 30-calendar-day extension",
+   "status": "final_not_yet_effective",
+   "source_id": "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care",
+   "section": "45 CFR 164.524(b)(2)(i), (d)(5) (preamble section 4.d)",
+   "quote": "no later than 15 calendar days after receipt of the request, with the possibility of one 30-calendar-day extension"
+  },
+  {
+   "family": "A",
+   "duty": "Health care provider using an EHR system must provide the individual's electronic health record on written request",
+   "value": "15 business days",
+   "status": "in_force",
+   "source_id": "L2-tx-hsc-ch181-medical-records-privacy",
+   "section": "Sec. 181.102(a)",
+   "quote": "not later than the 15th business day after the date the health care provider receives a written request from a person for the person's electronic health record"
+  },
+  {
+   "family": "A",
+   "duty": "Hospital must make recorded health care information available for examination and provide a copy on written authorization",
+   "value": "15 days",
+   "status": "in_force",
+   "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+   "section": "Sec. 241.154(a)",
+   "quote": "as promptly as required under the circumstances but not later than the 15th day after the date the request and payment authorized under Subsection (b) are received"
+  },
+  {
+   "family": "A",
+   "duty": "Covered entity must act on an individual's request for an accounting of disclosures",
+   "value": "60 days, plus one 30-day extension",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "45 CFR 164.528(c)(1)",
+   "quote": "The covered entity must act on the individual's request for an accounting, no later than 60 days after receipt of such a request"
+  },
+  {
+   "family": "A",
+   "duty": "Part 2 intermediary must respond to a patient's written request for a list of disclosures made under a general designation (disclosures limited to the past 3 years)",
+   "value": "30 days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr2",
+   "section": "42 CFR 2.24(b)(1)",
+   "quote": "Respond in 30 or fewer days of receipt of the written request"
+  },
+  {
+   "family": "B",
+   "duty": "Covered entity must notify affected individuals of a breach of unsecured PHI",
+   "value": "60 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "45 CFR 164.404(b)",
+   "quote": "without unreasonable delay and in no case later than 60 calendar days after discovery of a breach."
+  },
+  {
+   "family": "B",
+   "duty": "Covered entity must notify the Secretary of breaches affecting fewer than 500 individuals (annual log)",
+   "value": "60 days after the end of the calendar year",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "45 CFR 164.408(c)",
+   "quote": "not later than 60 days after the end of each calendar year, provide the notification required by paragraph (a) of this section for breaches discovered during the preceding calendar year"
+  },
+  {
+   "family": "B",
+   "duty": "Business associate must notify the covered entity of a breach",
+   "value": "60 calendar days",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-45cfr164",
+   "section": "45 CFR 164.410(b)",
+   "quote": "a business associate shall provide the notification required by paragraph (a) of this section without unreasonable delay and in no case later than 60 calendar days after discovery of a breach."
+  },
+  {
+   "family": "C",
+   "duty": "Rural emergency hospital must retain medical records",
+   "value": "5 years from last entry",
+   "status": "in_force",
+   "source_id": "L1-fed-ecfr-42cfr485",
+   "section": "42 CFR 485.540(c)",
+   "quote": "The records must be retained for at least 5 years from date of last entry, and longer if required by state statute"
+  },
+  {
+   "family": "C",
+   "duty": "Covered entity must retain HIPAA compliance documentation, including the breach log",
+   "value": "6 years",
+   "status": "in_force",
+   "source_id": "L1-fr-final-2013-01073-hipaa-omnibus-rule",
+   "section": "45 CFR 164.530(j)(2) (quoted in preamble)",
+   "quote": "pursuant to § 164.530(j)(2), covered entities must maintain the internal log or other documentation for six years."
+  },
+  {
+   "family": "C",
+   "duty": "Physician or physician's employer must retain medical records",
+   "value": "7 years from last treatment",
+   "status": "in_force",
+   "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+   "section": "§163.2(c)(1)",
+   "quote": "The standard retention period is at least seven years from the date of last treatment by the physician or longer if required by other federal or state law."
+  },
+  {
+   "family": "C",
+   "duty": "Physician or physician's employer must retain records of patients under 18",
+   "value": "age 21 or 7 years from last treatment, whichever is longer",
+   "status": "in_force",
+   "source_id": "L2-tx-tac-22-163.2-tmb-medical-record-retention",
+   "section": "§163.2(c)(2)",
+   "quote": "The retention period for a patient under 18 years old is until the patient reaches age 21 years old or seven years from the date of last treatment, whichever is longer."
+  },
+  {
+   "family": "C",
+   "duty": "Hospital must preserve the medical record of a forensic medical examination of a sexual assault victim",
+   "value": "20 years",
+   "status": "in_force",
+   "source_id": "L2-tx-hsc-ch241-hospital-licensing",
+   "section": "Sec. 241.1031(a)",
+   "quote": "A hospital may not destroy a medical record from the forensic medical examination of a sexual assault victim conducted under Subchapter G, Chapter 56A, Code of Criminal Procedure, until the 20th anniversary of the date the record was created."
+  },
+  {
+   "family": "C",
+   "duty": "Local public hospital must retain patient medical records",
+   "value": "10 years past last service or age 21, whichever later",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-04",
+   "quote": "10 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+  },
+  {
+   "family": "C",
+   "duty": "Local public hospital must retain blood bank records",
+   "value": "10 years, or 6 months after latest expiration date, whichever later",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-21",
+   "quote": "10 years after the records of processing have been completed or 6 months after the latest expiration date for the individual product, whichever later."
+  },
+  {
+   "family": "C",
+   "duty": "Local public hospital must retain tumor registry files",
+   "value": "50 years or until patient's death, whichever sooner",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4800-03a",
+   "quote": "50 years or until patient's death, if known, whichever sooner."
+  },
+  {
+   "family": "C",
+   "duty": "Local health authority must retain adult health, child health, chronic illness and communicable disease patient records (same period for family health, family planning, maternal health and STD records)",
+   "value": "7 years past last service or age 21, whichever later",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4775-04a",
+   "quote": "7 years past the last date on which service was given or until the patient's 21 st birthday, whichever later."
+  },
+  {
+   "family": "C",
+   "duty": "Local health authority must retain HIV/AIDS patient records",
+   "value": "7 years past death, or 18 years from last service if death unknown",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4775-04g",
+   "quote": "7 years past the date of patient's death, if known; or 18 years from last date of service, if not known."
+  },
+  {
+   "family": "C",
+   "duty": "Local health authority must retain communicable disease surveillance forms",
+   "value": "7 years past last encounter or age 21, whichever later",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4775-01",
+   "quote": "7 years past date last encounter occurred or until patient reaches 21 st birthday, whichever later."
+  },
+  {
+   "family": "C",
+   "duty": "Local health authority must retain adult immunization records and consent forms",
+   "value": "10 years following end of calendar year of signature",
+   "status": "in_force",
+   "source_id": "L3-tx-tslac-local-schedule-hr-public-health-hospitals",
+   "section": "HR4775-03a",
+   "quote": "10 years following end of calendar year in which consent form was signed."
+  }
+ ],
+ "disagreements": [
+  {
+   "duty": "Providing an individual access to, or copies of, their own patient records",
+   "federal": "30 days currently, 15 calendar days with one 30-day extension from 2027-01-19 (45 CFR 164.524(b)(2), as amended by L1-fr-final-2026-23429)",
+   "texas": "15 days for hospitals (Sec. 241.154) and 15 business days for electronic copies (Sec. 181.102), L2-tx-hsc-ch241-hospital-licensing and L2-tx-hsc-ch181-medical-records-privacy",
+   "note": "Texas's 15-day clocks are shorter than the current federal 30 days, but Texas counts business days for electronic copies, so its deadline can exceed 15 calendar days."
+  },
+  {
+   "duty": "Retention of hospital patient records",
+   "federal": "5 years from date of last entry (42 CFR 485.540(c), L1-fed-ecfr-42cfr485)",
+   "texas": "10 years past last service or until age 21 (TSLAC HR4800-04, L3-tx-tslac-local-schedule-hr-public-health-hospitals, citing Health & Safety Code §241.103)",
+   "note": "Texas requires twice the federal minimum retention for hospital patient records."
+  },
+  {
+   "duty": "Retention of physician medical records",
+   "federal": "No medical-record retention period under HIPAA; 6 years for compliance documentation (45 CFR 164.530(j)(2), L1-fr-final-2013-01073-hipaa-omnibus-rule)",
+   "texas": "7 years from last treatment, or age 21 for minors (22 TAC §163.2(c), L2-tx-tac-22-163.2-tmb-medical-record-retention)",
+   "note": "HIPAA sets no retention clock for the medical record itself, so Texas's 7-year rule is the operative minimum for physicians."
+  }
+ ],
+ "disclaimer": "Research output, not legal advice."
+}

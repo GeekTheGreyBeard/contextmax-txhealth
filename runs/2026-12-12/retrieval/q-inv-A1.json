@@ -1,0 +1,513 @@
+{
+ "variant": "inv-A1",
+ "queries": [
+  {
+   "qid": "p0",
+   "text": "TASK: Inventory every fixed time limit (a number of hours, days, business days, months or years) in the corpus for"
+  },
+  {
+   "qid": "p1",
+   "text": "(A) answering a patient's or individual's request about their own records (access, copies, amendment, accounting),"
+  },
+  {
+   "qid": "p2",
+   "text": "(B) breach or security-incident notification (to individuals, regulators, media, other parties),"
+  },
+  {
+   "qid": "p3",
+   "text": "(C) retention of patient records and of HIPAA / 42 CFR Part 2 documentation."
+  },
+  {
+   "qid": "p4",
+   "text": "For each clock give its status from the source text and status attribute (in_force, final_not_yet_effective, proposed,"
+  },
+  {
+   "qid": "p5",
+   "text": "withdrawn, guidance) and a verbatim citation. Then list every place where federal and Texas law set different clocks"
+  },
+  {
+   "qid": "p6",
+   "text": "for the same duty."
+  },
+  {
+   "qid": "doc",
+   "text": "TASK: Inventory every fixed time limit (a number of hours, days, business days, months or years) in the corpus for\n(A) answering a patient's or individual's request about their own records (access, copies, amendment, accounting),\n(B) breach or security-incident notification (to individuals, regulators, media, other parties),\n(C) retention of patient records and of HIPAA / 42 CFR Part 2 documentation.\nFor each clock give its status from the source text and status attribute (in_force, final_not_yet_effective, proposed,\nwithdrawn, guidance) and a verbatim citation. Then list every place where federal and Texas law set different clocks\nfor the same duty."
+  },
+  {
+   "qid": "a0",
+   "issue": "A - HIPAA individual access clock",
+   "text": "45 CFR 164.524(b)(2) request for access act no later than 30 days after receipt one 30-day extension written notice",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a1",
+   "issue": "A - HIPAA access form and format, denial review",
+   "text": "45 CFR 164.524(c) copies in form and format requested; 164.524(d) review of denial of access",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a2",
+   "issue": "A - HIPAA amendment and accounting clocks",
+   "text": "45 CFR 164.526 amendment request act within 60 days one 30-day extension; 45 CFR 164.528 accounting of disclosures 60 days",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a3",
+   "issue": "A - HIPAA access by personal representative and minor",
+   "text": "45 CFR 164.502(g) personal representative; 164.522 reasonable safeguards; access to records of minors",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a4",
+   "issue": "A - HIPAA hospital patient rights access",
+   "text": "42 CFR 482.13 patient's rights access to records copies of medical record",
+   "sources": [
+    "L1-fed-ecfr-42cfr482.13"
+   ]
+  },
+  {
+   "qid": "a5",
+   "issue": "A - HIPAA medical record services",
+   "text": "42 CFR 482.24 medical record services records available to patient upon request",
+   "sources": [
+    "L1-fed-ecfr-42cfr482.24"
+   ]
+  },
+  {
+   "qid": "a6",
+   "issue": "A - 42 CFR Part 2 patient access rights",
+   "text": "42 CFR 2.23 patient notice rights to inspect and copy records; 2.13 minor patients",
+   "sources": [
+    "L1-fed-ecfr-42cfr2"
+   ]
+  },
+  {
+   "qid": "a7",
+   "issue": "A - 42 CFR Part 2 court-ordered disclosure",
+   "text": "42 CFR 2.63 court order authorizing disclosure; 2.61 subpoena; 2.67 notice to patients 60 days",
+   "sources": [
+    "L1-fed-ecfr-42cfr2"
+   ]
+  },
+  {
+   "qid": "a8",
+   "issue": "A - Texas access to medical records",
+   "text": "Texas Health and Safety Code 181.006 access to medical records copies not later than 15 business days",
+   "sources": [
+    "L2-tx-hsc-ch181-medical-records-privacy"
+   ]
+  },
+  {
+   "qid": "a9",
+   "issue": "A - Texas medical records privacy act fees and deadlines",
+   "text": "Texas Health and Safety Code 181.101 sale of records; 181.102 medical records requested copies time",
+   "sources": [
+    "L2-tx-hsc-ch181-medical-records-privacy"
+   ]
+  },
+  {
+   "qid": "a10",
+   "issue": "A - Texas physician-patient communication records",
+   "text": "Texas Occupations Code Chapter 159 physician-patient communication medical records request copies deadline",
+   "sources": [
+    "L2-tx-occ-ch159-physician-patient-communication"
+   ]
+  },
+  {
+   "qid": "a11",
+   "issue": "A - Texas Medical Board medical records rule",
+   "text": "22 Texas Administrative Code 163.1 medical records release to patient deadline days",
+   "sources": [
+    "L2-tx-tac-22-163.1-tmb-medical-records"
+   ]
+  },
+  {
+   "qid": "a12",
+   "issue": "A - Texas hospital records copies",
+   "text": "Texas Health and Safety Code Chapter 241 hospital records copies request patient 15 days",
+   "sources": [
+    "L2-tx-hsc-ch241-hospital-licensing"
+   ]
+  },
+  {
+   "qid": "a13",
+   "issue": "A - Texas mental health records access",
+   "text": "Texas Health and Safety Code 611.004 access to mental health records patient 5 days; 576 patient rights",
+   "sources": [
+    "L2-tx-hsc-ch611-mental-health-records",
+    "L2-tx-hsc-ch576-mental-health-patient-rights"
+   ]
+  },
+  {
+   "qid": "a14",
+   "issue": "A - Texas minor consent records",
+   "text": "Texas Family Code Chapter 32 consent treatment child records access parent",
+   "sources": [
+    "L2-tx-fam-ch32-consent-to-treatment-of-child"
+   ]
+  },
+  {
+   "qid": "a15",
+   "issue": "A - Texas electronic health records",
+   "text": "Texas Health and Safety Code Chapter 183 electronic health records access patient request",
+   "sources": [
+    "L2-tx-hsc-ch183-electronic-health-records-sb1188"
+   ]
+  },
+  {
+   "qid": "a16",
+   "issue": "A - HIPAA coordinated care future rule",
+   "text": "HIPAA Privacy Rule changes coordinated care individual engagement access time limits final rule 2026",
+   "sources": [
+    "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care"
+   ]
+  },
+  {
+   "qid": "a17",
+   "issue": "A - HIPAA 2013 omnibus preamble access",
+   "text": "2013 Omnibus Rule individual access 30 days 60 days extension accounting of disclosures",
+   "sources": [
+    "L1-fr-final-2013-01073-hipaa-omnibus-rule"
+   ]
+  },
+  {
+   "qid": "a18",
+   "issue": "B - HIPAA breach notification to individuals",
+   "text": "45 CFR 164.404 notification to individuals without unreasonable delay and in no case later than 60 calendar days after discovery of breach",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a19",
+   "issue": "B - HIPAA breach notification to media and Secretary",
+   "text": "45 CFR 164.406 media notice 500 or more residents 60 days; 164.408 Secretary notice contemporaneously annual 60 days after calendar year",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a20",
+   "issue": "B - HIPAA business associate breach notice",
+   "text": "45 CFR 164.410 business associate notify covered entity without unreasonable delay no later than 60 days; 164.402 definition breach",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a21",
+   "issue": "B - HIPAA breach notification documentation",
+   "text": "45 CFR 164.530(j) retain breach notification documentation six years",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a22",
+   "issue": "B - HIPAA law enforcement delay",
+   "text": "45 CFR 164.412 delay of notification law enforcement written statement",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a23",
+   "issue": "B - FTC Health Breach Notification Rule",
+   "text": "16 CFR 318.4 notice to individuals no later than 60 calendar days; 318.5 notice to Federal Trade Commission 10 business days 500 individuals; media notice",
+   "sources": [
+    "L1-fed-ecfr-16cfr318"
+   ]
+  },
+  {
+   "qid": "a24",
+   "issue": "B - 42 CFR Part 2 breach notification",
+   "text": "42 CFR 2.16 security for records and notification of breach; 2.32 notice to patient of breach prohibited redisclosure",
+   "sources": [
+    "L1-fed-ecfr-42cfr2"
+   ]
+  },
+  {
+   "qid": "a25",
+   "issue": "B - 42 CFR Part 2 final rule breach clocks",
+   "text": "89 FR 12472 Part 2 breach notification 60 days patients Secretary security incident",
+   "sources": [
+    "L1-fr-final-2024-02544-part2-sud-records"
+   ]
+  },
+  {
+   "qid": "a26",
+   "issue": "B - Texas breach notification to individuals",
+   "text": "Texas Business and Commerce Code 521.053 notify individual unauthorized acquisition personal information 60 days",
+   "sources": [
+    "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice"
+   ]
+  },
+  {
+   "qid": "a27",
+   "issue": "B - Texas breach notification to Attorney General and credit agencies",
+   "text": "Texas Business and Commerce Code 521.053 Attorney General 30 days 250 Texas residents consumer reporting agencies 10,000",
+   "sources": [
+    "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice"
+   ]
+  },
+  {
+   "qid": "a28",
+   "issue": "B - Texas breach definition and third-party notice",
+   "text": "Texas Business and Commerce Code 521.002 personal identifying information; 521.053(c) maintainers notify owner 60 days",
+   "sources": [
+    "L2-tx-bcc-ch521-unauthorized-use-identifying-info-breach-notice"
+   ]
+  },
+  {
+   "qid": "a29",
+   "issue": "B - Texas medical records unauthorized disclosure",
+   "text": "Texas Health and Safety Code 181.201 unauthorized use or disclosure of patient information; 181.154 notice of privacy practices",
+   "sources": [
+    "L2-tx-hsc-ch181-medical-records-privacy"
+   ]
+  },
+  {
+   "qid": "a30",
+   "issue": "B - Texas hospital licensing breach",
+   "text": "Texas Health and Safety Code Chapter 241 hospital patient information confidentiality breach notification",
+   "sources": [
+    "L2-tx-hsc-ch241-hospital-licensing"
+   ]
+  },
+  {
+   "qid": "a31",
+   "issue": "B - Texas AI health care disclosure",
+   "text": "Texas Business and Commerce Code 552.051 disclosure health care artificial intelligence not later than days",
+   "sources": [
+    "L2-tx-bcc-ch552-traiga-ai-protection-health-care-disclosure"
+   ]
+  },
+  {
+   "qid": "a32",
+   "issue": "B - Texas insurance AI guidance",
+   "text": "TDI Bulletin B-0003-26 use of artificial intelligence insurers data breach notification",
+   "sources": [
+    "L2-tx-tdi-bulletin-b-0003-26-use-of-ai"
+   ]
+  },
+  {
+   "qid": "a33",
+   "issue": "B - HIPAA security incident documentation",
+   "text": "45 CFR 164.308(a)(6) security incident procedures documentation 6 years 164.316",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a34",
+   "issue": "B - CMS medical record confidentiality",
+   "text": "42 CFR 482.24 medical record services confidentiality safeguard records",
+   "sources": [
+    "L1-fed-ecfr-42cfr482.24"
+   ]
+  },
+  {
+   "qid": "a35",
+   "issue": "C - HIPAA documentation retention",
+   "text": "45 CFR 164.530(j)(2) retain documentation six years from date last in effect; 45 CFR 164.316(b)(2)",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a36",
+   "issue": "C - HIPAA Privacy Rule retention of notices",
+   "text": "45 CFR 164.520 notice of privacy practices retain six years; 164.530 records",
+   "sources": [
+    "L1-fed-ecfr-45cfr164"
+   ]
+  },
+  {
+   "qid": "a37",
+   "issue": "C - 42 CFR Part 2 records retention",
+   "text": "42 CFR 2.16 records security retention; 2.19 disposition of records discontinued program",
+   "sources": [
+    "L1-fed-ecfr-42cfr2"
+   ]
+  },
+  {
+   "qid": "a38",
+   "issue": "C - 42 CFR Part 2 consent documentation",
+   "text": "42 CFR 2.31 consent requirements written consent retain; 2.33 disposition of records",
+   "sources": [
+    "L1-fed-ecfr-42cfr2"
+   ]
+  },
+  {
+   "qid": "a39",
+   "issue": "C - Medicare hospital record retention",
+   "text": "42 CFR 482.24(b)(1) medical records retained in original or legally reproduced form at least five years",
+   "sources": [
+    "L1-fed-ecfr-42cfr482.24"
+   ]
+  },
+  {
+   "qid": "a40",
+   "issue": "C - Critical access hospital record retention",
+   "text": "42 CFR 485.638 clinical records retained at least six years",
+   "sources": [
+    "L1-fed-ecfr-42cfr485.638"
+   ]
+  },
+  {
+   "qid": "a41",
+   "issue": "C - Medicare provider agreement records",
+   "text": "42 CFR 489.20 records retention five years provider agreement",
+   "sources": [
+    "L1-fed-ecfr-42cfr489"
+   ]
+  },
+  {
+   "qid": "a42",
+   "issue": "C - Medicare EHR incentive records",
+   "text": "42 CFR Part 495 records retention meaningful use documentation six years",
+   "sources": [
+    "L1-fed-ecfr-42cfr495"
+   ]
+  },
+  {
+   "qid": "a43",
+   "issue": "C - Texas Medical Board record retention",
+   "text": "22 Texas Administrative Code 163.2 medical record retention seven years adult; minor until 21 two years",
+   "sources": [
+    "L2-tx-tac-22-163.2-tmb-medical-record-retention"
+   ]
+  },
+  {
+   "qid": "a44",
+   "issue": "C - Texas physician records",
+   "text": "Texas Occupations Code Chapter 159 medical records retention; 22 TAC 163.1 records",
+   "sources": [
+    "L2-tx-occ-ch159-physician-patient-communication",
+    "L2-tx-tac-22-163.1-tmb-medical-records"
+   ]
+  },
+  {
+   "qid": "a45",
+   "issue": "C - Texas hospital record retention",
+   "text": "Texas Health and Safety Code Chapter 241 hospital medical records retention destruction",
+   "sources": [
+    "L2-tx-hsc-ch241-hospital-licensing"
+   ]
+  },
+  {
+   "qid": "a46",
+   "issue": "C - Texas mental health records retention",
+   "text": "Texas Health and Safety Code 611.0045 mental health records retention five years",
+   "sources": [
+    "L2-tx-hsc-ch611-mental-health-records"
+   ]
+  },
+  {
+   "qid": "a47",
+   "issue": "C - Texas electronic health records storage",
+   "text": "Texas Health and Safety Code 183.002 storage of electronic health records in United States retention",
+   "sources": [
+    "L2-tx-hsc-ch183-electronic-health-records-sb1188"
+   ]
+  },
+  {
+   "qid": "a48",
+   "issue": "C - TSLAC Local Schedule GR",
+   "text": "13 Texas Administrative Code 7.126 Local Schedule GR retention periods records common to all local governments",
+   "sources": [
+    "L3-tx-tslac-local-schedule-gr-records-common-to-all"
+   ]
+  },
+  {
+   "qid": "a49",
+   "issue": "C - TSLAC Local Schedule HR hospital records",
+   "text": "13 Texas Administrative Code 7.136 Local Schedule HR public health hospitals hospital district patient records retention",
+   "sources": [
+    "L3-tx-tslac-local-schedule-hr-public-health-hospitals"
+   ]
+  },
+  {
+   "qid": "a50",
+   "issue": "C - Texas local records management",
+   "text": "Texas Local Government Code Chapter 203 records management program retention schedules destruction",
+   "sources": [
+    "L3-tx-localgov-ch203-records-management-local-govts"
+   ]
+  },
+  {
+   "qid": "a51",
+   "issue": "C - Texas local records retention",
+   "text": "Texas Local Government Code Chapter 205 retention schedule mandatory destruction records",
+   "sources": [
+    "L3-tx-localgov-ch205-records-retention-local-govts"
+   ]
+  },
+  {
+   "qid": "a52",
+   "issue": "C - Texas hospital district records",
+   "text": "Texas Health and Safety Code Chapter 281 hospital district records retention public information",
+   "sources": [
+    "L3-tx-hsc-ch281-hospital-districts-counties-190k",
+    "L3-tx-gov-ch552-public-information-act"
+   ]
+  },
+  {
+   "qid": "a53",
+   "issue": "C - Texas public information records",
+   "text": "Texas Government Code 552.004 preservation of public information; 552.021 availability",
+   "sources": [
+    "L3-tx-gov-ch552-public-information-act"
+   ]
+  },
+  {
+   "qid": "a54",
+   "issue": "C - Texas records general provisions",
+   "text": "Texas Local Government Code Chapter 201 records general provisions permanent records",
+   "sources": [
+    "L3-tx-localgov-ch201-records-general"
+   ]
+  },
+  {
+   "qid": "a55",
+   "issue": "C - HIPAA preemption and Texas clocks",
+   "text": "45 CFR 160.203 preemption state law more stringent opposite; Texas medical records privacy more stringent",
+   "sources": [
+    "L1-fed-ecfr-45cfr160",
+    "L2-tx-hsc-ch181-medical-records-privacy"
+   ]
+  },
+  {
+   "qid": "a56",
+   "issue": "C - HIPAA Omnibus Rule retention preamble",
+   "text": "2013 Omnibus Rule documentation retention six years effective date",
+   "sources": [
+    "L1-fr-final-2013-01073-hipaa-omnibus-rule"
+   ]
+  },
+  {
+   "qid": "a57",
+   "issue": "C - HIPAA future privacy rule retention",
+   "text": "HIPAA Privacy Rule coordinated care final rule compliance date 2027 documentation retention",
+   "sources": [
+    "L1-fr-final-2026-23429-hipaa-privacy-rule-coordinated-care"
+   ]
+  },
+  {
+   "qid": "a58",
+   "issue": "A/B - HIPAA information blocking no clock",
+   "text": "45 CFR Part 171 information blocking exceptions time limits responding to requests records",
+   "sources": [
+    "L1-fed-ecfr-45cfr171"
+   ]
+  }
+ ]
+}
